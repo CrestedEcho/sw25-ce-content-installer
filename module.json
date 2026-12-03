@@ -2,7 +2,7 @@
   "id": "sw25-compendium",
   "title": "Sword World 2.5 Compendium",
   "description": "<p>Compendium content for the <strong>Sword World 2.5</strong> game system: classes, races, feats, spells, class techniques, items, monsters and rules reference.</p><p>Requires the <em>sw25-ce</em> game system. Enable the module in <em>Manage Modules</em>, then drag entries from the Compendium tab.</p>",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "authors": [
     {
       "name": "CrestedEcho"

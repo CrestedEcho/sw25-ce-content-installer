@@ -1,0 +1,28 @@
+{
+  "_id": "fan1y6SoCS0XAKlV",
+  "name": "Food",
+  "type": "Item",
+  "folder": "4BYSJNb2BblEL6rP",
+  "sorting": "m",
+  "sort": 600000,
+  "color": "#b5752e",
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Consumables/Food",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.38",
+    "createdTime": 1796309860321,
+    "modifiedTime": 1796309860321,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!fan1y6SoCS0XAKlV"
+}

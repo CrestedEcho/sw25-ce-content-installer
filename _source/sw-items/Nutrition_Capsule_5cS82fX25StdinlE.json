@@ -1,0 +1,96 @@
+{
+  "_id": "5cS82fX25StdinlE",
+  "name": "Nutrition Capsule",
+  "type": "consumable",
+  "img": "icons/consumables/potions/bottle-bulb-corked-green.webp",
+  "folder": "fan1y6SoCS0XAKlV",
+  "sort": 100700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Runefolk only. One capsule lasts a week.</p><p><strong>Price:</strong> 100</p><p>A compact nutrient capsule made for runefolk. One is enough to sustain a runefolk for a week; it does nothing for other races.</p><p><small>Source: SW2.5 Character Building Book p.154 (food and drink table).</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "usepower": false,
+    "usedice": false,
+    "formula": "",
+    "customdice": false,
+    "customformula": "",
+    "power": 0,
+    "cvalue": 10,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Runefolk only. One capsule lasts a week.",
+    "isMagicitem": false,
+    "info": {
+      "category": "Food/Drink",
+      "popularity": "",
+      "shape": "",
+      "create": "Current"
+    }
+  },
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "sw25-ce": {
+      "path": "/Consumables/Food",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.38",
+    "createdTime": 1796309860321,
+    "modifiedTime": 1796309860321,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!5cS82fX25StdinlE"
+}

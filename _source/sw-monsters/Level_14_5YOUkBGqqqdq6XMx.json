@@ -1,0 +1,28 @@
+{
+  "_id": "5YOUkBGqqqdq6XMx",
+  "name": "Level 14",
+  "type": "Actor",
+  "folder": "QXcQ8IfYunHgLjYh",
+  "sorting": "m",
+  "sort": 1400000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Daemons/Level 14",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402221,
+    "modifiedTime": 1794186402221,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!5YOUkBGqqqdq6XMx"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "bvYMBwzlRHzSoPtL",
+  "name": "Paro",
+  "flags": {
+    "sw25-ce": {
+      "slug": "paro",
+      "rank": "major",
+      "data": {
+        "slug": "paro",
+        "name": "Paro",
+        "title": "Divine Herald",
+        "rank": "major",
+        "sword": "third",
+        "domain": "Divine Herald",
+        "holySymbol": "a dove in flight with a rolled-up scroll in its mouth",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Only a little information is really needed, but the more information you gather, the better.",
+          "Clear your mind before sharing information.",
+          "Disinformation confuses the enemy. But it confuses even more allies."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Far Command",
+            "slug": "far-command",
+            "description": "Extend the range of Stratagems used by the caster",
+            "ref": "divine-paro/far-command"
+          },
+          {
+            "level": 4,
+            "name": "Pigeon Form",
+            "slug": "pigeon-form",
+            "description": "Take the form of a Pigeon",
+            "ref": "divine-paro/pigeon-form"
+          },
+          {
+            "level": 7,
+            "name": "Mental Healing",
+            "slug": "mental-healing",
+            "description": "Remove one disadvantageous Psychic effect",
+            "ref": "divine-paro/mental-healing"
+          },
+          {
+            "level": 10,
+            "name": "Contact Portal",
+            "slug": "contact-portal",
+            "description": "Can speak through remote shrines and temples",
+            "ref": "divine-paro/contact-portal"
+          },
+          {
+            "level": 13,
+            "name": "Flexible Command",
+            "slug": "flexible-command",
+            "description": "Maneuver may be used up to 2 times for the duration of the effect",
+            "ref": "divine-paro/flexible-command"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p117 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "Gb48cbufczKIFbcB",
+      "name": "Paro",
+      "type": "text",
+      "text": {
+        "content": "<p>Divine Herald. Divine Herald. Holy symbol: a dove in flight with a rolled-up scroll in its mouth</p><ul><li>Only a little information is really needed, but the more information you gather, the better.</li><li>Clear your mind before sharing information.</li><li>Disinformation confuses the enemy. But it confuses even more allies.</li></ul><p>Special spells: Lv2 Far Command, Lv4 Pigeon Form, Lv7 Mental Healing, Lv10 Contact Portal, Lv13 Flexible Command</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bvYMBwzlRHzSoPtL.Gb48cbufczKIFbcB"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172013,
+    "modifiedTime": 1793203821906,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!bvYMBwzlRHzSoPtL"
+}

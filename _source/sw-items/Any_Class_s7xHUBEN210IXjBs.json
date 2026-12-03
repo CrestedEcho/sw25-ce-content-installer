@@ -1,0 +1,28 @@
+{
+  "_id": "s7xHUBEN210IXjBs",
+  "name": "Any Class",
+  "type": "Item",
+  "folder": "rA1yWJUT9bf15VD0",
+  "sorting": "m",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Any Slot/Any Class",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716132600,
+    "modifiedTime": 1793716132600,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!s7xHUBEN210IXjBs"
+}

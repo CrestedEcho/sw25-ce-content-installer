@@ -1,0 +1,95 @@
+{
+  "_id": "d0c572824a38a7bf",
+  "name": "Basilisk",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Basilisks are Barbarous with the ability to petrify whatever they gaze upon. Normally, they look very similar to Humans, and it's almost impossible to tell them apart at first glance. Their eyes are distinctive, and they usually hide their eyes or their entire face with blindfolds, colored glasses, hoods, masks, etc., to avoid petrifying others with their gaze (they have the ability to see even in this state). Basilisks are Upper Barbarous, along with Diablos and Drakes, and are extremely powerful beings. They are mainly skilled in handling magic, but their bodies are as good as or better than other Barbarous, leaving no gaps. They also have high charisma and often have a large number of followers. However, many Basilisks are eccentric and do not like to fight openly. They tend to indulge in strange hobbies or act as the mastermind behind conspiracies. Like other Upper Barbarous, Basilisks also have the ability to shapeshift, in their case into a huge eight-legged lizard. However, their intelligence drops significantly when they take this form, so they normally dislike transforming. In addition to their Evil Eye of Petrification, their blood is highly poisonous, and those who injure Basilisks must be prepared for corresponding damage. Therefore, it's not bad for Basilisks to fight on the front line. Basilisks are oviparous, considered adults around the age of 15, and their lifespan is about 500 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d+6, B 2d, C 2d, D 2d, E 1d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Basilisks can speak, read, and write Trade Common, Basilisk, Barbaric, and Drakish, and can speak Youma.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.1ae6c6195c76c77d]{Evil Eyes and Petrifying Gaze}, @UUID[Compendium.world.sw-races.Item.51f2425f9e9e1c2a]{Poisonous Blood}, @UUID[Compendium.world.sw-races.Item.4e93d5cf0c37f5c2]{Monstrous Form}, @UUID[Compendium.world.sw-races.Item.e33f9cd096483328]{Monstrous Form (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.f08dbc9cb5e85458]{Poisonous Blood (Lv9)} (Lv9), @UUID[Compendium.world.sw-races.Item.ec25b5a59535a4d5]{Monstrous Form (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 20</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 20",
+    "dice": {
+      "dex": "1d+6",
+      "agi": "2d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "1d",
+      "mnd": "1d"
+    },
+    "languages": "Basilisks can speak, read, and write Trade Common, Basilisk, Barbaric, and Drakish, and can speak Youma.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.1ae6c6195c76c77d",
+        "name": "Evil Eyes and Petrifying Gaze",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.51f2425f9e9e1c2a",
+        "name": "Poisonous Blood",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.4e93d5cf0c37f5c2",
+        "name": "Monstrous Form",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.e33f9cd096483328",
+        "name": "Monstrous Form (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f08dbc9cb5e85458",
+        "name": "Poisonous Blood (Lv9)",
+        "level": 9
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.ec25b5a59535a4d5",
+        "name": "Monstrous Form (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Basilisks are Barbarous with the ability to petrify whatever they gaze upon. Normally, they look very similar to Humans, and it's almost impossible to tell them apart at first glance. Their eyes are distinctive, and they usually hide their eyes or their entire face with blindfolds, colored glasses, hoods, masks, etc., to avoid petrifying others with their gaze (they have the ability to see even in this state). Basilisks are Upper Barbarous, along with Diablos and Drakes, and are extremely powerful beings. They are mainly skilled in handling magic, but their bodies are as good as or better than other Barbarous, leaving no gaps. They also have high charisma and often have a large number of followers. However, many Basilisks are eccentric and do not like to fight openly. They tend to indulge in strange hobbies or act as the mastermind behind conspiracies. Like other Upper Barbarous, Basilisks also have the ability to shapeshift, in their case into a huge eight-legged lizard. However, their intelligence drops significantly when they take this form, so they normally dislike transforming. In addition to their Evil Eye of Petrification, their blood is highly poisonous, and those who injure Basilisks must be prepared for corresponding damage. Therefore, it's not bad for Basilisks to fight on the front line. Basilisks are oviparous, considered adults around the age of 15, and their lifespan is about 500 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/basilisk-m.webp",
+      "female": "assets/sw25-content/races/basilisk-f.webp",
+      "f": "assets/sw25-content/races/basilisk-f.webp",
+      "m": "assets/sw25-content/races/basilisk-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "basilisk",
+      "key": "races-v1/basilisk",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "basilisk",
+        "kind": "race",
+        "baseRace": "basilisk",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781814,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!d0c572824a38a7bf"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "58489b87303f275f",
+  "name": "Shadow",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Shadows are a race of people who originally inhabited the continent of Razeldawn to the west of Alframe. Shadow PCs are often immigrants, or descended from immigrants, who have crossed the sea from the western continent. As their name suggests, they have a mysterious appearance, with gray skin like shadows and three eyes that can see through darkness. Their eyes are blue, green, or gold, similar to a cat's, and change in response to light. Their hair is often silver or gray and rarely black. They are slightly taller than Humans, and their flexible, almost whip-like limbs allow them to excel in dexterity and agility, making them ideal for working as covert operatives, secret agents, and assassins. They are often not very intelligent and have low spirit, making them poor wizards. However, the third eye shining on their foreheads is believed to have the power to ward off evil, making them surprisingly resistant to magic. Shadows have a long history of living as mercenaries and assassins. As a result, they are famous for valuing contracts and never breaking promises they have made. Perhaps because they are a rare race on Alframe, they are sometimes mistaken for Barbarous by the uninformed. Due to this mistrust, they do not settle down much and are often seen either begging or offering their strength to those who do not have the strength to fight. The Shadow language is complex, with many homonyms and a wide variety of words to express a single concept, which makes it difficult for other races to learn. Pronunciation tends to be flat, making it challenging for other species to articulate and comprehend. Additionally, the written form is difficult to read due to these complex expressions, which makes it well suited for Shadow-to-Shadow ciphers and secret documents. Shadows become adults at the age of 15 and live to be about 100 years old.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d, C 2d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Shadows can speak, read and write Shadow and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.18b62c1b67be8a89]{Darkvision}, @UUID[Compendium.world.sw-races.Item.eb8334aa3ec66e9f]{Moonlight&#x27;s Protection}, @UUID[Compendium.world.sw-races.Item.2567ab30032e8ac3]{Moonlight&#x27;s Protection (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.5b54c8f9dac51ffc]{Moonlight&#x27;s Protection (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: OPB, p. 32</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "OPB, p. 32",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Shadows can speak, read and write Shadow and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.18b62c1b67be8a89",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.eb8334aa3ec66e9f",
+        "name": "Moonlight's Protection",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.2567ab30032e8ac3",
+        "name": "Moonlight's Protection (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.5b54c8f9dac51ffc",
+        "name": "Moonlight's Protection (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Shadows are a race of people who originally inhabited the continent of Razeldawn to the west of Alframe. Shadow PCs are often immigrants, or descended from immigrants, who have crossed the sea from the western continent. As their name suggests, they have a mysterious appearance, with gray skin like shadows and three eyes that can see through darkness. Their eyes are blue, green, or gold, similar to a cat's, and change in response to light. Their hair is often silver or gray and rarely black. They are slightly taller than Humans, and their flexible, almost whip-like limbs allow them to excel in dexterity and agility, making them ideal for working as covert operatives, secret agents, and assassins. They are often not very intelligent and have low spirit, making them poor wizards. However, the third eye shining on their foreheads is believed to have the power to ward off evil, making them surprisingly resistant to magic. Shadows have a long history of living as mercenaries and assassins. As a result, they are famous for valuing contracts and never breaking promises they have made. Perhaps because they are a rare race on Alframe, they are sometimes mistaken for Barbarous by the uninformed. Due to this mistrust, they do not settle down much and are often seen either begging or offering their strength to those who do not have the strength to fight. The Shadow language is complex, with many homonyms and a wide variety of words to express a single concept, which makes it difficult for other races to learn. Pronunciation tends to be flat, making it challenging for other species to articulate and comprehend. Additionally, the written form is difficult to read due to these complex expressions, which makes it well suited for Shadow-to-Shadow ciphers and secret documents. Shadows become adults at the age of 15 and live to be about 100 years old.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/shadow-m.webp",
+      "female": "assets/sw25-content/races/shadow-f.webp",
+      "f": "assets/sw25-content/races/shadow-f.webp",
+      "m": "assets/sw25-content/races/shadow-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "shadow",
+      "key": "races-v1/shadow",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "shadow",
+        "kind": "race",
+        "baseRace": "shadow",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886395,
+    "modifiedTime": 1794013781818,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!58489b87303f275f"
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "xEanzKENWxln70Gg",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "yILiEJogd12V8WKV",
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Truespeech Magic/Level 1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909118615,
+    "modifiedTime": 1792909118615,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!xEanzKENWxln70Gg"
+}

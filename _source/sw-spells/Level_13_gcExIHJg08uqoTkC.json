@@ -1,0 +1,27 @@
+{
+  "_id": "gcExIHJg08uqoTkC",
+  "name": "Level 13",
+  "type": "Item",
+  "folder": "WBPRtjD70Bu5HmFY",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Magitech/Level 13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909099810,
+    "modifiedTime": 1792909099810,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!gcExIHJg08uqoTkC"
+}

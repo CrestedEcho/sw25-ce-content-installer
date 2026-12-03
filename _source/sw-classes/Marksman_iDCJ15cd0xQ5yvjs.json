@@ -1,0 +1,78 @@
+{
+  "_id": "iDCJ15cd0xQ5yvjs",
+  "name": "Marksman",
+  "flags": {
+    "sw25-ce": {
+      "slug": "marksman",
+      "data": {
+        "slug": "marksman",
+        "name": "Marksman",
+        "type": "skill",
+        "category": "minor",
+        "tier": "warrior",
+        "exptable": "B",
+        "source": "Wiki: Marksman (Minor). CR I p. 88; ET p. 23",
+        "restrictions": {
+          "weapon": "Thrown weapons, Bows, Crossbows, or Guns (with Artificer) only",
+          "armor": "none",
+          "shield": "none"
+        },
+        "classSkills": [
+          {
+            "check": "accuracy",
+            "limit": [
+              "thrown",
+              "ranged"
+            ]
+          }
+        ],
+        "description": "Performs all ranged attacks; shooting attacks are exclusive to Marksmen. Does not add Evasion.",
+        "rules": [],
+        "autoFeats": [],
+        "todo": "Base: class level is added to damage as Extra Damage when attacking with this class (sheet already does this, no rule).",
+        "exptableSource": "CR I p188: Minor Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Performs all ranged attacks; shooting attacks are exclusive to Marksmen. Does not add Evasion.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "B",
+    "skilltype": "fighterskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": []
+  },
+  "effects": [],
+  "folder": "GSLHIFYuC1Ugl5KE",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150394,
+    "modifiedTime": 1793203803754,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!iDCJ15cd0xQ5yvjs"
+}

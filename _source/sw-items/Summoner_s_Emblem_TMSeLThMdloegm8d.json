@@ -1,0 +1,135 @@
+{
+  "_id": "TMSeLThMdloegm8d",
+  "name": "Summoner's Emblem",
+  "type": "item",
+  "img": "assets/sw25-content/items/summoners-emblem.webp",
+  "folder": "OuFxnjkXMFRIhTyF",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Accessory which acts as an Imp Seal (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:Any<br><strong>Appearance:</strong> Small metal or wooden sculpture<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p>This small carving can be placed in any accessory slot and acts as an Imp Seal for Daemonologists.</p><p>The Summoner's Emblem does not infer any bonus or penalty.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Accessory which acts as an Imp Seal (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Small metal or wooden sculpture",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "summoners-emblem",
+      "key": "other/class-specific-items/summoners-emblem",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "summoners-emblem",
+        "path": "assets/sw25-content/items/summoners-emblem.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/summoners-emblem",
+        "name": "Summoner's Emblem",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:Any",
+        "classRestriction": "Daemonologist",
+        "rank": null,
+        "price": {
+          "raw": "200",
+          "value": 200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "Any"
+        },
+        "notes": "Accessory which acts as an Imp Seal (Details below)",
+        "appearance": "Small metal or wooden sculpture",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L506"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "summoners-emblem"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182296,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!TMSeLThMdloegm8d"
+}

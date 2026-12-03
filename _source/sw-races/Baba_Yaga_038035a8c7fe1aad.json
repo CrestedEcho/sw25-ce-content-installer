@@ -1,0 +1,85 @@
+{
+  "_id": "038035a8c7fe1aad",
+  "name": "Baba Yaga",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Baba Yagas are Barbarous that have forms that look just like Human females and primarily live alone, quietly, in deep forests. Long hair is a characteristic feature; no matter how short it is cut, it becomes waist-length every morning (the cut hair disappears the following morning). They are a rare species because they do not interact much with other Barbarous. Only females exist, and they mainly breed with Humanoids (especially Humans), producing their offspring. Sometimes, they are feared for taking away human children from towns (after mating, there is a legend that they eat them, but that is a rumor. Also, they don't have to kidnap people). They have a strong obsession with magic, and are born experts in natural magic. Therefore, they research and master all kinds of magic. They can temporarily increase their soulscars. At that time, their faces and skin become like those of an ugly old woman, and their personalities also turn brutal. Their usual demeanor is gentle and thoughtful, and they sometimes live in towns pretending to be Humans or help those in trouble in the forest. Baba Yagas are considered adults at the age of 15 and have a lifespan of about 300 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 1d, D 1d, E 2d, F 1d+6 (the player rolls each score)<br><strong>Starting languages:</strong> Baba Yagas can speak, read, and write Trade Common, Arcana, Barbaric, and Drakish.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.7eb06bf9d5e61b90]{Witch Transformation}, @UUID[Compendium.world.sw-races.Item.ad8c3403853ced6a]{Witch&#x27;s Fire}, @UUID[Compendium.world.sw-races.Item.467e959e820c322a]{Witch&#x27;s Fire (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.c02484d6d4808a9a]{Witch&#x27;s Fire (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 32</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 32",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "1d",
+      "vit": "1d",
+      "int": "2d",
+      "mnd": "1d+6"
+    },
+    "languages": "Baba Yagas can speak, read, and write Trade Common, Arcana, Barbaric, and Drakish.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.7eb06bf9d5e61b90",
+        "name": "Witch Transformation",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.ad8c3403853ced6a",
+        "name": "Witch's Fire",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.467e959e820c322a",
+        "name": "Witch's Fire (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.c02484d6d4808a9a",
+        "name": "Witch's Fire (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Baba Yagas are Barbarous that have forms that look just like Human females and primarily live alone, quietly, in deep forests. Long hair is a characteristic feature; no matter how short it is cut, it becomes waist-length every morning (the cut hair disappears the following morning). They are a rare species because they do not interact much with other Barbarous. Only females exist, and they mainly breed with Humanoids (especially Humans), producing their offspring. Sometimes, they are feared for taking away human children from towns (after mating, there is a legend that they eat them, but that is a rumor. Also, they don't have to kidnap people). They have a strong obsession with magic, and are born experts in natural magic. Therefore, they research and master all kinds of magic. They can temporarily increase their soulscars. At that time, their faces and skin become like those of an ugly old woman, and their personalities also turn brutal. Their usual demeanor is gentle and thoughtful, and they sometimes live in towns pretending to be Humans or help those in trouble in the forest. Baba Yagas are considered adults at the age of 15 and have a lifespan of about 300 years.</p>",
+    "portraits": {
+      "male": "",
+      "female": "assets/sw25-content/races/baba-yaga-f.webp",
+      "f": "assets/sw25-content/races/baba-yaga-f.webp"
+    },
+    "isEdit": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "baba-yaga",
+      "key": "races-v1/baba-yaga",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "baba-yaga",
+        "kind": "race",
+        "baseRace": "baba-yaga",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886390,
+    "modifiedTime": 1794013781813,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!038035a8c7fe1aad"
+}

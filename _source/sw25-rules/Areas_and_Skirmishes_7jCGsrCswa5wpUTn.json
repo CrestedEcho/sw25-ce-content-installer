@@ -1,0 +1,70 @@
+{
+  "_id": "7jCGsrCswa5wpUTn",
+  "name": "Areas and Skirmishes",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 1000,
+  "pages": [
+    {
+      "_id": "YudorKZT5Wykkoqw",
+      "name": "Areas and Skirmishes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 118</em></p>\n<p>The rules in this book are <strong>Simplified Combat</strong>. Core Rulebook II and the Epic Treasury add Standard and Advanced Combat.</p>\n<h2>Three areas</h2>\n<p>The battlefield has three areas and no other positioning:</p>\n<ul><li><strong>Allied Rearguard</strong></li><li><strong>Frontline</strong></li><li><strong>Enemy Rearguard</strong></li></ul>\n<p>The two Rearguards face each other across the Frontline. \"Allied\" and \"Enemy\" flip depending on which side you're looking from.</p>\n<h2>Skirmish Areas</h2>\n<p>Any area that holds characters from both sides is a <strong>Skirmish Area</strong> (e.g. \"Frontline Skirmish Area\"). Melee happens there.</p>\n<ul><li>You can't simply walk out of a Skirmish. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.qDdOFfmuJPfRjTNy]{Prepare to Withdraw}.</li><li>Shooting into a Skirmish from outside risks @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.e4ZiJqWE01UEn2SU]{Range and Stray Shots}.</li></ul>\n<p>The usual picture: melee fighters clash in the Frontline Skirmish while shooters and support work from the Rearguards. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.KXhWXZ7utYBiaBC4]{Frontline Breakthrough} for what happens when one side's Frontline empties.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829170,
+        "modifiedTime": 1793203829170,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!7jCGsrCswa5wpUTn.YudorKZT5Wykkoqw"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "areas-and-skirmishes",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "118"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207885,
+    "modifiedTime": 1793203829169,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!7jCGsrCswa5wpUTn"
+}

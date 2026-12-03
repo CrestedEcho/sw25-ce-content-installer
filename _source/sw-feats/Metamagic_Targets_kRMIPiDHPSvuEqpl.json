@@ -1,0 +1,167 @@
+{
+  "_id": "kRMIPiDHPSvuEqpl",
+  "name": "Metamagic/Targets",
+  "flags": {
+    "sw25-ce": {
+      "slug": "metamagic-targets",
+      "data": {
+        "slug": "metamagic-targets",
+        "name": "Metamagic/Targets",
+        "type": "feat",
+        "category": "combat",
+        "source": "CR I p. 260",
+        "prereq": "None",
+        "use": "Wizard-Type Classes",
+        "summary": "Declared; spells that target a single character, object or spell can take extra targets for multiplied MP",
+        "description": "In the turn you declare it, you can choose for each spell you cast whether to apply it. Spells with Target: 1 Character (including 1 Entire Character and 1 Character X), Target: One Object, or Target: 1 Spell may take more targets; spells with Range: Caster or Range: Touch can't. MP cost is multiplied by the number of targets (x2 for 2, x3 for 3, and so on). Make one Spellcasting check for all targets.",
+        "rules": [
+          {
+            "key": "spell.extraTargets",
+            "mode": "override",
+            "value": true,
+            "level_min": 1,
+            "predicate": [
+              "spell.target:single",
+              "!range:caster|touch"
+            ],
+            "label": "Metamagic/Targets: extra targets"
+          },
+          {
+            "key": "spell.mpMultiplier",
+            "mode": "override",
+            "value": "targets",
+            "level_min": 1,
+            "predicate": [
+              "spell.target:single",
+              "!range:caster|touch"
+            ],
+            "label": "Metamagic/Targets: MP x targets"
+          }
+        ],
+        "autoFeats": [],
+        "application": "Lasts 10 seconds (1 round)",
+        "risk": "None"
+      }
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/metamagic-targets.webp",
+  "system": {
+    "description": "<p>Declared; spells that target a single character, object or spell can take extra targets for multiplied MP</p><p>In the turn you declare it, you can choose for each spell you cast whether to apply it. Spells with Target: 1 Character (including 1 Entire Character and 1 Character X), Target: One Object, or Target: 1 Spell may take more targets; spells with Range: Caster or Range: Touch can't. MP cost is multiplied by the number of targets (x2 for 2, x3 for 3, and so on). Make one Spellcasting check for all targets.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.extraTargets",
+        "mode": "override",
+        "value": true,
+        "level_min": 1,
+        "predicate": [
+          "spell.target:single",
+          "!range:caster|touch"
+        ],
+        "label": "Metamagic/Targets: extra targets"
+      },
+      {
+        "key": "spell.mpMultiplier",
+        "mode": "override",
+        "value": "targets",
+        "level_min": 1,
+        "predicate": [
+          "spell.target:single",
+          "!range:caster|touch"
+        ],
+        "label": "Metamagic/Targets: MP x targets"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": null,
+    "lethaltech": null,
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": false,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": true,
+    "overview": "",
+    "level": 1,
+    "type": "declaration",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "Wizard-Type Classes",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": [],
+    "equip": false,
+    "bookmark": false,
+    "isEdit": false
+  },
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792909060729,
+    "modifiedTime": 1796073055657,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!kRMIPiDHPSvuEqpl"
+}

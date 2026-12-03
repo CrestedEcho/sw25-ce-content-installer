@@ -1,0 +1,135 @@
+{
+  "_id": "CbaxguoBxXpXLMhR",
+  "name": "Small Daemon Vessel",
+  "type": "item",
+  "img": "assets/sw25-content/items/small-daemon-vessel.webp",
+  "folder": "OuFxnjkXMFRIhTyF",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Imp Seal with Banish check +1 (Details below)</p><p><strong>Price:</strong> 500<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Container with lid or opening<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This is a small container such as a lamp or bottle. It must have a lid or opening. It must be used as a \"Stance: 1H\" item and must be held in the hand.</p><p>The Small Daemon Vessel gives a +1 bonus to a Daemonologist's Banish checks (see ML p. 34).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Imp Seal with Banish check +1 (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Container with lid or opening",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "small-daemon-vessel",
+      "key": "other/class-specific-items/small-daemon-vessel",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "small-daemon-vessel",
+        "path": "assets/sw25-content/items/small-daemon-vessel.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/small-daemon-vessel",
+        "name": "Small Daemon Vessel",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:1H",
+        "classRestriction": "Daemonologist",
+        "rank": null,
+        "price": {
+          "raw": "500",
+          "value": 500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Imp Seal with Banish check +1 (Details below)",
+        "appearance": "Container with lid or opening",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L533"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "small-daemon-vessel"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182296,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!CbaxguoBxXpXLMhR"
+}

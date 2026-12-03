@@ -1,0 +1,186 @@
+{
+  "_id": "yKi14IFs7Dd6iIAU",
+  "name": "Dragon Infant",
+  "type": "item",
+  "img": "assets/sw25-content/items/dragon-infant.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 1600,
+  "system": {
+    "description": "<p><strong>Price:</strong> 20,000G/2,000G<br><strong>Purchase / rental:</strong> 20000G / 2000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 4 - 7<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Average</td><td>Five Senses (Darkvision)</td><td>Dragonic</td><td>Physical Damage +2 pts.</td><td>10/20 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>4</td><td>Bite</td><td>5</td><td>2d+6</td><td>4</td><td>3</td><td>35</td><td>20</td><td>6</td><td>5</td></tr><tr><td>5</td><td>Bite</td><td>6</td><td>2d+7</td><td>6</td><td>4</td><td>44</td><td>25</td><td>7</td><td>7</td></tr><tr><td>6</td><td>Bite</td><td>8</td><td>2d+9</td><td>7</td><td>6</td><td>53</td><td>30</td><td>8</td><td>8</td></tr><tr><td>7</td><td>Bite</td><td>9</td><td>2d+11</td><td>8</td><td>7</td><td>62</td><td>35</td><td>10</td><td>9</td></tr></table><p>This is a baby dragon, at least 30 years old and still in the early stages of development.</p><p>Dragons can be found in various parts of the Alframe Continent, but their populations are small, and they are rarely seen mounted due to their rarity.</p><p>Source: ET</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 20000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dragon-infant",
+      "key": "mounts/creature-mount/dragon-infant",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "dragon-infant",
+        "path": "assets/sw25-content/items/dragon-infant.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/dragon-infant",
+        "name": "Dragon Infant",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 4 - 7",
+        "price": {
+          "raw": "20,000G/2,000G",
+          "value": 20000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 20000,
+          "rental": 2000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Average",
+          "Perception": "Five Senses (Darkvision)",
+          "Language": "Dragonic",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "10/20 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "4",
+            "F Style": "Bite",
+            "Accuracy": "5",
+            "Damage": "2d+6",
+            "Evasion": "4",
+            "Defense": "3",
+            "HP": "35",
+            "MP": "20",
+            "Fort": "6",
+            "Will": "5"
+          },
+          {
+            "Level": "5",
+            "F Style": "Bite",
+            "Accuracy": "6",
+            "Damage": "2d+7",
+            "Evasion": "6",
+            "Defense": "4",
+            "HP": "44",
+            "MP": "25",
+            "Fort": "7",
+            "Will": "7"
+          },
+          {
+            "Level": "6",
+            "F Style": "Bite",
+            "Accuracy": "8",
+            "Damage": "2d+9",
+            "Evasion": "7",
+            "Defense": "6",
+            "HP": "53",
+            "MP": "30",
+            "Fort": "8",
+            "Will": "8"
+          },
+          {
+            "Level": "7",
+            "F Style": "Bite",
+            "Accuracy": "9",
+            "Damage": "2d+11",
+            "Evasion": "8",
+            "Defense": "7",
+            "HP": "62",
+            "MP": "35",
+            "Fort": "10",
+            "Will": "9"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L337"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "dragon-infant"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188480,
+    "modifiedTime": 1793722886729,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!yKi14IFs7Dd6iIAU"
+}

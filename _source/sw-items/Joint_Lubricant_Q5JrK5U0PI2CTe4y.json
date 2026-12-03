@@ -1,0 +1,142 @@
+{
+  "_id": "Q5JrK5U0PI2CTe4y",
+  "name": "Joint Lubricant",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/joint-lubricant.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Smooths the movement of the joints of the armor and muffles the sound (Details below)</p><p><strong>Price:</strong> 160<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Sticky liquid<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 6</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This is a lubricant that is applied to the inside of the Metal Armor or to mechanical joints to muffle the sound made by metal.</p><p>When wearing armor with this coating, the -4 penalty on Tumble, Hide, Acrobatics, and Follow will be reduced to -2.</p><p>Joint Lubricant, once applied, lasts for 1 day (until 06:00 the next morning).</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 160,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Smooths the movement of the joints of the armor and muffles the sound (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "6",
+      "shape": "Sticky liquid",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "joint-lubricant",
+      "key": "consumables/adventure-tools-consumable/joint-lubricant",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "joint-lubricant",
+        "path": "assets/sw25-content/items/joint-lubricant.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/joint-lubricant",
+        "name": "Joint Lubricant",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "160",
+          "value": 160,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Smooths the movement of the joints of the armor and muffles the sound (Details below)",
+        "appearance": "Sticky liquid",
+        "popularity": "6",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L138"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "joint-lubricant"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181142,
+    "modifiedTime": 1793722872571,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Q5JrK5U0PI2CTe4y"
+}

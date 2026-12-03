@@ -1,0 +1,684 @@
+{
+  "_id": "qewQdmg9g8neOBxr",
+  "name": "Gevaudan",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/gevaudan-portrait.webp",
+  "prototypeToken": {
+    "name": "Gevaudan",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/gevaudan-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "sWATj5tlKT1s5mjf",
+      "name": "Glittering Spikes, 750G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (750G, material card Red A).</p><p>Dropped by: Gevaudan</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "750",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "glittering-spikes-750g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.viHKxeVBWUfcutvU",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404656,
+        "modifiedTime": 1794186404656,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!qewQdmg9g8neOBxr.sWATj5tlKT1s5mjf"
+    },
+    {
+      "_id": "OPhNSqcDNYwUxUcH",
+      "name": "Dark Grey Fur, 300G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (300G, material card Red A).</p><p>Dropped by: Gevaudan</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "300",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "dark-grey-fur-300g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.aJaT3yBtjeJrfzwD",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404656,
+        "modifiedTime": 1794186404656,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!qewQdmg9g8neOBxr.OPhNSqcDNYwUxUcH"
+    }
+  ],
+  "effects": [],
+  "folder": "1o0GDhZGJFpQPL9e",
+  "sort": 2000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 6,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 6,
+      "reputation": 12,
+      "weakness": 15,
+      "weakPoint": "Bludgeoning damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 14,
+      "movement": {
+        "ground": 25,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 8,
+        "fixed": 15
+      },
+      "willpower": {
+        "value": 8,
+        "fixed": 15
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Head (Bite)",
+          "count": 1,
+          "accuracy": {
+            "value": 8,
+            "fixed": 15
+          },
+          "damage": "2d+8",
+          "evasion": {
+            "value": 8,
+            "fixed": 15
+          },
+          "defense": 5,
+          "hp": 51,
+          "hpValue": null,
+          "mp": 20,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Body (Tail)",
+          "count": 1,
+          "accuracy": {
+            "value": 7,
+            "fixed": 14
+          },
+          "damage": "2d+6",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 6,
+          "hp": 54,
+          "hpValue": null,
+          "mp": 14,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Head (Bite)",
+      "uniqueSkills": [
+        {
+          "name": "Normal Weapon Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Terrifying Roar",
+          "tags": [
+            "major"
+          ],
+          "part": "Head (Bite)",
+          "check": {
+            "value": 8,
+            "fixed": 15
+          },
+          "resist": "Mndres",
+          "resistResult": "disappear",
+          "description": "<p>Gevaudan lets out a roar that instills fear in its opponents. Targets within a \"radius of 5m (1 area)/All\" centered on itself receive a -2 penalty to Accuracy and Evasion checks for 10 seconds (1 round).</p><p>This action cannot be performed in consecutive turns.</p><p>This effect is treated as Psychic type.</p>"
+        },
+        {
+          "name": "Techniques",
+          "tags": [
+            "minor",
+            "prep"
+          ],
+          "part": "Head (Bite)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They may use the [Cat's Eyes], [Bear Muscle], and [Gazelle Feet] Techniques.</p>"
+        },
+        {
+          "name": "Twin Strike & Double Attack",
+          "tags": [
+            "major"
+          ],
+          "part": "Body (Tail)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Gevaudan can make two Tail attacks each round. After checking the result of the first attack, the monster can choose whether to make a second attack on the same target further or on a different target of their choice.</p>"
+        },
+        {
+          "name": "Blood-Sucking Spikes",
+          "tags": [
+            "passive"
+          ],
+          "part": "Body (Tail)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>When a Tail attack hits and deals 1 or more points of applied damage, one section of Gevaudan's choice recovers 3 HP.</p>"
+        },
+        {
+          "name": "Delicate Loot",
+          "tags": [
+            "passive"
+          ],
+          "part": "Body (Tail)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the Body section HP drops to 0 or below, the \"Glittering Spikes\" loot is lost.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Glittering Spikes",
+          "price": 750,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.viHKxeVBWUfcutvU"
+        },
+        {
+          "roll": "2-9",
+          "min": 2,
+          "max": 9,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "10+",
+          "min": 10,
+          "max": null,
+          "always": false,
+          "item": "Dark Grey Fur",
+          "price": 300,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.aJaT3yBtjeJrfzwD"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Gevaudan is a wolf-like Mythical Beast that inhabits the northern part of Dorden, around the Northern Fang Mountain range and the Fresian Forest Country. Although its body length exceeds 2m, its build itself gives a slender and supple impression. Compared to its body, the head is large, with an elongated snout and numerous jagged teeth. At first glance, its fur appears solid black, but it has a striped pattern of near-black gray and jet black. Its winding tail ends with a tuft and spikes similar to a lion's.</p><p>Its nature is extremely ferocious, and it enjoys hunting by weakening its prey by sucking blood via the spikes on its tail before finishing them off. Due to this nature, some Gevaudans are known to accompany Vampires.</p><p>They particularly favor cow's blood; occasionally, individuals venture out from mountains and forests onto grasslands to hunt livestock. The people of Magnoa fear and despise them, referring to them as \"The Beast\".</p>",
+      "source": "Wiki: Gevaudan. Natural History of Dorden p. 130",
+      "monsterType": "Mythical Beast",
+      "intelligence": "Low",
+      "perception": "Five senses",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Mountains",
+        "Forests",
+        "Grasslands"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 25
+    },
+    "description": "<p>Gevaudan is a wolf-like Mythical Beast that inhabits the northern part of Dorden, around the Northern Fang Mountain range and the Fresian Forest Country. Although its body length exceeds 2m, its build itself gives a slender and supple impression. Compared to its body, the head is large, with an elongated snout and numerous jagged teeth. At first glance, its fur appears solid black, but it has a striped pattern of near-black gray and jet black. Its winding tail ends with a tuft and spikes similar to a lion's.</p><p>Its nature is extremely ferocious, and it enjoys hunting by weakening its prey by sucking blood via the spikes on its tail before finishing them off. Due to this nature, some Gevaudans are known to accompany Vampires.</p><p>They particularly favor cow's blood; occasionally, individuals venture out from mountains and forests onto grasslands to hunt livestock. The people of Magnoa fear and despise them, referring to them as \"The Beast\".</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "gevaudan",
+      "data": {
+        "slug": "gevaudan",
+        "name": "Gevaudan",
+        "type": "monster",
+        "level": 6,
+        "baseSlug": "gevaudan",
+        "variant": null,
+        "category": "Mythical Beasts",
+        "sourceFile": "gevaudan.md",
+        "portrait": "gevaudan-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186404656,
+    "modifiedTime": 1794186404706,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!qewQdmg9g8neOBxr"
+}

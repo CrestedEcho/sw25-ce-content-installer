@@ -1,0 +1,28 @@
+{
+  "_id": "tsRTusQfMfOCdsbz",
+  "name": "Level 3",
+  "type": "Actor",
+  "folder": "flxEJujsaxnXNPnz",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Mythical Beasts/Level 3",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402519,
+    "modifiedTime": 1794186402519,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!tsRTusQfMfOCdsbz"
+}

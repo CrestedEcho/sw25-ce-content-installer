@@ -1,0 +1,28 @@
+{
+  "_id": "2RSCeK63V04Gp48U",
+  "name": "Level 8",
+  "type": "Actor",
+  "folder": "QXcQ8IfYunHgLjYh",
+  "sorting": "m",
+  "sort": 800000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Daemons/Level 8",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402202,
+    "modifiedTime": 1794186402202,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!2RSCeK63V04Gp48U"
+}

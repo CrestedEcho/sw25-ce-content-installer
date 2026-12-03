@@ -1,0 +1,28 @@
+{
+  "_id": "7w3z14X48M8J1sED",
+  "name": "Unranked",
+  "type": "Item",
+  "folder": "sfKgN1usSPIxOgYJ",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Ear/Any Class/Unranked",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716134143,
+    "modifiedTime": 1793716134143,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!7w3z14X48M8J1sED"
+}

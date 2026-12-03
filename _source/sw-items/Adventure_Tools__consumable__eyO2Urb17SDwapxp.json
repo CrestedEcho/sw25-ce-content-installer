@@ -1,0 +1,28 @@
+{
+  "_id": "eyO2Urb17SDwapxp",
+  "name": "Adventure Tools (consumable)",
+  "type": "Item",
+  "folder": "4BYSJNb2BblEL6rP",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Consumables/Adventure Tools (consumable)",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716150525,
+    "modifiedTime": 1793716150525,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!eyO2Urb17SDwapxp"
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "AQBgIVD0LxU5cXJc",
+  "name": "Elven Arrow/Quarrel",
+  "type": "item",
+  "img": "assets/sw25-content/items/arrow.webp",
+  "folder": "6W3umQLcmOssWbNv",
+  "sort": 1900,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can be shot underwater, always retrievable (Details below)</p><p><strong>Price:</strong> 920<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> This arrow/quarrel has the teeth of a sea serpent on its end<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Bow, Crossbow</td></tr></table><p>Ammunition that can be shot with a Bow or Crossbow. This arrow or quarrel can be used in water as well as on the ground, but with a -2 penalty to the Accuracy check. No matter how it is fired, it can be recovered and reused.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 920,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Can be shot underwater, always retrievable (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Ammunition",
+      "popularity": "0",
+      "shape": "This arrow/quarrel has the teeth of a sea serpent on its end",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "elven-arrow-quarrel",
+      "key": "weapons/ammunition/elven-arrow-quarrel",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "arrow",
+        "path": "assets/sw25-content/items/arrow.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/ammunition/elven-arrow-quarrel",
+        "name": "Elven Arrow/Quarrel",
+        "category": "weapons",
+        "subcategory": "ammunition",
+        "weaponType": "ammunition",
+        "equipSlot": "ammo",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "920",
+          "value": 920,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Weapon": "Bow, Crossbow"
+        },
+        "notes": "Can be shot underwater, always retrievable (Details below)",
+        "appearance": "This arrow/quarrel has the teeth of a sea serpent on its end",
+        "popularity": "0",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "weapons/ammunition",
+        "sources": [
+          "weapons/ammunition#L3",
+          "weapons/ammunition#L147"
+        ],
+        "tableCaption": "Ammunition",
+        "iconSlug": "arrow",
+        "iconVariant": "elven arrow"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183113,
+    "modifiedTime": 1793722877478,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!AQBgIVD0LxU5cXJc"
+}

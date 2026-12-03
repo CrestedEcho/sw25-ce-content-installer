@@ -1,0 +1,418 @@
+{
+  "_id": "BvObiZ3koYXXrdLv",
+  "name": "Shade",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/shade-portrait.webp",
+  "prototypeToken": {
+    "name": "Shade",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/shade-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": "nqF5JnKigli9XxwM",
+  "sort": 5000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 5,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 5,
+      "reputation": 11,
+      "weakness": 15,
+      "weakPoint": "accuracy +1",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 12,
+      "movement": {
+        "ground": null,
+        "groundMode": "",
+        "other": 33,
+        "otherMode": "Flying "
+      },
+      "fortitude": {
+        "value": 7,
+        "fixed": 14
+      },
+      "willpower": {
+        "value": 9,
+        "fixed": 16
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Slam",
+          "count": 1,
+          "accuracy": {
+            "value": 7,
+            "fixed": 14
+          },
+          "damage": "2d+7",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 7,
+          "hp": 34,
+          "hpValue": null,
+          "mp": 42,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Slam",
+      "uniqueSkills": [
+        {
+          "name": "Type: Dark/Magic Power 9 (16)",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Flight",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>A Shade only receives a +1 bonus to Accuracy and Evasion for melee attacks.</p>"
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "declared"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use the Combat Feat [Universal Metamagic].</p>"
+        },
+        {
+          "name": "Dark Mind",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 8,
+            "fixed": 15
+          },
+          "resist": "Mndres",
+          "resistResult": "disappear",
+          "description": "<p>The Shade attempts to wrap the minds within \"Range: Caster\" and \"Target: All Areas (30 Radius)\" in shadow, preventing them from taking any deliberate action. Those who fail to resist cannot move or perform Minor or Major Actions for 30 seconds (3 rounds).</p><p>This effect is treated as a Psychic type.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Dark fairies standing around 30cm tall, Shades are cloaked entirely in darkness. However, if one could see through and see the actual appearance of a Shade, they appear to be tall, almost gaunt fairies wearing well-made clothing created entirely out of temporary darkness. Shades rarely occur in areas with a high population, preferring more rural areas.</p>",
+      "source": "Wiki: Shade. CR II p. 398",
+      "monsterType": "Fairy",
+      "intelligence": "Average",
+      "perception": "Five senses",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [
+        "Sylvan"
+      ],
+      "habitat": [
+        "Various"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": null
+    },
+    "description": "<p>Dark fairies standing around 30cm tall, Shades are cloaked entirely in darkness. However, if one could see through and see the actual appearance of a Shade, they appear to be tall, almost gaunt fairies wearing well-made clothing created entirely out of temporary darkness. Shades rarely occur in areas with a high population, preferring more rural areas.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "shade",
+      "data": {
+        "slug": "shade",
+        "name": "Shade",
+        "type": "monster",
+        "level": 5,
+        "baseSlug": "shade",
+        "variant": null,
+        "category": "Fairies",
+        "sourceFile": "shade.md",
+        "portrait": "shade-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403699,
+    "modifiedTime": 1794186403738,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!BvObiZ3koYXXrdLv"
+}

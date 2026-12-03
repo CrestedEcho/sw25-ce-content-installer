@@ -1,0 +1,123 @@
+{
+  "_id": "TfFNpwPOMc8WHMRG",
+  "name": "Kaggu",
+  "flags": {
+    "sw25-ce": {
+      "slug": "kaggu",
+      "rank": "minor",
+      "data": {
+        "slug": "kaggu",
+        "name": "Kaggu",
+        "title": "Martial Fairy",
+        "rank": "minor",
+        "sword": "first",
+        "domain": "Martial Fairy",
+        "holySymbol": "a medallion with a diagonal four-part teardrop pattern (fire, wind, water/ice, earth)",
+        "alignmentRaceNotes": "Usually depicted as a Human; also as Elf or Dwarf.",
+        "sayings": [
+          "One's actions prove one's truth.",
+          "To destroy is like fire, to be sharp is like the wind, to pierce is like ice, and to strike hard is like a rock.",
+          "First move, then think. Before it's too late."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Elemental Fist",
+            "slug": "elemental-fist",
+            "description": "Grants a type attribute to the target's weapon",
+            "ref": "divine-kaggu/elemental-fist"
+          },
+          {
+            "level": 4,
+            "name": "Wind Foot",
+            "slug": "wind-foot",
+            "description": "Initiative check +2",
+            "ref": "divine-kaggu/wind-foot"
+          },
+          {
+            "level": 7,
+            "name": "Rock Impact",
+            "slug": "rock-impact",
+            "description": "Defense +2, Extra Damage +2; change the target's weapon to Earth type and add [hammericon.png]",
+            "ref": "divine-kaggu/rock-impact"
+          },
+          {
+            "level": 10,
+            "name": "Icicle Piercer",
+            "slug": "icicle-piercer",
+            "description": "Throw a thrown weapon and cause Extra Damage +3",
+            "ref": "divine-kaggu/icicle-piercer"
+          },
+          {
+            "level": 13,
+            "name": "Dancing Flame",
+            "slug": "dancing-flame",
+            "description": "Casts the damage of the equipped weapon to a wide area",
+            "ref": "divine-kaggu/dancing-flame"
+          }
+        ],
+        "source": "Lore: Barbarous Saga p16-17 (PDF) (Ghauntte region). Rank/sword and spells: Barbarous Saga p18-19 (PDF). Rank wording per header 'Minor God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "HgPqRD60hgcclfCK",
+      "name": "Kaggu",
+      "type": "text",
+      "text": {
+        "content": "<p>Martial Fairy. Martial Fairy. Holy symbol: a medallion with a diagonal four-part teardrop pattern (fire, wind, water/ice, earth). Usually depicted as a Human; also as Elf or Dwarf.</p><ul><li>One's actions prove one's truth.</li><li>To destroy is like fire, to be sharp is like the wind, to pierce is like ice, and to strike hard is like a rock.</li><li>First move, then think. Before it's too late.</li></ul><p>Special spells: Lv2 Elemental Fist, Lv4 Wind Foot, Lv7 Rock Impact, Lv10 Icicle Piercer, Lv13 Dancing Flame</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821905,
+        "modifiedTime": 1793203821905,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!TfFNpwPOMc8WHMRG.HgPqRD60hgcclfCK"
+    }
+  ],
+  "folder": "huHjZZ3R3fWm1gVy",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172008,
+    "modifiedTime": 1793203821905,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!TfFNpwPOMc8WHMRG"
+}

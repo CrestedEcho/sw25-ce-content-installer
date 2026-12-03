@@ -1,0 +1,100 @@
+{
+  "_id": "b34bdb5da51c7837",
+  "name": "Drake",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>In the world of the Barbarous, the most famous and feared elites are undoubtedly the Drakes. Since the earliest of times, they have acted as leaders of Barbarous, orchestrated conspiracies, and led armies. Though the Barbarous already live in a might-makes-right society, the abilities possessed by Drakes themselves are especially superior. Drakes have two elegant horns on their heads and membranous wings on their backs. Drakes are born from eggs already holding a magical sword, and they grow along with this sword. Thanks to this magical sword's power, they can shapeshift into a dragon form. With their superior physical abilities and unique intellect, Drakes are first-class warriors and magicians. Many Drakes are magical warriors; from a young age, they are thoroughly educated and trained as kings and generals. Their combat ability further increases by shapeshifting into a dragon form. Against a truly formidable enemy, Drakes will not hesitate to undergo Dragonification. Their bodies can range from several meters to tens of meters, and they are taught from a young age to fight using their fangs, wings, and shining breath. Drakes are born from eggs and are considered adults, as well as full-fledged warriors, at around 15 years old. After that, their appearance never changes throughout their lifespan of about 1,000 years. Newly adult Drakes may seem more lax than other races, but they eventually become terrifying rulers that others cannot approach as they grow.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d, C 2d, D 2d, E 2d+6, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Drakes can speak, read, and write Trade Common, Barbaric, and Drakish.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.9d38693903995c12]{Darkvision}, @UUID[Compendium.world.sw-races.Item.1e27559900b61840]{Magic Sword}, @UUID[Compendium.world.sw-races.Item.2434ffaf8261a3f7]{Flying}, @UUID[Compendium.world.sw-races.Item.14fcaa276f671c15]{Dragonification}, @UUID[Compendium.world.sw-races.Item.245a5732b30a5975]{Dragonification (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.f78d00587a321689]{Dragonification (Lv11)} (Lv11), @UUID[Compendium.world.sw-races.Item.de19f81f9f0e309b]{Flying (Lv13)} (Lv13)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 16</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 16",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d+6",
+      "mnd": "2d"
+    },
+    "languages": "Drakes can speak, read, and write Trade Common, Barbaric, and Drakish.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.9d38693903995c12",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.1e27559900b61840",
+        "name": "Magic Sword",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.2434ffaf8261a3f7",
+        "name": "Flying",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.14fcaa276f671c15",
+        "name": "Dragonification",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.245a5732b30a5975",
+        "name": "Dragonification (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f78d00587a321689",
+        "name": "Dragonification (Lv11)",
+        "level": 11
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.de19f81f9f0e309b",
+        "name": "Flying (Lv13)",
+        "level": 13
+      }
+    ],
+    "appearance": "<p>In the world of the Barbarous, the most famous and feared elites are undoubtedly the Drakes. Since the earliest of times, they have acted as leaders of Barbarous, orchestrated conspiracies, and led armies. Though the Barbarous already live in a might-makes-right society, the abilities possessed by Drakes themselves are especially superior. Drakes have two elegant horns on their heads and membranous wings on their backs. Drakes are born from eggs already holding a magical sword, and they grow along with this sword. Thanks to this magical sword's power, they can shapeshift into a dragon form. With their superior physical abilities and unique intellect, Drakes are first-class warriors and magicians. Many Drakes are magical warriors; from a young age, they are thoroughly educated and trained as kings and generals. Their combat ability further increases by shapeshifting into a dragon form. Against a truly formidable enemy, Drakes will not hesitate to undergo Dragonification. Their bodies can range from several meters to tens of meters, and they are taught from a young age to fight using their fangs, wings, and shining breath. Drakes are born from eggs and are considered adults, as well as full-fledged warriors, at around 15 years old. After that, their appearance never changes throughout their lifespan of about 1,000 years. Newly adult Drakes may seem more lax than other races, but they eventually become terrifying rulers that others cannot approach as they grow.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/drake-m.webp",
+      "female": "assets/sw25-content/races/drake-f.webp",
+      "f": "assets/sw25-content/races/drake-f.webp",
+      "m": "assets/sw25-content/races/drake-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "drake",
+      "key": "races-v1/drake",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "drake",
+        "kind": "race",
+        "baseRace": "drake",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!b34bdb5da51c7837"
+}

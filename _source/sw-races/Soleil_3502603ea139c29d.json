@@ -1,0 +1,28 @@
+{
+  "_id": "3502603ea139c29d",
+  "name": "Soleil",
+  "type": "Item",
+  "folder": "13d496ee0e71f895",
+  "sorting": "m",
+  "sort": 3800000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Racial Abilities/Soleil",
+      "bundle": "races-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886193,
+    "modifiedTime": 1794012886193,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!3502603ea139c29d"
+}

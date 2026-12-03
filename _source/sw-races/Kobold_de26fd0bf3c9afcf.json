@@ -1,0 +1,79 @@
+{
+  "_id": "de26fd0bf3c9afcf",
+  "name": "Kobold",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Kobolds live at the bottom of the Barbarous hierarchy, despised and treated like slaves, universally known as weak creatures. They are timid and submissive in nature and approach anyone with a low posture. This may be a survival technique in Barbarous society, as there are no entities weaker than Kobolds. However, Kobolds are dexterous and good at chores. Their cooking skills are particularly excellent, to the point where some Humanoids hire Kobolds as cooks. Kobolds also excel in communication skills, and most Kobolds can speak the language of Humanoids. Therefore, they are sometimes used as interpreters. Kobolds are not considered a threat by most opponents and are generally ignored. Therefore, they often survive in battles, showing unexpected tenacity. However, as a species, they are inherently weak and quickly reach their growth limit. Kobolds are short-lived because they mature early. They are considered adults at five years old and very rarely live beyond 30 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 1d, D 1d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Kobolds can speak, read, and write Barbaric and Trade Common. They can also speak Youma.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.d2657e46fb9794de]{Species Limit}, @UUID[Compendium.world.sw-races.Item.835b4686c0b3a566]{Disregard}, @UUID[Compendium.world.sw-races.Item.76269683a4e9ee26]{Attention to Detail}</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 48</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 48",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "1d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Kobolds can speak, read, and write Barbaric and Trade Common. They can also speak Youma.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.d2657e46fb9794de",
+        "name": "Species Limit",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.835b4686c0b3a566",
+        "name": "Disregard",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.76269683a4e9ee26",
+        "name": "Attention to Detail",
+        "level": 1
+      }
+    ],
+    "enhanced": [],
+    "appearance": "<p>Kobolds live at the bottom of the Barbarous hierarchy, despised and treated like slaves, universally known as weak creatures. They are timid and submissive in nature and approach anyone with a low posture. This may be a survival technique in Barbarous society, as there are no entities weaker than Kobolds. However, Kobolds are dexterous and good at chores. Their cooking skills are particularly excellent, to the point where some Humanoids hire Kobolds as cooks. Kobolds also excel in communication skills, and most Kobolds can speak the language of Humanoids. Therefore, they are sometimes used as interpreters. Kobolds are not considered a threat by most opponents and are generally ignored. Therefore, they often survive in battles, showing unexpected tenacity. However, as a species, they are inherently weak and quickly reach their growth limit. Kobolds are short-lived because they mature early. They are considered adults at five years old and very rarely live beyond 30 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/kobold-m.webp",
+      "female": "assets/sw25-content/races/kobold-f.webp",
+      "f": "assets/sw25-content/races/kobold-f.webp",
+      "m": "assets/sw25-content/races/kobold-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "kobold",
+      "key": "races-v1/kobold",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "kobold",
+        "kind": "race",
+        "baseRace": "kobold",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886393,
+    "modifiedTime": 1794013781816,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!de26fd0bf3c9afcf"
+}

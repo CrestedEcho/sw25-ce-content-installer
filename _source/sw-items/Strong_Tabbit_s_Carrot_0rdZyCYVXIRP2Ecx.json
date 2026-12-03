@@ -1,0 +1,142 @@
+{
+  "_id": "0rdZyCYVXIRP2Ecx",
+  "name": "Strong Tabbit's Carrot",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/strong-tabbits-carrot.webp",
+  "folder": "tvXMTgFxxCY21dTf",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can cast spells without an implement, and can make Spellcasting checks with 1d+3. Tabbits Only (Details below)</p><p><strong>Price:</strong> 1,600<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Red root vegetable similar to carrot<br><strong>Item class:</strong> Chemicals<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 10</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This is a special root vegetable that Tabbits like to eat, and has a red color because it is cooked together with red berries.</p><p>If a Tabbit character uses this with a Major Action, they can cast spells without using an implement for 3 hours. During this period, for each Spellcasting check, they can also choose to roll 1d+3 instead of 2d.</p><p>There are 12 bites in one carrot. This item has no effect if a non-Tabbit character eats it. Tabbits will always pass the Appraise check for this item.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1600,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Can cast spells without an implement, and can make Spellcasting checks with 1d+3. Tabbits Only (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Chemicals",
+      "popularity": "10",
+      "shape": "Red root vegetable similar to carrot",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "strong-tabbits-carrot",
+      "key": "consumables/chemical/strong-tabbits-carrot",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "strong-tabbits-carrot",
+        "path": "assets/sw25-content/items/strong-tabbits-carrot.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/chemical/strong-tabbits-carrot",
+        "name": "Strong Tabbit's Carrot",
+        "category": "consumables",
+        "subcategory": "chemical",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,600",
+          "value": 1600,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Can cast spells without an implement, and can make Spellcasting checks with 1d+3. Tabbits Only (Details below)",
+        "appearance": "Red root vegetable similar to carrot",
+        "popularity": "10",
+        "itemClass": "Chemicals",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L41",
+          "consumables/herbs-potions-chemicals-repair-tools#L247"
+        ],
+        "tableCaption": "Chemicals",
+        "iconSlug": "strong-tabbits-carrot"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181153,
+    "modifiedTime": 1793722872575,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!0rdZyCYVXIRP2Ecx"
+}

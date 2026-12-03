@@ -1,0 +1,135 @@
+{
+  "_id": "Hd66JPw3DuxZWXW0",
+  "name": "Large Daemon Vessel",
+  "type": "item",
+  "img": "assets/sw25-content/items/large-daemon-vessel.webp",
+  "folder": "OuFxnjkXMFRIhTyF",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Imp Seal with Banish check +1, Daemon Success Value +1 (Details below)</p><p><strong>Price:</strong> 2,000<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Large container with cap or drawer<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>A large vessel such as a jar or a box. It must have a cap or drawer. Held with Stance: 2H. It must be held in both hands while being used.</p><p>The Large Daemon Vessel adds +1 to the success value of each of the Daemon's actions listed in the Daemon Actions Chart and provides a +1 bonus to the Banish checks (see ML p. 34).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Imp Seal with Banish check +1, Daemon Success Value +1 (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Large container with cap or drawer",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "large-daemon-vessel",
+      "key": "other/class-specific-items/large-daemon-vessel",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "large-daemon-vessel",
+        "path": "assets/sw25-content/items/large-daemon-vessel.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/large-daemon-vessel",
+        "name": "Large Daemon Vessel",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:2H",
+        "classRestriction": "Daemonologist",
+        "rank": null,
+        "price": {
+          "raw": "2,000",
+          "value": 2000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "2H"
+        },
+        "notes": "Imp Seal with Banish check +1, Daemon Success Value +1 (Details below)",
+        "appearance": "Large container with cap or drawer",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L548"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "large-daemon-vessel"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182296,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Hd66JPw3DuxZWXW0"
+}

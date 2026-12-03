@@ -1,0 +1,196 @@
+{
+  "_id": "KCzF642rosVL5Rzh",
+  "name": "Fast Spike",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/fast-spike.webp",
+  "folder": "HQAHJeKDz62OtRg2",
+  "sort": 2000,
+  "system": {
+    "description": "<p><strong>Price:</strong> 820<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (1H*)<br><strong>Damage type:</strong> edged</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H*</td><td>1</td><td>+1</td><td>6</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H*</td><td>0</td><td>1</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>5</td><td>5</td></tr></table><p><strong>Thrown:</strong></p><table><tr><th>stats</th><th>notes</th><th>rankOnThrownList</th></tr><tr><td>{'Stance': '1H*', 'Min STR': '1', 'Acc.': '+1', 'Power': '6', 'Crit': '⑩', 'Range': '2(20m)', \"Add'l Dmg\": '-', 'powerTable': ['0', '1', '1', '2', '3', '3', '4', '5', '5', '5']}</td><td></td><td>A</td></tr></table><p><small>Source: SW2.5 wiki weapons/swords - A-Rank Swords (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blade",
+    "price": 820,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 6,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "sword",
+    "rank": "A",
+    "reqstr": 1,
+    "usage": "1HT",
+    "hit": 1,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Sword",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 0,
+    "pt4": 1,
+    "pt5": 1,
+    "pt6": 2,
+    "pt7": 3,
+    "pt8": 3,
+    "pt9": 4,
+    "pt10": 5,
+    "pt11": 5,
+    "pt12": 5
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "fast-spike",
+      "key": "weapons/sword/fast-spike",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "fast-spike",
+        "path": "assets/sw25-content/items/fast-spike.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/sword/fast-spike",
+        "name": "Fast Spike",
+        "category": "weapons",
+        "subcategory": "sword",
+        "weaponType": "sword",
+        "equipSlot": "weapon (1H*)",
+        "classRestriction": "any",
+        "rank": "A",
+        "price": {
+          "raw": "820",
+          "value": 820,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "edged"
+        ],
+        "stats": {
+          "Stance": "1H*",
+          "Min STR": "1",
+          "Acc": {
+            "": "+1"
+          },
+          "Power": "6",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "0",
+            "1",
+            "1",
+            "2",
+            "3",
+            "3",
+            "4",
+            "5",
+            "5",
+            "5"
+          ]
+        },
+        "thrownMode": {
+          "stats": {
+            "Stance": "1H*",
+            "Min STR": "1",
+            "Acc": {
+              "": "+1"
+            },
+            "Power": "6",
+            "Crit": "⑩",
+            "Range": "2(20m)",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "0",
+              "1",
+              "1",
+              "2",
+              "3",
+              "3",
+              "4",
+              "5",
+              "5",
+              "5"
+            ]
+          },
+          "notes": "",
+          "rankOnThrownList": "A"
+        },
+        "notes": "",
+        "innate": false,
+        "sourcePage": "weapons/swords",
+        "sources": [
+          "weapons/swords#L63",
+          "weapons/thrown-weapons#L51"
+        ],
+        "tableCaption": "A-Rank Swords",
+        "iconSlug": "fast-spike"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187253,
+    "modifiedTime": 1793722884995,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!KCzF642rosVL5Rzh"
+}

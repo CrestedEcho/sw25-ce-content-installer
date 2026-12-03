@@ -1,0 +1,123 @@
+{
+  "_id": "N37H6h6vRDnaGrti",
+  "name": "Dovruk",
+  "flags": {
+    "sw25-ce": {
+      "slug": "dovruk",
+      "rank": "major",
+      "data": {
+        "slug": "dovruk",
+        "name": "Dovruk",
+        "title": "God of Drunken Ecstasy",
+        "rank": "major",
+        "sword": "second",
+        "domain": "God of Drunken Ecstasy",
+        "holySymbol": "a chalice with liquid overflowing",
+        "alignmentRaceNotes": "Primarily Barbarous, many Giants and Youma; rare secret Humanoid cults.",
+        "sayings": [
+          "Alcohol grants courage and erases woes.",
+          "To drink is to be consumed; in the depths of the bottle, true strength awakens.",
+          "Offer a cup to others, make them drunk, crush their spirits, and bind them to you. Pursue your unwavering goals."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Strong Drink",
+            "slug": "strong-drink",
+            "description": "Turn liquid into strong, poor-quality alcohol",
+            "ref": "divine-dovruk/strong-drink"
+          },
+          {
+            "level": 4,
+            "name": "Drunk",
+            "slug": "drunk",
+            "description": "Intoxicates and puts the target to sleep",
+            "ref": "divine-dovruk/drunk"
+          },
+          {
+            "level": 7,
+            "name": "Lightweight",
+            "slug": "lightweight",
+            "description": "Makes the target more susceptible to poison",
+            "ref": "divine-dovruk/lightweight"
+          },
+          {
+            "level": 10,
+            "name": "Blackout",
+            "slug": "blackout",
+            "description": "The target becomes favorable towards the caster and loses the memory of this for one year",
+            "ref": "divine-dovruk/blackout"
+          },
+          {
+            "level": 13,
+            "name": "Spirit Swamp",
+            "slug": "spirit-swamp",
+            "description": "Creates a swamp of alcohol",
+            "ref": "divine-dovruk/spirit-swamp"
+          }
+        ],
+        "source": "Lore: Barbarous Saga p16-17 (PDF) (Ghauntte region). Rank/sword and spells: Barbarous Saga p19-20 (PDF). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "T1hdZSY2Ae437lGc",
+      "name": "Dovruk",
+      "type": "text",
+      "text": {
+        "content": "<p>God of Drunken Ecstasy. God of Drunken Ecstasy. Holy symbol: a chalice with liquid overflowing. Primarily Barbarous, many Giants and Youma; rare secret Humanoid cults.</p><ul><li>Alcohol grants courage and erases woes.</li><li>To drink is to be consumed; in the depths of the bottle, true strength awakens.</li><li>Offer a cup to others, make them drunk, crush their spirits, and bind them to you. Pursue your unwavering goals.</li></ul><p>Special spells: Lv2 Strong Drink, Lv4 Drunk, Lv7 Lightweight, Lv10 Blackout, Lv13 Spirit Swamp</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!N37H6h6vRDnaGrti.T1hdZSY2Ae437lGc"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172003,
+    "modifiedTime": 1793203821904,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!N37H6h6vRDnaGrti"
+}

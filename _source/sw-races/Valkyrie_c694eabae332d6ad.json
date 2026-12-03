@@ -1,0 +1,84 @@
+{
+  "_id": "c694eabae332d6ad",
+  "name": "Valkyrie",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>These rare maidens are the result of a mutation before birth, similar to Nightmares. Born only to Humans and only as females, they are commonly referred to as \"Children of God.\" One possible origin of the Valkyries is that they are reincarnated from absolutely pure souls, with no Soulscars at all. However, why such souls were chosen to reincarnate and not proceed on into the afterlife is still unknown. Though they appear similar to humans, birthmarks resembling small wings appear on the shoulder blades and ankles of every Valkyrie. These bloom into full wings of light when the racial feature [Light Wings of the War-Maiden] is used. Additionally, Valkyries are adept at dealing with Mythical Beasts and other animals and can help others with their racial feature [Blessing of the War-Maiden]. Most Valkyries are raised in temples as apostles of God and are often paladins, but some Valkyries do not have the Priest class. Like humans, Valkyries reach maturity at the age of 15 and commonly live to around 100 years of age.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 2d, E 1d, F 1d+6 (the player rolls each score)<br><strong>Starting languages:</strong> Valkyries can speak, read and write one regional dialect, plus Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.6f1534b04ba4562b]{Light Wings of the War-Maiden}, @UUID[Compendium.world.sw-races.Item.cc0513839495532c]{Blessing of the War-Maiden}, @UUID[Compendium.world.sw-races.Item.5858d6182151d2e3]{Blessing of the War-Maiden (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.bb431db6319f71b9]{Blessing of the War-Maiden (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Lumiere Legacy (SW2.0 Supplement), p. 14</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Lumiere Legacy (SW2.0 Supplement), p. 14",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "1d",
+      "mnd": "1d+6"
+    },
+    "languages": "Valkyries can speak, read and write one regional dialect, plus Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.6f1534b04ba4562b",
+        "name": "Light Wings of the War-Maiden",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.cc0513839495532c",
+        "name": "Blessing of the War-Maiden",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.5858d6182151d2e3",
+        "name": "Blessing of the War-Maiden (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.bb431db6319f71b9",
+        "name": "Blessing of the War-Maiden (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>These rare maidens are the result of a mutation before birth, similar to Nightmares. Born only to Humans and only as females, they are commonly referred to as \"Children of God.\" One possible origin of the Valkyries is that they are reincarnated from absolutely pure souls, with no Soulscars at all. However, why such souls were chosen to reincarnate and not proceed on into the afterlife is still unknown. Though they appear similar to humans, birthmarks resembling small wings appear on the shoulder blades and ankles of every Valkyrie. These bloom into full wings of light when the racial feature [Light Wings of the War-Maiden] is used. Additionally, Valkyries are adept at dealing with Mythical Beasts and other animals and can help others with their racial feature [Blessing of the War-Maiden]. Most Valkyries are raised in temples as apostles of God and are often paladins, but some Valkyries do not have the Priest class. Like humans, Valkyries reach maturity at the age of 15 and commonly live to around 100 years of age.</p>",
+    "portraits": {
+      "male": "",
+      "female": "assets/sw25-content/races/valkyrie-f.webp",
+      "f": "assets/sw25-content/races/valkyrie-f.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "valkyrie",
+      "key": "races-v1/valkyrie",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "valkyrie",
+        "kind": "race",
+        "baseRace": "valkyrie",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886436,
+    "modifiedTime": 1794013781853,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!c694eabae332d6ad"
+}

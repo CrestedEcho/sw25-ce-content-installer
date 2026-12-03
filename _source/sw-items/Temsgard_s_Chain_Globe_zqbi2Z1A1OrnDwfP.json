@@ -1,0 +1,202 @@
+{
+  "_id": "zqbi2Z1A1OrnDwfP",
+  "name": "Temsgard's Chain Globe",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/temsgards-chain-globe.webp",
+  "folder": "PHwb1UfY0RiIcz9W",
+  "sort": 1500,
+  "system": {
+    "description": "<p><em>The largest of Temsgard's weapons, and has an enormous iron ball.</em></p><p><strong>Summary:</strong> ※Details below</p><p><strong>Price:</strong> 19,500<br><strong>Rank:</strong> S<br><strong>Equip:</strong> weapon (2H*)<br><strong>Damage type:</strong> blunt<br><strong>Appearance:</strong> Iron ball with chain<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H*</td><td>28</td><td>-1</td><td>63</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H*</td><td>5</td><td>9</td><td>10</td><td>11</td><td>13</td><td>13</td><td>15</td><td>17</td><td>17</td><td>18</td></tr></table><p><strong>Thrown:</strong></p><table><tr><th>stats</th><th>notes</th><th>rankOnThrownList</th></tr><tr><td>{'Stance': '2H*', 'Min STR': '28', 'Acc.': '-1', 'Power': '63', 'Crit': '⑩', 'Range': '1(10m)', \"Add'l Dmg\": '-', 'powerTable': ['5', '9', '10', '11', '13', '13', '15', '17', '17', '18']}</td><td>※Details below</td><td>S</td></tr></table><p>Temsgard was a region that was famous for the production of weapons during the Magitech Civilization Period, and a series of weapons named the \"Temsgard Chains\" were made there. All of them have long chains with iron balls connected to them, which can be used for striking attacks. The chain is over 10 meters long and can be used as a thrown weapon.</p><p>Once used in an attack, only the chain remains in the user's hand. To use it again on mating, it must be pulled back and reequipped with a Major Action.</p><p>If it is used as a thrown weapon, the chain remains in the wielder's hand and they can return it to their hand without the need to pick it up (this is done with Major Action). If the wielder holds the chain in their hand, the range is fixed to \"1 (10m)\" even if they could extend it via effects like [Throwing II] etc. If they let go of they chain at the time of the throw, the wielder can extend the range to throw the weapon. In this case, they will have to go pick it up again.</p><p><small>Source: SW2.5 wiki weapons/flails - S-Rank Flails (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 19500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 63,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "flail",
+    "rank": "S",
+    "reqstr": 28,
+    "usage": "2HT",
+    "hit": -1,
+    "dmod": 0,
+    "range": "",
+    "overview": "※Details below",
+    "isMagicitem": false,
+    "info": {
+      "category": "Flail",
+      "popularity": "12",
+      "shape": "Iron ball with chain",
+      "create": "Magitech Civilization"
+    },
+    "pt3": 5,
+    "pt4": 9,
+    "pt5": 10,
+    "pt6": 11,
+    "pt7": 13,
+    "pt8": 13,
+    "pt9": 15,
+    "pt10": 17,
+    "pt11": 17,
+    "pt12": 18
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "temsgards-chain-globe",
+      "key": "weapons/flail/temsgards-chain-globe",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "temsgards-chain-globe",
+        "path": "assets/sw25-content/items/temsgards-chain-globe.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/flail/temsgards-chain-globe",
+        "name": "Temsgard's Chain Globe",
+        "category": "weapons",
+        "subcategory": "flail",
+        "weaponType": "flail",
+        "equipSlot": "weapon (2H*)",
+        "classRestriction": "any",
+        "rank": "S",
+        "price": {
+          "raw": "19,500",
+          "value": 19500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "2H*",
+          "Min STR": "28",
+          "Acc": {
+            "": "-1"
+          },
+          "Power": "63",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "5",
+            "9",
+            "10",
+            "11",
+            "13",
+            "13",
+            "15",
+            "17",
+            "17",
+            "18"
+          ]
+        },
+        "thrownMode": {
+          "stats": {
+            "Stance": "2H*",
+            "Min STR": "28",
+            "Acc": {
+              "": "-1"
+            },
+            "Power": "63",
+            "Crit": "⑩",
+            "Range": "1(10m)",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "5",
+              "9",
+              "10",
+              "11",
+              "13",
+              "13",
+              "15",
+              "17",
+              "17",
+              "18"
+            ]
+          },
+          "notes": "※Details below",
+          "rankOnThrownList": "S"
+        },
+        "notes": "※Details below",
+        "shortDescription": "The largest of Temsgard's weapons, and has an enormous iron ball.",
+        "appearance": "Iron ball with chain",
+        "popularity": "12",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "weapons/flails",
+        "sources": [
+          "weapons/flails#L46",
+          "weapons/thrown-weapons#L103",
+          "weapons/flails#L104",
+          "weapons/thrown-weapons#L182"
+        ],
+        "tableCaption": "S-Rank Flails",
+        "iconSlug": "temsgards-chain-globe"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183969,
+    "modifiedTime": 1793722881041,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!zqbi2Z1A1OrnDwfP"
+}

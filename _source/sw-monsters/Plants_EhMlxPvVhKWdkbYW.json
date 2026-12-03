@@ -1,0 +1,28 @@
+{
+  "_id": "EhMlxPvVhKWdkbYW",
+  "name": "Plants",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Plants",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402574,
+    "modifiedTime": 1794186402574,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!EhMlxPvVhKWdkbYW"
+}

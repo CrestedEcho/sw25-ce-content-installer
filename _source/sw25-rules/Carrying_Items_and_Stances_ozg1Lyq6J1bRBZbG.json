@@ -1,0 +1,70 @@
+{
+  "_id": "ozg1Lyq6J1bRBZbG",
+  "name": "Carrying Items and Stances",
+  "folder": "ZpNyrGZEaUCe4HxH",
+  "sort": 3000,
+  "pages": [
+    {
+      "_id": "cAggZm1weP7RBkVa",
+      "name": "Carrying Items and Stances",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 147</em></p>\n<ul><li>There's <strong>no weight or carrying limit</strong> in these rules.</li></ul>\n<h2>Stance (hands needed)</h2>\n<table><thead><tr><th>Stance</th><th>Meaning</th></tr></thead><tbody><tr><td>1H / 2H</td><td>One or two hands</td></tr><tr><td>1H# / 2H#</td><td>Listed as one- or two-handed, but doesn't occupy your hands</td></tr><tr><td>1HW</td><td>Boosts your punches. You can still hold 1H/2H items and use Throw, but not alongside another weapon or a shield.</td></tr><tr><td>–</td><td>Can be used straight from your pack (e.g. potions)</td></tr></tbody></table>\n<h2>Where items are kept</h2>\n<ul><li><strong>Scabbards and holsters:</strong> unlimited. Putting a sword or 1H gun away is a Minor Action.</li><li><strong>Arrow case, gun belt:</strong> count as accessories, max 2. Taking out an arrow is a Minor Action. <strong>Reloading a gun is a Major Action</strong> and needs ammunition in a container (e.g. a gun belt holds 10 bullets + 2 silver bullets).</li><li><strong>Pack:</strong> taking something out is a Minor Action. Stowing is a Major Action.</li></ul>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.mGKUUZtS5bZeRDqd]{Minor Actions} and @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.qDdOFfmuJPfRjTNy]{Major Actions}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829182,
+        "modifiedTime": 1793203829182,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ozg1Lyq6J1bRBZbG.cAggZm1weP7RBkVa"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "carrying-and-stances",
+      "chapter": "06-items-and-money",
+      "source": "Core Rulebook I",
+      "page": "147"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207888,
+    "modifiedTime": 1793203829181,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!ozg1Lyq6J1bRBZbG"
+}

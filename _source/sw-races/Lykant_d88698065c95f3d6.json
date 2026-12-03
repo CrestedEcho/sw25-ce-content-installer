@@ -1,0 +1,85 @@
+{
+  "_id": "d88698065c95f3d6",
+  "name": "Lykant",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Lykans (plural) are a Humanoid race indigenous to the Alframe continent, with tails and ears covered with abundant fur. They have the ability to change their heads into the form of carnivorous beasts, and they are particularly good at living and working outdoors. Males tend to be slightly larger than Humans, but females are not much different in stature from female Humans. They are generally slender, but muscular and agile. They are also highly intelligent and good at spotting traps, making them excellent warriors, scouts, and hunters. While taking on the form of a beast can enhance their muscular strength, they can only make distinctive roaring noises, which makes them unable to speak any language but Lykant or use most forms of magic. Because of their appearance and characteristics, they were once confused with Lycanthropes (Werewolves, etc.) and persecuted, and have since developed a strong hostility toward them. Lykans are considered adults at the age of 15 and have a lifespan of about 150 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d+3, C 2d, D 2d, E 1d+6, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Lykans can speak, read and write Lykant and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.ffd405bb0c3201d7]{Darkvision (Beast Form)}, @UUID[Compendium.world.sw-races.Item.0d872d3d54f9a8c5]{Beast Form}, @UUID[Compendium.world.sw-races.Item.0985754bb7946690]{Beast Form (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.2c2acc8fba58d16e]{Beast Form (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Large Herbivore Lykants, Small Herbivore Lykants. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 69; CR II, p. 266; AR, p. 42 &amp; 79; AR, p. 43 &amp; 79</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 69; CR II, p. 266; AR, p. 42 & 79; AR, p. 43 & 79",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d+3",
+      "str": "2d",
+      "vit": "2d",
+      "int": "1d+6",
+      "mnd": "1d"
+    },
+    "languages": "Lykans can speak, read and write Lykant and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.ffd405bb0c3201d7",
+        "name": "Darkvision (Beast Form)",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.0d872d3d54f9a8c5",
+        "name": "Beast Form",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.0985754bb7946690",
+        "name": "Beast Form (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.2c2acc8fba58d16e",
+        "name": "Beast Form (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Lykans (plural) are a Humanoid race indigenous to the Alframe continent, with tails and ears covered with abundant fur. They have the ability to change their heads into the form of carnivorous beasts, and they are particularly good at living and working outdoors. Males tend to be slightly larger than Humans, but females are not much different in stature from female Humans. They are generally slender, but muscular and agile. They are also highly intelligent and good at spotting traps, making them excellent warriors, scouts, and hunters. While taking on the form of a beast can enhance their muscular strength, they can only make distinctive roaring noises, which makes them unable to speak any language but Lykant or use most forms of magic. Because of their appearance and characteristics, they were once confused with Lycanthropes (Werewolves, etc.) and persecuted, and have since developed a strong hostility toward them. Lykans are considered adults at the age of 15 and have a lifespan of about 150 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/lykant-m.webp",
+      "female": "assets/sw25-content/races/lykant-f.webp",
+      "f": "assets/sw25-content/races/lykant-f.webp",
+      "m": "assets/sw25-content/races/lykant-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lykant",
+      "key": "races-v1/lykant",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "lykant",
+        "kind": "race",
+        "baseRace": "lykant",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886393,
+    "modifiedTime": 1794013781817,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!d88698065c95f3d6"
+}

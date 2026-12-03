@@ -1,0 +1,664 @@
+{
+  "_id": "vaFLPcs1ljp9v6KN",
+  "name": "Sorcerer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "sorcerer",
+      "data": {
+        "slug": "sorcerer",
+        "name": "Sorcerer",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Sorcerer (Major). CR I p. 88; ET p. 26; MA p. 78",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting metal armor; -2 non-metal armor Min STR 10+",
+          "shield": "none",
+          "other": "Must vocalize, move arms freely, have a magical implement equipped; Limited Move only when casting. Learns Arcana."
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "truespeech"
+            ]
+          }
+        ],
+        "description": "Caster of traditional Truespeech Magic. Casts any Truespeech spell of Sorcerer level or lower.",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          },
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -2,
+            "level_min": 1,
+            "predicate": [
+              "armor.nonMetal",
+              "armor.minStr>=10"
+            ],
+            "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+          }
+        ],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "dull-weapon",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "energy-bolt",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "light",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "lock",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "dispel-magic",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "nap",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "sense-magic",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "vitality",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "paralyze",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "reaping-slash",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "sense-enemy",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "unlock",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "familiar",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "lightning",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "marking",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "blast",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "translate",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "wall-walking",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "weapon-mastery",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "conceal-self",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "fireball",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "hard-lock",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "levitation",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "analyze-enchantment",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "apport",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "steal-mind",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "tongues",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "blink",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "create-device",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "energy-javelin",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "magician",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "absorb-magic",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "blade-barrier",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "erase-magic",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "telekinesis",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "blizzard",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "flight",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "seal-enchantment",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "see-through",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "familiar-ii",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "slow",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "thunder-bolt",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "become-dragon",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "shining-spot",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "shock",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "desultory",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "lightning-bind",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "teleport",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "dimension-gate",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "dimension-sword",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "magic-reflection",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "meteor-strike",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "perfect-cancellation",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "save-the-world",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Truespeech) = Sorcerer level + INT mod and MP += 3 x Sorcerer level (sheet already does both; no rule).",
+        "exptableSource": "CR I p188: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Caster of traditional Truespeech Magic. Casts any Truespeech spell of Sorcerer level or lower.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      },
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -2,
+        "level_min": 1,
+        "predicate": [
+          "armor.nonMetal",
+          "armor.minStr>=10"
+        ],
+        "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "dull-weapon",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "energy-bolt",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "light",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "lock",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "dispel-magic",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "nap",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "sense-magic",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "vitality",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "paralyze",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "reaping-slash",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "sense-enemy",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "unlock",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "familiar",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "lightning",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "marking",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "blast",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "translate",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "wall-walking",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "weapon-mastery",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "conceal-self",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "fireball",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "hard-lock",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "levitation",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "analyze-enchantment",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "apport",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "steal-mind",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "tongues",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "blink",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "create-device",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "energy-javelin",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "magician",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "absorb-magic",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "blade-barrier",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "erase-magic",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "telekinesis",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "blizzard",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "flight",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "seal-enchantment",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "see-through",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "familiar-ii",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "slow",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "thunder-bolt",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "become-dragon",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "shining-spot",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "shock",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "desultory",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "lightning-bind",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "teleport",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "dimension-gate",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "dimension-sword",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "magic-reflection",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "meteor-strike",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "perfect-cancellation",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "save-the-world",
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150396,
+    "modifiedTime": 1793203803755,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vaFLPcs1ljp9v6KN"
+}

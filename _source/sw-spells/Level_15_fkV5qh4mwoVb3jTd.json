@@ -1,0 +1,27 @@
+{
+  "_id": "fkV5qh4mwoVb3jTd",
+  "name": "Level 15",
+  "type": "Item",
+  "folder": "Dtf2XAq0RZb55Vjw",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Common/Level 15"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909128262,
+    "modifiedTime": 1792909128262,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!fkV5qh4mwoVb3jTd"
+}

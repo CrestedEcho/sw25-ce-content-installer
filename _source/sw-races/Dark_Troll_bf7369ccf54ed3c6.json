@@ -1,0 +1,90 @@
+{
+  "_id": "bf7369ccf54ed3c6",
+  "name": "Dark Troll",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Dark Trolls are a race of warriors with large and powerful bodies and a vigorous will to fight. They exceed 3m in height, their skin is as black and hard as rock, and they are bulged out by thick muscles. Their form is beautifully overwhelming, just like an art piece carved by an exceptional sculptor. Among the Barbarous, the Dark Trolls are the typical warriors who spend their lifetime continually honing themselves and polishing their skills. They are proud, do not approve of tormenting the weak, and enjoy battles with the strong. Many become devout followers of the gods, especially the war god Dalkhrem. Dark Trolls who become paladins use Divine Magic along with their sturdy bodies to form an iron-clad defense. Dark Trolls weaken when exposed to sunlight. Nevertheless, they do not use this as an excuse to avoid battles. Being a race that does not fear death, they are reliable for their allies and terrifying enemies for their enemies. Dark Trolls join the lowest rank of warriors at age 15. They reach their physical peak at around the age of 200, and their lifespan is around 300 years, but those who live a full life are rare.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 2d+6, E 1d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Dark Trolls can speak, read, and write Barbaric and Giantish.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.90ef8ce332e1a0fb]{Darkvision}, @UUID[Compendium.world.sw-races.Item.b91d39551a2e9711]{Weakened}, @UUID[Compendium.world.sw-races.Item.7d5f0111ce83431a]{Troll Physique}, @UUID[Compendium.world.sw-races.Item.30a8753c1a47a675]{Limited Regeneration (Lv6) (Lv11)} (Lv11), @UUID[Compendium.world.sw-races.Item.65b4dd14a239e63e]{Limited Regeneration (Lv6)} (Lv6)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 24</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 24",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d+6",
+      "int": "1d",
+      "mnd": "2d"
+    },
+    "languages": "Dark Trolls can speak, read, and write Barbaric and Giantish.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.90ef8ce332e1a0fb",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.b91d39551a2e9711",
+        "name": "Weakened",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.7d5f0111ce83431a",
+        "name": "Troll Physique",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.65b4dd14a239e63e",
+        "name": "Limited Regeneration (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.30a8753c1a47a675",
+        "name": "Limited Regeneration (Lv6) (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Dark Trolls are a race of warriors with large and powerful bodies and a vigorous will to fight. They exceed 3m in height, their skin is as black and hard as rock, and they are bulged out by thick muscles. Their form is beautifully overwhelming, just like an art piece carved by an exceptional sculptor. Among the Barbarous, the Dark Trolls are the typical warriors who spend their lifetime continually honing themselves and polishing their skills. They are proud, do not approve of tormenting the weak, and enjoy battles with the strong. Many become devout followers of the gods, especially the war god Dalkhrem. Dark Trolls who become paladins use Divine Magic along with their sturdy bodies to form an iron-clad defense. Dark Trolls weaken when exposed to sunlight. Nevertheless, they do not use this as an excuse to avoid battles. Being a race that does not fear death, they are reliable for their allies and terrifying enemies for their enemies. Dark Trolls join the lowest rank of warriors at age 15. They reach their physical peak at around the age of 200, and their lifespan is around 300 years, but those who live a full life are rare.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/dark-troll-m.webp",
+      "female": "assets/sw25-content/races/dark-troll-f.webp",
+      "f": "assets/sw25-content/races/dark-troll-f.webp",
+      "m": "assets/sw25-content/races/dark-troll-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dark-troll",
+      "key": "races-v1/dark-troll",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "dark-troll",
+        "kind": "race",
+        "baseRace": "dark-troll",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781814,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bf7369ccf54ed3c6"
+}

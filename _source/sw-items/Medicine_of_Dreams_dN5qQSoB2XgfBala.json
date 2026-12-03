@@ -1,0 +1,142 @@
+{
+  "_id": "dN5qQSoB2XgfBala",
+  "name": "Medicine of Dreams",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/medicine-of-dreams.webp",
+  "folder": "iSaS50KQzekEz4Id",
+  "sort": 1500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Recovery of MP after incapacitation for a certain time (Details below)</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Powder medicine<br><strong>Item class:</strong> Potion<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 18<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A character who has taken this drug must perform a Fortitude check with Target Number 16 (they can willingly fail). If they fail, they will be enveloped in a euphoric state and completely unconscious of action for a certain period of time. This effect is Poison type or Psychic (Weak) type, with a success value of 16.</p><p>The time the character is out of action is determined by 1d on the following table, with these caveats: if the second dose is taken within 24 hours, subtract 1 to the result; if the third and fourth doses are taken, the modifier is -2, -3… and so on, cumulatively getting worse.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Potions (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "potion",
+    "price": 3000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Recovery of MP after incapacitation for a certain time (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Potion",
+      "popularity": "18",
+      "shape": "Powder medicine",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "medicine-of-dreams",
+      "key": "consumables/potion/medicine-of-dreams",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "medicine-of-dreams",
+        "path": "assets/sw25-content/items/medicine-of-dreams.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/potion/medicine-of-dreams",
+        "name": "Medicine of Dreams",
+        "category": "consumables",
+        "subcategory": "potion",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "3,000",
+          "value": 3000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Recovery of MP after incapacitation for a certain time (Details below)",
+        "appearance": "Powder medicine",
+        "popularity": "18",
+        "itemClass": "Potion",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L22",
+          "consumables/herbs-potions-chemicals-repair-tools#L134"
+        ],
+        "tableCaption": "Potions",
+        "iconSlug": "medicine-of-dreams"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181152,
+    "modifiedTime": 1793722872575,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!dN5qQSoB2XgfBala"
+}

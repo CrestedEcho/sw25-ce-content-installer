@@ -1,0 +1,163 @@
+{
+  "_id": "V2FIYGMXhaUoxSeL",
+  "name": "Magic Herb",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/magic-herb.webp",
+  "folder": "bKEhTtm5G1GVi5cN",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Restores Power 0 MP</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>-</td><td>0</td><td>None</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>-</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Herbs (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "herb",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 13,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Restores Power 0 MP",
+    "isMagicitem": false,
+    "info": {
+      "category": "Herb",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "dmod": 0,
+    "pt3": 0,
+    "pt4": 0,
+    "pt5": 0,
+    "pt6": 1,
+    "pt7": 2,
+    "pt8": 2,
+    "pt9": 3,
+    "pt10": 3,
+    "pt11": 4,
+    "pt12": 4
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magic-herb",
+      "key": "consumables/herb/magic-herb",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magic-herb",
+        "path": "assets/sw25-content/items/magic-herb.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/herb/magic-herb",
+        "name": "Magic Herb",
+        "category": "consumables",
+        "subcategory": "herb",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-",
+          "Power": "0",
+          "Crit": "None",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "2",
+            "2",
+            "3",
+            "3",
+            "4",
+            "4"
+          ]
+        },
+        "notes": "Restores Power 0 MP",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L5"
+        ],
+        "tableCaption": "Herbs",
+        "iconSlug": "magic-herb"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181146,
+    "modifiedTime": 1793722872572,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!V2FIYGMXhaUoxSeL"
+}

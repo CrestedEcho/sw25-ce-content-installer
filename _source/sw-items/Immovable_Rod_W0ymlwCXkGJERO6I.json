@@ -1,0 +1,135 @@
+{
+  "_id": "W0ymlwCXkGJERO6I",
+  "name": "Immovable Rod",
+  "type": "item",
+  "img": "assets/sw25-content/items/immovable-rod.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 3500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Fixes in place with a password (Details below)</p><p><strong>Price:</strong> 19,000<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Rod less than one meter long with a small rune engraved on the end<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This rod can be fixed in space by holding it in a hand and chanting the password. Though it is normally a simple rod, it becomes extraordinarily strong after it is fixed in place.</p><p>It can withstand the weight of nearly one ton and can be used as a ladder by attaching a rope or using several rods.</p><p>A password is needed to release the rod from its space.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 19000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Fixes in place with a password (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "14",
+      "shape": "Rod less than one meter long with a small rune engraved on the end",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "immovable-rod",
+      "key": "other/adventure-tools/immovable-rod",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "immovable-rod",
+        "path": "assets/sw25-content/items/immovable-rod.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/immovable-rod",
+        "name": "Immovable Rod",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "19,000",
+          "value": 19000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Fixes in place with a password (Details below)",
+        "appearance": "Rod less than one meter long with a small rune engraved on the end",
+        "popularity": "14",
+        "itemClass": "Adventure Tools",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L717"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "immovable-rod"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182288,
+    "modifiedTime": 1793722875386,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!W0ymlwCXkGJERO6I"
+}

@@ -1,0 +1,753 @@
+{
+  "_id": "pbUFUeGdTdPE2Cig",
+  "name": "Merman Bishop (F)",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/merman-bishop-portrait-f.webp",
+  "prototypeToken": {
+    "name": "Merman Bishop (F)",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/merman-bishop-portrait-f.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "acCnuhjWHIVgndcw",
+      "name": "Rusty Spear, 50G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (50G, material card Black White B).</p><p>Dropped by: Merman.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "50",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White B"
+          },
+          "monsterLoot": {
+            "key": "rusty-spear-50g-black-white-b",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.Oxlls8nJNfQ6vSIw",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524571,
+        "modifiedTime": 1793674524571,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pbUFUeGdTdPE2Cig.acCnuhjWHIVgndcw"
+    },
+    {
+      "_id": "Hp6FQlisSIIrczxK",
+      "name": "Beautiful Shell, 180G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (180G, material card Gold Red A).</p><p>Dropped by: Merman Bishop.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "180",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red A"
+          },
+          "monsterLoot": {
+            "key": "beautiful-shell-180g-gold-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.nkeavw0IYMwNdcXA",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524571,
+        "modifiedTime": 1793674524571,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pbUFUeGdTdPE2Cig.Hp6FQlisSIIrczxK"
+    },
+    {
+      "_id": "8WG81CKrX9Xa2ThD",
+      "name": "Silver Pearl, 3000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (3000G, material card Gold Red S).</p><p>Dropped by: Merman Bishop, Zeanemo Master.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "3000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red S"
+          },
+          "monsterLoot": {
+            "key": "silver-pearl-3000g-gold-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.s1CnMzFIgLTXy1Vb",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524571,
+        "modifiedTime": 1793674524571,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pbUFUeGdTdPE2Cig.8WG81CKrX9Xa2ThD"
+    }
+  ],
+  "effects": [],
+  "folder": "gvK3whU7oao7BYgN",
+  "sort": 23000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 6,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 6,
+      "reputation": 12,
+      "weakness": 15,
+      "weakPoint": "Fire damage + 3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 12,
+      "movement": {
+        "ground": 5,
+        "groundMode": "Leap",
+        "other": 20,
+        "otherMode": "Swimming"
+      },
+      "fortitude": {
+        "value": 7,
+        "fixed": 14
+      },
+      "willpower": {
+        "value": 8,
+        "fixed": 15
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Weapon",
+          "count": 1,
+          "accuracy": {
+            "value": 5,
+            "fixed": 12
+          },
+          "damage": "2d+4",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 4,
+          "hp": 43,
+          "hpValue": null,
+          "mp": 38,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Weapon",
+      "uniqueSkills": [
+        {
+          "name": "Water/Ice Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Divine Magic 6 Level/Magic Power 9 (16)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "",
+          "magic": {
+            "school": "divine",
+            "level": 6,
+            "power": {
+              "value": 9,
+              "fixed": 16
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Underwater Specialization",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Can move in water without penalties and restrictions. Conversely, all action checks are subject to a -2 penalty on the ground.</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "divine",
+          "level": 6,
+          "power": {
+            "fixed": 16
+          },
+          "fairies": [],
+          "from": "Divine Magic 6 Level/Magic Power 9 (16)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Rusty Spear",
+          "price": 50,
+          "materialCard": "Black White B",
+          "uuid": "Compendium.world.sw-monster-loot.Item.Oxlls8nJNfQ6vSIw"
+        },
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "7-12",
+          "min": 7,
+          "max": 12,
+          "always": false,
+          "item": "Beautiful Shell",
+          "price": 180,
+          "materialCard": "Gold Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.nkeavw0IYMwNdcXA"
+        },
+        {
+          "roll": "13+",
+          "min": 13,
+          "max": null,
+          "always": false,
+          "item": "Silver Pearl",
+          "price": 3000,
+          "materialCard": "Gold Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.s1CnMzFIgLTXy1Vb"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Homebrew (F) variant: female Merman Bishop. Pattern: caster (Magic Power +1, Accuracy −1). Everything else as Merman Bishop.</p><p>Bishops are one of the strongest Mermen. They follow the gods and lead their tribes as prescribed by their words. Bishops even have the ear of Merman chiefs, giving them considerable political power.</p><p>While Merman Bishops tend to follow the Ancient Gods, regardless of whether they're gods of the First Sword, Lumiere, or the Second Sword, Ignis, some will follow gods that have recently found apotheosis and are thus unknown among the land-dwelling races.</p>",
+      "source": "Wiki: Merman Bishop. CR II p. 337 (homebrew F variant)",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five senses (Darkvision)",
+      "disposition": "Neutral",
+      "soulscars": 2,
+      "languages": [
+        "Merman",
+        "Elven"
+      ],
+      "habitat": [
+        "Ocean"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 5
+    },
+    "description": "<p>Homebrew (F) variant: female Merman Bishop. Pattern: caster (Magic Power +1, Accuracy −1). Everything else as Merman Bishop.</p><p>Bishops are one of the strongest Mermen. They follow the gods and lead their tribes as prescribed by their words. Bishops even have the ear of Merman chiefs, giving them considerable political power.</p><p>While Merman Bishops tend to follow the Ancient Gods, regardless of whether they're gods of the First Sword, Lumiere, or the Second Sword, Ignis, some will follow gods that have recently found apotheosis and are thus unknown among the land-dwelling races.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "merman-bishop-f",
+      "data": {
+        "slug": "merman-bishop-f",
+        "name": "Merman Bishop (F)",
+        "type": "monster",
+        "level": 6,
+        "baseSlug": "merman-bishop",
+        "variant": {
+          "kind": "F",
+          "pattern": "caster",
+          "change": "Magic Power +1, Accuracy −1"
+        },
+        "fixes": [],
+        "portrait": "merman-bishop-portrait-f.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674524571,
+    "modifiedTime": 1793674524664,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!pbUFUeGdTdPE2Cig"
+}

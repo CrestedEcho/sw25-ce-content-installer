@@ -1,0 +1,28 @@
+{
+  "_id": "wea7oqcN2656PFEw",
+  "name": "Priest",
+  "type": "Item",
+  "folder": "9Ywj4q34k12j8ujN",
+  "sorting": "m",
+  "sort": 1100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Class-specific Items/Priest",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716154302,
+    "modifiedTime": 1793716154302,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!wea7oqcN2656PFEw"
+}

@@ -1,0 +1,210 @@
+{
+  "_id": "xrN8PGZSF0ntP6Me",
+  "name": "Draconet",
+  "type": "item",
+  "img": "assets/sw25-content/items/draconet.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Price:</strong> 120,000G/12,000G/4,000G<br><strong>Purchase / rental:</strong> 120000G / 12000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 10 - 12<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Average</td><td>Five Senses (Darkvision)</td><td>Dragonic</td><td>Physical Damage +2 pts.</td><td>13/25 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>10</td><td>Bite (Body)</td><td>13</td><td>2d+14</td><td>12</td><td>12</td><td>105</td><td>32</td><td>13</td><td>12</td></tr><tr><td></td><td>Wing (Wing) x 2</td><td>12</td><td>2d+9</td><td>10</td><td>10</td><td>66</td><td>16</td><td>-</td><td>-</td></tr><tr><td>11</td><td>Bite (Body)</td><td>14</td><td>2d+15</td><td>13</td><td>13</td><td>113</td><td>36</td><td>14</td><td>14</td></tr><tr><td></td><td>Wing (Wing) x 2</td><td>13</td><td>2d+11</td><td>11</td><td>11</td><td>71</td><td>18</td><td>-</td><td>-</td></tr><tr><td>12</td><td>Bite (Body)</td><td>15</td><td>2d+17</td><td>14</td><td>14</td><td>121</td><td>40</td><td>15</td><td>15</td></tr><tr><td></td><td>Wing (Wing) x 2</td><td>14</td><td>2d+12</td><td>12</td><td>12</td><td>76</td><td>20</td><td>-</td><td>-</td></tr></table><p>An incredibly young dragon, difficult to ride due to its fiery temperament. Only very skilled jockeys can attempt to ride one of these rare mounts, and only a few branches of the Riders' Guild even have a Draconet available.</p><p>However, they are smart enough to communicate with the jockey, assuming a common language is used.</p><p>For the monster version of this creature, see Draconet.</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 120000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "draconet",
+      "key": "mounts/creature-mount/draconet",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "draconet",
+        "path": "assets/sw25-content/items/draconet.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/draconet",
+        "name": "Draconet",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 10 - 12",
+        "price": {
+          "raw": "120,000G/12,000G/4,000G",
+          "value": 120000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 120000,
+          "rental": 12000,
+          "other": [
+            "4,000G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Average",
+          "Perception": "Five Senses (Darkvision)",
+          "Language": "Dragonic",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "13/25 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "10",
+            "F Style (section)": "Bite (Body)",
+            "Accuracy": "13",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "32",
+            "Fort": "13",
+            "Will": "12"
+          },
+          {
+            "F Style (section)": "Wing (Wing) x 2",
+            "Accuracy": "12",
+            "Damage": "2d+9",
+            "Evasion": "10",
+            "Defense": "10",
+            "HP": "66",
+            "MP": "16",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "11",
+            "F Style (section)": "Bite (Body)",
+            "Accuracy": "14",
+            "Damage": "2d+15",
+            "Evasion": "13",
+            "Defense": "13",
+            "HP": "113",
+            "MP": "36",
+            "Fort": "14",
+            "Will": "14"
+          },
+          {
+            "F Style (section)": "Wing (Wing) x 2",
+            "Accuracy": "13",
+            "Damage": "2d+11",
+            "Evasion": "11",
+            "Defense": "11",
+            "HP": "71",
+            "MP": "18",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "12",
+            "F Style (section)": "Bite (Body)",
+            "Accuracy": "15",
+            "Damage": "2d+17",
+            "Evasion": "14",
+            "Defense": "14",
+            "HP": "121",
+            "MP": "40",
+            "Fort": "15",
+            "Will": "15"
+          },
+          {
+            "F Style (section)": "Wing (Wing) x 2",
+            "Accuracy": "14",
+            "Damage": "2d+12",
+            "Evasion": "12",
+            "Defense": "12",
+            "HP": "76",
+            "MP": "20",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L388"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "draconet"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188480,
+    "modifiedTime": 1793722886730,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!xrN8PGZSF0ntP6Me"
+}

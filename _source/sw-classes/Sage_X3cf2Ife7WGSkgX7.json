@@ -1,0 +1,772 @@
+{
+  "_id": "X3cf2Ife7WGSkgX7",
+  "name": "Sage",
+  "flags": {
+    "sw25-ce": {
+      "slug": "sage",
+      "data": {
+        "slug": "sage",
+        "name": "Sage",
+        "type": "skill",
+        "category": "minor",
+        "tier": "other",
+        "exptable": "B",
+        "source": "Wiki: Sage (Minor). CR I p. 89; ET p. 40",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "none",
+          "shield": "none"
+        },
+        "classSkills": [
+          {
+            "package": "knowledge",
+            "checks": [
+              "monster-knowledge",
+              "appraise",
+              "cartography",
+              "pathology",
+              "herbology",
+              "insight",
+              "literature",
+              "engineering"
+            ]
+          }
+        ],
+        "description": "Strength lies in knowledge; provides Monster Knowledge. Each Sage level learns to speak or read one language.",
+        "rules": [],
+        "autoFeats": [
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 1
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 2
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 3
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 4
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 5
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 6
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 7
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 8
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 9
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 10
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 11
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 12
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 13
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 14
+          },
+          {
+            "choose": "language (speak or read)",
+            "options": [
+              "elven",
+              "giantish",
+              "trade-common",
+              "ancient-celestial",
+              "regional-dialect",
+              "drakish",
+              "dwarven",
+              "barbaric",
+              "daemonic",
+              "magitech",
+              "arcana",
+              "youma",
+              "lycant",
+              "others"
+            ],
+            "level": 15
+          }
+        ],
+        "exptableSource": "CR I p188: Minor Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor.",
+        "languages": [
+          {
+            "slug": "elven",
+            "name": "Elven",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "giantish",
+            "name": "Giantish",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "trade-common",
+            "name": "Trade Common",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "ancient-celestial",
+            "name": "Ancient Celestial",
+            "spoken": false,
+            "written": true
+          },
+          {
+            "slug": "regional-dialect",
+            "name": "Regional Dialect (any)",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "drakish",
+            "name": "Drakish",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "dwarven",
+            "name": "Dwarven",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "barbaric",
+            "name": "Barbaric",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "daemonic",
+            "name": "Daemonic",
+            "spoken": true,
+            "written": false
+          },
+          {
+            "slug": "magitech",
+            "name": "Magitech",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "arcana",
+            "name": "Arcana",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "youma",
+            "name": "Youma",
+            "spoken": true,
+            "written": false
+          },
+          {
+            "slug": "lycant",
+            "name": "Lycant",
+            "spoken": true,
+            "written": true
+          },
+          {
+            "slug": "others",
+            "name": "Others",
+            "spoken": true,
+            "written": null
+          }
+        ],
+        "languagesSource": "CR I p74-75 (Languages Acquisition; List of Languages). Sage learns speaking OR writing of one language per level. 'Others' written: may not exist depending on race."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Strength lies in knowledge; provides Monster Knowledge. Each Sage level learns to speak or read one language.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "B",
+    "skilltype": "otherskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 1
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 2
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 3
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 4
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 5
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 6
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 7
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 8
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 9
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 10
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 11
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 12
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 13
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 14
+      },
+      {
+        "choose": "language (speak or read)",
+        "options": [
+          "elven",
+          "giantish",
+          "trade-common",
+          "ancient-celestial",
+          "regional-dialect",
+          "drakish",
+          "dwarven",
+          "barbaric",
+          "daemonic",
+          "magitech",
+          "arcana",
+          "youma",
+          "lycant",
+          "others"
+        ],
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "h7r8l8W8oA9ZwhYU",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150396,
+    "modifiedTime": 1793203803753,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!X3cf2Ife7WGSkgX7"
+}

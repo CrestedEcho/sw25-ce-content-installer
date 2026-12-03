@@ -1,0 +1,210 @@
+{
+  "_id": "GGCv445jAP3LSys6",
+  "name": "Dinos",
+  "type": "item",
+  "img": "assets/sw25-content/items/dinos.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 1300,
+  "system": {
+    "description": "<p><strong>Price:</strong> 10,000G/1,000G/500G<br><strong>Purchase / rental:</strong> 10000G / 1000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 4 - 6<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Bludgeoning Damage +3 pts.</td><td>13/-</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>4</td><td>Bite (Head)</td><td>6</td><td>2d+6</td><td>5</td><td>3</td><td>26</td><td>26</td><td>7</td><td>5</td></tr><tr><td></td><td>Kick (Body)</td><td>7</td><td>2d+5</td><td>5</td><td>4</td><td>34</td><td>34</td><td>-</td><td>-</td></tr><tr><td>5</td><td>Bite (Head)</td><td>7</td><td>2d+8</td><td>7</td><td>5</td><td>34</td><td>34</td><td>9</td><td>6</td></tr><tr><td></td><td>Kick (Body)</td><td>8</td><td>2d+7</td><td>6</td><td>6</td><td>43</td><td>43</td><td>-</td><td>-</td></tr><tr><td>6</td><td>Bite (Head)</td><td>8</td><td>2d+10</td><td>8</td><td>7</td><td>42</td><td>42</td><td>10</td><td>8</td></tr><tr><td></td><td>Kick (Body)</td><td>9</td><td>2d+9</td><td>7</td><td>9</td><td>52</td><td>52</td><td>-</td><td>-</td></tr></table><p>This is a giant animal widely spread in the cold regions of the Alframe continent and is classified as a false-dragon. Their eggs are sometimes brought back from the wild, incubated, and grown as mounts.</p><p>For the monster version of this creature, see Dinos.</p><p>Source: CR I</p><p><small>Source: SW2.5 wiki mounts/mordondowles - Mordondowles (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 10000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dinos",
+      "key": "mounts/creature-mount/dinos",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "dinos",
+        "path": "assets/sw25-content/items/dinos.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/dinos",
+        "name": "Dinos",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 4 - 6",
+        "price": {
+          "raw": "10,000G/1,000G/500G",
+          "value": 10000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 10000,
+          "rental": 1000,
+          "other": [
+            "500G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Bludgeoning Damage +3 pts.",
+          "Movement Speed": "13/-"
+        },
+        "levelTable": [
+          {
+            "Level": "4",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "6",
+            "Damage": "2d+6",
+            "Evasion": "5",
+            "Defense": "3",
+            "HP": "26",
+            "MP": "26",
+            "Fort": "7",
+            "Will": "5"
+          },
+          {
+            "F Style (section)": "Kick (Body)",
+            "Accuracy": "7",
+            "Damage": "2d+5",
+            "Evasion": "5",
+            "Defense": "4",
+            "HP": "34",
+            "MP": "34",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "5",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "7",
+            "Damage": "2d+8",
+            "Evasion": "7",
+            "Defense": "5",
+            "HP": "34",
+            "MP": "34",
+            "Fort": "9",
+            "Will": "6"
+          },
+          {
+            "F Style (section)": "Kick (Body)",
+            "Accuracy": "8",
+            "Damage": "2d+7",
+            "Evasion": "6",
+            "Defense": "6",
+            "HP": "43",
+            "MP": "43",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "6",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "8",
+            "Damage": "2d+10",
+            "Evasion": "8",
+            "Defense": "7",
+            "HP": "42",
+            "MP": "42",
+            "Fort": "10",
+            "Will": "8"
+          },
+          {
+            "F Style (section)": "Kick (Body)",
+            "Accuracy": "9",
+            "Damage": "2d+9",
+            "Evasion": "7",
+            "Defense": "9",
+            "HP": "52",
+            "MP": "52",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/mordondowles",
+        "sources": [
+          "mounts/mordondowles#L126"
+        ],
+        "tableCaption": "Mordondowles",
+        "iconSlug": "dinos"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188488,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GGCv445jAP3LSys6"
+}

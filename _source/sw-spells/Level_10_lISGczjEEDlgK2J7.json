@@ -1,0 +1,27 @@
+{
+  "_id": "lISGczjEEDlgK2J7",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "TjnDZh5tiGSgKi6N",
+  "sorting": "m",
+  "sort": 1000000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Abyssal Magic/Level 10"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909104523,
+    "modifiedTime": 1793192658218,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!lISGczjEEDlgK2J7"
+}

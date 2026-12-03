@@ -1,0 +1,28 @@
+{
+  "_id": "H6G6j2qr9QU4nnyL",
+  "name": "Level 13",
+  "type": "Actor",
+  "folder": "jtQOJjj6ZrW0bnqQ",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Humanoids/Level 13",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402394,
+    "modifiedTime": 1794186402394,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!H6G6j2qr9QU4nnyL"
+}

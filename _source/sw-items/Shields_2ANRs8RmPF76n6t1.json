@@ -1,0 +1,28 @@
+{
+  "_id": "2ANRs8RmPF76n6t1",
+  "name": "Shields",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Shields",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716163810,
+    "modifiedTime": 1795421052304,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!2ANRs8RmPF76n6t1"
+}

@@ -1,0 +1,129 @@
+{
+  "_id": "skeoW010VcnECPaR",
+  "name": "Ignidite Processing",
+  "type": "item",
+  "img": "assets/sw25-content/items/ignidite-processing.webp",
+  "folder": "kAMyFWSWddqv4EgO",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Need connection (100 reputation) with a Dark Dwarf Blacksmith. Increases weapon's power by 5, or 10 for SS weapons. CR III, p. 245</p><p><strong>Price:</strong> 5,000/10,000/20,000/40,000<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 5000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Need connection (100 reputation) with a Dark Dwarf Blacksmith. Increases weapon's power by 5, or 10 for SS weapons. CR III, p. 245",
+    "isMagicitem": false,
+    "info": {
+      "category": "Weapon Enhancement",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "ignidite-processing",
+      "key": "weapons/weapon-enhancement/ignidite-processing",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "ignidite-processing",
+        "path": "assets/sw25-content/items/ignidite-processing.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/weapon-enhancement/ignidite-processing",
+        "name": "Ignidite Processing",
+        "category": "weapons",
+        "subcategory": "weapon enhancement",
+        "weaponType": "weapon enhancement",
+        "equipSlot": "enhancement (applied to weapon)",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "5,000/10,000/20,000/40,000",
+          "value": 5000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {},
+        "notes": "Need connection (100 reputation) with a Dark Dwarf Blacksmith. Increases weapon's power by 5, or 10 for SS weapons. CR III, p. 245",
+        "innate": false,
+        "sourcePage": "weapons/weapon-and-armor-enhancements",
+        "sources": [
+          "weapons/weapon-and-armor-enhancements#L5"
+        ],
+        "tableCaption": "Weapon Enhancement List",
+        "iconSlug": "ignidite-processing"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187281,
+    "modifiedTime": 1793722885001,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!skeoW010VcnECPaR"
+}

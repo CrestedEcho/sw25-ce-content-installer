@@ -1,0 +1,85 @@
+{
+  "_id": "dd45770940eb7b3a",
+  "name": "Elf",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Elves are taller than Humans, with a beautifully elegant appearance, and an affinity for magic. They prefer to live on the seashore and in areas surrounding freshwater lakes and rivers. While they love nature and calmly enjoy their long lives, Elves who leave on journeys out of a strong sense of curiosity are also not uncommon. Elves are more slender than Humans and tend to be fairly intelligent, which makes them well-suited to become spellcasters. They are also quick and dexterous, making them excellent rangers, fencers, and marksmen. They are considered adults at the age of 15, with a maximum lifespan of about 500 years. Most become adventurers as adults and begin to age slowly at around 300 years of age.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 1d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Elves can speak, read and write Elvish and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.e60d879b91b41c13]{Darkvision}, @UUID[Compendium.world.sw-races.Item.1d59ac6ac0cc8bc6]{Sword&#x27;s Grace/Gentle Water}, @UUID[Compendium.world.sw-races.Item.576ffcfe5d8c1d29]{Sword&#x27;s Grace/Gentle Water (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.d1cee81c4aaab6cf]{Sword&#x27;s Grace/Gentle Water (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Mist Elves, Snow Elves. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 64; CR II, p. 262; AR, p. 34 &amp; 74; AR, p. 35 &amp; 75</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 64; CR II, p. 262; AR, p. 34 & 74; AR, p. 35 & 75",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Elves can speak, read and write Elvish and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.e60d879b91b41c13",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.1d59ac6ac0cc8bc6",
+        "name": "Sword's Grace/Gentle Water",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.576ffcfe5d8c1d29",
+        "name": "Sword's Grace/Gentle Water (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.d1cee81c4aaab6cf",
+        "name": "Sword's Grace/Gentle Water (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Elves are taller than Humans, with a beautifully elegant appearance, and an affinity for magic. They prefer to live on the seashore and in areas surrounding freshwater lakes and rivers. While they love nature and calmly enjoy their long lives, Elves who leave on journeys out of a strong sense of curiosity are also not uncommon. Elves are more slender than Humans and tend to be fairly intelligent, which makes them well-suited to become spellcasters. They are also quick and dexterous, making them excellent rangers, fencers, and marksmen. They are considered adults at the age of 15, with a maximum lifespan of about 500 years. Most become adventurers as adults and begin to age slowly at around 300 years of age.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/elf-m.webp",
+      "female": "assets/sw25-content/races/elf-f.webp",
+      "f": "assets/sw25-content/races/elf-f.webp",
+      "m": "assets/sw25-content/races/elf-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "elf",
+      "key": "races-v1/elf",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "elf",
+        "kind": "race",
+        "baseRace": "elf",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!dd45770940eb7b3a"
+}

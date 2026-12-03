@@ -1,0 +1,243 @@
+{
+  "_id": "dzHW3qV43T2GDFd5",
+  "name": "Lesser Dragon",
+  "type": "item",
+  "img": "assets/sw25-content/items/lesser-dragon.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 1100,
+  "system": {
+    "description": "<p><strong>Price:</strong> 360,000G/36,000G/9,000G<br><strong>Purchase / rental:</strong> 360000G / 36000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 13 - 15<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>High</td><td>Five Senses (Darkvision)</td><td>Trade Common, Arcana, Draconic</td><td>Physical Damage +2 pts.</td><td>15/25 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>13</td><td>Bite (Head)</td><td>17</td><td>2d+18</td><td>15</td><td>14</td><td>119</td><td>84</td><td>17</td><td>17</td></tr><tr><td></td><td>Tail (Body)</td><td>16</td><td>2d+16</td><td>13</td><td>16</td><td>133</td><td>30</td><td>-</td><td>-</td></tr><tr><td></td><td>Wing (Wings) x 2</td><td>15</td><td>2d+14</td><td>13</td><td>13</td><td>84</td><td>28</td><td>-</td><td>-</td></tr><tr><td>14</td><td>Bite (Head)</td><td>18</td><td>2d+20</td><td>16</td><td>15</td><td>128</td><td>90</td><td>18</td><td>18</td></tr><tr><td></td><td>Tail (Body)</td><td>17</td><td>2d+17</td><td>14</td><td>18</td><td>142</td><td>36</td><td>-</td><td>-</td></tr><tr><td></td><td>Wing (Wings) x 2</td><td>17</td><td>2d+16</td><td>14</td><td>14</td><td>90</td><td>32</td><td>-</td><td>-</td></tr><tr><td>15</td><td>Bite (Head)</td><td>19</td><td>2d+22</td><td>17</td><td>16</td><td>137</td><td>96</td><td>19</td><td>19</td></tr><tr><td></td><td>Tail (Body)</td><td>18</td><td>2d+18</td><td>15</td><td>20</td><td>151</td><td>42</td><td>-</td><td>-</td></tr><tr><td></td><td>Wing (Wings) x 2</td><td>18</td><td>2d+18</td><td>15</td><td>15</td><td>96</td><td>36</td><td>-</td><td>-</td></tr></table><p>This dragon has recently grown from a Draconet but is still younger than 500 years old. The few jockeys who can tame these massive beasts are called \"Dragoons,\" and the combined combat power is simply unmatched. Whole battlefields can be scorched with minimal effort, and even entire counties will respect dragoons and their mounts.</p><p>For the monster version of this creature, see Lesser Dragon.</p><p>Source: CR II p. 396</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 360000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lesser-dragon",
+      "key": "mounts/creature-mount/lesser-dragon",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "lesser-dragon",
+        "path": "assets/sw25-content/items/lesser-dragon.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/lesser-dragon",
+        "name": "Lesser Dragon",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 13 - 15",
+        "price": {
+          "raw": "360,000G/36,000G/9,000G",
+          "value": 360000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 360000,
+          "rental": 36000,
+          "other": [
+            "9,000G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "High",
+          "Perception": "Five Senses (Darkvision)",
+          "Language": "Trade Common, Arcana, Draconic",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "15/25 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "13",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "17",
+            "Damage": "2d+18",
+            "Evasion": "15",
+            "Defense": "14",
+            "HP": "119",
+            "MP": "84",
+            "Fort": "17",
+            "Will": "17"
+          },
+          {
+            "F Style (section)": "Tail (Body)",
+            "Accuracy": "16",
+            "Damage": "2d+16",
+            "Evasion": "13",
+            "Defense": "16",
+            "HP": "133",
+            "MP": "30",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Wing (Wings) x 2",
+            "Accuracy": "15",
+            "Damage": "2d+14",
+            "Evasion": "13",
+            "Defense": "13",
+            "HP": "84",
+            "MP": "28",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "14",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "18",
+            "Damage": "2d+20",
+            "Evasion": "16",
+            "Defense": "15",
+            "HP": "128",
+            "MP": "90",
+            "Fort": "18",
+            "Will": "18"
+          },
+          {
+            "F Style (section)": "Tail (Body)",
+            "Accuracy": "17",
+            "Damage": "2d+17",
+            "Evasion": "14",
+            "Defense": "18",
+            "HP": "142",
+            "MP": "36",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Wing (Wings) x 2",
+            "Accuracy": "17",
+            "Damage": "2d+16",
+            "Evasion": "14",
+            "Defense": "14",
+            "HP": "90",
+            "MP": "32",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "15",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "19",
+            "Damage": "2d+22",
+            "Evasion": "17",
+            "Defense": "16",
+            "HP": "137",
+            "MP": "96",
+            "Fort": "19",
+            "Will": "19"
+          },
+          {
+            "F Style (section)": "Tail (Body)",
+            "Accuracy": "18",
+            "Damage": "2d+18",
+            "Evasion": "15",
+            "Defense": "20",
+            "HP": "151",
+            "MP": "42",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Wing (Wings) x 2",
+            "Accuracy": "18",
+            "Damage": "2d+18",
+            "Evasion": "15",
+            "Defense": "15",
+            "HP": "96",
+            "MP": "36",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L464"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "lesser-dragon"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188480,
+    "modifiedTime": 1793722886730,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!dzHW3qV43T2GDFd5"
+}

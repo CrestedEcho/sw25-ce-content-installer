@@ -1,0 +1,1010 @@
+{
+  "_id": "lH02azc38lNaj8LV",
+  "name": "Aprerousa",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/aprerousa-portrait.webp",
+  "prototypeToken": {
+    "name": "Aprerousa",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/aprerousa-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "IUtZ4TECpX23Y7M9",
+      "name": "Crystallized Daemon's Blood, 800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (800G, material card Red A).</p><p>Dropped by: Abyss Crosser, Abyss Gazer Betrayer, Aprerousa, Barraganbuk, Bugaradre, Cerberus, Dark Bully, Ergacleo, Ezerve, Foregone, Gannibaso, Godbell, Lunzemase, Mahatiga, Melbiz, Paryoma, Ragnakang, Rigogan, Sallytegane, Sevaseva, Shabalay, Terror Familiar, Tiki Tiki, Tikira</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "crystallized-daemons-blood-800g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.zA9Ac0MKZbxStwEy",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403673,
+        "modifiedTime": 1794186403673,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!lH02azc38lNaj8LV.IUtZ4TECpX23Y7M9"
+    },
+    {
+      "_id": "pjPRySlgnoKcTb3z",
+      "name": "Abyss Shard, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G).</p><p>Dropped by: Diablo Cadet (Human Form).</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": ""
+          },
+          "monsterLoot": {
+            "key": "abyss-shard-200g-none",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.ZQpfTxtHRc6PedYt",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403673,
+        "modifiedTime": 1794186403673,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!lH02azc38lNaj8LV.pjPRySlgnoKcTb3z"
+    },
+    {
+      "_id": "c6AbPlwUcpfI0HQD",
+      "name": "Lamenting Face, 500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (500G, material card Black White A).</p><p>Dropped by: Aprerousa</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White A"
+          },
+          "monsterLoot": {
+            "key": "lamenting-face-500g-black-white-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.8kgVZcVvScY6WZja",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403673,
+        "modifiedTime": 1794186403673,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!lH02azc38lNaj8LV.c6AbPlwUcpfI0HQD"
+    },
+    {
+      "_id": "cUDuOTdMsxeekl2y",
+      "name": "Angry Face, 1800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1800G, material card Black White S).</p><p>Dropped by: Aprerousa</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White S"
+          },
+          "monsterLoot": {
+            "key": "angry-face-1800g-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.oBvBJCUeXe9lTTrR",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403673,
+        "modifiedTime": 1794186403673,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!lH02azc38lNaj8LV.cUDuOTdMsxeekl2y"
+    }
+  ],
+  "effects": [],
+  "folder": "DbThOuEJ1Y68N0zr",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 11,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 11,
+      "reputation": 18,
+      "weakness": 21,
+      "weakPoint": "Physical damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 18,
+      "movement": {
+        "ground": null,
+        "groundMode": "",
+        "other": 10,
+        "otherMode": "Floating"
+      },
+      "fortitude": {
+        "value": 14,
+        "fixed": 21
+      },
+      "willpower": {
+        "value": 14,
+        "fixed": 21
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "First Face (Ray)",
+          "count": 1,
+          "accuracy": {
+            "value": 13,
+            "fixed": 20
+          },
+          "damage": "2d+7",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 8,
+          "hp": 80,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Second Face (Bite)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+12",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 8,
+          "hp": 80,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Third Face (Saliva)",
+          "count": 1,
+          "accuracy": {
+            "value": 12,
+            "fixed": 19
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 8,
+          "hp": 80,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Fourth Face (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 8,
+          "hp": 100,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Candlestick (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 11,
+            "fixed": 18
+          },
+          "defense": 11,
+          "hp": 100,
+          "hpValue": null,
+          "mp": 20,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 5,
+      "coreParts": "",
+      "uniqueSkills": [
+        {
+          "name": "Curse Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "MP Sharing",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>When any section consumes MP, it will be deducted from Candlestick section's MP.</p><p>Candlestick</p>"
+        },
+        {
+          "name": "Otherworldly Body",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It does not receive critical hits from any weapon or magical attacks.</p>"
+        },
+        {
+          "name": "Magic Power Restoration = 20 points",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>At the start of its turn, MP is instantly restored by 20 points. This effect cannot restore MP beyond its maximum value.</p><p>First Face / Second Face / Third Face / Fourth Face</p>"
+        },
+        {
+          "name": "Magic (4 Systems) 11 Level/Magic Power 13 (20)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Has learned one system each from different systems: Truespeech Magic, Spiritualism Magic, Divine Magic (Laris), and Fairy Magic.</p><p>The types used in Fairy Magic are Earth, Fire, Water/Ice, and Dark. This remains unchanged even when using the contract rules (see MA, p. 136).</p>",
+          "magic": {
+            "school": null,
+            "level": 11,
+            "power": {
+              "value": 13,
+              "fixed": 20
+            }
+          }
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "passive",
+            "declared"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use Combat Feats [Targeting], [Magic Convergence], and [Magic Control].</p>"
+        },
+        {
+          "name": "Berserk Form",
+          "tags": [
+            "minor"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Severely transforms appearance to increase mana. For 3 minutes (18 rounds), Magic Power increases by +1 point. This effect can only be used once per round, and accumulates during the effect duration when used (maximum +4).</p><p>When this ability is used, magic cannot be cast until the next turn. Additionally, when magic is cast, this ability cannot be used. Using this ability consumes 5 HP points. Translator's Note: This effect and cost are tracked as usual per section, not per monster.</p><p>First Face</p>"
+        },
+        {
+          "name": "Ray Attack",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Ray attacks are treated as Energy magic damage with \"Range/Area: 2 (30m) / Shot.\"</p><p>Second Face</p>"
+        },
+        {
+          "name": "Painful Strike",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the result of 2d damage roll is 10 or higher, add an additional +10 points of damage.</p><p>Third Face</p>"
+        },
+        {
+          "name": "Poison",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": {
+            "value": 13,
+            "fixed": 20
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>When a Saliva attack hits, the target receives a -2 penalty to Willpower for 10 seconds (1 round).</p><p>Fourth Face</p>"
+        },
+        {
+          "name": "Enveloping",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Covers and obscures vision by overlapping with faces other than its own. When this ability is used on one of its own First Face/Second Face/Third Face, Fourth Face becomes invisible to other characters for 10 seconds (1 round) and is automatically excluded from wide-area effects that have maximum targets.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Crystallized Daemon's Blood x 5",
+          "price": 800,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.zA9Ac0MKZbxStwEy"
+        },
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Abyss Shard x 5",
+          "price": 200,
+          "materialCard": "",
+          "uuid": "Compendium.world.sw-monster-loot.Item.ZQpfTxtHRc6PedYt"
+        },
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "7-10",
+          "min": 7,
+          "max": 10,
+          "always": false,
+          "item": "Lamenting Face",
+          "price": 500,
+          "materialCard": "Black White A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.8kgVZcVvScY6WZja"
+        },
+        {
+          "roll": "11+",
+          "min": 11,
+          "max": null,
+          "always": false,
+          "item": "Angry Face",
+          "price": 1800,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.oBvBJCUeXe9lTTrR"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This Greater Daemon appears as if it has giant faces mounted on the four ends of a 5-meter-tall candelabra that resembles an ancient tree. Each face floats and flickers at the ends of the candelabra, freely interchanging positions while dramatically changing their expressions each time.</p><p>The four faces constantly speak meaningless words with different expressions, and their utterances are incomprehensible to ordinary people. It is said that communication becomes possible when all faces show the same expression, but there have been no witnessed instances of such a moment.</p><p>Additional source data:</p><p>Reference text retained: stray line: Candlestick)</p>",
+      "source": "Wiki: Aprerousa. AB, p. 125",
+      "monsterType": "Daemon",
+      "intelligence": "High",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [
+        "Arcana",
+        "Daemonic"
+      ],
+      "habitat": [
+        "Shallows"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": null
+    },
+    "description": "<p>This Greater Daemon appears as if it has giant faces mounted on the four ends of a 5-meter-tall candelabra that resembles an ancient tree. Each face floats and flickers at the ends of the candelabra, freely interchanging positions while dramatically changing their expressions each time.</p><p>The four faces constantly speak meaningless words with different expressions, and their utterances are incomprehensible to ordinary people. It is said that communication becomes possible when all faces show the same expression, but there have been no witnessed instances of such a moment.</p><p>Additional source data:</p><p>Reference text retained: stray line: Candlestick)</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "aprerousa",
+      "data": {
+        "slug": "aprerousa",
+        "name": "Aprerousa",
+        "type": "monster",
+        "level": 11,
+        "baseSlug": "aprerousa",
+        "variant": null,
+        "category": "Daemons",
+        "sourceFile": "aprerousa.md",
+        "portrait": "aprerousa-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403673,
+    "modifiedTime": 1794186403721,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!lH02azc38lNaj8LV"
+}

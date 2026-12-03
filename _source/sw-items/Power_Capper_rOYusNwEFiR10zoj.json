@@ -1,0 +1,197 @@
+{
+  "_id": "rOYusNwEFiR10zoj",
+  "name": "Power Capper",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/power-capper.webp",
+  "folder": "ttaLwBE7rUheKQmZ",
+  "sort": 300,
+  "system": {
+    "description": "<p><em>During the Ancient Magic Civilization, this large mace is said to have been created for the purpose of killing and wounding magicians, and is equipped with a enchantment to weaken the magic power of those struck by the mace.</em></p><p><strong>Summary:</strong> ※Details below</p><p><strong>Price:</strong> 38,000<br><strong>Rank:</strong> S<br><strong>Equip:</strong> weapon (1H†, 2H)<br><strong>Damage type:</strong> blunt<br><strong>Appearance:</strong> Mace with magic characters filled in on the sides of the head<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H†</td><td>23</td><td>+3</td><td>33</td><td>⑫</td><td>+1</td></tr><tr><td>2H</td><td>23</td><td>+3</td><td>43</td><td>⑫</td><td>+1</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H†</td><td>3</td><td>4</td><td>5</td><td>6</td><td>8</td><td>8</td><td>10</td><td>10</td><td>10</td><td>11</td></tr><tr><td>2H</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr></table><p>If a character is hit by this weapon, all Magic Power of the hit character is reduced by -2 (minimum 0) for the next 10 seconds (1 round). This effect is treated as a Curse type with \"Resistance: Can't\" and success value 25, and is not cumulative.</p><p><small>Source: SW2.5 wiki weapons/maces - S-Rank Maces (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 38000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 33,
+    "cvalue": 12,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "mace",
+    "rank": "S",
+    "reqstr": 23,
+    "usage": "1HB",
+    "hit": 3,
+    "dmod": 1,
+    "range": "",
+    "overview": "※Details below",
+    "isMagicitem": true,
+    "info": {
+      "category": "Mace",
+      "popularity": "12",
+      "shape": "Mace with magic characters filled in on the sides of the head",
+      "create": "Ancient Magic Civilization"
+    },
+    "pt3": 3,
+    "pt4": 4,
+    "pt5": 5,
+    "pt6": 6,
+    "pt7": 8,
+    "pt8": 8,
+    "pt9": 10,
+    "pt10": 10,
+    "pt11": 10,
+    "pt12": 11
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "power-capper",
+      "key": "weapons/mace/power-capper",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "power-capper",
+        "path": "assets/sw25-content/items/power-capper.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/mace/power-capper",
+        "name": "Power Capper",
+        "category": "weapons",
+        "subcategory": "mace",
+        "weaponType": "mace",
+        "equipSlot": "weapon (1H†, 2H)",
+        "classRestriction": "any",
+        "rank": "S",
+        "price": {
+          "raw": "38,000",
+          "value": 38000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H†",
+          "Min STR": "23",
+          "Acc": {
+            "": "+3"
+          },
+          "Power": "33",
+          "Crit": "⑫",
+          "Add'l Dmg": "+1",
+          "powerTable": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "8",
+            "8",
+            "10",
+            "10",
+            "10",
+            "11"
+          ]
+        },
+        "altModes": [
+          {
+            "Stance": "2H",
+            "Min STR": "23",
+            "Acc": {
+              "": "+3"
+            },
+            "Power": "43",
+            "Crit": "⑫",
+            "Add'l Dmg": "+1",
+            "powerTable": [
+              "4",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14"
+            ]
+          }
+        ],
+        "notes": "※Details below",
+        "shortDescription": "During the Ancient Magic Civilization, this large mace is said to have been created for the purpose of killing and wounding magicians, and is equipped with a enchantment to weaken the magic power of those struck by the mace.",
+        "appearance": "Mace with magic characters filled in on the sides of the head",
+        "popularity": "12",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "weapons/maces",
+        "sources": [
+          "weapons/maces#L38",
+          "weapons/maces#L76"
+        ],
+        "tableCaption": "S-Rank Maces",
+        "iconSlug": "power-capper"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716186255,
+    "modifiedTime": 1793722882912,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!rOYusNwEFiR10zoj"
+}

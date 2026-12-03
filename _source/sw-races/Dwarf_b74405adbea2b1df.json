@@ -1,0 +1,86 @@
+{
+  "_id": "b74405adbea2b1df",
+  "name": "Dwarf",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Although shorter than Humans, Dwarves are a hardy and able-bodied race. Most male Dwarves are stout and grow thick beards. Female Dwarves do not have beards and remain similar in appearance to young Human girls as they reach adulthood, aging little over their remaining lifetimes. Both sexes tend to have metallic hair colors, both body and head hair. Sometimes even gaudy primary colors can be seen, such as bright pinks and greens. While many Dwarves are overly stubborn, they are also known to deeply cherish their companions. It is characteristic of them to train themselves to become stronger, making them excellent warriors. They are also famous for creating superior arms and other crafts. In many cases, Dwarves live in cities hewn out from the insides of mountains, though many of them also intermingle with Humans in search of opportunities to fight against Barbarous and become mercenaries or adventurers. They reach adulthood at the age of 15, and their lifespan is approximately 200 years. They usually become adventurers when they become adults, and continue to temper themselves until their death.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d+6, B 1d, C 2d, D 2d, E 1d, F 2d+6 (the player rolls each score)<br><strong>Starting languages:</strong> Dwarves can speak, read and write Dwarven and Trade Common.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.9cb0e540bd7f4a99]{Darkvision}, @UUID[Compendium.world.sw-races.Item.61d3f15c0a35573e]{Sword&#x27;s Grace/Flame Body}, @UUID[Compendium.world.sw-races.Item.89876d17f8c1ccb0]{Sword&#x27;s Grace/Flame Body (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.621c359de7cfa686]{Sword&#x27;s Grace/Flame Body (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 65; CR II, p. 263</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 65; CR II, p. 263",
+    "dice": {
+      "dex": "2d+6",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "1d",
+      "mnd": "2d+6"
+    },
+    "languages": "Dwarves can speak, read and write Dwarven and Trade Common.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.9cb0e540bd7f4a99",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.61d3f15c0a35573e",
+        "name": "Sword's Grace/Flame Body",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.89876d17f8c1ccb0",
+        "name": "Sword's Grace/Flame Body (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.621c359de7cfa686",
+        "name": "Sword's Grace/Flame Body (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Although shorter than Humans, Dwarves are a hardy and able-bodied race. Most male Dwarves are stout and grow thick beards. Female Dwarves do not have beards and remain similar in appearance to young Human girls as they reach adulthood, aging little over their remaining lifetimes. Both sexes tend to have metallic hair colors, both body and head hair. Sometimes even gaudy primary colors can be seen, such as bright pinks and greens. While many Dwarves are overly stubborn, they are also known to deeply cherish their companions. It is characteristic of them to train themselves to become stronger, making them excellent warriors. They are also famous for creating superior arms and other crafts. In many cases, Dwarves live in cities hewn out from the insides of mountains, though many of them also intermingle with Humans in search of opportunities to fight against Barbarous and become mercenaries or adventurers. They reach adulthood at the age of 15, and their lifespan is approximately 200 years. They usually become adventurers when they become adults, and continue to temper themselves until their death.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/dwarf-m.webp",
+      "female": "assets/sw25-content/races/dwarf-f.webp",
+      "f": "assets/sw25-content/races/dwarf-f.webp",
+      "m": "assets/sw25-content/races/dwarf-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dwarf",
+      "key": "races-v1/dwarf",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "dwarf",
+        "kind": "race",
+        "baseRace": "dwarf",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!b74405adbea2b1df"
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "weqb5VbzpwvZlfZY",
+  "name": "Weapon Proficiency S/**",
+  "flags": {
+    "sw25-ce": {
+      "slug": "weapon-proficiency-s",
+      "data": {
+        "slug": "weapon-proficiency-s",
+        "name": "Weapon Proficiency S/**",
+        "type": "feat",
+        "category": "combat",
+        "source": "CR I p. 252",
+        "prereq": "[Weapon Proficiency A/**] (same category), Adventurer Level 5 or higher",
+        "use": "-",
+        "summary": "+2 damage (+3 total) with the category; may wield S-rank",
+        "description": "Pick a category you already have Proficiency A in. Weapons of that category deal +2 more damage (+3 with the A feat) and you may wield S-rank weapons of it.",
+        "rules": [
+          {
+            "key": "attack.extraDamage",
+            "mode": "add",
+            "value": 2,
+            "level_min": 1,
+            "predicate": [
+              "weapon.category:@choice"
+            ],
+            "label": "Weapon Proficiency S +2 damage"
+          },
+          {
+            "key": "equip.rankAllowed",
+            "mode": "add",
+            "value": "S",
+            "level_min": 1,
+            "predicate": [
+              "weapon.category:@choice"
+            ],
+            "label": "Can wield S-rank"
+          }
+        ],
+        "autoFeats": [],
+        "featType": "passive",
+        "application": "-",
+        "risk": "-",
+        "choose": "weaponCategory",
+        "todo": "Wiki slug is 'weapon-proficiency-s-' (trailing hyphen); used no-hyphen form to match existing weapon-proficiency-a.json."
+      },
+      "todo": "Wiki slug is 'weapon-proficiency-s-' (trailing hyphen); used no-hyphen form to match existing weapon-proficiency-a.json."
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/weapon-proficiency-s.webp",
+  "system": {
+    "description": "<p>+2 damage (+3 total) with the category; may wield S-rank</p><p>Pick a category you already have Proficiency A in. Weapons of that category deal +2 more damage (+3 with the A feat) and you may wield S-rank weapons of it.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "attack.extraDamage",
+        "mode": "add",
+        "value": 2,
+        "level_min": 1,
+        "predicate": [
+          "weapon.category:@choice"
+        ],
+        "label": "Weapon Proficiency S +2 damage"
+      },
+      {
+        "key": "equip.rankAllowed",
+        "mode": "add",
+        "value": "S",
+        "level_min": 1,
+        "predicate": [
+          "weapon.category:@choice"
+        ],
+        "label": "Can wield S-rank"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": true,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": false,
+    "overview": "",
+    "level": 1,
+    "type": "allways",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "-",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": []
+  },
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792934266264,
+    "modifiedTime": 1796073055658,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!weqb5VbzpwvZlfZY"
+}

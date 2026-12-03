@@ -1,0 +1,70 @@
+{
+  "_id": "opuN0mztHrENyRpT",
+  "name": "Living Expenses and Lodging",
+  "folder": "ZpNyrGZEaUCe4HxH",
+  "sort": 2000,
+  "pages": [
+    {
+      "_id": "9qiXXqufUy8SlDXL",
+      "name": "Living Expenses and Lodging",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 292</em></p>\n<table><thead><tr><th>Expense</th><th>Price</th></tr></thead><tbody><tr><td>Living costs (per day)</td><td>Frugal 10G, Decent 30G</td></tr><tr><td>Lodging, 1 day (no meals)</td><td>Stable corner 15G, standard room 30G, suite 100G</td></tr><tr><td>Lodging, 1 week (no meals, reservation only)</td><td>150G+</td></tr><tr><td>Meal</td><td>Snack 3G, lunch set 8G, dinner 15G</td></tr><tr><td>Ale</td><td>1G a cup, 300G a barrel</td></tr><tr><td>Wine</td><td>2G a cup, 20G a bottle</td></tr><tr><td>Preserved food</td><td>10G per day, 50G per week</td></tr><tr><td>Nutrition capsule (Runefolk only)</td><td>100G, one lasts a week</td></tr></tbody></table>\n<p>Not eating has penalties; see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Ea5EEixdt3LN5F48]{Food, Sleep and Natural Recovery}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829181,
+        "modifiedTime": 1793203829181,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!opuN0mztHrENyRpT.9qiXXqufUy8SlDXL"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "living-expenses",
+      "chapter": "06-items-and-money",
+      "source": "Core Rulebook I",
+      "page": "292"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207902,
+    "modifiedTime": 1793203829181,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!opuN0mztHrENyRpT"
+}

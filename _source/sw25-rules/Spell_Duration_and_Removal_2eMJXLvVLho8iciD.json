@@ -1,0 +1,70 @@
+{
+  "_id": "2eMJXLvVLho8iciD",
+  "name": "Spell Duration and Removal",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 5000,
+  "pages": [
+    {
+      "_id": "GzWqCl6cdZVgATbc",
+      "name": "Spell Duration and Removal",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 165</em></p>\n<h2>Durations</h2>\n<table><thead><tr><th>Duration</th><th>Meaning</th></tr></thead><tbody><tr><td>Instant</td><td>Takes effect immediately</td></tr><tr><td>X sec/min (Z rounds), hours, days, years</td><td>Lasts that long. In combat, use the rounds.</td></tr><tr><td>Permanent</td><td>Lasts until removed</td></tr><tr><td>Instant/X (Z rounds)</td><td>Immediate effect that then lingers</td></tr><tr><td>Other</td><td>As described in the spell</td></tr></tbody></table>\n<ul><li><strong>Rounds</strong> count down at the start of the <strong>caster's</strong> turn. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.IG2kYwzXHqe4Y0bN]{Rounds and Durations}.</li><li><strong>Day</strong> durations and \"once a day\" limits reset at <strong>6:00 a.m.</strong>, whenever the spell was cast.</li></ul>\n<h2>Ending your own spell</h2>\n<p>A Minor Action, with no speech or gestures needed. You can do it target by target. It isn't possible for Permanent or Instant/X spells.</p>\n<h2>Forced removal ([Dispel Magic], [Wordbreak]...)</h2>\n<ul><li>This also works on item effects and monster abilities.</li><li>The remover is the <strong>active</strong> side. Their Success Value must be <strong>greater than</strong> the spell's Success Value at casting, or they need an Automatic Success.</li><li>Write down the Success Value of every lasting spell. A double-6 cast is worth Standard Value + 5 here (see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.NlsRA62lrNSevoDZ]{Automatic Success and Failure}). If no one remembers it, roll again.</li><li><strong>Removal aimed at a character or object</strong> (e.g. [Cure Poison]): one roll can clear every effect it beats.</li><li><strong>Removal aimed at the effect itself</strong> (e.g. [Dispel Magic]): one effect only, named in advance.</li><li>A \"/Space\" area effect counts as a single effect and goes all at once.</li><li>\"/All\" and \"/Z\" effects are removed one character at a time.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829168,
+        "modifiedTime": 1793203829168,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!2eMJXLvVLho8iciD.GzWqCl6cdZVgATbc"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "spell-duration-and-removal",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "165"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207915,
+    "modifiedTime": 1793203829168,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!2eMJXLvVLho8iciD"
+}

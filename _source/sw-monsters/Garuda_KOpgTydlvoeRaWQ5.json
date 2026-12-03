@@ -1,0 +1,673 @@
+{
+  "_id": "KOpgTydlvoeRaWQ5",
+  "name": "Garuda",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/garuda-portrait.webp",
+  "prototypeToken": {
+    "name": "Garuda",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/garuda-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "z74I9avGXBflWRIM",
+      "name": "Large Feathers, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G, material card Red A).</p><p>Dropped by: Garuda.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "large-feathers-200g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.2ofinL2UHBJ5aaqg",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674527047,
+        "modifiedTime": 1793674527047,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!KOpgTydlvoeRaWQ5.z74I9avGXBflWRIM"
+    },
+    {
+      "_id": "xN4ELC07qCrWUggo",
+      "name": "Wind-Edge Feathers, 3500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (3500G, material card Red S).</p><p>Dropped by: Garuda.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "3500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red S"
+          },
+          "monsterLoot": {
+            "key": "wind-edge-feathers-3500g-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.EYnFJugucEJCNy2t",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674527047,
+        "modifiedTime": 1793674527047,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!KOpgTydlvoeRaWQ5.xN4ELC07qCrWUggo"
+    }
+  ],
+  "effects": [],
+  "folder": "zfc2yxdvW1KKAFz9",
+  "sort": 3000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 12,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 12,
+      "reputation": 14,
+      "weakness": 19,
+      "weakPoint": "Bludgeoning damage +3",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 20,
+      "movement": {
+        "ground": 25,
+        "groundMode": "",
+        "other": 50,
+        "otherMode": "Flying"
+      },
+      "fortitude": {
+        "value": 15,
+        "fixed": 22
+      },
+      "willpower": {
+        "value": 15,
+        "fixed": 22
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Head (Beak)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+13",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 7,
+          "hp": 109,
+          "hpValue": null,
+          "mp": 19,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Body (Weapon)",
+          "count": 1,
+          "accuracy": {
+            "value": 18,
+            "fixed": 25
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 9,
+          "hp": 121,
+          "hpValue": null,
+          "mp": 26,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Head (Beak)",
+      "uniqueSkills": [
+        {
+          "name": "Continuous Attack II",
+          "tags": [
+            "passive"
+          ],
+          "part": "Head (Beak)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If a Garuda successfully hits a target in melee, they may make a second attack. They can make a third attack against the same target if a second attack hits.</p>"
+        },
+        {
+          "name": "Techniques",
+          "tags": [
+            "minor",
+            "prep"
+          ],
+          "part": "Head (Beak)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>A Garuda can use the [Cat's Eyes], [Bear Muscle], and [Beetleskin] Techniques.</p>"
+        },
+        {
+          "name": "Turbulent Winds",
+          "tags": [
+            "minor"
+          ],
+          "part": "Body (Weapon)",
+          "check": {
+            "value": 15,
+            "fixed": 22
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>It creates turbulence in a 6m/20 radius around itself, dealing 2d+12 Wind magic damage to the targets and causing them to fall prone.</p><p>This unique skill can be used only once per turn, at the end of each turn.</p>"
+        },
+        {
+          "name": "Wind-Edge Blade",
+          "tags": [
+            "major"
+          ],
+          "part": "Body (Weapon)",
+          "check": {
+            "value": 15,
+            "fixed": 22
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>With \"Range/Area: 2 (30m)/Target\", the Garuda uses a blade made of feathers to deal 2d+15 Slashing magic damage.</p>"
+        },
+        {
+          "name": "Flight II",
+          "tags": [
+            "passive"
+          ],
+          "part": "Body (Weapon)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>All sections receive a +2 bonus to Accuracy and Evasion only for melee attacks. This unique skill is lost if the Body section is reduced to 0 or less HP.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-5",
+          "min": 2,
+          "max": 5,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "6-11",
+          "min": 6,
+          "max": 11,
+          "always": false,
+          "item": "Large Feathers",
+          "price": 200,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.2ofinL2UHBJ5aaqg"
+        },
+        {
+          "roll": "12+",
+          "min": 12,
+          "max": null,
+          "always": false,
+          "item": "Wind-Edge Feathers",
+          "price": 3500,
+          "materialCard": "Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.EYnFJugucEJCNy2t"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>A 3m tall Barbarous with a bird-like head and large wings on their back, Garudas are masters of the winds.</p><p>They are known as \"Sky Kings\" among the lower ranks of the Barbarous, and with good reason. They despise any others flying in what they consider their airspace and will often go out alone to drive out or kill the interlopers.</p>",
+      "source": "Wiki: Garuda. CR II p. 354",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five senses",
+      "disposition": "Hostile",
+      "soulscars": 4,
+      "languages": [
+        "Barbaric",
+        "Aviary"
+      ],
+      "habitat": [
+        "Mountain"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 25
+    },
+    "description": "<p>A 3m tall Barbarous with a bird-like head and large wings on their back, Garudas are masters of the winds.</p><p>They are known as \"Sky Kings\" among the lower ranks of the Barbarous, and with good reason. They despise any others flying in what they consider their airspace and will often go out alone to drive out or kill the interlopers.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "garuda",
+      "data": {
+        "slug": "garuda",
+        "name": "Garuda",
+        "type": "monster",
+        "level": 12,
+        "baseSlug": "garuda",
+        "variant": null,
+        "fixes": [],
+        "portrait": "garuda-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674527047,
+    "modifiedTime": 1793674527121,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!KOpgTydlvoeRaWQ5"
+}

@@ -1,0 +1,453 @@
+{
+  "_id": "q5Dv3nnBOdHSvaTM",
+  "name": "Abyss Gazer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "abyss-gazer",
+      "data": {
+        "slug": "abyss-gazer",
+        "name": "Abyss Gazer",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Abyss Gazer (Major). AB p. 18",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting for metal armor",
+          "shield": "none",
+          "other": "Must vocalize, freely move one arm to slash, and have an Abyssal Knife equipped; Limited Move only when casting. Learns Daemonic (speak)."
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "abyssal"
+            ]
+          }
+        ],
+        "description": "Uses mana to draw out supernatural phenomena of the Shallow Abyss. Casts any Abyssal Magic spell of their Abyss Gazer level or lower, and may enhance spells with Enhancement Materials.",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          }
+        ],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "mental-boost",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "search-abyss",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "spirit-knife",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "explore-abyss",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "healing-image",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "take-the-lead-i",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "bad-halation",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "pessimism",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "safety-zone",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "observe-the-abyss",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "phantom-blur",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "abyssal-zone",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "fast-pain",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "invisible-storage",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "refresh-image",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "virtual-friend",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "abyssal-vortex",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "send-from-abyss",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "autonomous-shield",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "ideal-costume",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "miasma-grenade",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "take-the-lead-ii",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "immortal-image",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "sense-abyss",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "abyssal-leap",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "slash-image",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "abyss-corridor",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "abyssal-legion",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "abyssal-storm",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "instant-abyssal-zone",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "infinity-circle",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "recall-soul",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "shallow-preservation",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "execution",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "fulfillment",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Abyssal) = Abyss Gazer level + INT mod and MP += 3 x Abyss Gazer level (sheet already does both; no rule). Enhancement Materials not modelled.",
+        "exptableSource": "Abyss Breaker p14 (PDF): Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Uses mana to draw out supernatural phenomena of the Shallow Abyss. Casts any Abyssal Magic spell of their Abyss Gazer level or lower, and may enhance spells with Enhancement Materials.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": 0,
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "mental-boost",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "search-abyss",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "spirit-knife",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "explore-abyss",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "healing-image",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "take-the-lead-i",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "bad-halation",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "pessimism",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "safety-zone",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "observe-the-abyss",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "phantom-blur",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "abyssal-zone",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "fast-pain",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "invisible-storage",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "refresh-image",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "virtual-friend",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "abyssal-vortex",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "send-from-abyss",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "autonomous-shield",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "ideal-costume",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "miasma-grenade",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "take-the-lead-ii",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "immortal-image",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "sense-abyss",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "abyssal-leap",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "slash-image",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "abyss-corridor",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "abyssal-legion",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "abyssal-storm",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "instant-abyssal-zone",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "infinity-circle",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "recall-soul",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "shallow-preservation",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "execution",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "fulfillment",
+        "level": 15
+      }
+    ],
+    "dedicated": false
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.28-release",
+    "createdTime": 1792906150385,
+    "modifiedTime": 1795998082066,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!q5Dv3nnBOdHSvaTM"
+}

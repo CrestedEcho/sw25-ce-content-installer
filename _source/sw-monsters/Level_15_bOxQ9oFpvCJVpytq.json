@@ -1,0 +1,28 @@
+{
+  "_id": "bOxQ9oFpvCJVpytq",
+  "name": "Level 15",
+  "type": "Actor",
+  "folder": "flxEJujsaxnXNPnz",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Mythical Beasts/Level 15",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402560,
+    "modifiedTime": 1794186402560,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!bOxQ9oFpvCJVpytq"
+}

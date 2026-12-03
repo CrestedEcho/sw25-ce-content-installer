@@ -1,0 +1,130 @@
+{
+  "_id": "FQNf2QJPWV3B0suS",
+  "name": "Chain Barding",
+  "type": "item",
+  "img": "assets/sw25-content/items/chain-barding.webp",
+  "folder": "6STjH23yGowNyzm5",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Defense +2</p><p><strong>Price:</strong> 1,000<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> mount (barding/armament)</p><table><tr><th>Classification</th></tr><tr><td>Animal, Mythical Beast</td></tr></table><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Armor (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Defense +2",
+    "isMagicitem": false,
+    "info": {
+      "category": "Mount Armor",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "chain-barding",
+      "key": "armor/mount-armor/chain-barding",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "chain-barding",
+        "path": "assets/sw25-content/items/chain-barding.webp",
+        "fallback": "assets/sw25-content/items/_cat-armor.webp"
+      },
+      "data": {
+        "id": "armor/mount-armor/chain-barding",
+        "name": "Chain Barding",
+        "category": "armor",
+        "subcategory": "mount armor",
+        "equipSlot": "mount (barding/armament)",
+        "classRestriction": "Rider",
+        "rank": null,
+        "price": {
+          "raw": "1,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Classification": "Animal, Mythical Beast"
+        },
+        "notes": "Defense +2",
+        "innate": false,
+        "sourcePage": "armor/mount-items-weapons-armor",
+        "sources": [
+          "armor/mount-items-weapons-armor#L66"
+        ],
+        "tableCaption": "Mount Armor",
+        "iconSlug": "chain-barding"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181119,
+    "modifiedTime": 1793722872567,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!FQNf2QJPWV3B0suS"
+}

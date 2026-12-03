@@ -1,0 +1,634 @@
+{
+  "_id": "1PPXZxUxdGlf9svR",
+  "name": "Conjurer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "conjurer",
+      "data": {
+        "slug": "conjurer",
+        "name": "Conjurer",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Conjurer (Major). CR I p. 88; CR II p. 87; ET p. 28; MA p. 86",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting metal armor; -2 non-metal armor Min STR 10+",
+          "shield": "none",
+          "other": "Must vocalize, move arms freely, carry a magical implement; Limited Move only when casting. Learns Arcana."
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "spiritualism"
+            ]
+          }
+        ],
+        "description": "Caster of Spiritualism Magic: supportive effects and control of constructs. Casts any Spiritualism spell of Conjurer level or lower; can summon Golems and Undead (CR II p. 87).",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          },
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -2,
+            "level_min": 1,
+            "predicate": [
+              "armor.nonMetal",
+              "armor.minStr>=10"
+            ],
+            "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+          }
+        ],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "dark-mist",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "enchant-weapon",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "protection",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "spark",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "command-doll",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "counter-magic",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "earth-heal",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "fanaticism",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "create-golem",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "create-undead",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-weapon",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "raging-earth",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "disguise",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "doll-sight",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "forbid-magic",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "poison-cloud",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "earth-shield",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "intense-control",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "spell-enhance",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "counter-sense",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "mana-absorb",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "remote-doll",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "stun-cloud",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "double-indicate",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "drain-touch",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "resurrection",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "acid-cloud",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "cremation",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "icicle-weapon",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "illusion",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "bind-operation",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "cursed-doll",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "possession",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "protection-ii",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "command",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "petri-cloud",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "physical-gimmick",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "scape-doll",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "earth-heal-ii",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "haste",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "sneak",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "change-position",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "mana-seal",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "sonic-weapon",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "raging-earth-ii",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "wraith-form",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "copy-doll",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "steal-memory",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "death-cloud",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "quick-resurrection",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "revenant-curse",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Spiritualism) = Conjurer level + INT mod and MP += 3 x Conjurer level (sheet already does both; no rule). Golem/Undead summoning not modelled.",
+        "exptableSource": "CR I p188: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Caster of Spiritualism Magic: supportive effects and control of constructs. Casts any Spiritualism spell of Conjurer level or lower; can summon Golems and Undead (CR II p. 87).</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      },
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -2,
+        "level_min": 1,
+        "predicate": [
+          "armor.nonMetal",
+          "armor.minStr>=10"
+        ],
+        "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "dark-mist",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "enchant-weapon",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "protection",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "spark",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "command-doll",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "counter-magic",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "earth-heal",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "fanaticism",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "create-golem",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "create-undead",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-weapon",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "raging-earth",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "disguise",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "doll-sight",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "forbid-magic",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "poison-cloud",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "earth-shield",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "intense-control",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "spell-enhance",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "counter-sense",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "mana-absorb",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "remote-doll",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "stun-cloud",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "double-indicate",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "drain-touch",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "resurrection",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "acid-cloud",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "cremation",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "icicle-weapon",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "illusion",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "bind-operation",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "cursed-doll",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "possession",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "protection-ii",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "command",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "petri-cloud",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "physical-gimmick",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "scape-doll",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "earth-heal-ii",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "haste",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "sneak",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "change-position",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "mana-seal",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "sonic-weapon",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "raging-earth-ii",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "wraith-form",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "copy-doll",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "steal-memory",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "death-cloud",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "quick-resurrection",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "revenant-curse",
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150389,
+    "modifiedTime": 1793203803749,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!1PPXZxUxdGlf9svR"
+}

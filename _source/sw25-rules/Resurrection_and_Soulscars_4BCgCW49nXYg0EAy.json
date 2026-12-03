@@ -1,0 +1,70 @@
+{
+  "_id": "4BCgCW49nXYg0EAy",
+  "name": "Resurrection and Soulscars",
+  "folder": "K0LZu11KK0FqBv4O",
+  "sort": 4000,
+  "pages": [
+    {
+      "_id": "uKFSSIJJoCG577GC",
+      "name": "Resurrection and Soulscars",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 185</em></p>\n<ul><li>The Adventurers' Guild arranges resurrection. The ritual costs <strong>10,000G</strong>, which members can borrow from the Guild. The player may refuse resurrection.</li><li>You need a reasonably intact head and spine. The revived person usually forgets the hour before death.</li><li>Every resurrection adds <strong>soulscars</strong>. Roll on the table below.</li></ul>\n<p><strong>Roll:</strong> 2d + (days dead − 3, minimum 0) + current soulscars</p>\n<table><thead><tr><th>Result</th><th>Soulscars gained</th><th>Mark</th></tr></thead><tbody><tr><td>2–7</td><td>+1</td><td>None</td></tr><tr><td>8–10</td><td>+1</td><td>Horns appear or grow (+1, max +3)</td></tr><tr><td>11–13</td><td>+1</td><td>Birthmark appears or grows (+1, max +3)</td></tr><tr><td>14</td><td>+1</td><td>Black eyes rimmed with gold</td></tr><tr><td>15</td><td>+1</td><td>Long, thin fingers</td></tr><tr><td>16</td><td>+1</td><td>Hoarse voice</td></tr><tr><td>17</td><td>+2</td><td>Pale, waxy skin</td></tr><tr><td>18</td><td>+2</td><td>Sickly miasma</td></tr><tr><td>19</td><td>+3</td><td>−2 to all checks in sunlight</td></tr><tr><td>20</td><td>+3</td><td>Must drink some blood daily, or take Power 10 damage that can't crit, be reduced or healed until you drink</td></tr><tr><td>21–25</td><td>+4</td><td>Can only stomach raw meat</td></tr><tr><td>26+</td><td>+4</td><td>Skin rots away</td></tr></tbody></table>\n<ul><li><strong>5 soulscars:</strong> the character becomes a <strong>Revenant</strong> under the GM's control and is lost.</li><li><strong>Nightmares</strong> start with 1 soulscar. A horn or birthmark result increases that feature.</li><li><strong>Runefolk</strong> get no soulscars and don't roll. Instead they lose their memories of the past year, but no levels or XP.</li><li>Soulscars normally never go away (GM's call for special rewards).</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829169,
+        "modifiedTime": 1793203829169,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!4BCgCW49nXYg0EAy.uKFSSIJJoCG577GC"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "resurrection",
+      "chapter": "04-conditions-and-recovery",
+      "source": "Core Rulebook I",
+      "page": "185"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207910,
+    "modifiedTime": 1793203829169,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!4BCgCW49nXYg0EAy"
+}

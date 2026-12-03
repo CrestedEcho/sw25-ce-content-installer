@@ -1,0 +1,826 @@
+{
+  "_id": "GrbP2aq7PXzTpMBg",
+  "name": "Yggdrasil Sapling",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/yggdrasil-sapling-portrait.webp",
+  "prototypeToken": {
+    "name": "Yggdrasil Sapling",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/yggdrasil-sapling-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "wFpx2agGbULcXld2",
+      "name": "Yggdrasil Leaf, 5000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (5000G, material card Green S).</p><p>Dropped by: Yggdrasil Sapling</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "5000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green S"
+          },
+          "monsterLoot": {
+            "key": "yggdrasil-leaf-5000g-green-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.ekVzNRMonEpvNDbA",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405297,
+        "modifiedTime": 1794186405297,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GrbP2aq7PXzTpMBg.wFpx2agGbULcXld2"
+    },
+    {
+      "_id": "SLGsgSWN0U4MIGJ3",
+      "name": "Yggdrasil Branch, 15000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (15000G, material card Green SS).</p><p>Dropped by: Yggdrasil Sapling</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "15000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green SS"
+          },
+          "monsterLoot": {
+            "key": "yggdrasil-branch-15000g-green-ss",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.qKNuS1MM1lIbwhBA",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405297,
+        "modifiedTime": 1794186405297,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GrbP2aq7PXzTpMBg.SLGsgSWN0U4MIGJ3"
+    },
+    {
+      "_id": "zVwpOKFrQEadBVvj",
+      "name": "Great Yggdrasil Branch, 40000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (40000G, material card Green SS).</p><p>Dropped by: Yggdrasil Sapling</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "40000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green SS"
+          },
+          "monsterLoot": {
+            "key": "great-yggdrasil-branch-40000g-green-ss",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.cxGR41KciJyXVpHs",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405297,
+        "modifiedTime": 1794186405297,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GrbP2aq7PXzTpMBg.zVwpOKFrQEadBVvj"
+    }
+  ],
+  "effects": [],
+  "folder": "Gn9E6wPxN8pXMCNU",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 20,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 20,
+      "reputation": 18,
+      "weakness": 23,
+      "weakPoint": "Fire damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 20,
+      "movement": {
+        "ground": null,
+        "groundMode": "",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 26,
+        "fixed": 33
+      },
+      "willpower": {
+        "value": 27,
+        "fixed": 34
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Trunk (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 22,
+            "fixed": 29
+          },
+          "defense": 19,
+          "hp": 200,
+          "hpValue": null,
+          "mp": 156,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Branch (Branch) x 5",
+          "count": 1,
+          "accuracy": {
+            "value": 25,
+            "fixed": 32
+          },
+          "damage": "2d+23",
+          "evasion": {
+            "value": 24,
+            "fixed": 31
+          },
+          "defense": 17,
+          "hp": 142,
+          "hpValue": null,
+          "mp": 34,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Trunk (None)",
+      "uniqueSkills": [
+        {
+          "name": "Water/Ice Immunity, ◯Earth Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "3 Actions",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Trunk can perform three Major Actions in one round.</p>"
+        },
+        {
+          "name": "Fairy Magic 15 Level/Magic Power 27 (34)",
+          "tags": [
+            "major"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Can use Earth, Water/Ice, Light, and Dark types.</p>",
+          "magic": {
+            "school": "fairy",
+            "level": 15,
+            "power": {
+              "value": 27,
+              "fixed": 34
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "passive",
+            "declared",
+            "major"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use the Combat Feats [Targeting], [Magic Convergence], [Magic Control], [Hawk Eye], [Universal Metamagic], [Double Cast], [Rune Master], and [Wordbreak].</p>"
+        },
+        {
+          "name": "Breath of the World Tree",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Yggdrasil Sapling brings the vitality of nature into its body. At the end of each round, the Trunk sections recover 20 HP and MP.</p><p>This effect is lost if the HP of the Trunk section becomes 0 or less.</p><p>Branch</p>"
+        },
+        {
+          "name": "Long Branches",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>An attack on a branch can be made within \"Range/Area: 2 (20m) / Target\".</p>"
+        },
+        {
+          "name": "Branch Cover",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the Yggdrasil Sapling's Trunk is attacked by a melee or ranged attack, a spell with \"Area: Shot\" with \"Target: 1 Character\", a Branch may move in the way of the attack, taking the damage instead automatically (no Evasion, Fortitude, or Willpower check needed). The branch cannot reduce damage with its defense or other effects.</p><p>Each Branch may only do this once per round. This unique skill is automatically used when the trunk is attacked, but GM should decide which Branch will take the hit.</p><p>This does not protect the Trunk from \"Area: Target\" spells or wide-area effects.</p>"
+        },
+        {
+          "name": "Branch Dance",
+          "tags": [
+            "major"
+          ],
+          "part": "Trunk (None)",
+          "check": null,
+          "resist": null,
+          "resistResult": "decide",
+          "description": "<p>The Yggdrasil Sapling deals (2d x (Remaining Branches) + 5) Physical damage to one target in the same skirmish.</p><p>This ability cannot be used if even one Branch has completed its Major Action. Also, after using this ability, the Major Actions of all Branches are completed.</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "fairy",
+          "level": 15,
+          "power": {
+            "fixed": 34
+          },
+          "fairies": [],
+          "from": "Fairy Magic 15 Level/Magic Power 27 (34)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Yggdrasil Leaf",
+          "price": 5000,
+          "materialCard": "Green S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.ekVzNRMonEpvNDbA"
+        },
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "7-12",
+          "min": 7,
+          "max": 12,
+          "always": false,
+          "item": "Yggdrasil Branch",
+          "price": 15000,
+          "materialCard": "Green SS",
+          "uuid": "Compendium.world.sw-monster-loot.Item.qKNuS1MM1lIbwhBA"
+        },
+        {
+          "roll": "13+",
+          "min": 13,
+          "max": null,
+          "always": false,
+          "item": "Great Yggdrasil Branch",
+          "price": 40000,
+          "materialCard": "Green SS",
+          "uuid": "Compendium.world.sw-monster-loot.Item.cxGR41KciJyXVpHs"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>In Raxia, the name \"Yggdrasil\" is the name of the great World Tree, the largest tree known to humanity, which has been rooted in Raxia since the beginning of the Divine Civilization. This young tree is but a sapling of another Yggdrasil, resulting from a seed flung far from the original tree that has taken root. Though it is young compared to the original World Tree, the Yggdrasil Sapling is still large enough to scrape the heavens and cannot be accurately measured using current equipment. It is said that the history of Raxia lies engraved in its leaves and branches, and those who can find even a fallen twig of the tree can find themselves with a wealth of knowledge.</p>",
+      "source": "Wiki: Yggdrasil Sapling. CR III p. 361",
+      "monsterType": "Plant",
+      "intelligence": "High",
+      "perception": "Magic",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [
+        "Sylvan"
+      ],
+      "habitat": [
+        "Forests"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": null
+    },
+    "description": "<p>In Raxia, the name \"Yggdrasil\" is the name of the great World Tree, the largest tree known to humanity, which has been rooted in Raxia since the beginning of the Divine Civilization. This young tree is but a sapling of another Yggdrasil, resulting from a seed flung far from the original tree that has taken root. Though it is young compared to the original World Tree, the Yggdrasil Sapling is still large enough to scrape the heavens and cannot be accurately measured using current equipment. It is said that the history of Raxia lies engraved in its leaves and branches, and those who can find even a fallen twig of the tree can find themselves with a wealth of knowledge.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "yggdrasil-sapling",
+      "data": {
+        "slug": "yggdrasil-sapling",
+        "name": "Yggdrasil Sapling",
+        "type": "monster",
+        "level": 20,
+        "baseSlug": "yggdrasil-sapling",
+        "variant": null,
+        "category": "Plants",
+        "sourceFile": "yggdrasil-sapling.md",
+        "portrait": "yggdrasil-sapling-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186405297,
+    "modifiedTime": 1794186405375,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!GrbP2aq7PXzTpMBg"
+}

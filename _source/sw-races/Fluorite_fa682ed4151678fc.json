@@ -1,0 +1,143 @@
+{
+  "_id": "fa682ed4151678fc",
+  "name": "Fluorite",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>The Fluorites are a rare race of mineral-bodied beings found the world over. Their appearance is similar to that of Humans, with a body made of highly transparent minerals that move as smoothly as a Human's. The part of the body that corresponds to the head emits a faint light. The flickering and the color of the light change depending on the Fluorite's mood, so they can display a wealth of expressions that make it hard to believe they are made of minerals. They usually wear robes or cloaks covering their entire body, and their faces are usually hidden from view by hoods or hats to avoid unnecessary trouble or curious glances. Although they may appear to be Constructs at first glance, they are Humanoids with souls without Soulscars. They have a strong intellectual curiosity and are willing to communicate with other races. Though they are very different from ordinary Humanoids in many ways, but they have all five senses and can speak normally (how this works is still unknown). They have excellent mental capabilities and plenty of MP, making them highly skilled wizards; they are often referred to as \"walking mako stones.\" Others may become skilled heavy warriors due to the hardness of their mineral bodies. However, their bodies are brittle in inverse proportion to their hardness, and they may not be able to withstand serious damage. Fluorites spend a dozen years or so underground as ore, then emerge to the surface and awaken to their true nature. After awakening, they can live over 400 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 2d+6, D 2d, E 1d, F 2d+6 (the player rolls each score)<br><strong>Starting languages:</strong> Fluorites can speak, read and write Trade Common and one other language.<br><strong>Restricted classes:</strong> Because they do not breathe, Fluorites cannot become Enhancers.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.ff0233fb57dd1dd3]{Soul Glow}, @UUID[Compendium.world.sw-races.Item.6d25012eeca9ff2d]{Ore of Life}, @UUID[Compendium.world.sw-races.Item.fdd92b044d56492d]{Crystal Body}, @UUID[Compendium.world.sw-races.Item.0df49c62c2c8cd3a]{Crystal Body (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.9e03cd432a85690e]{Crystal Body (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: AR, p. 22</small></p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "defense.bonus",
+        "mode": "add",
+        "value": 2,
+        "level_min": 1,
+        "level_max": 5,
+        "predicate": [],
+        "label": "Crystal Body: +2 Defense (AR p. 22, levels 1-5)"
+      },
+      {
+        "key": "mp.bonus",
+        "mode": "add",
+        "value": 15,
+        "level_min": 1,
+        "level_max": 5,
+        "predicate": [],
+        "label": "Crystal Body: +15 MP (AR p. 22, levels 1-5)"
+      },
+      {
+        "key": "defense.bonus",
+        "mode": "add",
+        "value": 3,
+        "level_min": 6,
+        "level_max": 10,
+        "predicate": [],
+        "label": "Crystal Body: +3 Defense (AR p. 22, levels 6-10)"
+      },
+      {
+        "key": "mp.bonus",
+        "mode": "add",
+        "value": 30,
+        "level_min": 6,
+        "level_max": 10,
+        "predicate": [],
+        "label": "Crystal Body: +30 MP (AR p. 22, levels 6-10)"
+      },
+      {
+        "key": "defense.bonus",
+        "mode": "add",
+        "value": 4,
+        "level_min": 11,
+        "predicate": [],
+        "label": "Crystal Body: +4 Defense (AR p. 22, levels 11+)"
+      },
+      {
+        "key": "mp.bonus",
+        "mode": "add",
+        "value": 45,
+        "level_min": 11,
+        "predicate": [],
+        "label": "Crystal Body: +45 MP (AR p. 22, levels 11+)"
+      }
+    ],
+    "source": "AR, p. 22",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "2d+6",
+      "vit": "2d",
+      "int": "1d",
+      "mnd": "2d+6"
+    },
+    "languages": "Fluorites can speak, read and write Trade Common and one other language.",
+    "restricted": "Because they do not breathe, Fluorites cannot become Enhancers.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.ff0233fb57dd1dd3",
+        "name": "Soul Glow",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.6d25012eeca9ff2d",
+        "name": "Ore of Life",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.fdd92b044d56492d",
+        "name": "Crystal Body",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.0df49c62c2c8cd3a",
+        "name": "Crystal Body (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.9e03cd432a85690e",
+        "name": "Crystal Body (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>The Fluorites are a rare race of mineral-bodied beings found the world over. Their appearance is similar to that of Humans, with a body made of highly transparent minerals that move as smoothly as a Human's. The part of the body that corresponds to the head emits a faint light. The flickering and the color of the light change depending on the Fluorite's mood, so they can display a wealth of expressions that make it hard to believe they are made of minerals. They usually wear robes or cloaks covering their entire body, and their faces are usually hidden from view by hoods or hats to avoid unnecessary trouble or curious glances. Although they may appear to be Constructs at first glance, they are Humanoids with souls without Soulscars. They have a strong intellectual curiosity and are willing to communicate with other races. Though they are very different from ordinary Humanoids in many ways, but they have all five senses and can speak normally (how this works is still unknown). They have excellent mental capabilities and plenty of MP, making them highly skilled wizards; they are often referred to as \"walking mako stones.\" Others may become skilled heavy warriors due to the hardness of their mineral bodies. However, their bodies are brittle in inverse proportion to their hardness, and they may not be able to withstand serious damage. Fluorites spend a dozen years or so underground as ore, then emerge to the surface and awaken to their true nature. After awakening, they can live over 400 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/fluorite-m.webp",
+      "female": "assets/sw25-content/races/fluorite-f.webp",
+      "f": "assets/sw25-content/races/fluorite-f.webp",
+      "m": "assets/sw25-content/races/fluorite-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "fluorite",
+      "key": "races-v1/fluorite",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "fluorite",
+        "kind": "race",
+        "baseRace": "fluorite",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1796078206134,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!fa682ed4151678fc"
+}

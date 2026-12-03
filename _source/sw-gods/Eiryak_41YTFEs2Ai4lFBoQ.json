@@ -1,0 +1,123 @@
+{
+  "_id": "41YTFEs2Ai4lFBoQ",
+  "name": "Eiryak",
+  "flags": {
+    "sw25-ce": {
+      "slug": "eiryak",
+      "rank": "major",
+      "data": {
+        "slug": "eiryak",
+        "name": "Eiryak",
+        "title": "Sea Snatcher",
+        "rank": "major",
+        "sword": "second",
+        "domain": "Sea Snatcher",
+        "holySymbol": "the Kraken, a giant squid with outstretched tentacles",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "If you want it, take it. If you hate it, kill it.",
+          "We do not create. We only reap.",
+          "Be the sea. The sea is free, it is swift, it is violent."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Wave Riding",
+            "slug": "wave-riding",
+            "description": "Evasion checks +1 underwater",
+            "ref": "divine-eiryak/wave-riding"
+          },
+          {
+            "level": 4,
+            "name": "Deep Block",
+            "slug": "deep-block",
+            "description": "Can use [Block] while underwater",
+            "ref": "divine-eiryak/deep-block"
+          },
+          {
+            "level": 7,
+            "name": "Water Hammer",
+            "slug": "water-hammer",
+            "description": "Deals Power 30",
+            "ref": "divine-eiryak/water-hammer"
+          },
+          {
+            "level": 10,
+            "name": "Water Binding",
+            "slug": "water-binding",
+            "description": "Blocks movement on and in water",
+            "ref": "divine-eiryak/water-binding"
+          },
+          {
+            "level": 13,
+            "name": "Water Bridge",
+            "slug": "water-bridge",
+            "description": "Build a water bridge",
+            "ref": "divine-eiryak/water-bridge"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p120 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "BfPFQpoYyl3hIllt",
+      "name": "Eiryak",
+      "type": "text",
+      "text": {
+        "content": "<p>Sea Snatcher. Sea Snatcher. Holy symbol: the Kraken, a giant squid with outstretched tentacles</p><ul><li>If you want it, take it. If you hate it, kill it.</li><li>We do not create. We only reap.</li><li>Be the sea. The sea is free, it is swift, it is violent.</li></ul><p>Special spells: Lv2 Wave Riding, Lv4 Deep Block, Lv7 Water Hammer, Lv10 Water Binding, Lv13 Water Bridge</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821901,
+        "modifiedTime": 1793203821901,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!41YTFEs2Ai4lFBoQ.BfPFQpoYyl3hIllt"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172004,
+    "modifiedTime": 1793203821901,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!41YTFEs2Ai4lFBoQ"
+}

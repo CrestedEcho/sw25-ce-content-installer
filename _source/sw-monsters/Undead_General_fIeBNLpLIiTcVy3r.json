@@ -1,0 +1,682 @@
+{
+  "_id": "fIeBNLpLIiTcVy3r",
+  "name": "Undead General",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/undead-general-portrait.webp",
+  "prototypeToken": {
+    "name": "Undead General",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/undead-general-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "3ZhUiORrleDncmPs",
+      "name": "Well-Kept Weapon, 1000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1000G, material card Black White S).</p><p>Dropped by: Centaur Penetrator, Tyrant Strider, Zeanemo Rider, Loud Bolg Commander, Tusk Crazy, Bolg Assassinator, Formica Lord.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White S"
+          },
+          "monsterLoot": {
+            "key": "well-kept-weapon-1000g-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.jjyaPcSx3flLPeMp",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405533,
+        "modifiedTime": 1794186405533,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!fIeBNLpLIiTcVy3r.3ZhUiORrleDncmPs"
+    },
+    {
+      "_id": "Hp5Hpin7mi9KG2la",
+      "name": "Royal Treasured Sword, 8000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (8000G, material card Gold Black White S).</p><p>Dropped by: Ogre Warlord.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "8000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Black White S"
+          },
+          "monsterLoot": {
+            "key": "royal-treasured-sword-8000g-gold-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.c6XZQFeiBd5Jv1LW",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405533,
+        "modifiedTime": 1794186405533,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!fIeBNLpLIiTcVy3r.Hp5Hpin7mi9KG2la"
+    }
+  ],
+  "effects": [],
+  "folder": "3bWEU4TcznCyiuJb",
+  "sort": 2000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 14,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 14,
+      "reputation": 16,
+      "weakness": 20,
+      "weakPoint": "HP Recovery (deals damage instead), +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 19,
+      "movement": {
+        "ground": 23,
+        "groundMode": "",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 16,
+        "fixed": 23
+      },
+      "willpower": {
+        "value": 17,
+        "fixed": 24
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Weapon",
+          "count": 1,
+          "accuracy": {
+            "value": 18,
+            "fixed": 25
+          },
+          "damage": "2d+18",
+          "evasion": {
+            "value": 18,
+            "fixed": 25
+          },
+          "defense": 18,
+          "hp": 128,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Weapon",
+      "uniqueSkills": [
+        {
+          "name": "Psychic Resistance",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Undead General gains a +4 bonus when it makes a Willpower roll against any psychic type spell or unique skill.</p>"
+        },
+        {
+          "name": "Bone Body",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>An Undead General is immune to criticals from edged weapons.</p>"
+        },
+        {
+          "name": "4 Attacks (At Random)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Undead General makes four attacks, swinging the weapon around in both hands. For each attack, the target is chosen at random from the list of possible melee attackers.</p>"
+        },
+        {
+          "name": "Continuous Attack II",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If an Undead General successfully hits a target in melee, they may make a second attack. They can make a third attack against the same target if a second attack hits.</p>"
+        },
+        {
+          "name": "Painful Strike",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the 2d roll of the damage roll is 10 or more, the damage is increased by an additional +12 points.</p>"
+        },
+        {
+          "name": "Cover I",
+          "tags": [
+            "declared",
+            "prep"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The effect is the same as the combat feat [Cover I].</p>"
+        },
+        {
+          "name": "Poison Immunity, ◯Disease Immunity, ◯Psychic Type (Weak) Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Unstable Healing",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Healing effects such as Divine Magic and items like Unicorn's Horn will damage Undead instead.</p><p>Magitech, Fairy Magic, Nature Magic, etc. healing has no effect on the Undead.</p><p>Spiritualism Magic and a few other healing effects can restore an Undead's HP.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Well-kept Weapon",
+          "price": 1000,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.jjyaPcSx3flLPeMp"
+        },
+        {
+          "roll": "2-12",
+          "min": 2,
+          "max": 12,
+          "always": false,
+          "item": "Well-kept Weapon",
+          "price": 1000,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.jjyaPcSx3flLPeMp"
+        },
+        {
+          "roll": "13+",
+          "min": 13,
+          "max": null,
+          "always": false,
+          "item": "Royal Treasured Sword",
+          "price": 8000,
+          "materialCard": "Gold Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.c6XZQFeiBd5Jv1LW"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>The Undead Generals were specially created by ancient wizard-kings to guard their treasures.</p><p>These warriors are skilled at launching swift and powerful attacks, making them formidable in melee combat. However, they possess low intelligence and can only carry out orders. Still guarding the wizard-king's secret underground laboratories and treasure vaults, they are an extremely formidable adversary for any adventurers.</p>",
+      "source": "Wiki: Undead General. CR III p. 370",
+      "monsterType": "Undead",
+      "intelligence": "Low",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [
+        "Arcana"
+      ],
+      "habitat": [
+        "Ruins"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 23
+    },
+    "description": "<p>The Undead Generals were specially created by ancient wizard-kings to guard their treasures.</p><p>These warriors are skilled at launching swift and powerful attacks, making them formidable in melee combat. However, they possess low intelligence and can only carry out orders. Still guarding the wizard-king's secret underground laboratories and treasure vaults, they are an extremely formidable adversary for any adventurers.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "undead-general",
+      "data": {
+        "slug": "undead-general",
+        "name": "Undead General",
+        "type": "monster",
+        "level": 14,
+        "baseSlug": "undead-general",
+        "variant": null,
+        "category": "Undead",
+        "sourceFile": "undead-general.md",
+        "portrait": "undead-general-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186405533,
+    "modifiedTime": 1794186405547,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!fIeBNLpLIiTcVy3r"
+}

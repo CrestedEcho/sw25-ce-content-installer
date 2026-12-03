@@ -1,0 +1,130 @@
+{
+  "_id": "5N5J0xkiOy5Kfr9m",
+  "name": "Blanket",
+  "type": "item",
+  "img": "assets/sw25-content/items/blanket.webp",
+  "folder": "0w6RwfMLFsI8bfXW",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Price:</strong> 40<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Camping Equipment (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 40,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Camping Equipment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "blanket",
+      "key": "other/camping-equipment/blanket",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "blanket",
+        "path": "assets/sw25-content/items/blanket.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/camping-equipment/blanket",
+        "name": "Blanket",
+        "category": "other",
+        "subcategory": "camping equipment",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "40",
+          "value": 40,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "",
+        "innate": false,
+        "sourcePage": "other/general-equipment-and-supplies",
+        "sources": [
+          "other/general-equipment-and-supplies#L22"
+        ],
+        "tableCaption": "Camping Equipment",
+        "iconSlug": "blanket"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183098,
+    "modifiedTime": 1793722877470,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!5N5J0xkiOy5Kfr9m"
+}

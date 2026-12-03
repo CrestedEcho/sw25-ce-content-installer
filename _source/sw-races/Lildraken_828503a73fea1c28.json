@@ -1,0 +1,90 @@
+{
+  "_id": "828503a73fea1c28",
+  "name": "Lildraken",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Lildrakens take the appearance of upright walking human-like dragons, complete with wings and tails. They count among the Humanoid races due to the blessing of the Sword of Harmony, Lumiere. Despite their ferocious appearances, many tend to be wise merchants and appreciate their contact with the rest of Raxia. They are born from eggs and are treated as adults after three molts (about 30 years old). Their lifespan is about 300 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d, C 2d, D 2d+6, E 1d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Lildrakens can speak Dragonic and speak, read and write Trade Common.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.253d8e4e7d3f9cf0]{Scaly Hide}, @UUID[Compendium.world.sw-races.Item.f3cc27ac21dcdc95]{Tail Whip}, @UUID[Compendium.world.sw-races.Item.cc2808decbf21c05]{Sword&#x27;s Grace/Wings of the Wind}, @UUID[Compendium.world.sw-races.Item.7448495001a18b48]{Sword&#x27;s Grace/Wings of the Wind (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.55d9e4d55de065a4]{Sword&#x27;s Grace/Wings of the Wind (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Hairy Lildrakens, Small-Winged Lildrakens. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR II, pp. 26 &amp; 267; AR, p. 44 &amp; 80; AR, p. 45 &amp; 80</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR II, pp. 26 & 267; AR, p. 44 & 80; AR, p. 45 & 80",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d",
+      "str": "2d",
+      "vit": "2d+6",
+      "int": "1d",
+      "mnd": "2d"
+    },
+    "languages": "Lildrakens can speak Dragonic and speak, read and write Trade Common.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.253d8e4e7d3f9cf0",
+        "name": "Scaly Hide",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f3cc27ac21dcdc95",
+        "name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.cc2808decbf21c05",
+        "name": "Sword's Grace/Wings of the Wind",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.7448495001a18b48",
+        "name": "Sword's Grace/Wings of the Wind (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.55d9e4d55de065a4",
+        "name": "Sword's Grace/Wings of the Wind (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Lildrakens take the appearance of upright walking human-like dragons, complete with wings and tails. They count among the Humanoid races due to the blessing of the Sword of Harmony, Lumiere. Despite their ferocious appearances, many tend to be wise merchants and appreciate their contact with the rest of Raxia. They are born from eggs and are treated as adults after three molts (about 30 years old). Their lifespan is about 300 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/lildraken-m.webp",
+      "female": "assets/sw25-content/races/lildraken-f.webp",
+      "f": "assets/sw25-content/races/lildraken-f.webp",
+      "m": "assets/sw25-content/races/lildraken-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lildraken",
+      "key": "races-v1/lildraken",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "lildraken",
+        "kind": "race",
+        "baseRace": "lildraken",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886393,
+    "modifiedTime": 1794013781816,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!828503a73fea1c28"
+}

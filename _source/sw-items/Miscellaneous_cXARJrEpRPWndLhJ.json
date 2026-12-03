@@ -1,0 +1,28 @@
+{
+  "_id": "cXARJrEpRPWndLhJ",
+  "name": "Miscellaneous",
+  "type": "Item",
+  "folder": "A0Ycv606KWKQoEWh",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Miscellaneous",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716163404,
+    "modifiedTime": 1793716163404,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!cXARJrEpRPWndLhJ"
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "K5GroMZKucUyI6Dv",
+  "name": "Wand of Endurance",
+  "type": "item",
+  "img": "assets/sw25-content/items/wand-of-endurance.webp",
+  "folder": "HJ98m9yG2B0O7n4b",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> 1 Curse damage to self and target (Details below)</p><p><strong>Price:</strong> 700<br><strong>Class:</strong> Sorcerer/Conjurer<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> The wand looking like two intertwined arrows<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This wand can be used as a magical implement. If you use this wand to cast Truespeech Magic or Spiritualism Magic with a Major Action, the target character and the caster will both take 1 Curse fixed damage. If only the caster is the target, this effect does not occur.</p><p>When a spell targets multiple characters or sections at the same time, the damage to the caster is the sum of the number of characters (number of sections). If the target includes a caster, the caster's portion (1) is excluded from the calculation.</p><p>The effect of this wand does not occur if the spell is cast on \"Target: X area (radius YYY)/Space\". It occurs when the spell has \"/X\" or \"/All\". In the case of \"Target: 1 Entire Character\" or \"Target: 1 Character X\", if target is a multi-section character, all sections will be damaged and the caster must receive the corresponding damage for each.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 700,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "1 Curse damage to self and target (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "10",
+      "shape": "The wand looking like two intertwined arrows",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "wand-of-endurance",
+      "key": "other/class-specific-items/wand-of-endurance",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "wand-of-endurance",
+        "path": "assets/sw25-content/items/wand-of-endurance.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/wand-of-endurance",
+        "name": "Wand of Endurance",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:1H",
+        "classRestriction": "Sorcerer/Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "700",
+          "value": 700,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "1 Curse damage to self and target (Details below)",
+        "appearance": "The wand looking like two intertwined arrows",
+        "popularity": "10",
+        "itemClass": "Class-Specific Items",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L72"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "wand-of-endurance"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182289,
+    "modifiedTime": 1793722875386,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!K5GroMZKucUyI6Dv"
+}

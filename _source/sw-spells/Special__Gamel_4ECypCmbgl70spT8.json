@@ -1,0 +1,27 @@
+{
+  "_id": "4ECypCmbgl70spT8",
+  "name": "Special: Gamel",
+  "type": "Item",
+  "folder": "8tUMmAYfBw0Am2Vx",
+  "sorting": "m",
+  "sort": 1200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Special: Gamel"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909068923,
+    "modifiedTime": 1792909068923,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!4ECypCmbgl70spT8"
+}

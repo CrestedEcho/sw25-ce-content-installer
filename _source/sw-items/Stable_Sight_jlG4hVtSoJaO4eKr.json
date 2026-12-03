@@ -1,0 +1,135 @@
+{
+  "_id": "jlG4hVtSoJaO4eKr",
+  "name": "Stable Sight",
+  "type": "item",
+  "img": "assets/sw25-content/items/stable-sight.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 2200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Sighting device for a crossbow, using 2 MP, increases Accuracy check by +1 (Details below)</p><p><strong>Price:</strong> 2,500<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Telescopic sight<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This is a targeting sight that can be attached or detached to any crossbow with a Major Action.</p><p>This sight gives a +1 bonus to Accuracy checks, as well as the effects of the [Targeting Sight] spell if the wielder spends 2 MP with a Minor Action.</p><p>The sight's bonus is only applied to shooting attacks with a crossbow, and the effect does not stack with the [Targeting Sight] spell.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Sighting device for a crossbow, using 2 MP, increases Accuracy check by +1 (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "8",
+      "shape": "Telescopic sight",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "stable-sight",
+      "key": "other/adventure-tools/stable-sight",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "stable-sight",
+        "path": "assets/sw25-content/items/stable-sight.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/stable-sight",
+        "name": "Stable Sight",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "2,500",
+          "value": 2500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Sighting device for a crossbow, using 2 MP, increases Accuracy check by +1 (Details below)",
+        "appearance": "Telescopic sight",
+        "popularity": "8",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L474"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "stable-sight"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182286,
+    "modifiedTime": 1793722875385,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!jlG4hVtSoJaO4eKr"
+}

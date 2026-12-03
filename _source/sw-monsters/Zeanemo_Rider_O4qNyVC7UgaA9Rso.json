@@ -1,0 +1,777 @@
+{
+  "_id": "O4qNyVC7UgaA9Rso",
+  "name": "Zeanemo Rider",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/zeanemo-rider-portrait.webp",
+  "prototypeToken": {
+    "name": "Zeanemo Rider",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/zeanemo-rider-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "Igh98fsaU3DNIOMr",
+      "name": "Strange Red Eye, 800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (800G, material card Red A).</p><p>Dropped by: Zeanemo Rider.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "strange-red-eye-800g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.YQ4AK4c4U7I78XWE",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524608,
+        "modifiedTime": 1793674524608,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!O4qNyVC7UgaA9Rso.Igh98fsaU3DNIOMr"
+    },
+    {
+      "_id": "HITJRMdvLDl8tWre",
+      "name": "Extravagant Weapon, 500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (500G, material card Black White A).</p><p>Dropped by: Bolg Highlander, Bolg Heavy Arm, Ira Sabinga, Tyrant Warrior, Zeanemo Attacker.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White A"
+          },
+          "monsterLoot": {
+            "key": "extravagant-weapon-500g-black-white-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.tAL9wlbMFzYuggcY",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524608,
+        "modifiedTime": 1793674524608,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!O4qNyVC7UgaA9Rso.HITJRMdvLDl8tWre"
+    },
+    {
+      "_id": "azCibYvB4s5pV7ML",
+      "name": "Well-Kept Weapon, 1000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1000G, material card Black White S).</p><p>Dropped by: Centaur Penetrator, Tyrant Strider, Zeanemo Rider, Loud Bolg Commander, Tusk Crazy, Bolg Assassinator, Formica Lord.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White S"
+          },
+          "monsterLoot": {
+            "key": "well-kept-weapon-1000g-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.jjyaPcSx3flLPeMp",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524608,
+        "modifiedTime": 1793674524608,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!O4qNyVC7UgaA9Rso.azCibYvB4s5pV7ML"
+    }
+  ],
+  "effects": [],
+  "folder": "gPpeR6wOSuA3j1dH",
+  "sort": 25000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 16,
+      "weakness": 18,
+      "weakPoint": "Fire damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 16,
+      "movement": {
+        "ground": 16,
+        "groundMode": "4 legs",
+        "other": 20,
+        "otherMode": "swimming"
+      },
+      "fortitude": {
+        "value": 10,
+        "fixed": 17
+      },
+      "willpower": {
+        "value": 9,
+        "fixed": 16
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Rider (Weapon)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+9",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 6,
+          "hp": 58,
+          "hpValue": null,
+          "mp": 17,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Lizard (Jaw)",
+          "count": 1,
+          "accuracy": {
+            "value": 9,
+            "fixed": 16
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 6,
+          "hp": 66,
+          "hpValue": null,
+          "mp": 12,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Rider (Weapon)",
+      "uniqueSkills": [
+        {
+          "name": "Underwater Aptitude",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Can move in water without penalties and restrictions.</p>"
+        },
+        {
+          "name": "Dismounting",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This monster's Rider section is mounted on the Lizard section. If the Rider is dismounted, all sections suffer a -2 penalty on all Skill Checks and have their damage reduced by -2 points.</p><p>See the Rider class and the Riding Rules (see CR III, p. 87) for rules for this monster on how to dismount and mount back at the mount.</p><p>The movement speed of the Rider section does not change even when it is unmounted.</p>"
+        },
+        {
+          "name": "Trample",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Makes a melee attack against a target within Range/Area: 1 (20m) / Breakthrough. This melee attack can be done by any section of this monster.</p><p>After using this ability, all sections have completed their Major Action. This ability cannot be used when the HP of the Lizard section is 0 or less or [◯Dismounting] occurs.</p>"
+        },
+        {
+          "name": "Cleave I",
+          "tags": [
+            "declared"
+          ],
+          "part": "Rider (Weapon)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It makes a Weapon attack against up to 3 characters within the skirmish in which it resides, dealing -3 less damage to each.</p>"
+        },
+        {
+          "name": "Entangling Poisonous Tentacles",
+          "tags": [
+            "minor"
+          ],
+          "part": "Rider (Weapon)",
+          "check": {
+            "value": 11,
+            "fixed": 18
+          },
+          "resist": "Dodge",
+          "resistResult": "disappear",
+          "description": "<p>This ability may only be used once per turn, just before a Major Action. Within \"Range: Touch\" it is used to entangle \"Target: 1 Character\" with the tentacles within their right eye. If the target fails the Evasion check, the following two effects occur:</p><p>- If the monster makes a melee attack against its target immediately afterward, the target's Evasion check is decreased by -2. This effect only applies to that single Evasion check (the tentacles automatically release after the melee attack).</p><p>- The target must perform a Fortitude Check with Target Number 16. If the target fails, it is paralyzed for the next 1 minute (6 rounds) and suffers a -1 penalty on Accuracy checks. This effect is Poison type and does not accumulate.</p>"
+        },
+        {
+          "name": "Behind the Right Eye",
+          "tags": [
+            "passive"
+          ],
+          "part": "Rider (Weapon)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The character who became the target of the [⏩Entangling Poisonous Tentacles] can declare that they will \"aim at the right eye\" when making a weapon attack against this monster on their turn (regardless of whether the Evasion check was successful or not against the [⏩Entangling Poisonous Tentacles]). If the declared attack hits, its physical and/or magic damage is increased by 4 points.</p><p>If this action is taken and the increase in damage actually occurs, PCs will no longer receive the loot \"Strange Red Eye\" from the targeted monster.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Strange Red Eye",
+          "price": 800,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.YQ4AK4c4U7I78XWE"
+        },
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Extravagant Weapon",
+          "price": 500,
+          "materialCard": "Black White A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.tAL9wlbMFzYuggcY"
+        },
+        {
+          "roll": "9+",
+          "min": 9,
+          "max": null,
+          "always": false,
+          "item": "Well-Kept Weapon",
+          "price": 1000,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.jjyaPcSx3flLPeMp"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>These Zeanemo have tamed the Coast Lizards and are now running wild on their back.</p>",
+      "source": "Wiki: Zeanemo Rider. Natural History of Burlight, p. 119",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five senses (Darkvision)",
+      "disposition": "Hostile",
+      "soulscars": 4,
+      "languages": [
+        "Barbaric",
+        "Elven"
+      ],
+      "habitat": [
+        "Seas"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 16
+    },
+    "description": "<p>These Zeanemo have tamed the Coast Lizards and are now running wild on their back.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "zeanemo-rider",
+      "data": {
+        "slug": "zeanemo-rider",
+        "name": "Zeanemo Rider",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "zeanemo-rider",
+        "variant": null,
+        "fixes": [
+          "Underwater Aptitude text added"
+        ],
+        "portrait": "zeanemo-rider-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674524608,
+    "modifiedTime": 1793674524683,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!O4qNyVC7UgaA9Rso"
+}

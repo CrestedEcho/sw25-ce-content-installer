@@ -1,0 +1,28 @@
+{
+  "_id": "eTQjP6ACjONqTrt2",
+  "name": "Armor",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Armor",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716144560,
+    "modifiedTime": 1795421052304,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!eTQjP6ACjONqTrt2"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "b96232c5ba82513c",
+  "name": "Fey",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Of all the fairies, the Fey are the ones who have awakened to a particularly strong sense of self. Because they were created by Mana, some wise men refer to them as the \"Children of Cardia.\" The Fey are classified as a Humanoid race, but they are also an ancient species of Fairy (specifically an Olden fairy), not contracted or summoned by a Fairy Tamer. They themselves are excellent Fairy Tamers and can become talented Bards. Their appearance is similar to that of Elves, but they are smaller and more beautiful. Their bodies are slightly lifted off the ground, and they can glide on the ground or the water. Despite their Fairy origins, Fey have physical bodies, and can be seen by Runefolk. Fey are said to appear only once in a thousand years, and are rarely seen in all of Raxia. However, during what they call the \"1000th Fey Festival,\" many Fey travel around the world, so you may see them here and there. They appear fully grown from \"birth,\" and exist for about 200 years without aging.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d+6, C 1d, D 1d, E 1d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Fey can speak Sylvan, as well as speak, read and write Trade Common.<br><strong>Restricted classes:</strong> Fey cannot take the Priest or Artificer classes.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.9dc1b35913c17ab7]{Fairy&#x27;s Blessing}, @UUID[Compendium.world.sw-races.Item.5becef47634140de]{Floating}, @UUID[Compendium.world.sw-races.Item.f28580b9a0b44210]{Fairy&#x27;s Blessing (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.679c1e16a0b2e58d]{Fairy&#x27;s Blessing (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Cardia Grace (SW2.0 Sourcebook), p. 15</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Cardia Grace (SW2.0 Sourcebook), p. 15",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d+6",
+      "str": "1d",
+      "vit": "1d",
+      "int": "1d",
+      "mnd": "2d"
+    },
+    "languages": "Fey can speak Sylvan, as well as speak, read and write Trade Common.",
+    "restricted": "Fey cannot take the Priest or Artificer classes.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.9dc1b35913c17ab7",
+        "name": "Fairy's Blessing",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.5becef47634140de",
+        "name": "Floating",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.f28580b9a0b44210",
+        "name": "Fairy's Blessing (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.679c1e16a0b2e58d",
+        "name": "Fairy's Blessing (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Of all the fairies, the Fey are the ones who have awakened to a particularly strong sense of self. Because they were created by Mana, some wise men refer to them as the \"Children of Cardia.\" The Fey are classified as a Humanoid race, but they are also an ancient species of Fairy (specifically an Olden fairy), not contracted or summoned by a Fairy Tamer. They themselves are excellent Fairy Tamers and can become talented Bards. Their appearance is similar to that of Elves, but they are smaller and more beautiful. Their bodies are slightly lifted off the ground, and they can glide on the ground or the water. Despite their Fairy origins, Fey have physical bodies, and can be seen by Runefolk. Fey are said to appear only once in a thousand years, and are rarely seen in all of Raxia. However, during what they call the \"1000th Fey Festival,\" many Fey travel around the world, so you may see them here and there. They appear fully grown from \"birth,\" and exist for about 200 years without aging.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/fey-m.webp",
+      "female": "assets/sw25-content/races/fey-f.webp",
+      "f": "assets/sw25-content/races/fey-f.webp",
+      "m": "assets/sw25-content/races/fey-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "fey",
+      "key": "races-v1/fey",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "fey",
+        "kind": "race",
+        "baseRace": "fey",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!b96232c5ba82513c"
+}

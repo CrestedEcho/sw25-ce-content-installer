@@ -1,0 +1,123 @@
+{
+  "_id": "YOhQJENR4NCMXMGg",
+  "name": "Eve",
+  "flags": {
+    "sw25-ce": {
+      "slug": "eve",
+      "rank": "major",
+      "data": {
+        "slug": "eve",
+        "name": "Eve",
+        "title": "Shield Against the Abyss",
+        "rank": "major",
+        "sword": "first",
+        "domain": "Shield Against the Abyss",
+        "holySymbol": "a shield-shaped medallion with a horned Daemon head and two crossed swords",
+        "alignmentRaceNotes": "Primarily Humans, also Tiens, Dwarves and others; Wall Guardians.",
+        "sayings": [
+          "Train your mind and body, and be an unyielding shield for the weak.",
+          "Do not listen to the words of the Daemons. Everything is a trick, an evil temptation.",
+          "Always be prepared."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Counter Daemon",
+            "slug": "counter-daemon",
+            "description": "Fortitude and Willpower +2 against Daemons",
+            "ref": "divine-eve/counter-daemon"
+          },
+          {
+            "level": 4,
+            "name": "Sacred Aura",
+            "slug": "sacred-aura",
+            "description": "[Sacred …] spells also affect Daemons",
+            "ref": "divine-eve/sacred-aura"
+          },
+          {
+            "level": 7,
+            "name": "Flash Shield",
+            "slug": "flash-shield",
+            "description": "Damage to target -5",
+            "ref": "divine-eve/flash-shield"
+          },
+          {
+            "level": 10,
+            "name": "Sacred Jail",
+            "slug": "sacred-jail",
+            "description": "Block a Daemon's movement and use of spells",
+            "ref": "divine-eve/sacred-jail"
+          },
+          {
+            "level": 13,
+            "name": "Daemon Buster",
+            "slug": "daemon-buster",
+            "description": "Power 70 damage to a Daemon and -5 to the damage it deals",
+            "ref": "divine-eve/daemon-buster"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p327. Rank/sword and spells: Magus Arts p113 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "u65qPp43jkj4VJkL",
+      "name": "Eve",
+      "type": "text",
+      "text": {
+        "content": "<p>Shield Against the Abyss. Shield Against the Abyss. Holy symbol: a shield-shaped medallion with a horned Daemon head and two crossed swords. Primarily Humans, also Tiens, Dwarves and others; Wall Guardians.</p><ul><li>Train your mind and body, and be an unyielding shield for the weak.</li><li>Do not listen to the words of the Daemons. Everything is a trick, an evil temptation.</li><li>Always be prepared.</li></ul><p>Special spells: Lv2 Counter Daemon, Lv4 Sacred Aura, Lv7 Flash Shield, Lv10 Sacred Jail, Lv13 Daemon Buster</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821905,
+        "modifiedTime": 1793203821905,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!YOhQJENR4NCMXMGg.u65qPp43jkj4VJkL"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172005,
+    "modifiedTime": 1793203821905,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!YOhQJENR4NCMXMGg"
+}

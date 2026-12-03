@@ -1,0 +1,28 @@
+{
+  "_id": "DjtWf6TUDM0HQ8Qq",
+  "name": "Containers",
+  "type": "Item",
+  "folder": "A0Ycv606KWKQoEWh",
+  "sorting": "m",
+  "sort": 1000000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Containers",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716161325,
+    "modifiedTime": 1793716161325,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!DjtWf6TUDM0HQ8Qq"
+}

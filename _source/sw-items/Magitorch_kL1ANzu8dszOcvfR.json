@@ -1,0 +1,135 @@
+{
+  "_id": "kL1ANzu8dszOcvfR",
+  "name": "Magitorch",
+  "type": "item",
+  "img": "assets/sw25-content/items/magitorch.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Brightly illuminates 10m in front of the wielder (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> A short cane with a glass ball at the tip<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>The wielder can spend 1 MP to brightly illuminate an area of 10 meters in front of them for up to one hour (in Simplified Combat, two areas in total: the area where the user is and an area ahead of the user).</p><p>The light can be turned off at will, but no matter how short a time it was on, MP must still be expended to turn it on again. Both turning lights on and off is done with Minor Action.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Brightly illuminates 10m in front of the wielder (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "8",
+      "shape": "A short cane with a glass ball at the tip",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magitorch",
+      "key": "other/adventure-tools/magitorch",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magitorch",
+        "path": "assets/sw25-content/items/magitorch.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/magitorch",
+        "name": "Magitorch",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Brightly illuminates 10m in front of the wielder (Details below)",
+        "appearance": "A short cane with a glass ball at the tip",
+        "popularity": "8",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L298"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "magitorch"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181156,
+    "modifiedTime": 1793722872577,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!kL1ANzu8dszOcvfR"
+}

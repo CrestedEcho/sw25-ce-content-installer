@@ -1,0 +1,750 @@
+{
+  "_id": "S1BzNm0uf6GYogAl",
+  "name": "Megaloceros",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/megaloceros-portrait.webp",
+  "prototypeToken": {
+    "name": "Megaloceros",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/megaloceros-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "7UMc6p3mJPCMpBkY",
+      "name": "Ice Deer Antlers, 3100G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (3100G, material card Red S).</p><p>Dropped by: Megaloceros</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "3100",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red S"
+          },
+          "monsterLoot": {
+            "key": "ice-deer-antlers-3100g-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.cv4jgHiVFO6Yc5yW",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403279,
+        "modifiedTime": 1794186403279,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!S1BzNm0uf6GYogAl.7UMc6p3mJPCMpBkY"
+    },
+    {
+      "_id": "25RLqIRyc7B5ymvs",
+      "name": "Clear Ice Deer Antlers, 7400G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (7400G, material card Red S).</p><p>Dropped by: Megaloceros</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "7400",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red S"
+          },
+          "monsterLoot": {
+            "key": "clear-ice-deer-antlers-7400g-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.m0gsRc7XWXAepeyf",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403279,
+        "modifiedTime": 1794186403279,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!S1BzNm0uf6GYogAl.25RLqIRyc7B5ymvs"
+    },
+    {
+      "_id": "6V3IAEJmb1I9wSO4",
+      "name": "Crystallized Ice Deer Antlers, 14800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (14800G, material card Red SS).</p><p>Dropped by: Megaloceros</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "14800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red SS"
+          },
+          "monsterLoot": {
+            "key": "crystallized-ice-deer-antlers-14800g-red-ss",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.nCelYkoH6TQxOZpL",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403279,
+        "modifiedTime": 1794186403279,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!S1BzNm0uf6GYogAl.6V3IAEJmb1I9wSO4"
+    }
+  ],
+  "effects": [],
+  "folder": "502gQureQkO2Duo0",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 12,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 12,
+      "reputation": 19,
+      "weakness": 22,
+      "weakPoint": "Fire damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 19,
+      "movement": {
+        "ground": 22,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 16,
+        "fixed": 23
+      },
+      "willpower": {
+        "value": 15,
+        "fixed": 22
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Antlers",
+          "count": 1,
+          "accuracy": {
+            "value": 15,
+            "fixed": 22
+          },
+          "damage": "2d+16",
+          "evasion": {
+            "value": 15,
+            "fixed": 22
+          },
+          "defense": 8,
+          "hp": 122,
+          "hpValue": null,
+          "mp": 68,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Antlers",
+      "uniqueSkills": [
+        {
+          "name": "Water/Ice Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Adapted to Snow",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Megaloceros is not subject to adverse modifications for poor footing due to snow, etc. or cold weather.</p>"
+        },
+        {
+          "name": "Ice Deer Rationale",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Megaloceros have a lot of experience in combat, and they judge the combat situation correctly and act accordingly.</p><p>In judging the actions of combat, treat it as \"Intelligence: Average.\"</p>"
+        },
+        {
+          "name": "Summon Snowstorm",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 15,
+            "fixed": 22
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>Megaloceros swings its antlers in complex gestures, creating a blizzard. This unique skill has \"Range: Caster\" and deals 2d+12 water/ice magic damage to \"Target: 1 area (Radius 6m)/20\".</p><p>If the value of the target's resistance check for this effect is lower than the value of this unique skill by 3 or more, the target cannot take a Minor Action for 10 seconds (1 round).</p><p>This ability cannot be used on consecutive turns, and it consumes 10 MP when used.</p>"
+        },
+        {
+          "name": "Ice Shards",
+          "tags": [
+            "minor"
+          ],
+          "part": null,
+          "check": {
+            "value": 16,
+            "fixed": 23
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>Antlers become covered with ice, and it throws it. It deals 2d+14 Water/Ice magic damage to \"Target: 1 Character\" to \"Range/Area: 2 (20m)/ Shot\".</p><p>This unique skill can only be used once per round, and costs 6 MP.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Ice Deer Antlers",
+          "price": 3100,
+          "materialCard": "Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.cv4jgHiVFO6Yc5yW"
+        },
+        {
+          "roll": "7-12",
+          "min": 7,
+          "max": 12,
+          "always": false,
+          "item": "Clear Ice Deer Antlers",
+          "price": 7400,
+          "materialCard": "Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.m0gsRc7XWXAepeyf"
+        },
+        {
+          "roll": "13+",
+          "min": 13,
+          "max": null,
+          "always": false,
+          "item": "Crystallized Ice Deer Antlers",
+          "price": 14800,
+          "materialCard": "Red SS",
+          "uuid": "Compendium.world.sw-monster-loot.Item.nCelYkoH6TQxOZpL"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This white-haired deer is revered as the guardian god of the snowfields and hail. From the time they are born, their antlers continue to grow, and by the time they reach adulthood, they are over one meter long.</p><p>As the antlers grow, they become harder and more translucent, giving them a mineral-like appearance. The antlers create cold air around them, and can be wielded to create snowstorms or freeze moisture in the air to form ice cubes.</p>",
+      "source": "Wiki: Megaloceros. Monstrous Lore p.122",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five senses",
+      "disposition": "Hungry",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Snowfields"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 22
+    },
+    "description": "<p>This white-haired deer is revered as the guardian god of the snowfields and hail. From the time they are born, their antlers continue to grow, and by the time they reach adulthood, they are over one meter long.</p><p>As the antlers grow, they become harder and more translucent, giving them a mineral-like appearance. The antlers create cold air around them, and can be wielded to create snowstorms or freeze moisture in the air to form ice cubes.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "megaloceros",
+      "data": {
+        "slug": "megaloceros",
+        "name": "Megaloceros",
+        "type": "monster",
+        "level": 12,
+        "baseSlug": "megaloceros",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "megaloceros.md",
+        "portrait": "megaloceros-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403279,
+    "modifiedTime": 1794186403356,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!S1BzNm0uf6GYogAl"
+}

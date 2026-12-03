@@ -1,0 +1,123 @@
+{
+  "_id": "h6ItIJL2VXhLzlZO",
+  "name": "Adeni",
+  "flags": {
+    "sw25-ce": {
+      "slug": "adeni",
+      "rank": "major",
+      "data": {
+        "slug": "adeni",
+        "name": "Adeni",
+        "title": "Weaver of Threads",
+        "rank": "major",
+        "sword": "third",
+        "domain": "Weaver of Threads",
+        "holySymbol": "a circle (spinning wheel) with a pole extending in six directions, and a flag",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Cloth brings peace to life. Those who tear and defile the cloth of others are a threat to life.",
+          "Clean clothes protect health. Always be prepared seamlessly.",
+          "Tie up the torn pieces, bind up the frayed ones with cloth, set things in order, fill in the holes, and make up the tears."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Clean Clothes",
+            "slug": "clean-clothes",
+            "description": "Removes dirt from cloth, +1 against Poison or Disease when worn",
+            "ref": "divine-adeni/clean-clothes"
+          },
+          {
+            "level": 4,
+            "name": "Resistant Clothes",
+            "slug": "resistant-clothes",
+            "description": "Defense +1 for nonmetallic armor, magic damage with type -1",
+            "ref": "divine-adeni/resistant-clothes"
+          },
+          {
+            "level": 7,
+            "name": "Mother Cloak",
+            "slug": "mother-cloak",
+            "description": "Target cannot move or perform Major or Minor Actions, but has Defense +5 and Magic Damage -5",
+            "ref": "divine-adeni/mother-cloak"
+          },
+          {
+            "level": 10,
+            "name": "Sacred Bandage",
+            "slug": "sacred-bandage",
+            "description": "Remove disadvantageous effects of Poison, Disease, and Curse types",
+            "ref": "divine-adeni/sacred-bandage"
+          },
+          {
+            "level": 13,
+            "name": "Sterile Tent",
+            "slug": "sterile-tent",
+            "description": "Poison and Disease effects do not work within the range",
+            "ref": "divine-adeni/sterile-tent"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p117 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "KrB3A3NlPLmWZgV4",
+      "name": "Adeni",
+      "type": "text",
+      "text": {
+        "content": "<p>Weaver of Threads. Weaver of Threads. Holy symbol: a circle (spinning wheel) with a pole extending in six directions, and a flag</p><ul><li>Cloth brings peace to life. Those who tear and defile the cloth of others are a threat to life.</li><li>Clean clothes protect health. Always be prepared seamlessly.</li><li>Tie up the torn pieces, bind up the frayed ones with cloth, set things in order, fill in the holes, and make up the tears.</li></ul><p>Special spells: Lv2 Clean Clothes, Lv4 Resistant Clothes, Lv7 Mother Cloak, Lv10 Sacred Bandage, Lv13 Sterile Tent</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821907,
+        "modifiedTime": 1793203821907,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!h6ItIJL2VXhLzlZO.KrB3A3NlPLmWZgV4"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906171999,
+    "modifiedTime": 1793203821907,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!h6ItIJL2VXhLzlZO"
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "2Tlk2MDh3k9sFa1V",
+  "name": "Honeymoon Carpet: Complete",
+  "type": "item",
+  "img": "assets/sw25-content/items/honeymoon-carpet-complete.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1900,
+  "system": {
+    "description": "<p><strong>Summary:</strong> A magic carpet that can fly carrying up to two people (Details below)</p><p><strong>Price:</strong> 2,000 – 120,000 (Not for Sale)<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A carpet about 2m square<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This magic carpet was a gift to two people married during the Ancient Magic Civilization era. It is initially divided into two parts, \"Static\" and \"Moving,\" each of which is highly problematic for practical use. Only one person at a time can ride on them (see individual data).</p><p>While those who gave this gift watched, a ceremony was held where those who rode \"Moving\" struggled to approach those who waited on \"Static,\" pledging their love.</p><p>The two carpets can be joined into a single carpet by two people saying the words of love to each other. The complete carpet can be carried in baggage when rolled up, and when spread out, it floats about 1m above the ground. Two people can ride on the carpet, but only the two people who joined the carpets by chanting the words of mutual love.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "A magic carpet that can fly carrying up to two people (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "A carpet about 2m square",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "honeymoon-carpet-complete",
+      "key": "other/adventure-tools/honeymoon-carpet-complete",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "honeymoon-carpet-complete",
+        "path": "assets/sw25-content/items/honeymoon-carpet-complete.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/honeymoon-carpet-complete",
+        "name": "Honeymoon Carpet: Complete",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "2,000 – 120,000 (Not for Sale)",
+          "value": 2000,
+          "notForSale": true,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "A magic carpet that can fly carrying up to two people (Details below)",
+        "appearance": "A carpet about 2m square",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L737"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "honeymoon-carpet-complete"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182288,
+    "modifiedTime": 1793722875386,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!2Tlk2MDh3k9sFa1V"
+}

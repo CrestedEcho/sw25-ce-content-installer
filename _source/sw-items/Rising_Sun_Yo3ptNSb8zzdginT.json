@@ -1,0 +1,192 @@
+{
+  "_id": "Yo3ptNSb8zzdginT",
+  "name": "Rising Sun",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/rising-sun.webp",
+  "folder": "2PqWwi11ZHxnfvxX",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Price:</strong> 1,200<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (1H†, 2H)<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H†</td><td>14</td><td>-1</td><td>24</td><td>⑩</td><td>-</td></tr><tr><td>2H</td><td>14</td><td>-1</td><td>34</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H†</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>2H</td><td>3</td><td>4</td><td>5</td><td>6</td><td>8</td><td>9</td><td>10</td><td>10</td><td>11</td><td>11</td></tr></table><p><small>Source: SW2.5 wiki weapons/flails - A-Rank Flails (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 1200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 24,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "flail",
+    "rank": "A",
+    "reqstr": 14,
+    "usage": "1HB",
+    "hit": -1,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Flail",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 2,
+    "pt4": 3,
+    "pt5": 4,
+    "pt6": 5,
+    "pt7": 6,
+    "pt8": 7,
+    "pt9": 7,
+    "pt10": 8,
+    "pt11": 9,
+    "pt12": 10
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "rising-sun",
+      "key": "weapons/flail/rising-sun",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "rising-sun",
+        "path": "assets/sw25-content/items/rising-sun.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/flail/rising-sun",
+        "name": "Rising Sun",
+        "category": "weapons",
+        "subcategory": "flail",
+        "weaponType": "flail",
+        "equipSlot": "weapon (1H†, 2H)",
+        "classRestriction": "any",
+        "rank": "A",
+        "price": {
+          "raw": "1,200",
+          "value": 1200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H†",
+          "Min STR": "14",
+          "Acc": {
+            "": "-1"
+          },
+          "Power": "24",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        "altModes": [
+          {
+            "Stance": "2H",
+            "Min STR": "14",
+            "Acc": {
+              "": "-1"
+            },
+            "Power": "34",
+            "Crit": "⑩",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "3",
+              "4",
+              "5",
+              "6",
+              "8",
+              "9",
+              "10",
+              "10",
+              "11",
+              "11"
+            ]
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "weapons/flails",
+        "sources": [
+          "weapons/flails#L20"
+        ],
+        "tableCaption": "A-Rank Flails",
+        "iconSlug": "rising-sun"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183967,
+    "modifiedTime": 1793722881040,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Yo3ptNSb8zzdginT"
+}

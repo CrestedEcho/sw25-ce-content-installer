@@ -1,0 +1,135 @@
+{
+  "_id": "sK7wHxBmJ2FDL50K",
+  "name": "Disturbing Scarecrow I/II/III",
+  "type": "item",
+  "img": "assets/sw25-content/items/disturbing-scarecrow.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can use [Taunting Strike I] (Details below)</p><p><strong>Price:</strong> 777/2,220/7,770<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A small scarecrow that increases in size with a password<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This small scarecrow doll becomes about human-sized at the same position (area, coordinates) as the user when the user says the password. Then, it makes a melee attack against \"Target: 1 Character\" according to the user's command. This attack does not deal any damage to the target but is considered as if [Taunting Strike I] had been declared. This scarecrow can be used with a Minor Action and may only be used once per 10 seconds (1 round). This scarecrow has 0 Defense and 1 HP and automatically fails Evasion, Fortitude and Willpower checks.</p><p>It has the same characteristics and resistances as Magitech monsters. If it remains undestroyed, it can be shrunk and reused by using the password (with a Minor Action).</p><p>This scarecrow has three grades (I, II, and III), each with a different success value of Accuracy check (14/18/22) and a different price (777G/2,220G/7,770G).</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 777,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Can use [Taunting Strike I] (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "14",
+      "shape": "A small scarecrow that increases in size with a password",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "disturbing-scarecrow-i-ii-iii",
+      "key": "other/adventure-tools/disturbing-scarecrow-i-ii-iii",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "disturbing-scarecrow",
+        "path": "assets/sw25-content/items/disturbing-scarecrow.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/disturbing-scarecrow-i-ii-iii",
+        "name": "Disturbing Scarecrow I/II/III",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "777/2,220/7,770",
+          "value": 777,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Can use [Taunting Strike I] (Details below)",
+        "appearance": "A small scarecrow that increases in size with a password",
+        "popularity": "14",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L186"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "disturbing-scarecrow"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181155,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!sK7wHxBmJ2FDL50K"
+}

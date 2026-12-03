@@ -1,0 +1,28 @@
+{
+  "_id": "Kc9SFuETP3s72487",
+  "name": "Rider",
+  "type": "Item",
+  "folder": "NsjRc0HTkaIy0DN0",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Mount Barding and Armaments/Rider",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716149357,
+    "modifiedTime": 1793716149357,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Kc9SFuETP3s72487"
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "fb178269aff3ae50",
+  "name": "Abyssborn",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Abyssborn are rare mutants that are conceived and born in a Shallow Abyss. Currently, only cases born from Humans have been confirmed. They are large and stout, with skin and eyes that have turned dark purple, resembling parts of a Daemon's body (no special modifications have been made to the data). Apart from these altered features, their figure is almost identical to that of a Human, and their Abyssborn appearance can be hidden by clothing and accessories. In the Alframe continent, Abyssborn, along with Nightmares, are often subject to discrimination. Consequently, they are sometimes raised in a Shallow Abyss until they can stand on their own two feet, or are left to fend for themselves alone in a Shallow Abyss. (Of course, there are also cases in which they are raised with love by their parents and brought out into the outside world.) Abyssborn are well-suited for both warrior and magician roles and can even be magic warriors. They have a lifespan of 100 years and have no Soulscars.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 1d+6, D 2d, E 2d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Abyssborn can speak, read and write Trade Common and one regional dialect.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.784448947baaa69a]{Abyssal Bastard}, @UUID[Compendium.world.sw-races.Item.ec74bc6f0b553ed8]{Abyssal Bastard (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.b51a5b02af35043b]{Abyssal Bastard (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: AR, p. 18</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "AR, p. 18",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "1d+6",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "1d"
+    },
+    "languages": "Abyssborn can speak, read and write Trade Common and one regional dialect.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.784448947baaa69a",
+        "name": "Abyssal Bastard",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.ec74bc6f0b553ed8",
+        "name": "Abyssal Bastard (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.b51a5b02af35043b",
+        "name": "Abyssal Bastard (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Abyssborn are rare mutants that are conceived and born in a Shallow Abyss. Currently, only cases born from Humans have been confirmed. They are large and stout, with skin and eyes that have turned dark purple, resembling parts of a Daemon's body (no special modifications have been made to the data). Apart from these altered features, their figure is almost identical to that of a Human, and their Abyssborn appearance can be hidden by clothing and accessories. In the Alframe continent, Abyssborn, along with Nightmares, are often subject to discrimination. Consequently, they are sometimes raised in a Shallow Abyss until they can stand on their own two feet, or are left to fend for themselves alone in a Shallow Abyss. (Of course, there are also cases in which they are raised with love by their parents and brought out into the outside world.) Abyssborn are well-suited for both warrior and magician roles and can even be magic warriors. They have a lifespan of 100 years and have no Soulscars.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/abyssborn-m.webp",
+      "female": "assets/sw25-content/races/abyssborn-f.webp",
+      "f": "assets/sw25-content/races/abyssborn-f.webp",
+      "m": "assets/sw25-content/races/abyssborn-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "abyssborn",
+      "key": "races-v1/abyssborn",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "abyssborn",
+        "kind": "race",
+        "baseRace": "abyssborn",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.28-release",
+    "createdTime": 1794012886390,
+    "modifiedTime": 1795422280886,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!fb178269aff3ae50"
+}

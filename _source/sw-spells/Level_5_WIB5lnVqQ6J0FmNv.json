@@ -1,0 +1,27 @@
+{
+  "_id": "WIB5lnVqQ6J0FmNv",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "TjnDZh5tiGSgKi6N",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Abyssal Magic/Level 5"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909092196,
+    "modifiedTime": 1792909092196,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!WIB5lnVqQ6J0FmNv"
+}

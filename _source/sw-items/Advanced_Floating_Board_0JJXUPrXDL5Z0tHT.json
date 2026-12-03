@@ -1,0 +1,175 @@
+{
+  "_id": "0JJXUPrXDL5Z0tHT",
+  "name": "Advanced Floating Board",
+  "type": "item",
+  "img": "assets/sw25-content/items/floating-board.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 1200,
+  "system": {
+    "description": "<p><strong>Price:</strong> 7,000G/700G<br><strong>Purchase / rental:</strong> 7000G / 700G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 4 - 6<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>None</td><td>None</td><td>Lightning damage +3 pts.</td><td>- /20 (Floating)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>4</td><td>None</td><td>-</td><td>-</td><td>6</td><td>4</td><td>35</td><td>-</td><td>7</td><td>7</td></tr><tr><td>5</td><td>None</td><td>-</td><td>-</td><td>7</td><td>4</td><td>35</td><td>-</td><td>7</td><td>7</td></tr><tr><td>6</td><td>None</td><td>-</td><td>-</td><td>8</td><td>4</td><td>35</td><td>-</td><td>7</td><td>7</td></tr></table><p>It is a Floating Board with increased performance. It has a built-in mechanism that can shoot a mass of air.</p><p><small>Source: SW2.5 wiki mounts/advanced-floating-board - Advanced Floating Board (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 7000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Vehicle/Attachment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "advanced-floating-board",
+      "key": "mounts/vehicle-attachment/advanced-floating-board",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "floating-board",
+        "path": "assets/sw25-content/items/floating-board.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/vehicle-attachment/advanced-floating-board",
+        "name": "Advanced Floating Board",
+        "category": "mounts",
+        "subcategory": "vehicle/attachment",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 4 - 6",
+        "price": {
+          "raw": "7,000G/700G",
+          "value": 7000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 7000,
+          "rental": 700
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "None",
+          "Language": "None",
+          "Weak Point": "Lightning damage +3 pts.",
+          "Movement Speed": "- /20 (Floating)"
+        },
+        "levelTable": [
+          {
+            "Level": "4",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "6",
+            "Defense": "4",
+            "HP": "35",
+            "MP": "-",
+            "Fort": "7",
+            "Will": "7"
+          },
+          {
+            "Level": "5",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "7",
+            "Defense": "4",
+            "HP": "35",
+            "MP": "-",
+            "Fort": "7",
+            "Will": "7"
+          },
+          {
+            "Level": "6",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "8",
+            "Defense": "4",
+            "HP": "35",
+            "MP": "-",
+            "Fort": "7",
+            "Will": "7"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/advanced-floating-board",
+        "sources": [
+          "mounts/advanced-floating-board#L5"
+        ],
+        "tableCaption": "Advanced Floating Board",
+        "iconSlug": "floating-board",
+        "iconVariant": "advanced"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188475,
+    "modifiedTime": 1793722886728,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!0JJXUPrXDL5Z0tHT"
+}

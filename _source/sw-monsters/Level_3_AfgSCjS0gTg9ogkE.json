@@ -1,0 +1,28 @@
+{
+  "_id": "AfgSCjS0gTg9ogkE",
+  "name": "Level 3",
+  "type": "Actor",
+  "folder": "nZJ4hkUlnoKVIhzO",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Undead/Level 3",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402685,
+    "modifiedTime": 1794186402685,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!AfgSCjS0gTg9ogkE"
+}

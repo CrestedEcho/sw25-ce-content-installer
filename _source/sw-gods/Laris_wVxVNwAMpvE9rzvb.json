@@ -1,0 +1,123 @@
+{
+  "_id": "wVxVNwAMpvE9rzvb",
+  "name": "Laris",
+  "flags": {
+    "sw25-ce": {
+      "slug": "laris",
+      "rank": "major",
+      "data": {
+        "slug": "laris",
+        "name": "Laris",
+        "title": "Mad God",
+        "rank": "major",
+        "sword": "second",
+        "domain": "Mad God",
+        "holySymbol": "a horned Daemon's head; design varies by believer",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Live free or be bound.",
+          "Thy desire is what thou shalt seek.",
+          "All that hinders freedom is evil and your enemy."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Mana Sink",
+            "slug": "mana-sink",
+            "description": "Deals Power 0 MP damage",
+            "ref": "divine-laris/mana-sink"
+          },
+          {
+            "level": 4,
+            "name": "Deafness",
+            "slug": "deafness",
+            "description": "Make the target lose hearing",
+            "ref": "divine-laris/deafness"
+          },
+          {
+            "level": 7,
+            "name": "Summon Aetherbeast",
+            "slug": "summon-aetherbeast",
+            "description": "Summon and command Aetherbeast",
+            "ref": "divine-laris/summon-aetherbeast"
+          },
+          {
+            "level": 10,
+            "name": "Summon Insects",
+            "slug": "summon-insects",
+            "description": "Deals Power 10 damage per round",
+            "ref": "divine-laris/summon-insects"
+          },
+          {
+            "level": 13,
+            "name": "Call Daemon",
+            "slug": "call-daemon",
+            "description": "Summons a Daemon",
+            "ref": "divine-laris/call-daemon"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); Abyss Breaker. Rank/sword and spells: Magus Arts p121 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "h6HGwDC2DHxU1WDy",
+      "name": "Laris",
+      "type": "text",
+      "text": {
+        "content": "<p>Mad God. Mad God. Holy symbol: a horned Daemon's head; design varies by believer</p><ul><li>Live free or be bound.</li><li>Thy desire is what thou shalt seek.</li><li>All that hinders freedom is evil and your enemy.</li></ul><p>Special spells: Lv2 Mana Sink, Lv4 Deafness, Lv7 Summon Aetherbeast, Lv10 Summon Insects, Lv13 Call Daemon</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!wVxVNwAMpvE9rzvb.h6HGwDC2DHxU1WDy"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172009,
+    "modifiedTime": 1793203821908,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!wVxVNwAMpvE9rzvb"
+}

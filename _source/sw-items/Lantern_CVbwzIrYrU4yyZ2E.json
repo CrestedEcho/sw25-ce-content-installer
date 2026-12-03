@@ -1,0 +1,130 @@
+{
+  "_id": "CVbwzIrYrU4yyZ2E",
+  "name": "Lantern",
+  "type": "item",
+  "img": "assets/sw25-content/items/lantern.webp",
+  "folder": "X2JiRiOUjWPbdgcO",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Shuttered lantern. Destroyed when dropped.</p><p><strong>Price:</strong> 40<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Lighting Equipment (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 40,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Shuttered lantern. Destroyed when dropped.",
+    "isMagicitem": false,
+    "info": {
+      "category": "Lighting Equipment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lantern",
+      "key": "other/lighting-equipment/lantern",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "lantern",
+        "path": "assets/sw25-content/items/lantern.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/lighting-equipment/lantern",
+        "name": "Lantern",
+        "category": "other",
+        "subcategory": "lighting equipment",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "40",
+          "value": 40,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Shuttered lantern. Destroyed when dropped.",
+        "innate": false,
+        "sourcePage": "other/general-equipment-and-supplies",
+        "sources": [
+          "other/general-equipment-and-supplies#L35"
+        ],
+        "tableCaption": "Lighting Equipment",
+        "iconSlug": "lantern"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183099,
+    "modifiedTime": 1793722877471,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!CVbwzIrYrU4yyZ2E"
+}

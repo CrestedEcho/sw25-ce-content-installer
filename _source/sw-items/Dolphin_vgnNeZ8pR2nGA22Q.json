@@ -1,0 +1,186 @@
+{
+  "_id": "vgnNeZ8pR2nGA22Q",
+  "name": "Dolphin",
+  "type": "item",
+  "img": "assets/sw25-content/items/dolphin.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 1100,
+  "system": {
+    "description": "<p><strong>Price:</strong> 5,000G/600G<br><strong>Purchase / rental:</strong> 5000G / 600G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 2 - 5<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>Sea Animal</td><td>Fire Damage +3 pts.</td><td>-/25 (Swimming)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>2</td><td>Tackle</td><td>4</td><td>2d+2</td><td>3</td><td>3</td><td>23</td><td>9</td><td>4</td><td>4</td></tr><tr><td>3</td><td>Tackle</td><td>5</td><td>2d+3</td><td>4</td><td>3</td><td>30</td><td>11</td><td>5</td><td>5</td></tr><tr><td>4</td><td>Tackle</td><td>6</td><td>2d+4</td><td>5</td><td>4</td><td>37</td><td>13</td><td>6</td><td>6</td></tr><tr><td>5</td><td>Tackle</td><td>7</td><td>2d+5</td><td>6</td><td>5</td><td>44</td><td>15</td><td>7</td><td>7</td></tr></table><p>This mount allows the jockey to move freely underwater. It is available for rent at Rider's Guild in some seaside towns.</p><p>For the monster version of this animal, see Dolphin.</p><p>Source: CR III</p><p><small>Source: SW2.5 wiki mounts/mordondowles - Mordondowles (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 5000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dolphin",
+      "key": "mounts/creature-mount/dolphin",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "dolphin",
+        "path": "assets/sw25-content/items/dolphin.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/dolphin",
+        "name": "Dolphin",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 2 - 5",
+        "price": {
+          "raw": "5,000G/600G",
+          "value": 5000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 5000,
+          "rental": 600
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "Sea Animal",
+          "Weak Point": "Fire Damage +3 pts.",
+          "Movement Speed": "-/25 (Swimming)"
+        },
+        "levelTable": [
+          {
+            "Level": "2",
+            "F Style": "Tackle",
+            "Accuracy": "4",
+            "Damage": "2d+2",
+            "Evasion": "3",
+            "Defense": "3",
+            "HP": "23",
+            "MP": "9",
+            "Fort": "4",
+            "Will": "4"
+          },
+          {
+            "Level": "3",
+            "F Style": "Tackle",
+            "Accuracy": "5",
+            "Damage": "2d+3",
+            "Evasion": "4",
+            "Defense": "3",
+            "HP": "30",
+            "MP": "11",
+            "Fort": "5",
+            "Will": "5"
+          },
+          {
+            "Level": "4",
+            "F Style": "Tackle",
+            "Accuracy": "6",
+            "Damage": "2d+4",
+            "Evasion": "5",
+            "Defense": "4",
+            "HP": "37",
+            "MP": "13",
+            "Fort": "6",
+            "Will": "6"
+          },
+          {
+            "Level": "5",
+            "F Style": "Tackle",
+            "Accuracy": "7",
+            "Damage": "2d+5",
+            "Evasion": "6",
+            "Defense": "5",
+            "HP": "44",
+            "MP": "15",
+            "Fort": "7",
+            "Will": "7"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/mordondowles",
+        "sources": [
+          "mounts/mordondowles#L53"
+        ],
+        "tableCaption": "Mordondowles",
+        "iconSlug": "dolphin"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188488,
+    "modifiedTime": 1793722886732,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vgnNeZ8pR2nGA22Q"
+}

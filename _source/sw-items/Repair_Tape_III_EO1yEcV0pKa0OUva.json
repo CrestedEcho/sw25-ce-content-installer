@@ -1,0 +1,163 @@
+{
+  "_id": "EO1yEcV0pKa0OUva",
+  "name": "Repair Tape III",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/repair-tape.webp",
+  "folder": "jZgzwqaYuGgB6HlJ",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Restores Power 70 HP to Constructs or Magitech</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>-</td><td>70</td><td>None</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>-</td><td>5</td><td>9</td><td>10</td><td>12</td><td>14</td><td>16</td><td>17</td><td>18</td><td>19</td><td>19</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Repair Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "repair",
+    "price": 3000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 70,
+    "cvalue": 13,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Restores Power 70 HP to Constructs or Magitech",
+    "isMagicitem": true,
+    "info": {
+      "category": "Repair Tool",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "dmod": 0,
+    "pt3": 5,
+    "pt4": 9,
+    "pt5": 10,
+    "pt6": 12,
+    "pt7": 14,
+    "pt8": 16,
+    "pt9": 17,
+    "pt10": 18,
+    "pt11": 19,
+    "pt12": 19
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "repair-tape-iii",
+      "key": "consumables/repair-tool/repair-tape-iii",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "repair-tape",
+        "path": "assets/sw25-content/items/repair-tape.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/repair-tool/repair-tape-iii",
+        "name": "Repair Tape III",
+        "category": "consumables",
+        "subcategory": "repair tool",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "3,000",
+          "value": 3000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-",
+          "Power": "70",
+          "Crit": "None",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "5",
+            "9",
+            "10",
+            "12",
+            "14",
+            "16",
+            "17",
+            "18",
+            "19",
+            "19"
+          ]
+        },
+        "notes": "Restores Power 70 HP to Constructs or Magitech",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L52"
+        ],
+        "tableCaption": "Repair Tools",
+        "iconSlug": "repair-tape"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181154,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!EO1yEcV0pKa0OUva"
+}

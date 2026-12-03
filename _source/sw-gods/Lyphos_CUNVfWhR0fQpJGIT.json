@@ -1,0 +1,123 @@
+{
+  "_id": "CUNVfWhR0fQpJGIT",
+  "name": "Lyphos",
+  "flags": {
+    "sw25-ce": {
+      "slug": "lyphos",
+      "rank": "ancient",
+      "data": {
+        "slug": "lyphos",
+        "name": "Lyphos",
+        "title": "Divine Ancestor",
+        "rank": "ancient",
+        "sword": "first",
+        "domain": "Divine Ancestor",
+        "holySymbol": "three overlapping rings, symbolizing harmony",
+        "alignmentRaceNotes": "Temples in every town; priests of every Humanoid race.",
+        "sayings": [
+          "Love thy neighbor. Only in harmony is true peace born.",
+          "Order is the great shield and protector of Peace.",
+          "Do not rob, do not deceive, do not kill. Give, believe, share life."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Search Barbarous",
+            "slug": "search-barbarous",
+            "description": "Senses the presence of Barbarous",
+            "ref": "divine-lyphos/search-barbarous"
+          },
+          {
+            "level": 4,
+            "name": "Mind Sending",
+            "slug": "mind-sending",
+            "description": "Sends the caster's thoughts to the target",
+            "ref": "divine-lyphos/mind-sending"
+          },
+          {
+            "level": 7,
+            "name": "Peace",
+            "slug": "peace",
+            "description": "Calms emotions and suppresses instincts",
+            "ref": "divine-lyphos/peace"
+          },
+          {
+            "level": 10,
+            "name": "Grace of Lumiere",
+            "slug": "grace-of-lumiere",
+            "description": "Grants the target a fraction of Lumiere's grace",
+            "ref": "divine-lyphos/grace-of-lumiere"
+          },
+          {
+            "level": 13,
+            "name": "Promise Circle",
+            "slug": "promise-circle",
+            "description": "Shares MP",
+            "ref": "divine-lyphos/promise-circle"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p324-325. Rank/sword and spells: Magus Arts p109 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "8G6EadYri5LDoUJh",
+      "name": "Lyphos",
+      "type": "text",
+      "text": {
+        "content": "<p>Divine Ancestor. Divine Ancestor. Holy symbol: three overlapping rings, symbolizing harmony. Temples in every town; priests of every Humanoid race.</p><ul><li>Love thy neighbor. Only in harmony is true peace born.</li><li>Order is the great shield and protector of Peace.</li><li>Do not rob, do not deceive, do not kill. Give, believe, share life.</li></ul><p>Special spells: Lv2 Search Barbarous, Lv4 Mind Sending, Lv7 Peace, Lv10 Grace of Lumiere, Lv13 Promise Circle</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!CUNVfWhR0fQpJGIT.8G6EadYri5LDoUJh"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!CUNVfWhR0fQpJGIT"
+}

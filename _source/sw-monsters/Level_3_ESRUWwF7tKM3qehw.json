@@ -1,0 +1,28 @@
+{
+  "_id": "ESRUWwF7tKM3qehw",
+  "name": "Level 3",
+  "type": "Actor",
+  "folder": "QXcQ8IfYunHgLjYh",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Daemons/Level 3",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402205,
+    "modifiedTime": 1794186402205,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!ESRUWwF7tKM3qehw"
+}

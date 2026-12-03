@@ -1,0 +1,192 @@
+{
+  "_id": "KU31MLE63JsQV4B0",
+  "name": "Silver Comet",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/silver-comet.webp",
+  "folder": "AETh9FImqDLqGNPa",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Price:</strong> 59,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (1H†, 2H)<br><strong>Damage type:</strong> blunt<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H†</td><td>15</td><td>-</td><td>35</td><td>⑨</td><td>+1</td></tr><tr><td>2H</td><td>15</td><td>-</td><td>45</td><td>⑨</td><td>+3</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H†</td><td>3</td><td>4</td><td>5</td><td>7</td><td>8</td><td>9</td><td>10</td><td>10</td><td>11</td><td>12</td></tr><tr><td>2H</td><td>4</td><td>6</td><td>7</td><td>9</td><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr></table><p><small>Source: SW2.5 wiki weapons/flails - SS-Rank Flails (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 59000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 35,
+    "cvalue": 9,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "flail",
+    "rank": "SS",
+    "reqstr": 15,
+    "usage": "1HB",
+    "hit": 0,
+    "dmod": 1,
+    "range": "",
+    "overview": "",
+    "isMagicitem": true,
+    "info": {
+      "category": "Flail",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 3,
+    "pt4": 4,
+    "pt5": 5,
+    "pt6": 7,
+    "pt7": 8,
+    "pt8": 9,
+    "pt9": 10,
+    "pt10": 10,
+    "pt11": 11,
+    "pt12": 12
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "silver-comet",
+      "key": "weapons/flail/silver-comet",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "silver-comet",
+        "path": "assets/sw25-content/items/silver-comet.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/flail/silver-comet",
+        "name": "Silver Comet",
+        "category": "weapons",
+        "subcategory": "flail",
+        "weaponType": "flail",
+        "equipSlot": "weapon (1H†, 2H)",
+        "classRestriction": "any",
+        "rank": "SS",
+        "price": {
+          "raw": "59,000",
+          "value": 59000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H†",
+          "Min STR": "15",
+          "Acc": {
+            "": "-"
+          },
+          "Power": "35",
+          "Crit": "⑨",
+          "Add'l Dmg": "+1",
+          "powerTable": [
+            "3",
+            "4",
+            "5",
+            "7",
+            "8",
+            "9",
+            "10",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        "altModes": [
+          {
+            "Stance": "2H",
+            "Min STR": "15",
+            "Acc": {
+              "": "-"
+            },
+            "Power": "45",
+            "Crit": "⑨",
+            "Add'l Dmg": "+3",
+            "powerTable": [
+              "4",
+              "6",
+              "7",
+              "9",
+              "10",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14"
+            ]
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "weapons/flails",
+        "sources": [
+          "weapons/flails#L68"
+        ],
+        "tableCaption": "SS-Rank Flails",
+        "iconSlug": "silver-comet"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183969,
+    "modifiedTime": 1793722881041,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!KU31MLE63JsQV4B0"
+}

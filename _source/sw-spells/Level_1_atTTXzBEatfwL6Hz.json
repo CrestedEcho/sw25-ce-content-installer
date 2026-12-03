@@ -1,0 +1,27 @@
+{
+  "_id": "atTTXzBEatfwL6Hz",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "TjnDZh5tiGSgKi6N",
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Abyssal Magic/Level 1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909095108,
+    "modifiedTime": 1792909095108,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!atTTXzBEatfwL6Hz"
+}

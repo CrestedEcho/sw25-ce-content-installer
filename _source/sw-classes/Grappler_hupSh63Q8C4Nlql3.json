@@ -1,0 +1,158 @@
+{
+  "_id": "hupSh63Q8C4Nlql3",
+  "name": "Grappler",
+  "flags": {
+    "sw25-ce": {
+      "slug": "grappler",
+      "data": {
+        "slug": "grappler",
+        "name": "Grappler",
+        "type": "skill",
+        "category": "major",
+        "tier": "warrior",
+        "exptable": "A",
+        "source": "Wiki: Grappler (Major). CR I p. 87; ET p. 20",
+        "restrictions": {
+          "weapon": "Only Wrestling weapons",
+          "armor": "Only items marked 'Grapplers may equip' or 'Grapplers only'",
+          "shield": "May not equip"
+        },
+        "classSkills": [
+          {
+            "check": "accuracy",
+            "limit": [
+              "wrestling"
+            ]
+          },
+          {
+            "check": "evasion"
+          }
+        ],
+        "description": "Fights with their body. Automatically acquires the Passive Combat Feat [Chain Attack] and the exclusive Wrestling technique Throw.",
+        "rules": [],
+        "autoFeats": [
+          {
+            "kind": "feat",
+            "ref": "chain-attack",
+            "level": 1
+          },
+          {
+            "kind": "weapon",
+            "ref": "throw",
+            "category": "wrestling",
+            "rank": "B",
+            "level": 1,
+            "stats": {
+              "stance": "2H",
+              "minStr": 0,
+              "accuracy": null,
+              "power": 10,
+              "powerTable": [
+                1,
+                1,
+                2,
+                3,
+                3,
+                4,
+                5,
+                5,
+                6,
+                7
+              ],
+              "crit": 12,
+              "extraDamage": null,
+              "price": null
+            },
+            "grapplerOnly": true,
+            "targets": "bipedal only (not while using another movement mode, e.g. flying)",
+            "onHit": "target knocked prone",
+            "requires": "both hands empty or holding only Stance 1HW weapons",
+            "source": "CR I p279 (B-Rank Wrestling table, Punch/Kick/Throw notes p278); CR I p142-143 'Notes on Throw'"
+          }
+        ],
+        "todo": "Base: class level is added to damage as Extra Damage when attacking with this class (sheet already does this, no rule).",
+        "exptableSource": "CR I p188: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Fights with their body. Automatically acquires the Passive Combat Feat [Chain Attack] and the exclusive Wrestling technique Throw.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "fighterskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "feat",
+        "ref": "chain-attack",
+        "level": 1
+      },
+      {
+        "kind": "weapon",
+        "ref": "throw",
+        "category": "wrestling",
+        "rank": "B",
+        "level": 1,
+        "stats": {
+          "stance": "2H",
+          "minStr": 0,
+          "accuracy": null,
+          "power": 10,
+          "powerTable": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7
+          ],
+          "crit": 12,
+          "extraDamage": null,
+          "price": null
+        },
+        "grapplerOnly": true,
+        "targets": "bipedal only (not while using another movement mode, e.g. flying)",
+        "onHit": "target knocked prone",
+        "requires": "both hands empty or holding only Stance 1HW weapons",
+        "source": "CR I p279 (B-Rank Wrestling table, Punch/Kick/Throw notes p278); CR I p142-143 'Notes on Throw'"
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "NL4T3dVs1iY3A7jZ",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150394,
+    "modifiedTime": 1793203803754,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!hupSh63Q8C4Nlql3"
+}

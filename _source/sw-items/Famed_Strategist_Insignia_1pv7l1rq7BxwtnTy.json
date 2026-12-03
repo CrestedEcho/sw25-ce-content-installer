@@ -1,0 +1,137 @@
+{
+  "_id": "1pv7l1rq7BxwtnTy",
+  "name": "Famed Strategist Insignia",
+  "type": "item",
+  "img": "assets/sw25-content/items/famed-strategist-insignia.webp",
+  "folder": "CdXk4Ex5A8bFVlgW",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Insignia which maintains rank once (Details below)</p><p><strong>Price:</strong> 3,000 + 50 reputation<br><strong>Class:</strong> Tactician<br><strong>Equip:</strong> equip:Head, Neck, Back, R Hand, L Hand, Waist<br><strong>Appearance:</strong> Distinctively designed badge, approximately the size of a fist<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10</p><table><tr><th>Stance</th></tr><tr><td>Head, Neck, Back, R Hand, L Hand, Waist</td></tr></table><p>This item has the abilities of a Strategist Insignia.</p><p>Once per combat, a Tactician with a Famed Strategist Insignia may select a Stratagem of the same rank as the Stratagem used in the previous round when using the Stratagem for the current round, regardless of the type of the Stratagem.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 3000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Insignia which maintains rank once (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "10",
+      "shape": "Distinctively designed badge, approximately the size of a fist",
+      "create": "Magitech Civilization"
+    },
+    "isHonoritem": true,
+    "honor": 50
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "famed-strategist-insignia",
+      "key": "other/class-specific-items/famed-strategist-insignia",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "famed-strategist-insignia",
+        "path": "assets/sw25-content/items/famed-strategist-insignia.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/famed-strategist-insignia",
+        "name": "Famed Strategist Insignia",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:Head, Neck, Back, R Hand, L Hand, Waist",
+        "classRestriction": "Tactician",
+        "rank": null,
+        "price": {
+          "raw": "3,000 + 50 reputation",
+          "value": 3000,
+          "notForSale": false,
+          "reputation": 50
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "Head, Neck, Back, R Hand, L Hand, Waist"
+        },
+        "notes": "Insignia which maintains rank once (Details below)",
+        "appearance": "Distinctively designed badge, approximately the size of a fist",
+        "popularity": "10",
+        "itemClass": "Class-Specific Item",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L442"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "famed-strategist-insignia"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182295,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!1pv7l1rq7BxwtnTy"
+}

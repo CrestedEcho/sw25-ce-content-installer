@@ -1,0 +1,28 @@
+{
+  "_id": "sEiViKev1eF2Ury5",
+  "name": "Weapons: Two-Handed",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1800000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Weapons: Two-Handed",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716168725,
+    "modifiedTime": 1795421052305,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!sEiViKev1eF2Ury5"
+}

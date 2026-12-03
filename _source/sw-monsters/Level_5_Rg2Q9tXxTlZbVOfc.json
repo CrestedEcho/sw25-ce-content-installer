@@ -1,0 +1,28 @@
+{
+  "_id": "Rg2Q9tXxTlZbVOfc",
+  "name": "Level 5",
+  "type": "Actor",
+  "folder": "AvPqwa32eqprKqw9",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Magitech/Level 5",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402457,
+    "modifiedTime": 1794186402457,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Rg2Q9tXxTlZbVOfc"
+}

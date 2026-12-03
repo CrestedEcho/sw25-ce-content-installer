@@ -1,0 +1,95 @@
+{
+  "_id": "93937b9bbf393bd9",
+  "name": "Dhampir",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Children of forbidden love, born from an illicit affair between a Nosferatu father and a Humanoid mother. They are the very seldom seen juvenile form of a vampire. In most cases, they are born to Humanoid women, sired by Nosferatu men, and raised in Humanoid society. Therefore, their values and ways of thinking are very similar to those of their Humanoid counterparts. Although they generally look like their maternal race, their skin is pale, and their eyes glow red in the dark. They ignore the traits and tendencies of their mother's race, so as they grow older, they will seem strange to those around them. Although they do not suffer any serious consequences for not drinking blood like Nosferatu would, their instincts still drive them to drink blood, an urge they must resist for the rest of their lives to survive among Humanoids. Dhampirs reach adulthood at the age of 15 but do not physically age further. However, as they reach the age of around 300 years or so, they will die, and their corpses will turn to deadened wax. At this stage, there is a low probability the Dhampir will return to life a year later, \"awakening\" as a full-fledged Nosferatu. In most cases, though, the corpse does not awaken and becomes a Revenant. The blood of a Nosferatu will inhibit this awakening process, and by ingesting the blood, the Dhampir will be able to live their life to the fullest without turning to wax. Many Dhampirs, who want to live and die as Humanoids, choose to live as vampire hunters. Dhampirs possess excellent talent and aptitudes for both becoming warriors and mages, as well as a number of unique abilities. They are weak against sunlight and slow down in the sun.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d, C 2d+6, D 1d, E 2d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Dhampir can speak, read, and write Trade Common and one Regional Dialect.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.b57d7b1031f518d4]{Darkvision}, @UUID[Compendium.world.sw-races.Item.589613547034204f]{Bloodsucking Blessing}, @UUID[Compendium.world.sw-races.Item.c1bfd68207c3af16]{Abominable Blood}, @UUID[Compendium.world.sw-races.Item.80ad83d5375f688f]{Weakening}, @UUID[Compendium.world.sw-races.Item.865e0630173eeb52]{Abominable Blood (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.cae5b4007f6b3751]{Abominable Blood (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Barbarous Saga (WIP)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Barbarous Saga (WIP)",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d",
+      "str": "2d+6",
+      "vit": "1d",
+      "int": "2d",
+      "mnd": "1d"
+    },
+    "languages": "Dhampir can speak, read, and write Trade Common and one Regional Dialect.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.b57d7b1031f518d4",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.589613547034204f",
+        "name": "Bloodsucking Blessing",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.c1bfd68207c3af16",
+        "name": "Abominable Blood",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.80ad83d5375f688f",
+        "name": "Weakening",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.865e0630173eeb52",
+        "name": "Abominable Blood (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.cae5b4007f6b3751",
+        "name": "Abominable Blood (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Children of forbidden love, born from an illicit affair between a Nosferatu father and a Humanoid mother. They are the very seldom seen juvenile form of a vampire. In most cases, they are born to Humanoid women, sired by Nosferatu men, and raised in Humanoid society. Therefore, their values and ways of thinking are very similar to those of their Humanoid counterparts. Although they generally look like their maternal race, their skin is pale, and their eyes glow red in the dark. They ignore the traits and tendencies of their mother's race, so as they grow older, they will seem strange to those around them. Although they do not suffer any serious consequences for not drinking blood like Nosferatu would, their instincts still drive them to drink blood, an urge they must resist for the rest of their lives to survive among Humanoids. Dhampirs reach adulthood at the age of 15 but do not physically age further. However, as they reach the age of around 300 years or so, they will die, and their corpses will turn to deadened wax. At this stage, there is a low probability the Dhampir will return to life a year later, \"awakening\" as a full-fledged Nosferatu. In most cases, though, the corpse does not awaken and becomes a Revenant. The blood of a Nosferatu will inhibit this awakening process, and by ingesting the blood, the Dhampir will be able to live their life to the fullest without turning to wax. Many Dhampirs, who want to live and die as Humanoids, choose to live as vampire hunters. Dhampirs possess excellent talent and aptitudes for both becoming warriors and mages, as well as a number of unique abilities. They are weak against sunlight and slow down in the sun.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/dhampir-m.webp",
+      "female": "assets/sw25-content/races/dhampir-f.webp",
+      "f": "assets/sw25-content/races/dhampir-f.webp",
+      "m": "assets/sw25-content/races/dhampir-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dhampir",
+      "key": "races-v1/dhampir",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "dhampir",
+        "kind": "race",
+        "baseRace": "dhampir",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!93937b9bbf393bd9"
+}

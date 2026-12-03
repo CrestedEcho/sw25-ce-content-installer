@@ -1,0 +1,129 @@
+{
+  "_id": "I9EK1z62peGRjX4d",
+  "name": "Custom-Forged",
+  "type": "item",
+  "img": "assets/sw25-content/items/custom-forged.webp",
+  "folder": "kAMyFWSWddqv4EgO",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> For every ±1 of minimum strength, ±1 Power (up to ±3). CR II, p. 241</p><p><strong>Price:</strong> 300/1,000/3,000/6,000 per modifier<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 300,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "For every ±1 of minimum strength, ±1 Power (up to ±3). CR II, p. 241",
+    "isMagicitem": false,
+    "info": {
+      "category": "Weapon Enhancement",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "custom-forged",
+      "key": "weapons/weapon-enhancement/custom-forged",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "custom-forged",
+        "path": "assets/sw25-content/items/custom-forged.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/weapon-enhancement/custom-forged",
+        "name": "Custom-Forged",
+        "category": "weapons",
+        "subcategory": "weapon enhancement",
+        "weaponType": "weapon enhancement",
+        "equipSlot": "enhancement (applied to weapon)",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "300/1,000/3,000/6,000 per modifier",
+          "value": 300,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {},
+        "notes": "For every ±1 of minimum strength, ±1 Power (up to ±3). CR II, p. 241",
+        "innate": false,
+        "sourcePage": "weapons/weapon-and-armor-enhancements",
+        "sources": [
+          "weapons/weapon-and-armor-enhancements#L5"
+        ],
+        "tableCaption": "Weapon Enhancement List",
+        "iconSlug": "custom-forged"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187279,
+    "modifiedTime": 1793722885000,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!I9EK1z62peGRjX4d"
+}

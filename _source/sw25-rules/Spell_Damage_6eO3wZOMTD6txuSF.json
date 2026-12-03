@@ -1,0 +1,70 @@
+{
+  "_id": "6eO3wZOMTD6txuSF",
+  "name": "Spell Damage",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 7000,
+  "pages": [
+    {
+      "_id": "rtxM5uykF9nrkFDV",
+      "name": "Spell Damage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 169</em></p>\n<ul><li>\"Power X + Magic Power\": roll 2d on the power-table row X, then add Magic Power.</li><li><strong>Double 1s:</strong> no damage, and you gain 50 XP.</li><li><strong>Criticals</strong> happen at <strong>10</strong> unless the spell says otherwise. There's no crit if the target succeeded at resisting a Half spell. Double 1s on a follow-up roll keeps the damage so far, with no XP. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.ejLAz8atpilhq2gL]{Critical Hits}.</li><li>Spell damage is usually <strong>magical</strong>, so Defense doesn't apply. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.RQz6kkAyAbwQPu21]{Damage}.</li><li><strong>Several targets:</strong> one Spellcasting check, but <strong>roll damage separately</strong> for each target (the GM may allow a single roll for minor fights).</li></ul>\n<h2>Resistance: Half</h2>\n<ul><li>If they succeed at resisting, halve the Calculated Damage, <strong>rounding up</strong>.</li><li>Riders (e.g. [Cold Rain]'s −1 Evasion) are <strong>cancelled</strong>. Only the halved damage applies.</li><li>Damage <strong>increases</strong> such as weaknesses or item boosts are added <strong>after</strong> halving, so they aren't halved.</li><li>Stat changes that alter Magic Power count as Calculated Damage (they are halved and can be reduced).</li><li>Monster ability damage may be halved by Fortitude or Willpower instead, as listed.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829169,
+        "modifiedTime": 1793203829169,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!6eO3wZOMTD6txuSF.rtxM5uykF9nrkFDV"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "spell-damage",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "169"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207914,
+    "modifiedTime": 1793203829169,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!6eO3wZOMTD6txuSF"
+}

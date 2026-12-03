@@ -1,0 +1,135 @@
+{
+  "_id": "wzB1s6oZ41Si7fEp",
+  "name": "Replenishing Arrow Case",
+  "type": "item",
+  "img": "assets/sw25-content/items/replenishing-arrow-case.webp",
+  "folder": "oqo5bF8Xyocmj1Ia",
+  "sort": 1100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Arrows are automatically refilled with MP consumption (Details below) ※1</p><p><strong>Price:</strong> 600<br><strong>Equip:</strong> equip:Back, Waist, Other<br><strong>Appearance:</strong> Arrowhead engraved with words in the Magitech language<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>Back, Waist, Other</td></tr></table><p>The person equipped with this Arrow Case can automatically replenish it with arrows and quarrels by spending MP 3 points with Minor Action. When replenishing arrows or quarrels, arrows or quarrels needed should be selected from those carried in the character’s baggage, and they will be moved into this Arrow Case.</p><p>The number of arrows and quarrels that can enter the Arrow Case at one time is limited to 12 and can be replenished up to this number.</p><p>No matter how many arrows or quarrels character refills, the MP consumption remains the same. It is possible to make room in the Arrow Case by removing and discarding unneeded arrows and quarrels before replenishing (this can be done with Minor Action).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 600,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Arrows are automatically refilled with MP consumption (Details below) ※1",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "8",
+      "shape": "Arrowhead engraved with words in the Magitech language",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "replenishing-arrow-case",
+      "key": "other/class-specific-items/replenishing-arrow-case",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "replenishing-arrow-case",
+        "path": "assets/sw25-content/items/replenishing-arrow-case.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/replenishing-arrow-case",
+        "name": "Replenishing Arrow Case",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:Back, Waist, Other",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "600",
+          "value": 600,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "Back, Waist, Other"
+        },
+        "notes": "Arrows are automatically refilled with MP consumption (Details below) ※1",
+        "appearance": "Arrowhead engraved with words in the Magitech language",
+        "popularity": "8",
+        "itemClass": "Class-Specific Items",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L252"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "replenishing-arrow-case"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182292,
+    "modifiedTime": 1793722875389,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!wzB1s6oZ41Si7fEp"
+}

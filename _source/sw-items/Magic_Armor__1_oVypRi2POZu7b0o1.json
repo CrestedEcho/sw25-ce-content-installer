@@ -1,0 +1,131 @@
+{
+  "_id": "oVypRi2POZu7b0o1",
+  "name": "Magic Armor +1",
+  "type": "item",
+  "img": "assets/sw25-content/items/magic-armor.webp",
+  "folder": "galbYonq1U2W3ecy",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> +1 Defense. Not available for SS Armor. CR II, p. 243</p><p><strong>Price:</strong> 5,000/10,000/20,000/—<br><strong>Equip:</strong> enhancement (applied to armor)</p><table><tr><th>Applicable</th></tr><tr><td>Nonmetallic Armor, Metal Armor</td></tr></table><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Armor Enhancement List (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 5000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "+1 Defense. Not available for SS Armor. CR II, p. 243",
+    "isMagicitem": false,
+    "info": {
+      "category": "Armor Enhancement",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magic-armor-1",
+      "key": "weapons/armor-enhancement/magic-armor-1",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magic-armor",
+        "path": "assets/sw25-content/items/magic-armor.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/armor-enhancement/magic-armor-1",
+        "name": "Magic Armor +1",
+        "category": "weapons",
+        "subcategory": "armor enhancement",
+        "weaponType": "armor enhancement",
+        "equipSlot": "enhancement (applied to armor)",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "5,000/10,000/20,000/—",
+          "value": 5000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Applicable": "Nonmetallic Armor, Metal Armor"
+        },
+        "notes": "+1 Defense. Not available for SS Armor. CR II, p. 243",
+        "innate": false,
+        "sourcePage": "weapons/weapon-and-armor-enhancements",
+        "sources": [
+          "weapons/weapon-and-armor-enhancements#L51"
+        ],
+        "tableCaption": "Armor Enhancement List",
+        "iconSlug": "magic-armor"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187282,
+    "modifiedTime": 1793722885001,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!oVypRi2POZu7b0o1"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "CdXk4Ex5A8bFVlgW",
+  "name": "Tactician",
+  "type": "Item",
+  "folder": "9Ywj4q34k12j8ujN",
+  "sorting": "m",
+  "sort": 1700000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Class-specific Items/Tactician",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716157883,
+    "modifiedTime": 1793716157883,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!CdXk4Ex5A8bFVlgW"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "yEldHWxOvQUQrVTd",
+  "name": "Tidan",
+  "flags": {
+    "sw25-ce": {
+      "slug": "tidan",
+      "rank": "ancient",
+      "data": {
+        "slug": "tidan",
+        "name": "Tidan",
+        "title": "God of the Sun",
+        "rank": "ancient",
+        "sword": "first",
+        "domain": "God of the Sun",
+        "holySymbol": "a medallion with a shining sun ring motif",
+        "alignmentRaceNotes": "Many followers among farmers and other producers; worshipped by judges and guards.",
+        "sayings": [
+          "Like the sun, live a fair and just life.",
+          "Strength to the weak, warning to the proud, peace to the dead.",
+          "Promises made in love and trust must never be broken."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Sunlight",
+            "slug": "sunlight",
+            "description": "Illuminate a 20-meter radius with light",
+            "ref": "divine-tidan/sunlight"
+          },
+          {
+            "level": 4,
+            "name": "Ray",
+            "slug": "ray",
+            "description": "Deals Power 10 damage, Undead +3",
+            "ref": "divine-tidan/ray"
+          },
+          {
+            "level": 7,
+            "name": "Fine Weather",
+            "slug": "fine-weather",
+            "description": "Clears the weather in the area",
+            "ref": "divine-tidan/fine-weather"
+          },
+          {
+            "level": 10,
+            "name": "Daybreak",
+            "slug": "daybreak",
+            "description": "Creates a light ball and illuminates surroundings in a 30-meter radius",
+            "ref": "divine-tidan/daybreak"
+          },
+          {
+            "level": 13,
+            "name": "Evangel",
+            "slug": "evangel",
+            "description": "Removes Poison-, Disease-, Curse-, and Psychic-type effects",
+            "ref": "divine-tidan/evangel"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p325. Rank/sword and spells: Magus Arts p109 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "czwKdObCRTnajnQR",
+      "name": "Tidan",
+      "type": "text",
+      "text": {
+        "content": "<p>God of the Sun. God of the Sun. Holy symbol: a medallion with a shining sun ring motif. Many followers among farmers and other producers; worshipped by judges and guards.</p><ul><li>Like the sun, live a fair and just life.</li><li>Strength to the weak, warning to the proud, peace to the dead.</li><li>Promises made in love and trust must never be broken.</li></ul><p>Special spells: Lv2 Sunlight, Lv4 Ray, Lv7 Fine Weather, Lv10 Daybreak, Lv13 Evangel</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!yEldHWxOvQUQrVTd.czwKdObCRTnajnQR"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172016,
+    "modifiedTime": 1793203821909,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!yEldHWxOvQUQrVTd"
+}

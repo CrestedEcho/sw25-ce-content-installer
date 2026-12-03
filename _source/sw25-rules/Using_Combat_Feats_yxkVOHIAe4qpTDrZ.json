@@ -1,0 +1,70 @@
+{
+  "_id": "yxkVOHIAe4qpTDrZ",
+  "name": "Using Combat Feats",
+  "folder": "CB7KT9GQqYSLy5Hq",
+  "sort": 4000,
+  "pages": [
+    {
+      "_id": "9zM8fVCaW6wye01m",
+      "name": "Using Combat Feats",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 181</em></p>\n<table><thead><tr><th>Kind</th><th>How it works</th></tr></thead><tbody><tr><td><strong>Passive</strong></td><td>Always on</td></tr><tr><td><strong>Major Action</strong></td><td>Uses your Major Action, so no weapon attack or Major spell that turn. Several are possible only if you somehow have several Major Actions.</td></tr><tr><td><strong>Active</strong></td><td>Declared. <strong>Only one per turn</strong>, even with extra Major Actions.</td></tr></tbody></table>\n<h2>Active feats</h2>\n<ul><li><strong>Tied to an action</strong> (e.g. [Power Strike I], [Violentcast I]): declare it just before the Accuracy or Spellcasting roll. Once you've rolled, it's too late. It affects that action only.</li><li><strong>1-round feats</strong> (e.g. [Infight I], @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.zAqiJ09Uxgtfi9kZ]{Cover I}): declare when the feat allows (by default, anytime in your turn). They last until the start of your next turn. △ feats declared in Combat Preparation end when your first turn ends.</li><li><strong>Risk</strong> always lasts 1 round (until your next turn), however long the effect lasts. E.g. [Power Strike I]: +4 damage on one attack, −2 Evasion for the round.</li><li>A penalty listed as an <strong>Effect</strong> (e.g. [Decoy Attack I]'s −2 Accuracy) applies only to that one action.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829183,
+        "modifiedTime": 1793203829183,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!yxkVOHIAe4qpTDrZ.9zM8fVCaW6wye01m"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "using-combat-feats",
+      "chapter": "05-character-growth",
+      "source": "Core Rulebook I",
+      "page": "181"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207921,
+    "modifiedTime": 1793203829183,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!yxkVOHIAe4qpTDrZ"
+}

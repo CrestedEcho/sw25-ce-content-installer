@@ -1,0 +1,814 @@
+{
+  "_id": "xSfQSlauSi7Pxw5J",
+  "name": "Desert Scorpion",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/desert-scorpion-portrait.webp",
+  "prototypeToken": {
+    "name": "Desert Scorpion",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/desert-scorpion-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "tO1RMkYoghbrpVD7",
+      "name": "Poison Stinger, 100G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (100G, material card Red A).</p><p>Dropped by: Androscorpion.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "100",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "poison-stinger-100g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.dEzhstLpQ3DfGPdR",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402991,
+        "modifiedTime": 1794186402991,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!xSfQSlauSi7Pxw5J.tO1RMkYoghbrpVD7"
+    },
+    {
+      "_id": "ArjVoWEgfc8Fl1O7",
+      "name": "Fine Scorpion Shell, 250G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (250G, material card Red A).</p><p>Dropped by: Desert Scorpion</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "250",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "fine-scorpion-shell-250g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.tSzlu2I9R2Uy6jNh",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402991,
+        "modifiedTime": 1794186402991,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!xSfQSlauSi7Pxw5J.ArjVoWEgfc8Fl1O7"
+    },
+    {
+      "_id": "afBMYpZtqUvPYrth",
+      "name": "Large Scorpion Shell, 2200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (2200G, material card Red S).</p><p>Dropped by: Desert Scorpion</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "2200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red S"
+          },
+          "monsterLoot": {
+            "key": "large-scorpion-shell-2200g-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.H1x3aMk2aTB8BpgO",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402991,
+        "modifiedTime": 1794186402991,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!xSfQSlauSi7Pxw5J.afBMYpZtqUvPYrth"
+    }
+  ],
+  "effects": [],
+  "folder": "2cIedmnKbJDSt2vr",
+  "sort": 2000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 11,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 11,
+      "reputation": 17,
+      "weakness": 20,
+      "weakPoint": "Physical Damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 18,
+      "movement": {
+        "ground": 25,
+        "groundMode": "Many Legs",
+        "other": 10,
+        "otherMode": "in sand"
+      },
+      "fortitude": {
+        "value": 15,
+        "fixed": 22
+      },
+      "willpower": {
+        "value": 12,
+        "fixed": 19
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Body (Jaw)",
+          "count": 1,
+          "accuracy": {
+            "value": 13,
+            "fixed": 20
+          },
+          "damage": "2d+12",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 10,
+          "hp": 103,
+          "hpValue": null,
+          "mp": 16,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Right (Pincer)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 12,
+            "fixed": 19
+          },
+          "defense": 9,
+          "hp": 78,
+          "hpValue": null,
+          "mp": 12,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Left (Pincer)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 12,
+            "fixed": 19
+          },
+          "defense": 9,
+          "hp": 78,
+          "hpValue": null,
+          "mp": 12,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Tail (Tail)",
+          "count": 1,
+          "accuracy": {
+            "value": 16,
+            "fixed": 23
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 11,
+            "fixed": 18
+          },
+          "defense": 8,
+          "hp": 71,
+          "hpValue": null,
+          "mp": 11,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 4,
+      "coreParts": "Body (Jaw)",
+      "uniqueSkills": [
+        {
+          "name": "Many Legs",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It is not subject to penalties due to poor footing.</p>"
+        },
+        {
+          "name": "Hide in the Sand",
+          "tags": [
+            "passive"
+          ],
+          "part": "Body (Jaw)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the character approaches within 15 meters of Desert Scorpion, if they fail the Danger Sense check with target number 18, they will receive a surprise attack (see CR I, p. 144).</p>"
+        },
+        {
+          "name": "Dusting Sand",
+          "tags": [
+            "minor"
+          ],
+          "part": "Body (Jaw)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>For 10 seconds (1 round), all attacks against all sections of this monster have a -1 penalty on Accuracy checks against them and Evasion checks against attacks from them. Characters with Magic perception are not affected by this.</p><p>To use its ability, 5 points of HP must be consumed.</p><p>Right Pincer/Left Pincer</p>"
+        },
+        {
+          "name": "Decoy Attack II",
+          "tags": [
+            "declared"
+          ],
+          "part": "Body (Jaw)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It gains -2 to Accuracy checks, but the damage is increased by +8 on hit.</p><p>If the declared attack is evaded, the enemy receives a -2 penalty to Evasion checks for the next 10 seconds (1 round). This effect is cumulative up to -8 but is lost if the target fails an Evasion check even once.</p>"
+        },
+        {
+          "name": "Dead Angle Attack",
+          "tags": [
+            "passive"
+          ],
+          "part": "Tail (Tail)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the Body section is the target of a melee attack, an Accuracy check by Tail can be performed instead of an Evasion check of the Body section. See [Counter] for the detail of the process, CR II, p. 209. In failure, the Body section suffers damage as with [Counter] feat.</p><p>This ability can only be used once per 10 seconds (1 round).</p>"
+        },
+        {
+          "name": "Poison",
+          "tags": [
+            "passive"
+          ],
+          "part": "Tail (Tail)",
+          "check": {
+            "value": 13,
+            "fixed": 20
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>If the Tail attack inflicts 1 or more applied damage, it inflicts 10 Poison magic damage to the target.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Poison Stinger",
+          "price": 100,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.dEzhstLpQ3DfGPdR"
+        },
+        {
+          "roll": "2-11",
+          "min": 2,
+          "max": 11,
+          "always": false,
+          "item": "Fine Scorpion Shell",
+          "price": 250,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.tSzlu2I9R2Uy6jNh"
+        },
+        {
+          "roll": "12+",
+          "min": 12,
+          "max": null,
+          "always": false,
+          "item": "Large Scorpion Shell",
+          "price": 2200,
+          "materialCard": "Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.H1x3aMk2aTB8BpgO"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a giant scorpion that inhabits the deserts of the Alframe continent. Its body length, including the tail, exceeds 10 meters.</p><p>These lords of the desert usually lurk in the depths of the sand. When it recognizes an intruder in its territory, it approaches the intruder from the sand and kills it with a single strike of its deadly tail.</p><p>The shells are valuable as armor and building materials. Still, few people attempt to kill a living Desert Scorpion to steal it, instead obtaining it by searching for its rotting carcass in the desert or by picking up anything that falls by chance.</p>",
+      "source": "Wiki: Desert Scorpion. CR III p. 351",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five senses",
+      "disposition": "Hungry",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Desert"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 25
+    },
+    "description": "<p>This is a giant scorpion that inhabits the deserts of the Alframe continent. Its body length, including the tail, exceeds 10 meters.</p><p>These lords of the desert usually lurk in the depths of the sand. When it recognizes an intruder in its territory, it approaches the intruder from the sand and kills it with a single strike of its deadly tail.</p><p>The shells are valuable as armor and building materials. Still, few people attempt to kill a living Desert Scorpion to steal it, instead obtaining it by searching for its rotting carcass in the desert or by picking up anything that falls by chance.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "desert-scorpion",
+      "data": {
+        "slug": "desert-scorpion",
+        "name": "Desert Scorpion",
+        "type": "monster",
+        "level": 11,
+        "baseSlug": "desert-scorpion",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "desert-scorpion.md",
+        "portrait": "desert-scorpion-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402991,
+    "modifiedTime": 1794186403030,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!xSfQSlauSi7Pxw5J"
+}

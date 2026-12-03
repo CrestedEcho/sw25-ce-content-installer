@@ -1,0 +1,27 @@
+{
+  "_id": "Dtf2XAq0RZb55Vjw",
+  "name": "Common",
+  "type": "Item",
+  "folder": "8tUMmAYfBw0Am2Vx",
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Common"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909080945,
+    "modifiedTime": 1792909080945,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Dtf2XAq0RZb55Vjw"
+}

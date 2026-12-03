@@ -1,0 +1,135 @@
+{
+  "_id": "yPx3SvuABH0EsgmC",
+  "name": "Apothecary's Tools",
+  "type": "item",
+  "img": "assets/sw25-content/items/apothecarys-tools.webp",
+  "folder": "E4ifPXVVgQEqaQ7j",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Stabilizes herb recovery (1d+4 on Power Table roll) (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Ranger<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Boxes containing various instruments, bandages, etc.<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>When attempting to recover HP or MP with herbs, the user can use this item to roll 1d+4 on the Power Table instead of 2d. There is no effect if they do not use the Power table while using herbs.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Stabilizes herb recovery (1d+4 on Power Table roll) (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "0",
+      "shape": "Boxes containing various instruments, bandages, etc.",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "apothecarys-tools",
+      "key": "other/class-specific-items/apothecarys-tools",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "apothecarys-tools",
+        "path": "assets/sw25-content/items/apothecarys-tools.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/apothecarys-tools",
+        "name": "Apothecary's Tools",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:2H",
+        "classRestriction": "Ranger",
+        "rank": null,
+        "price": {
+          "raw": "200",
+          "value": 200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "2H"
+        },
+        "notes": "Stabilizes herb recovery (1d+4 on Power Table roll) (Details below)",
+        "appearance": "Boxes containing various instruments, bandages, etc.",
+        "popularity": "0",
+        "itemClass": "Class-Specific Items",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L322"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "apothecarys-tools"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182294,
+    "modifiedTime": 1793722875389,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!yPx3SvuABH0EsgmC"
+}

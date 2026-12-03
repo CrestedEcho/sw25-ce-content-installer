@@ -1,0 +1,27 @@
+{
+  "_id": "qufDAvqjrW53dZq3",
+  "name": "Level 2",
+  "type": "Item",
+  "folder": "Dtf2XAq0RZb55Vjw",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Common/Level 2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909129727,
+    "modifiedTime": 1792909129727,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!qufDAvqjrW53dZq3"
+}

@@ -1,0 +1,208 @@
+{
+  "_id": "6XCCesTGWuBR0J2n",
+  "name": "Sport Magitech Car",
+  "type": "item",
+  "img": "assets/sw25-content/items/magitech-car.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 1400,
+  "system": {
+    "description": "<p><strong>Price:</strong> 45,000G/3,500G<br><strong>Purchase / rental:</strong> 45000G / 3500G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 9 - 11<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Magic Damage +3 pts.</td><td>25</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>9</td><td>Slam (Right)</td><td>12</td><td>2d+13</td><td>11</td><td>12</td><td>105</td><td>-</td><td>13</td><td>13</td></tr><tr><td></td><td>None (Left)</td><td>12</td><td>2d+13</td><td>11</td><td>12</td><td>105</td><td>-</td><td>-</td><td>-</td></tr><tr><td>10</td><td>Slam (Right)</td><td>14</td><td>2d+14</td><td>12</td><td>12</td><td>105</td><td>-</td><td>13</td><td>13</td></tr><tr><td></td><td>None (Left)</td><td>14</td><td>2d+14</td><td>12</td><td>12</td><td>105</td><td>-</td><td>-</td><td>-</td></tr><tr><td>11</td><td>Slam (Right)</td><td>15</td><td>2d+16</td><td>13</td><td>12</td><td>105</td><td>-</td><td>13</td><td>13</td></tr><tr><td></td><td>None (Left)</td><td>15</td><td>2d+16</td><td>13</td><td>12</td><td>105</td><td>-</td><td>-</td><td>-</td></tr></table><p>This is high-end Magitech Car. It has more firepower and durability than the original Magitech Car, and is more capable of protecting the jockey.</p><p>A small seat is attached to the left half of the body to carry others. The passenger is carried in the open, but with little swaying and comfort.</p><p><small>Source: SW2.5 wiki mounts/sport-magitech-car - Sport Magitech Car (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 45000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sport-magitech-car",
+      "key": "mounts/magitech-mount/sport-magitech-car",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magitech-car",
+        "path": "assets/sw25-content/items/magitech-car.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/sport-magitech-car",
+        "name": "Sport Magitech Car",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 9 - 11",
+        "price": {
+          "raw": "45,000G/3,500G",
+          "value": 45000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 45000,
+          "rental": 3500
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Magic Damage +3 pts.",
+          "Movement Speed": "25"
+        },
+        "levelTable": [
+          {
+            "Level": "9",
+            "F Style": "Slam (Right)",
+            "Accuracy": "12",
+            "Damage": "2d+13",
+            "Evasion": "11",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "-",
+            "Fort": "13",
+            "Will": "13"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "12",
+            "Damage": "2d+13",
+            "Evasion": "11",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "10",
+            "F Style": "Slam (Right)",
+            "Accuracy": "14",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "-",
+            "Fort": "13",
+            "Will": "13"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "14",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "11",
+            "F Style": "Slam (Right)",
+            "Accuracy": "15",
+            "Damage": "2d+16",
+            "Evasion": "13",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "-",
+            "Fort": "13",
+            "Will": "13"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "15",
+            "Damage": "2d+16",
+            "Evasion": "13",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/sport-magitech-car",
+        "sources": [
+          "mounts/sport-magitech-car#L5"
+        ],
+        "tableCaption": "Sport Magitech Car",
+        "iconSlug": "magitech-car",
+        "iconVariant": "sport"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188490,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!6XCCesTGWuBR0J2n"
+}

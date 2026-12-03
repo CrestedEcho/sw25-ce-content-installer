@@ -1,0 +1,135 @@
+{
+  "_id": "qyhz1QgBDAdNpOwc",
+  "name": "Great Daemon's Crystallized Blood Plate",
+  "type": "item",
+  "img": "assets/sw25-content/items/great-daemons-crystallized-blood-plate.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 3100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Determines the threat level of the Shallow Abyss (Details below)</p><p><strong>Price:</strong> 6,400<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Red and black disks decorated with magic characters<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>It is a disk of solidified Daemon's Blood that resonates with the threat lurking inside the Shallow Abyss. It can be held up near the Shallow Abyss with a Major Action and is used by chanting the password. The user needs to roll 2d + Adventurer level + Intelligence modifier to obtain the success value. On the other hand, the GM determines the threat level of the Shallow Abyss (generally, the monster level of the strongest monster lurking in the area is appropriate) and then adds the threat level to 2d to obtain the success value. In this case, there is no automatic success on the GM side; in the case of double 6s, add 12 to the success value.</p><p>The success values are compared, and if there is a tie or the success value of the plate's user party is higher, the threat level is known. The item itself remains in the user's possession without being destroyed.</p><p>If the GM's side is higher, the disk is destroyed, and the user must simultaneously take the difference in success value as fixed damage to HP and MP. The threat level is not directly known (but when GM calculates the success value, some approximation can be made).</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 6400,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Determines the threat level of the Shallow Abyss (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "Red and black disks decorated with magic characters",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "great-daemons-crystallized-blood-plate",
+      "key": "other/adventure-tools/great-daemons-crystallized-blood-plate",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "great-daemons-crystallized-blood-plate",
+        "path": "assets/sw25-content/items/great-daemons-crystallized-blood-plate.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/great-daemons-crystallized-blood-plate",
+        "name": "Great Daemon's Crystallized Blood Plate",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "6,400",
+          "value": 6400,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Determines the threat level of the Shallow Abyss (Details below)",
+        "appearance": "Red and black disks decorated with magic characters",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L114"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "great-daemons-crystallized-blood-plate"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182287,
+    "modifiedTime": 1793722875385,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!qyhz1QgBDAdNpOwc"
+}

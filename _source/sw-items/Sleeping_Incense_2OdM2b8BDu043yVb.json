@@ -1,0 +1,142 @@
+{
+  "_id": "2OdM2b8BDu043yVb",
+  "name": "Sleeping Incense",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/sleeping-incense.webp",
+  "folder": "tvXMTgFxxCY21dTf",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Increased HP recovery from sleep (Details below)</p><p><strong>Price:</strong> 220<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Miffed incense<br><strong>Item class:</strong> Chemicals<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>If the user sleeps while burning this incense, the HP recovery (as a percentage of the maximum HP) will increase per 3 hours of sleep. The amount of increase depends on the success value of the Ranger Technique Check of the character who uses this incense (automatic success is based on the +5 rule). The incense is effective on all characters within a 10 meter radius.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 220,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Increased HP recovery from sleep (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Chemicals",
+      "popularity": "8",
+      "shape": "Miffed incense",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sleeping-incense",
+      "key": "consumables/chemical/sleeping-incense",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sleeping-incense",
+        "path": "assets/sw25-content/items/sleeping-incense.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/chemical/sleeping-incense",
+        "name": "Sleeping Incense",
+        "category": "consumables",
+        "subcategory": "chemical",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "220",
+          "value": 220,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Increased HP recovery from sleep (Details below)",
+        "appearance": "Miffed incense",
+        "popularity": "8",
+        "itemClass": "Chemicals",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L41",
+          "consumables/herbs-potions-chemicals-repair-tools#L203"
+        ],
+        "tableCaption": "Chemicals",
+        "iconSlug": "sleeping-incense"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181153,
+    "modifiedTime": 1793722872575,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!2OdM2b8BDu043yVb"
+}

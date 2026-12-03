@@ -1,0 +1,123 @@
+{
+  "_id": "JVWcVBbPodOG8g8y",
+  "name": "Furusil",
+  "flags": {
+    "sw25-ce": {
+      "slug": "furusil",
+      "rank": "minor",
+      "data": {
+        "slug": "furusil",
+        "name": "Furusil",
+        "title": "Goddess of Wind and Rain",
+        "rank": "minor",
+        "sword": "first",
+        "domain": "Goddess of Wind and Rain",
+        "holySymbol": "swirling rain clouds",
+        "alignmentRaceNotes": "Many Elves and Humans, and many Lykan and Meria followers.",
+        "sayings": [
+          "Live like the wind, like the rain, and never stop.",
+          "Change is the key to growth.",
+          "After the storm comes fertility. After despair comes hope."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Wind Circulation",
+            "slug": "wind-circulation",
+            "description": "Generates a gentle breeze that keeps the temperature to an appropriate level",
+            "ref": "divine-furusil/wind-circulation"
+          },
+          {
+            "level": 4,
+            "name": "Cold Rain",
+            "slug": "cold-rain",
+            "description": "Deals Power 10 damage, Evasion -1",
+            "ref": "divine-furusil/cold-rain"
+          },
+          {
+            "level": 7,
+            "name": "Three Storms",
+            "slug": "three-storms",
+            "description": "Deals Power 10 damage; damage increases if 2+ Sections",
+            "ref": "divine-furusil/three-storms"
+          },
+          {
+            "level": 10,
+            "name": "Storm Friend",
+            "slug": "storm-friend",
+            "description": "Increases or reduces Water/Ice and Wind-Type damage",
+            "ref": "divine-furusil/storm-friend"
+          },
+          {
+            "level": 13,
+            "name": "Cyclone",
+            "slug": "cyclone",
+            "description": "Deals Power 40 damage",
+            "ref": "divine-furusil/cyclone"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p328. Rank/sword and spells: Magus Arts p118 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "BUiDlFIE3uK6mePC",
+      "name": "Furusil",
+      "type": "text",
+      "text": {
+        "content": "<p>Goddess of Wind and Rain. Goddess of Wind and Rain. Holy symbol: swirling rain clouds. Many Elves and Humans, and many Lykan and Meria followers.</p><ul><li>Live like the wind, like the rain, and never stop.</li><li>Change is the key to growth.</li><li>After the storm comes fertility. After despair comes hope.</li></ul><p>Special spells: Lv2 Wind Circulation, Lv4 Cold Rain, Lv7 Three Storms, Lv10 Storm Friend, Lv13 Cyclone</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!JVWcVBbPodOG8g8y.BUiDlFIE3uK6mePC"
+    }
+  ],
+  "folder": "huHjZZ3R3fWm1gVy",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172005,
+    "modifiedTime": 1793203821904,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!JVWcVBbPodOG8g8y"
+}

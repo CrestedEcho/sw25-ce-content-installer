@@ -1,0 +1,705 @@
+{
+  "_id": "PZP7Soh1E9VZ7tbQ",
+  "name": "Druid",
+  "flags": {
+    "sw25-ce": {
+      "slug": "druid",
+      "data": {
+        "slug": "druid",
+        "name": "Druid",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Druid (Major). ML p. 16, p. 53",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting for metal armor",
+          "shield": "none",
+          "other": "Must vocalize and hold a Staff of the Sacred Tree in one hand; Limited Move only when casting. No special language.",
+          "races_excluded": [
+            "runefolk"
+          ]
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "nature"
+            ]
+          }
+        ],
+        "description": "Caster of Nature Magic with help of animal and plant spirits; attack spells deal magical damage that cannot be resisted. Casts any Nature spell of Druid level or lower.",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          }
+        ],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "canine-perception",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "surrounding-attackers",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "wing-flyer",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "wolfs-bite",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "bad-steam",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "natural-power",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "pigeon-mail",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "water-dweller",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "anaconda-constrictor",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "nature-master",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "sharp-attacker",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "thorn-bash",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "big-defender-dinos",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "freezing-breath",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "multiple-actor-giant-crab",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "poison-spread",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "rare-runner",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "reproducer-bloody-petal",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "sharp-eye-tiger",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "stubborn-survivor",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "crimson-fang",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-protector",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "pack-camouflage",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "petrovenom",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "fossil-absorber",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "kong-smash",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "peaceful-nature",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "sharp-eye-giant-eagle",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "big-defender-sea-serpent",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "cold-protector",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "eagle-vision",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "multiple-actor-crash-bear",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "boar-rush",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "light-trapper",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "noisy-disturbance",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "wing-flyer-ii",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "chilling-breath",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "marsavra-smash",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "plant-regrowth",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "reproducer-living-tree",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "big-defender-hydra",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "hallucinogenic-spores",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "hollow-tree-gate",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "poisonous-attacker",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "cryo-bolt",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "exhaustive-sucking",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "mind-protector",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "natural-power-ii",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "beam-strike",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "lunar-attack",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "natures-reprisal",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "plants-gift",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "big-defender-roc",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "big-flight",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "suppressing-gaze",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "violent-storm",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "blaze-shower",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "double-stomp",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "natural-haven",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "purification-wave",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Nature) = Druid level + INT mod and MP += 3 x Druid level (sheet already does both; no rule). Big Defender / Multiple Actor / Plants Gift need target with Symbol of Beneficence.",
+        "exptableSource": "Monstrous Lore p10 (PDF): Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Caster of Nature Magic with help of animal and plant spirits; attack spells deal magical damage that cannot be resisted. Casts any Nature spell of Druid level or lower.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "canine-perception",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "surrounding-attackers",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "wing-flyer",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "wolfs-bite",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "bad-steam",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "natural-power",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "pigeon-mail",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "water-dweller",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "anaconda-constrictor",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "nature-master",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "sharp-attacker",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "thorn-bash",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "big-defender-dinos",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "freezing-breath",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "multiple-actor-giant-crab",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "poison-spread",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "rare-runner",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "reproducer-bloody-petal",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "sharp-eye-tiger",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "stubborn-survivor",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "crimson-fang",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-protector",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "pack-camouflage",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "petrovenom",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "fossil-absorber",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "kong-smash",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "peaceful-nature",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "sharp-eye-giant-eagle",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "big-defender-sea-serpent",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "cold-protector",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "eagle-vision",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "multiple-actor-crash-bear",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "boar-rush",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "light-trapper",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "noisy-disturbance",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "wing-flyer-ii",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "chilling-breath",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "marsavra-smash",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "plant-regrowth",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "reproducer-living-tree",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "big-defender-hydra",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "hallucinogenic-spores",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "hollow-tree-gate",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "poisonous-attacker",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "cryo-bolt",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "exhaustive-sucking",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "mind-protector",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "natural-power-ii",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "beam-strike",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "lunar-attack",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "natures-reprisal",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "plants-gift",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "big-defender-roc",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "big-flight",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "suppressing-gaze",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "violent-storm",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "blaze-shower",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "double-stomp",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "natural-haven",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "purification-wave",
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.12-test",
+    "createdTime": 1792906150391,
+    "modifiedTime": 1793203803751,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!PZP7Soh1E9VZ7tbQ"
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "6S2NpCLf2RthmnhA",
+  "name": "Dragon Arrow/Quarrel",
+  "type": "item",
+  "img": "assets/sw25-content/items/arrow.webp",
+  "folder": "6W3umQLcmOssWbNv",
+  "sort": 2300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Deals Fire magic damage in \"Area: Line\". Always recoverable. (Details below)</p><p><strong>Price:</strong> 44,800<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Ordinary arrow or quarrel<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><table><tr><th>Weapon</th></tr><tr><td>Bow, Crossbow</td></tr></table><p>Ammunition that can be shot with a Bow or Crossbow. This arrow or quarrel affects all in Area: Line. The damage is Fire magic damage.</p><p>If the user has the combat feat [Targeting], for each character in the skirmish, they can arbitrarily choose to exclude the character from the effect.</p><p>This arrow or quarrel can be recovered and reused after each shot.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 44800,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Deals Fire magic damage in \"Area: Line\". Always recoverable. (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Ammunition",
+      "popularity": "8",
+      "shape": "Ordinary arrow or quarrel",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dragon-arrow-quarrel",
+      "key": "weapons/ammunition/dragon-arrow-quarrel",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "arrow",
+        "path": "assets/sw25-content/items/arrow.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/ammunition/dragon-arrow-quarrel",
+        "name": "Dragon Arrow/Quarrel",
+        "category": "weapons",
+        "subcategory": "ammunition",
+        "weaponType": "ammunition",
+        "equipSlot": "ammo",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "44,800",
+          "value": 44800,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Weapon": "Bow, Crossbow"
+        },
+        "notes": "Deals Fire magic damage in \"Area: Line\". Always recoverable. (Details below)",
+        "appearance": "Ordinary arrow or quarrel",
+        "popularity": "8",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "weapons/ammunition",
+        "sources": [
+          "weapons/ammunition#L3",
+          "weapons/ammunition#L249"
+        ],
+        "tableCaption": "Ammunition",
+        "iconSlug": "arrow",
+        "iconVariant": "dragon arrow"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183931,
+    "modifiedTime": 1793722881032,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!6S2NpCLf2RthmnhA"
+}

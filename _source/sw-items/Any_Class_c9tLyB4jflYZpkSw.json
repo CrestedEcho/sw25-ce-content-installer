@@ -1,0 +1,28 @@
+{
+  "_id": "c9tLyB4jflYZpkSw",
+  "name": "Any Class",
+  "type": "Item",
+  "folder": "rbUY7rVqLXmg1Hwq",
+  "sorting": "m",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Back/Any Class",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716142942,
+    "modifiedTime": 1793716142942,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!c9tLyB4jflYZpkSw"
+}

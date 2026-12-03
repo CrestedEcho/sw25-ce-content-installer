@@ -1,0 +1,142 @@
+{
+  "_id": "omeiALlK716se7uh",
+  "name": "ChlorOxygen",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/chloroxygen.webp",
+  "folder": "tvXMTgFxxCY21dTf",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Rarely results in high recovery with medicinal herbs (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Powder in a bottle<br><strong>Item class:</strong> Chemicals<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This chemical is used and consumed at the same time as trying to restore HP or MP with herbs (herbs only, potions are not affected). When using the Power Table, the roll gains Critical Threshold 10 and can become critical.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 50,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Rarely results in high recovery with medicinal herbs (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Chemicals",
+      "popularity": "0",
+      "shape": "Powder in a bottle",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "chloroxygen",
+      "key": "consumables/chemical/chloroxygen",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "chloroxygen",
+        "path": "assets/sw25-content/items/chloroxygen.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/chemical/chloroxygen",
+        "name": "ChlorOxygen",
+        "category": "consumables",
+        "subcategory": "chemical",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "50",
+          "value": 50,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Rarely results in high recovery with medicinal herbs (Details below)",
+        "appearance": "Powder in a bottle",
+        "popularity": "0",
+        "itemClass": "Chemicals",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L41",
+          "consumables/herbs-potions-chemicals-repair-tools#L188"
+        ],
+        "tableCaption": "Chemicals",
+        "iconSlug": "chloroxygen"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181152,
+    "modifiedTime": 1793722872575,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!omeiALlK716se7uh"
+}

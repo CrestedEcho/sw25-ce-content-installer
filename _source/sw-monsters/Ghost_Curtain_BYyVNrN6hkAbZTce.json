@@ -1,0 +1,759 @@
+{
+  "_id": "BYyVNrN6hkAbZTce",
+  "name": "Ghost Curtain",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/ghost-curtain-portrait.webp",
+  "prototypeToken": {
+    "name": "Ghost Curtain",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/ghost-curtain-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "ShnBZgOfNNZVWagS",
+      "name": "Black Cloth, 5G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (5G).</p><p>Dropped by: Ghost Curtain</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "5",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": ""
+          },
+          "monsterLoot": {
+            "key": "black-cloth-5g-none",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.CdAd56UfsAgohMgO",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403325,
+        "modifiedTime": 1794186403325,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!BYyVNrN6hkAbZTce.ShnBZgOfNNZVWagS"
+    },
+    {
+      "_id": "o49xD7sVGMRhYMMZ",
+      "name": "Transparent Cloth, 250G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (250G, material card Gold A).</p><p>Dropped by: Ghost Curtain</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "250",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold A"
+          },
+          "monsterLoot": {
+            "key": "transparent-cloth-250g-gold-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.A2LEnYuZIGuPdpiE",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403325,
+        "modifiedTime": 1794186403325,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!BYyVNrN6hkAbZTce.o49xD7sVGMRhYMMZ"
+    },
+    {
+      "_id": "vN8YW8xOcXA1z63m",
+      "name": "Glowing Cloth, 1500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1500G, material card Gold S).</p><p>Dropped by: Ghost Curtain</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold S"
+          },
+          "monsterLoot": {
+            "key": "glowing-cloth-1500g-gold-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.AG0ApzBPtBucq6uN",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403325,
+        "modifiedTime": 1794186403325,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!BYyVNrN6hkAbZTce.vN8YW8xOcXA1z63m"
+    }
+  ],
+  "effects": [],
+  "folder": "peGH7blDjuZ1Wb7W",
+  "sort": 3000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 16,
+      "weakness": 18,
+      "weakPoint": "Fire damage + 3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 13,
+      "movement": {
+        "ground": null,
+        "groundMode": "",
+        "other": 10,
+        "otherMode": "Floating"
+      },
+      "fortitude": {
+        "value": 9,
+        "fixed": 16
+      },
+      "willpower": {
+        "value": 9,
+        "fixed": 16
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Strike",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 6,
+          "hp": 62,
+          "hpValue": null,
+          "mp": 23,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Strike",
+      "uniqueSkills": [
+        {
+          "name": "Conditional Invisibility",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This monster is usually invisible (see CR II, p. 69). It emits light when it successfully passes its Accuracy check, fails its Evasion check, or loses 1 point of HP or MP. After emitting light, the monster becomes visible for the next 10 seconds (1 round).</p><p>The color and strength of the emitted light depend on various factors such as the type of attack, whether HP or MP was damaged, and so on (up to the GM).</p>"
+        },
+        {
+          "name": "Invisible Assassin / 18 / Danger Sense",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": "disappear",
+          "description": "<p>If a character approaches a location where this monster is lurking, they need to make a Danger Sense check with target number 18. If they fail, they will be taken by surprise by this monster.</p>"
+        },
+        {
+          "name": "Burst Light",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 8,
+            "fixed": 15
+          },
+          "resist": "Mndres",
+          "resistResult": "halving",
+          "description": "<p>The ability \"Range: Caster\" emits a burst of light and deals energy magic damage to \"Target: 1 area (3m Radius) / 5\". The damage inflicted is \"2d+10\" if the monster was invisible just before using this ability, and \"2d+4\" points otherwise. This ability costs 6 MP and cannot be used on consecutive turns.</p>"
+        },
+        {
+          "name": "Poison Immunity, ◯Disease Immunity, ◯Psychic Type Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Limited Healing",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Effects which can heal Construct HP are very limited, and mostly come from Spiritualism Magic and some special items.</p><p>Healing effects such as Divine Magic, Fairy Magic, and Nature Magic cannot restore a Construct's HP.</p>"
+        },
+        {
+          "name": "Can Be Detected",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Constructs can be detected with the [Sense Magic] spell and similar effects.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Black Cloth",
+          "price": 5,
+          "materialCard": "",
+          "uuid": "Compendium.world.sw-monster-loot.Item.CdAd56UfsAgohMgO"
+        },
+        {
+          "roll": "7-10",
+          "min": 7,
+          "max": 10,
+          "always": false,
+          "item": "Transparent Cloth",
+          "price": 250,
+          "materialCard": "Gold A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.A2LEnYuZIGuPdpiE"
+        },
+        {
+          "roll": "11+",
+          "min": 11,
+          "max": null,
+          "always": false,
+          "item": "Glowing Cloth",
+          "price": 1500,
+          "materialCard": "Gold S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.AG0ApzBPtBucq6uN"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>The Ghost Curtain is a fabric-like Construct that was created during the Magic Civilization Period. It moves by hanging down and floating in the air.</p><p>This Construct serves as a trap or a guard. Normally, it is invisible and remains vigilant of its surroundings. However, if something approaches within a 10-meter range or if it is attacked, it immediately engages in combat. During combat, it either emits a dazzling light that burns its surroundings, or clenches a part of its body like a fist and strikes the enemy.</p><p>When the Ghost Curtain comes into contact with another person or experiences interference, it emits light in various ways depending on its strength and type. It is said that during the Magic Civilization Period, the wizard-king Lal, who lived in the rock country of Recode Floating Rocks Country, would float this construct in the air and enjoy the sight of it emitting light when birds and other creatures accidentally swooped down on it. When Recode was attacked, they were said to have released as much as they could into the sky as an air defense force.</p><p>Although most of the Ghost Curtains were destroyed in the battle when Recode exploded, a few remain floating and invisible. The Cyrecode Council (see CO) has a policy of preserving them as a tourist resource if they are found at a safe distance from the environment. However, if they are found near a star or gondola cable, adventurers are to remove them.</p>",
+      "source": "Wiki: Ghost Curtain. CO",
+      "monsterType": "Construct",
+      "intelligence": "None",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Ruins",
+        "Sky"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": null
+    },
+    "description": "<p>The Ghost Curtain is a fabric-like Construct that was created during the Magic Civilization Period. It moves by hanging down and floating in the air.</p><p>This Construct serves as a trap or a guard. Normally, it is invisible and remains vigilant of its surroundings. However, if something approaches within a 10-meter range or if it is attacked, it immediately engages in combat. During combat, it either emits a dazzling light that burns its surroundings, or clenches a part of its body like a fist and strikes the enemy.</p><p>When the Ghost Curtain comes into contact with another person or experiences interference, it emits light in various ways depending on its strength and type. It is said that during the Magic Civilization Period, the wizard-king Lal, who lived in the rock country of Recode Floating Rocks Country, would float this construct in the air and enjoy the sight of it emitting light when birds and other creatures accidentally swooped down on it. When Recode was attacked, they were said to have released as much as they could into the sky as an air defense force.</p><p>Although most of the Ghost Curtains were destroyed in the battle when Recode exploded, a few remain floating and invisible. The Cyrecode Council (see CO) has a policy of preserving them as a tourist resource if they are found at a safe distance from the environment. However, if they are found near a star or gondola cable, adventurers are to remove them.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "ghost-curtain",
+      "data": {
+        "slug": "ghost-curtain",
+        "name": "Ghost Curtain",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "ghost-curtain",
+        "variant": null,
+        "category": "Constructs",
+        "sourceFile": "ghost-curtain.md",
+        "portrait": "ghost-curtain-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403325,
+    "modifiedTime": 1794186403378,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!BYyVNrN6hkAbZTce"
+}

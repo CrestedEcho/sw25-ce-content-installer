@@ -1,0 +1,703 @@
+{
+  "_id": "xSdNmiXaPtbDP9yP",
+  "name": "Gluttony Sandworm",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/gluttony-sandworm-portrait.webp",
+  "prototypeToken": {
+    "name": "Gluttony Sandworm",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/gluttony-sandworm-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "NIQygZ1OZ2mzC3Zu",
+      "name": "Glutton's Liver, 1200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1200G, material card Red A).</p><p>Dropped by: Gluttony Sandworm</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "gluttons-liver-1200g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.ypC86eRdoDtNYipc",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402966,
+        "modifiedTime": 1794186402966,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!xSdNmiXaPtbDP9yP.NIQygZ1OZ2mzC3Zu"
+    },
+    {
+      "_id": "75uToFW9HXsw9Fl4",
+      "name": "Green Sandworm Gem, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G, material card Gold Red A).</p><p>Dropped by: Culvert Worm, Gluttony Sandworm, Sandworm</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red A"
+          },
+          "monsterLoot": {
+            "key": "green-sandworm-gem-200g-gold-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.OVMdkvd4poUHt8ex",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402966,
+        "modifiedTime": 1794186402966,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!xSdNmiXaPtbDP9yP.75uToFW9HXsw9Fl4"
+    }
+  ],
+  "effects": [],
+  "folder": "pW0IlFDp2NkY3ica",
+  "sort": 4000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 13,
+      "weakness": 16,
+      "weakPoint": "Water/Ice damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 13,
+      "movement": {
+        "ground": 25,
+        "groundMode": "Crawling",
+        "other": 25,
+        "otherMode": "Underground"
+      },
+      "fortitude": {
+        "value": 11,
+        "fixed": 18
+      },
+      "willpower": {
+        "value": 9,
+        "fixed": 16
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Front (Mouth)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 8,
+            "fixed": 15
+          },
+          "defense": 6,
+          "hp": 73,
+          "hpValue": null,
+          "mp": 19,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Back (Slam)",
+          "count": 1,
+          "accuracy": {
+            "value": 9,
+            "fixed": 16
+          },
+          "damage": "2d+13",
+          "evasion": {
+            "value": 8,
+            "fixed": 15
+          },
+          "defense": 6,
+          "hp": 82,
+          "hpValue": null,
+          "mp": 7,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Front (Mouth)",
+      "uniqueSkills": [
+        {
+          "name": "Mimicry / 14 / Danger Sense",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": "disappear",
+          "description": "<p>Uses mimicry in the dunes. While using Mimicry, Monster Knowledge checks cannot be made against this monster. If approached carelessly, make a Danger Sense check against Target Number 14, and if failed, suffer a surprise attack (see CR I, p. 144). When it acts, Mimicry is automatically canceled.</p>"
+        },
+        {
+          "name": "Insatiable Gluttony",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>When faced with mortal danger, it goes berserk, trying to devour everything around it, driven by rage and survival instinct.</p><p>After the Front section's HP falls to 30 or below at the start of its turn, both the Front and Back section's Damage and Defense increase by 4 points. This effect continues until HP recovers above 31 or falls to 0 or below.</p>"
+        },
+        {
+          "name": "Delicate Loot",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The \"Glutton's Liver\" loot can only be obtained when reducing the Front section's HP to 0 or below while the [◯Insatiable Gluttony] effect is active.</p>"
+        },
+        {
+          "name": "Attitude Control",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Immune to all effects that would cause it to fall prone.</p>"
+        },
+        {
+          "name": "Earth Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Twin Strike & Double Attack",
+          "tags": [
+            "major"
+          ],
+          "part": "Front (Mouth)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It can make two Mouth attacks each round, though each attack requires its own Accuracy check. They may choose to attack different characters with each attack.</p>"
+        },
+        {
+          "name": "Swallow Whole",
+          "tags": [
+            "passive"
+          ],
+          "part": "Front (Mouth)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>After normal damage resolution, targets hit by the Mouth attack are absorbed into this monster's body.</p><p>The absorbed target cannot take any Major Actions except for \"escape\" on their turn, and cannot move at all. Additionally, they cannot be targeted by melee attacks from other characters or effects with \"Range: Touch.\"</p><p>To \"escape,\" make a check using \"Adventurer Level + Strength modifier\" as the Standard Value against Target Number 14. On success, they escape from the body, but on failure, they remain inside.</p><p>When an absorbed target ends their turn inside this monster's body, they take 1d-1 (minimum 0) points of fixed damage.</p><p>With this effect, up to 2 targets (2 sections) can be absorbed simultaneously. Even if additional mouth attacks hit, no more targets can be absorbed into the body.</p><p>Rear</p>"
+        },
+        {
+          "name": "Dust Cloud",
+          "tags": [
+            "minor"
+          ],
+          "part": "Front (Mouth)",
+          "check": {
+            "value": 8,
+            "fixed": 15
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>Within \"Range: Caster\", kicks up sand in the surrounding area. Targets within \"Target: 1 area (5m radius) / All\" receive a -1 penalty to Accuracy and Evasion checks for 10 seconds (1 round).</p><p>This effect can only be used once per round, and when used, it reduces the Rear section's HP by 5 points. This effect is treated as Earth type.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Glutton's Liver",
+          "price": 1200,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.ypC86eRdoDtNYipc"
+        },
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Green Sandworm Gem x 1d",
+          "price": 200,
+          "materialCard": "Gold Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.OVMdkvd4poUHt8ex"
+        },
+        {
+          "roll": "9+",
+          "min": 9,
+          "max": null,
+          "always": false,
+          "item": "Green Sandworm Gem x 2d",
+          "price": 200,
+          "materialCard": "Gold Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.OVMdkvd4poUHt8ex"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Said to be either a Sandworm that has grown huge over many years, or a mutated form. While boasting a massive body over 10m in length, the Gluttony Sandworm burrows underground and waits for prey to pass overhead, then suddenly emerges to swallow them whole from beneath their feet.</p>",
+      "source": "Wiki: Gluttony Sandworm. Ancient Blue (SW2.5 supplement), p. 135",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five senses (Hearing Only)",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Deserts"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 25
+    },
+    "description": "<p>Said to be either a Sandworm that has grown huge over many years, or a mutated form. While boasting a massive body over 10m in length, the Gluttony Sandworm burrows underground and waits for prey to pass overhead, then suddenly emerges to swallow them whole from beneath their feet.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "gluttony-sandworm",
+      "data": {
+        "slug": "gluttony-sandworm",
+        "name": "Gluttony Sandworm",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "gluttony-sandworm",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "gluttony-sandworm.md",
+        "portrait": "gluttony-sandworm-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402966,
+    "modifiedTime": 1794186403017,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!xSdNmiXaPtbDP9yP"
+}

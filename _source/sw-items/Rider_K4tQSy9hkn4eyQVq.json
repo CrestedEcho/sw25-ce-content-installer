@@ -1,0 +1,28 @@
+{
+  "_id": "K4tQSy9hkn4eyQVq",
+  "name": "Rider",
+  "type": "Item",
+  "folder": "9Ywj4q34k12j8ujN",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Class-specific Items/Rider",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716157103,
+    "modifiedTime": 1793716157103,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!K4tQSy9hkn4eyQVq"
+}

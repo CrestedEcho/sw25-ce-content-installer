@@ -1,0 +1,135 @@
+{
+  "_id": "H2tLBxRYWA13g94p",
+  "name": "Key Of Unlocking",
+  "type": "item",
+  "img": "assets/sw25-content/items/key-of-unlocking.webp",
+  "folder": "GwutVb76bK43aZtv",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> A Disable Device check can be attempted on magically closed locks and doors. (Details below).</p><p><strong>Price:</strong> 100<br><strong>Class:</strong> Scout<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A thin key with a blue jewel on the head<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>With this key, the wielder can attempt a Disable Device check (see p. 102) on a magically closed lock. The active side of the Disable Device check will be a user of the key and, on the successful result, will be able to unlock even magical locks. If the unlock succeeds, the item is lost but is not expended if the unlock fails.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "A Disable Device check can be attempted on magically closed locks and doors. (Details below).",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "0",
+      "shape": "A thin key with a blue jewel on the head",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "key-of-unlocking",
+      "key": "other/class-specific-items/key-of-unlocking",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "key-of-unlocking",
+        "path": "assets/sw25-content/items/key-of-unlocking.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/key-of-unlocking",
+        "name": "Key Of Unlocking",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Scout",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "A Disable Device check can be attempted on magically closed locks and doors. (Details below).",
+        "appearance": "A thin key with a blue jewel on the head",
+        "popularity": "0",
+        "itemClass": "Class-Specific Items",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L308"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "key-of-unlocking"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182293,
+    "modifiedTime": 1793722875389,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!H2tLBxRYWA13g94p"
+}

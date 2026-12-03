@@ -1,0 +1,28 @@
+{
+  "_id": "t5n6G62r0JbOGmrz",
+  "name": "Bard",
+  "type": "Item",
+  "folder": "9Ywj4q34k12j8ujN",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Class-specific Items/Bard",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716156685,
+    "modifiedTime": 1793716156685,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!t5n6G62r0JbOGmrz"
+}

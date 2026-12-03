@@ -1,0 +1,186 @@
+{
+  "_id": "gFXfljlW5E3nUBBO",
+  "name": "Manabike",
+  "type": "item",
+  "img": "assets/sw25-content/items/manabike.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 1400,
+  "system": {
+    "description": "<p><strong>Price:</strong> 10,000G/1,000G<br><strong>Purchase / rental:</strong> 10000G / 1000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 3 - 6<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Magic Damage +2 pts.</td><td>50 (Wheels)/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>3</td><td>Tackle</td><td>5</td><td>2d+4</td><td>5</td><td>5</td><td>40</td><td>-</td><td>6</td><td>6</td></tr><tr><td>4</td><td>Tackle</td><td>7</td><td>2d+6</td><td>7</td><td>5</td><td>40</td><td>-</td><td>6</td><td>6</td></tr><tr><td>5</td><td>Tackle</td><td>8</td><td>2d+8</td><td>8</td><td>5</td><td>40</td><td>-</td><td>6</td><td>6</td></tr><tr><td>6</td><td>Tackle</td><td>9</td><td>2d+10</td><td>9</td><td>5</td><td>40</td><td>-</td><td>6</td><td>6</td></tr></table><p>A Magitech-type mount that can be found on the market and at the Riders' Guild. They are loved by riders as a casual model that combines sufficient travel speed with easy maneuverability.</p><p><small>Source: SW2.5 wiki mounts/manabike - Manabike (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 10000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "manabike",
+      "key": "mounts/magitech-mount/manabike",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "manabike",
+        "path": "assets/sw25-content/items/manabike.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/manabike",
+        "name": "Manabike",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 3 - 6",
+        "price": {
+          "raw": "10,000G/1,000G",
+          "value": 10000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 10000,
+          "rental": 1000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "50 (Wheels)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "3",
+            "F Style": "Tackle",
+            "Accuracy": "5",
+            "Damage": "2d+4",
+            "Evasion": "5",
+            "Defense": "5",
+            "HP": "40",
+            "MP": "-",
+            "Fort": "6",
+            "Will": "6"
+          },
+          {
+            "Level": "4",
+            "F Style": "Tackle",
+            "Accuracy": "7",
+            "Damage": "2d+6",
+            "Evasion": "7",
+            "Defense": "5",
+            "HP": "40",
+            "MP": "-",
+            "Fort": "6",
+            "Will": "6"
+          },
+          {
+            "Level": "5",
+            "F Style": "Tackle",
+            "Accuracy": "8",
+            "Damage": "2d+8",
+            "Evasion": "8",
+            "Defense": "5",
+            "HP": "40",
+            "MP": "-",
+            "Fort": "6",
+            "Will": "6"
+          },
+          {
+            "Level": "6",
+            "F Style": "Tackle",
+            "Accuracy": "9",
+            "Damage": "2d+10",
+            "Evasion": "9",
+            "Defense": "5",
+            "HP": "40",
+            "MP": "-",
+            "Fort": "6",
+            "Will": "6"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/manabike",
+        "sources": [
+          "mounts/manabike#L5"
+        ],
+        "tableCaption": "Manabike",
+        "iconSlug": "manabike"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188487,
+    "modifiedTime": 1793722886732,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!gFXfljlW5E3nUBBO"
+}

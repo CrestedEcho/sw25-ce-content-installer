@@ -1,0 +1,70 @@
+{
+  "_id": "ivjcs9tQY7AHs9PZ",
+  "name": "Loot",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 19000,
+  "pages": [
+    {
+      "_id": "sItPdEhLBPkDbI6W",
+      "name": "Loot",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 123</em></p>\n<ul><li>After the fight, roll <strong>2d per defeated monster</strong> on its loot table. You also get anything listed as \"Always\", plus any Sword Shards the monster had.</li><li>Each roll takes <strong>10 minutes</strong> from one character. Work can be split between characters (five monsters = 50 minutes in total). The time is needed even if only \"Always\" loot is available.</li><li>Loot normally has to be taken right after combat. If you leave and come back, it's gone unless the GM says otherwise.</li><li>For multi-section monsters, see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.enieaaPtuKB7rFKy]{Multi-Section Monsters}.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829181,
+        "modifiedTime": 1793203829181,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ivjcs9tQY7AHs9PZ.sItPdEhLBPkDbI6W"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "loot",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "123"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207903,
+    "modifiedTime": 1793203829180,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!ivjcs9tQY7AHs9PZ"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "F4OkDfHJnLB8lpIs",
+  "name": "Dalion",
+  "flags": {
+    "sw25-ce": {
+      "slug": "dalion",
+      "rank": "major",
+      "data": {
+        "slug": "dalion",
+        "name": "Dalion",
+        "title": "God of Trees",
+        "rank": "major",
+        "sword": "first",
+        "domain": "God of Trees",
+        "holySymbol": "a medallion carved from a knot in a wooden board, inlaid with glass shaped like an eye",
+        "alignmentRaceNotes": "Many Meria followers, plus Elves and Humans.",
+        "sayings": [
+          "Do not be greedy. When the belly is full, even beasts like to be at peace.",
+          "Do not forget your debt, for even a beast does not forget the face of the one who feeds it.",
+          "Protect and nurture the young. The first leaves of a great tree that sustains the forest are the young and thin."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Forest Path",
+            "slug": "forest-path",
+            "description": "Maximum HP +3 in the natural environment",
+            "ref": "divine-dalion/forest-path"
+          },
+          {
+            "level": 4,
+            "name": "Binding Thorn",
+            "slug": "binding-thorn",
+            "description": "Accuracy and Evasion -1",
+            "ref": "divine-dalion/binding-thorn"
+          },
+          {
+            "level": 7,
+            "name": "Hide in Nature",
+            "slug": "hide-in-nature",
+            "description": "Less visible in the natural environment",
+            "ref": "divine-dalion/hide-in-nature"
+          },
+          {
+            "level": 10,
+            "name": "Harvest Field",
+            "slug": "harvest-field",
+            "description": "HP recovery doubled",
+            "ref": "divine-dalion/harvest-field"
+          },
+          {
+            "level": 13,
+            "name": "Holy Tree",
+            "slug": "holy-tree",
+            "description": "Acts as a holy tree",
+            "ref": "divine-dalion/holy-tree"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p114 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "MlO1hRMY3UDB9QU4",
+      "name": "Dalion",
+      "type": "text",
+      "text": {
+        "content": "<p>God of Trees. God of Trees. Holy symbol: a medallion carved from a knot in a wooden board, inlaid with glass shaped like an eye. Many Meria followers, plus Elves and Humans.</p><ul><li>Do not be greedy. When the belly is full, even beasts like to be at peace.</li><li>Do not forget your debt, for even a beast does not forget the face of the one who feeds it.</li><li>Protect and nurture the young. The first leaves of a great tree that sustains the forest are the young and thin.</li></ul><p>Special spells: Lv2 Forest Path, Lv4 Binding Thorn, Lv7 Hide in Nature, Lv10 Harvest Field, Lv13 Holy Tree</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821903,
+        "modifiedTime": 1793203821903,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!F4OkDfHJnLB8lpIs.MlO1hRMY3UDB9QU4"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172002,
+    "modifiedTime": 1793203821903,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!F4OkDfHJnLB8lpIs"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "RQz6kkAyAbwQPu21",
+  "name": "Damage",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 10000,
+  "pages": [
+    {
+      "_id": "G1qT3sEPQTbScAos",
+      "name": "Damage",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 133</em></p>\n<p>\"Damage\" means anything that lowers current HP (or occasionally MP). Current values can never go above the maximum.</p>\n<h2>Physical or magical?</h2>\n<ul><li><strong>Physical</strong> damage (blows, impacts) is reduced by armour and shield <strong>Defense</strong>.</li><li><strong>Magical</strong> damage (fire, cold, lightning...) ignores Defense.</li><li>Most weapons deal physical damage. <strong>Guns deal magical damage.</strong> Always go by the data, not the description.</li></ul>\n<h2>Steps</h2>\n<ol><li><strong>Power table:</strong> roll 2d on the weapon's power row. A roll at or above the weapon's crit value is a @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.ejLAz8atpilhq2gL]{critical}. <strong>Double 1s</strong> means no damage at all and no on-hit effects, and the roller gains 50 XP.</li><li><strong>Add Extra Damage</strong> to get the <strong>Calculated Damage</strong>:</li></ol>\n<ul><li>Normal weapons: the attacking warrior class level + Strength modifier.</li><li>Guns: the Magic Power (Artificer + Int) of the bullet's caster.</li><li><strong>Monsters</strong> deal their listed \"2d+X\" instead; their attacks are physical and never crit.</li></ul>\n<ol><li><strong>Apply increases</strong> (feats, [Enchant Weapon], weaknesses like \"Fire damage +3\") to get the <strong>Total Damage</strong>.</li><li><strong>Apply reductions</strong> (Defense against physical damage only, feats like [Taunting Strike I], spells like [Protection]) to get the <strong>Applied Damage</strong>. It can't go below 0.</li><li><strong>Subtract it from HP.</strong> At 0 or below, see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.wvAndIqr7N8q5xFP]{Unconsciousness and Death}.</li></ol>\n<h2>Notes</h2>\n<ul><li><strong>Damage types</strong> such as Fire, Energy or Poison interact with weaknesses and resistances (p. 143).</li><li><strong>Guns:</strong> a successful Evasion means no damage. On a hit there's no Willpower check to halve it, and Defense doesn't apply.</li><li><strong>MP damage</strong> stops at 0 and has no other effect.</li><li><strong>Cost vs damage:</strong> paying HP or MP as a cost (e.g. a spell's MP) isn't damage. Effects that reduce damage don't reduce costs, and the reverse is also true.</li></ul>\n<p>Example: power-table result 17 (with a crit) + Extra Damage 4 = 21, minus the goblin's Defense 2 = 19 Applied Damage.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829175,
+        "modifiedTime": 1793203829175,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!RQz6kkAyAbwQPu21.G1qT3sEPQTbScAos"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "damage",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "133"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207895,
+    "modifiedTime": 1793203829175,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!RQz6kkAyAbwQPu21"
+}

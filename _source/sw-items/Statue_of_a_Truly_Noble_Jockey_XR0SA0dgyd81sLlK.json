@@ -1,0 +1,137 @@
+{
+  "_id": "XR0SA0dgyd81sLlK",
+  "name": "Statue of a Truly Noble Jockey",
+  "type": "item",
+  "img": "assets/sw25-content/items/statue-of-a-truly-noble-jockey.webp",
+  "folder": "K4tQSy9hkn4eyQVq",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can postpone the return of a rented mount once (Details below)</p><p><strong>Price:</strong> 3,000 + 200 reputation<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Bronze/Silver plated statue of a jockey<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A jockey who owns these items will be granted a one-time deferral to return a rented mount at the end of the adventure. This allows the jockey to postpone the return of disabled sectioned mounts and destroyed Magitechs to avoid earning the Infamous Jockey Title. Also, the jockey can return the mount during the next adventure. However, in case of the death of a mount, the jockey is obliged to report it immediately, and the return cannot be postponed.</p><p>Instead of returning the mount, the jockey temporarily deposits the statue in the Rider's Guild for one grace period. The mount is returned after the next adventure, and the statue is returned to the jockey again (and the rider gets another ability to ask for deferral).</p><p>A character can own only one each of Statue of a Noble Jockey and Statue of a Truly Noble Jockey (if they own both, they will be granted a total of two deferments).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 3000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Can postpone the return of a rented mount once (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "0",
+      "shape": "Bronze/Silver plated statue of a jockey",
+      "create": "Current"
+    },
+    "isHonoritem": true,
+    "honor": 200
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "statue-of-a-truly-noble-jockey",
+      "key": "other/class-specific-items/statue-of-a-truly-noble-jockey",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "statue-of-a-truly-noble-jockey",
+        "path": "assets/sw25-content/items/statue-of-a-truly-noble-jockey.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/statue-of-a-truly-noble-jockey",
+        "name": "Statue of a Truly Noble Jockey",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Rider",
+        "rank": null,
+        "price": {
+          "raw": "3,000 + 200 reputation",
+          "value": 3000,
+          "notForSale": false,
+          "reputation": 200
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Can postpone the return of a rented mount once (Details below)",
+        "appearance": "Bronze/Silver plated statue of a jockey",
+        "popularity": "0",
+        "itemClass": "Class-Specific Items",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L362"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "statue-of-a-truly-noble-jockey"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182294,
+    "modifiedTime": 1793722875390,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!XR0SA0dgyd81sLlK"
+}

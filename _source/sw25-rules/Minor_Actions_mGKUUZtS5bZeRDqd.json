@@ -1,0 +1,70 @@
+{
+  "_id": "mGKUUZtS5bZeRDqd",
+  "name": "Minor Actions",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 7000,
+  "pages": [
+    {
+      "_id": "eG1A7ebDRBak94wF",
+      "name": "Minor Actions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 127</em></p>\n<p>Minor Actions are quick and usually need no check. You can take any number, before or after moving or your Major Action, but not in the middle of resolving a check. Some have their own limits.</p>\n<ul><li><strong>Cast a ⏩ spell.</strong> It needs no check and its Success Value is 0. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.KtD6EvbD61cpJuRZ]{Minor-Action and Preparation Spells}.</li><li><strong>End your own spell or effect.</strong></li><li><strong>Stand up.</strong> Once per turn, and you may do it before moving. You take −2 to all Action Checks until the end of that turn. If you fall during your turn, you can't get up again that turn.</li><li><strong>Weapon handling</strong>, which can be combined freely, but only <strong>before</strong> your first Major Action of the turn (also allowed during Combat Preparation, except Receive):</li><li><strong>Equip/hold:</strong> take a stowed weapon, shield or tool into a free hand.</li><li><strong>Change grip:</strong> switch a weapon that can be used one- or two-handed between 1H and 2H. Going to 2H needs the other hand free.</li><li><strong>Sheathe:</strong> put a Sword or a 1H Gun into its scabbard or holster. Other weapons need a Major Action to stow.</li><li><strong>Drop:</strong> put an item on the ground. Picking it up again is a Major Action, and anyone in the area can grab it.</li><li><strong>Receive:</strong> take an item someone handed you.</li><li>Anything else the GM rules is quick and automatic.</li></ul>\n<p>Swapping weapons is just sheathe or drop, followed by equip or receive. You can hold a weapon or shield you're not qualified to equip; it uses the same number of hands but gives no attack or defence.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829181,
+        "modifiedTime": 1793203829181,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mGKUUZtS5bZeRDqd.eG1A7ebDRBak94wF"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "minor-actions",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "127"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207904,
+    "modifiedTime": 1793203829181,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!mGKUUZtS5bZeRDqd"
+}

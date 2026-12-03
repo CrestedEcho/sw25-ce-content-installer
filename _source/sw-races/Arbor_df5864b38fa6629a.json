@@ -1,0 +1,80 @@
+{
+  "_id": "df5864b38fa6629a",
+  "name": "Arbor",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Arbors are a rare race that is believed to have evolved from plants to Barbarous. Although they do not have flowers, their characteristics are similar to Meria, and it is considered by some to be a birch Meria. Their appearance is similar to Humans, but their skin is white, their hair is white or pale green, and their foreheads and bodies are covered with countless eye-like patterns, making them easily distinguishable. According to legend, during the great War of the Gods, the trees that the Dwarves cut down and burned in large numbers took on the form of humans due to the protection of the Second Sword, Ignis, and still burn with the thirst for vengeance against the Dwarves. During the Magitech Civilization Period, they were driven out because their forest home was burnt down, and they also despise Magitech. They usually live in their own communities deep in the forest, but they sometimes cooperate with upper Barbarous like Drakes and engage in espionage activities. Because they have a small number of soulscars, they may also lead operations to invade Humanoid territories. Arbors are skilled in covert operations and are adept at handling magic. They have a particular ability to manipulate fire, and their combat abilities should not be underestimated. Arbors produce seeds, and when these seeds are buried in the ground, they appear above ground in the form of an infant after about a year. After that, they are considered adults at around 20 years old, and they reach the end of their soul's lifespan at about 300 years, and their bodies turn into trees.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 1d, D 1d+3, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Arbors can speak, read, and write Trade Common, Barbaric, and Drakish. They can also speak Sylvan.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.b1bdb5fc840a25f4]{Flame of Anger}, @UUID[Compendium.world.sw-races.Item.e95caece6ee54323]{Flame of Anger (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.58d3c76d9ecaefd2]{Flame of Anger (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 28</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 28",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "1d+3",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Arbors can speak, read, and write Trade Common, Barbaric, and Drakish. They can also speak Sylvan.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.b1bdb5fc840a25f4",
+        "name": "Flame of Anger",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.e95caece6ee54323",
+        "name": "Flame of Anger (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.58d3c76d9ecaefd2",
+        "name": "Flame of Anger (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Arbors are a rare race that is believed to have evolved from plants to Barbarous. Although they do not have flowers, their characteristics are similar to Meria, and it is considered by some to be a birch Meria. Their appearance is similar to Humans, but their skin is white, their hair is white or pale green, and their foreheads and bodies are covered with countless eye-like patterns, making them easily distinguishable. According to legend, during the great War of the Gods, the trees that the Dwarves cut down and burned in large numbers took on the form of humans due to the protection of the Second Sword, Ignis, and still burn with the thirst for vengeance against the Dwarves. During the Magitech Civilization Period, they were driven out because their forest home was burnt down, and they also despise Magitech. They usually live in their own communities deep in the forest, but they sometimes cooperate with upper Barbarous like Drakes and engage in espionage activities. Because they have a small number of soulscars, they may also lead operations to invade Humanoid territories. Arbors are skilled in covert operations and are adept at handling magic. They have a particular ability to manipulate fire, and their combat abilities should not be underestimated. Arbors produce seeds, and when these seeds are buried in the ground, they appear above ground in the form of an infant after about a year. After that, they are considered adults at around 20 years old, and they reach the end of their soul's lifespan at about 300 years, and their bodies turn into trees.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/arbor-m.webp",
+      "female": "assets/sw25-content/races/arbor-f.webp",
+      "f": "assets/sw25-content/races/arbor-f.webp",
+      "m": "assets/sw25-content/races/arbor-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "arbor",
+      "key": "races-v1/arbor",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "arbor",
+        "kind": "race",
+        "baseRace": "arbor",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886390,
+    "modifiedTime": 1794013781813,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!df5864b38fa6629a"
+}

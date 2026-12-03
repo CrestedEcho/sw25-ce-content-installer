@@ -1,0 +1,90 @@
+{
+  "_id": "23479355cf75bb6c",
+  "name": "Vulcan",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Vulcans are Barbarous who swear loyalty not to malevolent gods, but directly to Ignis, the Sword of Freedom. With their bull-like horns, dragon-like wings, and reddish-black hide, their silhouette closely resembles that of a Daemon. For this reason, they are often mistaken for a Daemon by those unfamiliar with Vulcans. Unlike their brethren, Vulcan PCs have no wings and cannot fly. This is because they are \"guilty.\" \"Guilty\" warriors are chosen to kill traitors of their clan, but since Vulcans has a rule against fighting amongst one's own people, the warriors who pursue them are also exiled. The wings of these \"guilty\" wanderers are clipped off as a sign of their iniquity. Since they are native to the Terastier continent, Vulcans are rarely seen on Alframe. Sometimes, though, a Vulcan traitor may make the hazardous journey to Alframe to escape justice, and \"guilty\" Vulcans may feel honor-bound to pursue them. While wandering in search of traitors, \"guilty\" Vulcans sometimes meet open-minded Humanoids who can appreciate their bravery and strength as companions and form friendships with them. A much smaller number of Vulcans are born without wings. These Vulcans cannot survive in Barbarous society and often flee to live with Humanoids. Vulcans become adults when they are recognized as full-fledged warriors. The age of this rite of adulthood varies, but is generally around 15 years old. The lifespan of a Vulcan is about 250 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 2d+6, E 2d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Vulcans can speak, read, and write Barbaric and Vulcan.<br><strong>Restricted classes:</strong> Priest</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.71019cecc5476041]{Darkvision}, @UUID[Compendium.world.sw-races.Item.105659a7102e383b]{Fire Immunity}, @UUID[Compendium.world.sw-races.Item.092b0c385947b0b1]{Vulcan&#x27;s Gem}, @UUID[Compendium.world.sw-races.Item.e7b5f71a178760bb]{Forced Summoning (Lv6) (Lv11)} (Lv11), @UUID[Compendium.world.sw-races.Item.3f38ded2684a18cb]{Forced Summoning (Lv6)} (Lv6)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Ignis Blaze (2.0 supplement) p. 20</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Ignis Blaze (2.0 supplement) p. 20",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d+6",
+      "int": "2d",
+      "mnd": "1d"
+    },
+    "languages": "Vulcans can speak, read, and write Barbaric and Vulcan.",
+    "restricted": "Priest",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.71019cecc5476041",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.105659a7102e383b",
+        "name": "Fire Immunity",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.092b0c385947b0b1",
+        "name": "Vulcan's Gem",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.3f38ded2684a18cb",
+        "name": "Forced Summoning (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.e7b5f71a178760bb",
+        "name": "Forced Summoning (Lv6) (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Vulcans are Barbarous who swear loyalty not to malevolent gods, but directly to Ignis, the Sword of Freedom. With their bull-like horns, dragon-like wings, and reddish-black hide, their silhouette closely resembles that of a Daemon. For this reason, they are often mistaken for a Daemon by those unfamiliar with Vulcans. Unlike their brethren, Vulcan PCs have no wings and cannot fly. This is because they are \"guilty.\" \"Guilty\" warriors are chosen to kill traitors of their clan, but since Vulcans has a rule against fighting amongst one's own people, the warriors who pursue them are also exiled. The wings of these \"guilty\" wanderers are clipped off as a sign of their iniquity. Since they are native to the Terastier continent, Vulcans are rarely seen on Alframe. Sometimes, though, a Vulcan traitor may make the hazardous journey to Alframe to escape justice, and \"guilty\" Vulcans may feel honor-bound to pursue them. While wandering in search of traitors, \"guilty\" Vulcans sometimes meet open-minded Humanoids who can appreciate their bravery and strength as companions and form friendships with them. A much smaller number of Vulcans are born without wings. These Vulcans cannot survive in Barbarous society and often flee to live with Humanoids. Vulcans become adults when they are recognized as full-fledged warriors. The age of this rite of adulthood varies, but is generally around 15 years old. The lifespan of a Vulcan is about 250 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/vulcan-m.webp",
+      "female": "assets/sw25-content/races/vulcan-f.webp",
+      "f": "assets/sw25-content/races/vulcan-f.webp",
+      "m": "assets/sw25-content/races/vulcan-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "vulcan",
+      "key": "races-v1/vulcan",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "vulcan",
+        "kind": "race",
+        "baseRace": "vulcan",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886436,
+    "modifiedTime": 1794013781854,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!23479355cf75bb6c"
+}

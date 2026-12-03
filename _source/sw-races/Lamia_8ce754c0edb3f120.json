@@ -1,0 +1,94 @@
+{
+  "_id": "8ce754c0edb3f120",
+  "name": "Lamia",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Lamia are Barbarous, with a beautiful woman's upper body and a serpent's lower body. They have the ability to shapeshift, and many of them live in Humanoid settlements. The reason for this is that Lamia cannot survive without the blood of young Humanoids. Despite being Barbarous, many Lamia do not like to fight Humanoids and are willing to cooperate with them. They are skilled spellcasters and adept at all kinds of magic. Although they are not good in hand-to-hand combat, their long tails can be used as weapons, while blood-sucking can heal their wounds, so they are not completely unsuited to being warriors. Lamia reach adulthood at around 20 years of age and are said to live for around 200 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d, C 1d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Lamia can speak, read, and write Barbaric, Trade Common, and Drakish.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.49842592b6bbb88c]{Darkvision}, @UUID[Compendium.world.sw-races.Item.2d890cfab9b218d9]{Lamia&#x27;s Physique}, @UUID[Compendium.world.sw-races.Item.e06e58849c7126b9]{Drain Blood}, @UUID[Compendium.world.sw-races.Item.a6c88c9e8ca0c357]{Transformation}, @UUID[Compendium.world.sw-races.Item.bc8e5609934fad9a]{Lamia&#x27;s Physique (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.39b41f7fb5a28e06]{Drain Blood (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Barbarous Saga (WIP)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Barbarous Saga (WIP)",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Lamia can speak, read, and write Barbaric, Trade Common, and Drakish.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.49842592b6bbb88c",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.2d890cfab9b218d9",
+        "name": "Lamia's Physique",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.e06e58849c7126b9",
+        "name": "Drain Blood",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.a6c88c9e8ca0c357",
+        "name": "Transformation",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.bc8e5609934fad9a",
+        "name": "Lamia's Physique (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.39b41f7fb5a28e06",
+        "name": "Drain Blood (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Lamia are Barbarous, with a beautiful woman's upper body and a serpent's lower body. They have the ability to shapeshift, and many of them live in Humanoid settlements. The reason for this is that Lamia cannot survive without the blood of young Humanoids. Despite being Barbarous, many Lamia do not like to fight Humanoids and are willing to cooperate with them. They are skilled spellcasters and adept at all kinds of magic. Although they are not good in hand-to-hand combat, their long tails can be used as weapons, while blood-sucking can heal their wounds, so they are not completely unsuited to being warriors. Lamia reach adulthood at around 20 years of age and are said to live for around 200 years.</p>",
+    "portraits": {
+      "male": "",
+      "female": "assets/sw25-content/races/lamia-f.webp",
+      "f": "assets/sw25-content/races/lamia-f.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lamia",
+      "key": "races-v1/lamia",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "lamia",
+        "kind": "race",
+        "baseRace": "lamia",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886393,
+    "modifiedTime": 1794013781816,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8ce754c0edb3f120"
+}

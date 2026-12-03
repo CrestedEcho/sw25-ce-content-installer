@@ -1,0 +1,661 @@
+{
+  "_id": "F84yFuSGgccpviIk",
+  "name": "Velisse, the Dream-Court Pretender",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/velisse-dream-court-pretender-portrait.webp",
+  "prototypeToken": {
+    "name": "Velisse, the Dream-Court Pretender",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/velisse-dream-court-pretender-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "9YusWdFgWMVU2EBh",
+      "name": "Faint Dream Musk, 350G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (350G, material card Red A).</p><p>Dropped by: Velisse, the Dream-Court Pretender.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "350",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "faint-dream-musk-350g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.1UeVZDAyCsPRLDPK",
+            "bundle": "velisse-homebrew"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794549594423,
+        "modifiedTime": 1794549594423,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!F84yFuSGgccpviIk.9YusWdFgWMVU2EBh"
+    },
+    {
+      "_id": "6HoqcfuhxlFso5ty",
+      "name": "Nightglass Clasp, 800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (800G, material card White A).</p><p>Dropped by: Velisse, the Dream-Court Pretender.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "White A"
+          },
+          "monsterLoot": {
+            "key": "nightglass-clasp-800g-white-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.h6VXPVuOmcmE4n40",
+            "bundle": "velisse-homebrew"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794549594423,
+        "modifiedTime": 1794549594423,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!F84yFuSGgccpviIk.6HoqcfuhxlFso5ty"
+    }
+  ],
+  "effects": [],
+  "folder": "gPpeR6wOSuA3j1dH",
+  "sort": 24500,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "<p><strong>Sources &amp; homebrew</strong></p><p>Creation guidance: Auquid, Monster Creation Homebrew Guidelines (community guide, not an official rule). The level 7 row used as the floor is Reputation 12, Weakness 17, Initiative 14, Fortitude 9, Willpower 9, Accuracy 9, damage 2d+9, Evasion 8, Defense 6, HP 57, MP 19–57. The guide says that row is a minimum. Caster notes used here: MP equal to HP, Willpower about 25% higher, Magic Power equal to Accuracy, magic about Monster Level − 2. Flight bonus is the guide’s flying example.</p><p>Comparables: Baba Yaga Witch, sw25/monster/barbarous/baba-yaga-witch, level 7, Core Rulebook II p. 417. Immature Vampire, sw25/monster/barbarous/immature-vampire, level 8, Monstrous Lore p. 91.</p><p>Theme source, not copied: Succubus, sw25/monster/barbarous/succubus, level 12, Monstrous Lore p. 98. Indecent Dreams, her magic level, her loot, and her numbers were not reused. Stolen Reverie is one target at 10m, not a 20m sleep.</p><p>Homebrew: the name, the 15/30 flight speed, Accuracy 10 instead of 9, Willpower 11, MP 57, magic level 5, Stolen Reverie, the weak point, soulscars 2, the loot, and the lore. Magic damage +2 echoes the published Succubus. It is not a verified rule for every Barbarous. The category table in the guide did not extract cleanly.</p><p>Monstrous Lore p. 56, as indexed, did not return a description guide. It returned staff tables and a preface. The writeup follows the published Succubus entry’s short lore style instead.</p><p>These are guide-minimum caster numbers plus a small accuracy bump, not an official boss multiplier. Against a full level 7 party, give her minions.</p>",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 12,
+      "weakness": 17,
+      "weakPoint": "Magic damage +2",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 14,
+      "movement": {
+        "ground": 15,
+        "groundMode": "",
+        "other": 30,
+        "otherMode": "Flying"
+      },
+      "fortitude": {
+        "value": 9,
+        "fixed": 16
+      },
+      "willpower": {
+        "value": 11,
+        "fixed": 18
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Claws",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+9",
+          "evasion": {
+            "value": 8,
+            "fixed": 15
+          },
+          "defense": 6,
+          "hp": 57,
+          "hpValue": null,
+          "mp": 57,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Claws",
+      "uniqueSkills": [
+        {
+          "name": "Flight",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>While flying, +1 Accuracy on melee attacks and +1 Evasion.</p>"
+        },
+        {
+          "name": "Spiritualism Magic 5 Level/Magic Power 10 (17)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "",
+          "magic": {
+            "school": "spiritualism",
+            "level": 5,
+            "power": {
+              "value": 10,
+              "fixed": 17
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "declared"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use the Combat Feats [Targeting], [Magic Convergence], and [Magic Control].</p>"
+        },
+        {
+          "name": "Stolen Reverie",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 10,
+            "fixed": 17
+          },
+          "resist": "Mndres",
+          "resistResult": "disappear",
+          "description": "<p>Major action. One character within 10m.</p><p>She chooses HP or MP before the roll. On a failed check, the target loses 2d of that resource as psychic damage, and she regains the same amount. A successful check negates both.</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "spiritualism",
+          "level": 5,
+          "power": {
+            "fixed": 17
+          },
+          "fairies": [],
+          "from": "Spiritualism Magic 5 Level/Magic Power 10 (17)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "9-11",
+          "min": 9,
+          "max": 11,
+          "always": false,
+          "item": "Faint Dream Musk",
+          "price": 350,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.1UeVZDAyCsPRLDPK"
+        },
+        {
+          "roll": "12+",
+          "min": 12,
+          "max": null,
+          "always": false,
+          "item": "Nightglass Clasp",
+          "price": 800,
+          "materialCard": "White A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.h6VXPVuOmcmE4n40"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Velisse, the Dream-Court Pretender is an original level 7 Barbarous. She is not the published Succubus. That creature is level 12, and the Noble Succubus is 16. Velisse has the same idea of a body and not the power.</p><p>She is an adult woman, beautiful on purpose, with bat-like wings and a long smooth tail. The book describes a Succubus as a beautiful female form with bat-like wings. Her loot is a tail. The entry does not mention horns, so Velisse has none. She cannot put a room to sleep. She lets people think she can. The rumor does half the work. She will bargain. If the bargain frays, she takes a taste. She is not in the service of Zeides or Laris. She only repeats that story.</p><p><strong>Sources &amp; homebrew</strong></p><p>Creation guidance: Auquid, Monster Creation Homebrew Guidelines (community guide, not an official rule). The level 7 row used as the floor is Reputation 12, Weakness 17, Initiative 14, Fortitude 9, Willpower 9, Accuracy 9, damage 2d+9, Evasion 8, Defense 6, HP 57, MP 19–57. The guide says that row is a minimum. Caster notes used here: MP equal to HP, Willpower about 25% higher, Magic Power equal to Accuracy, magic about Monster Level − 2. Flight bonus is the guide’s flying example.</p><p>Comparables: Baba Yaga Witch, sw25/monster/barbarous/baba-yaga-witch, level 7, Core Rulebook II p. 417. Immature Vampire, sw25/monster/barbarous/immature-vampire, level 8, Monstrous Lore p. 91.</p><p>Theme source, not copied: Succubus, sw25/monster/barbarous/succubus, level 12, Monstrous Lore p. 98. Indecent Dreams, her magic level, her loot, and her numbers were not reused. Stolen Reverie is one target at 10m, not a 20m sleep.</p><p>Homebrew: the name, the 15/30 flight speed, Accuracy 10 instead of 9, Willpower 11, MP 57, magic level 5, Stolen Reverie, the weak point, soulscars 2, the loot, and the lore. Magic damage +2 echoes the published Succubus. It is not a verified rule for every Barbarous. The category table in the guide did not extract cleanly.</p><p>Monstrous Lore p. 56, as indexed, did not return a description guide. It returned staff tables and a preface. The writeup follows the published Succubus entry’s short lore style instead.</p><p>These are guide-minimum caster numbers plus a small accuracy bump, not an official boss multiplier. Against a full level 7 party, give her minions.</p>",
+      "source": "Homebrew. Comparables: Baba Yaga Witch, Core Rulebook II p. 417; Immature Vampire, Monstrous Lore p. 91. Theme only: Succubus, Monstrous Lore p. 98.",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five Senses (Darkvision)",
+      "disposition": "Hostile",
+      "soulscars": 2,
+      "languages": [
+        "Trade Common",
+        "Barbaric",
+        "Arcana"
+      ],
+      "habitat": [
+        "Ruins",
+        "night markets",
+        "shuttered halls"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "<p><strong>Sources &amp; homebrew</strong></p><p>Creation guidance: Auquid, Monster Creation Homebrew Guidelines (community guide, not an official rule). The level 7 row used as the floor is Reputation 12, Weakness 17, Initiative 14, Fortitude 9, Willpower 9, Accuracy 9, damage 2d+9, Evasion 8, Defense 6, HP 57, MP 19–57. The guide says that row is a minimum. Caster notes used here: MP equal to HP, Willpower about 25% higher, Magic Power equal to Accuracy, magic about Monster Level − 2. Flight bonus is the guide’s flying example.</p><p>Comparables: Baba Yaga Witch, sw25/monster/barbarous/baba-yaga-witch, level 7, Core Rulebook II p. 417. Immature Vampire, sw25/monster/barbarous/immature-vampire, level 8, Monstrous Lore p. 91.</p><p>Theme source, not copied: Succubus, sw25/monster/barbarous/succubus, level 12, Monstrous Lore p. 98. Indecent Dreams, her magic level, her loot, and her numbers were not reused. Stolen Reverie is one target at 10m, not a 20m sleep.</p><p>Homebrew: the name, the 15/30 flight speed, Accuracy 10 instead of 9, Willpower 11, MP 57, magic level 5, Stolen Reverie, the weak point, soulscars 2, the loot, and the lore. Magic damage +2 echoes the published Succubus. It is not a verified rule for every Barbarous. The category table in the guide did not extract cleanly.</p><p>Monstrous Lore p. 56, as indexed, did not return a description guide. It returned staff tables and a preface. The writeup follows the published Succubus entry’s short lore style instead.</p><p>These are guide-minimum caster numbers plus a small accuracy bump, not an official boss multiplier. Against a full level 7 party, give her minions.</p>",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 15
+    },
+    "description": "<p>Velisse, the Dream-Court Pretender is an original level 7 Barbarous. She is not the published Succubus. That creature is level 12, and the Noble Succubus is 16. Velisse has the same idea of a body and not the power.</p><p>She is an adult woman, beautiful on purpose, with bat-like wings and a long smooth tail. The book describes a Succubus as a beautiful female form with bat-like wings. Her loot is a tail. The entry does not mention horns, so Velisse has none. She cannot put a room to sleep. She lets people think she can. The rumor does half the work. She will bargain. If the bargain frays, she takes a taste. She is not in the service of Zeides or Laris. She only repeats that story.</p><p><strong>Sources &amp; homebrew</strong></p><p>Creation guidance: Auquid, Monster Creation Homebrew Guidelines (community guide, not an official rule). The level 7 row used as the floor is Reputation 12, Weakness 17, Initiative 14, Fortitude 9, Willpower 9, Accuracy 9, damage 2d+9, Evasion 8, Defense 6, HP 57, MP 19–57. The guide says that row is a minimum. Caster notes used here: MP equal to HP, Willpower about 25% higher, Magic Power equal to Accuracy, magic about Monster Level − 2. Flight bonus is the guide’s flying example.</p><p>Comparables: Baba Yaga Witch, sw25/monster/barbarous/baba-yaga-witch, level 7, Core Rulebook II p. 417. Immature Vampire, sw25/monster/barbarous/immature-vampire, level 8, Monstrous Lore p. 91.</p><p>Theme source, not copied: Succubus, sw25/monster/barbarous/succubus, level 12, Monstrous Lore p. 98. Indecent Dreams, her magic level, her loot, and her numbers were not reused. Stolen Reverie is one target at 10m, not a 20m sleep.</p><p>Homebrew: the name, the 15/30 flight speed, Accuracy 10 instead of 9, Willpower 11, MP 57, magic level 5, Stolen Reverie, the weak point, soulscars 2, the loot, and the lore. Magic damage +2 echoes the published Succubus. It is not a verified rule for every Barbarous. The category table in the guide did not extract cleanly.</p><p>Monstrous Lore p. 56, as indexed, did not return a description guide. It returned staff tables and a preface. The writeup follows the published Succubus entry’s short lore style instead.</p><p>These are guide-minimum caster numbers plus a small accuracy bump, not an official boss multiplier. Against a full level 7 party, give her minions.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "velisse-dream-court-pretender",
+      "data": {
+        "slug": "velisse-dream-court-pretender",
+        "name": "Velisse, the Dream-Court Pretender",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "velisse-dream-court-pretender",
+        "variant": null,
+        "fixes": [],
+        "portrait": "velisse-dream-court-pretender-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794549594423,
+    "modifiedTime": 1794549594424,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!F84yFuSGgccpviIk"
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "YeKjuT1x1wBjUcWS",
+  "name": "Magical Bones",
+  "type": "item",
+  "img": "assets/sw25-content/items/magical-bones.webp",
+  "folder": "u2fE0TCVjSMlAzNR",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Skeletal undead material (Details here)</p><p><strong>Price:</strong> 500<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Skeletal undead material (Details here)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-specific Items",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magical-bones",
+      "key": "other/class-specific-items/magical-bones",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magical-bones",
+        "path": "assets/sw25-content/items/magical-bones.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/magical-bones",
+        "name": "Magical Bones",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "500",
+          "value": 500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Skeletal undead material (Details here)",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "magical-bones"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182290,
+    "modifiedTime": 1793722875387,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!YeKjuT1x1wBjUcWS"
+}

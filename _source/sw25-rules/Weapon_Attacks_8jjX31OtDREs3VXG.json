@@ -1,0 +1,70 @@
+{
+  "_id": "8jjX31OtDREs3VXG",
+  "name": "Weapon Attacks",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 9000,
+  "pages": [
+    {
+      "_id": "JElWpjTLxtEY2jBd",
+      "name": "Weapon Attacks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 130</em></p>\n<table><thead><tr><th>Attack</th><th>Classes for Accuracy</th><th>Max movement</th><th>Notes</th></tr></thead><tbody><tr><td>Melee</td><td>Fighter, Grappler, Fencer</td><td>Normal</td><td>Target must be in your Skirmish</td></tr><tr><td>Shooting (Bow, Crossbow, Gun)</td><td>Marksman</td><td>Limited</td><td>Ranged attack, can [[stray-shots</td><td>stray]]</td></tr><tr><td>Thrown</td><td>Fighter, Fencer, Marksman</td><td>Normal</td><td>Ranged attack, can stray</td></tr></tbody></table>\n<h2>Hit or miss</h2>\n<ul><li><strong>Accuracy</strong> = attacking warrior class level + Dexterity modifier. The attacker is the <strong>active</strong> side.</li><li><strong>Evasion</strong> = Fighter, Grappler or Fencer level + Agility modifier. The defender is the <strong>passive</strong> side. This class doesn't have to match the one used for attacking.</li><li>The attack hits only if Accuracy is <strong>higher</strong> than Evasion. <strong>A tie misses.</strong> See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.c4mM62urHZjD748u]{Contested Checks}.</li></ul>\n<p>When it hits, go to @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.RQz6kkAyAbwQPu21]{Damage}.</p>\n<h2>Throw (p. 143)</h2>\n<ul><li>Throw is a Wrestling attack and Grapplers only. Both hands must be empty or hold only Stance 1HW weapons.</li><li>It only works on two-legged targets, and not on ones currently using another way of moving (such as flying).</li><li>A hit deals damage and knocks the target <strong>prone</strong>.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829170,
+        "modifiedTime": 1793203829170,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!8jjX31OtDREs3VXG.JElWpjTLxtEY2jBd"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "weapon-attacks",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "130"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207922,
+    "modifiedTime": 1793203829170,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!8jjX31OtDREs3VXG"
+}

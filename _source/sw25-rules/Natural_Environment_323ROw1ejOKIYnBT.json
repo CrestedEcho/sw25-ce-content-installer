@@ -1,0 +1,70 @@
+{
+  "_id": "323ROw1ejOKIYnBT",
+  "name": "Natural Environment",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 9000,
+  "pages": [
+    {
+      "_id": "X9QTI9Z9622ExiSo",
+      "name": "Natural Environment",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 101</em></p>\n<p>Some Ranger checks (and [Survivability]) work only in a natural environment. That means real vegetation nearby and natural soil or rock underfoot: forests, grassland, natural caves, even lawns and hedge mazes. Paved streets and buildings that haven't weathered enough don't count, and neither do special places such as Sword Labyrinths or the Shallow Abyss. The GM has the final say.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829168,
+        "modifiedTime": 1793203829168,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!323ROw1ejOKIYnBT.X9QTI9Z9622ExiSo"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "natural-environment",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "101"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207907,
+    "modifiedTime": 1793203829168,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!323ROw1ejOKIYnBT"
+}

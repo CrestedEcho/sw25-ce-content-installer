@@ -1,0 +1,27 @@
+{
+  "_id": "r0wZ3sVEvrGLv49M",
+  "name": "Level 13",
+  "type": "Item",
+  "folder": "8TUxgZwKnHMp5rxu",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Spiritualism Magic/Level 13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909111267,
+    "modifiedTime": 1792909111267,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!r0wZ3sVEvrGLv49M"
+}

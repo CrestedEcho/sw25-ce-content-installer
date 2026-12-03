@@ -1,0 +1,142 @@
+{
+  "_id": "sMKEXvIQ08VqHFtM",
+  "name": "Magic Perfume",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/magic-perfume.webp",
+  "folder": "iSaS50KQzekEz4Id",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Restores MP. ※Can be sprinkled. (Details below)</p><p><strong>Price:</strong> 600<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Perfume in a small bottle<br><strong>Item class:</strong> Potion<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>Sprinkling this perfume on \"Target: 1 Character\" (or yourself) instantly restores the target's MP by the user's Ranger level + Intelligence modifier. It is not a drink potion, but all of the other potion-like processes apply.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Potions (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "potion",
+    "price": 600,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Restores MP. ※Can be sprinkled. (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Potion",
+      "popularity": "8",
+      "shape": "Perfume in a small bottle",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magic-perfume",
+      "key": "consumables/potion/magic-perfume",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magic-perfume",
+        "path": "assets/sw25-content/items/magic-perfume.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/potion/magic-perfume",
+        "name": "Magic Perfume",
+        "category": "consumables",
+        "subcategory": "potion",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "600",
+          "value": 600,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Restores MP. ※Can be sprinkled. (Details below)",
+        "appearance": "Perfume in a small bottle",
+        "popularity": "8",
+        "itemClass": "Potion",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L15",
+          "consumables/herbs-potions-chemicals-repair-tools#L78"
+        ],
+        "tableCaption": "Potions",
+        "iconSlug": "magic-perfume"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181149,
+    "modifiedTime": 1793722872573,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!sMKEXvIQ08VqHFtM"
+}

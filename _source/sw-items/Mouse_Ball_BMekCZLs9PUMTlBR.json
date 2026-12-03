@@ -1,0 +1,142 @@
+{
+  "_id": "BMekCZLs9PUMTlBR",
+  "name": "Mouse Ball",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/mouse-ball.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Dazzle with the illusion of a mouse, +1 to Hide checks (Details below)</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Small gray balls<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>When the ball is thrown with a Minor Action, it rolls and projects an illusion of a mouse over itself, and simultaneously generates a squeal. Thus, it seems as if the mouse is running away. After a very short period of time, the item disappears, leaving no trace.</p><p>This item is used by spies and scouts to distract others. When comparing the success value of another's Search check or Danger Sense check against the user's Hide check, this item provides a +1 bonus to the Hide check.</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Dazzle with the illusion of a mouse, +1 to Hide checks (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "10",
+      "shape": "Small gray balls",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "mouse-ball",
+      "key": "consumables/adventure-tools-consumable/mouse-ball",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "mouse-ball",
+        "path": "assets/sw25-content/items/mouse-ball.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/mouse-ball",
+        "name": "Mouse Ball",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Dazzle with the illusion of a mouse, +1 to Hide checks (Details below)",
+        "appearance": "Small gray balls",
+        "popularity": "10",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L118"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "mouse-ball"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181141,
+    "modifiedTime": 1793722872571,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!BMekCZLs9PUMTlBR"
+}

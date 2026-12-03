@@ -1,0 +1,759 @@
+{
+  "_id": "Fxy5hIa03eAf04LC",
+  "name": "Grinning Cat",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/grinning-cat-portrait.webp",
+  "prototypeToken": {
+    "name": "Grinning Cat",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/grinning-cat-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "FpgoJLRtn5AzT5Yf",
+      "name": "Grinning Cat Claws, 400G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (400G, material card Gold Red A).</p><p>Dropped by: Grinning Cat</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "400",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red A"
+          },
+          "monsterLoot": {
+            "key": "grinning-cat-claws-400g-gold-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.y1E26psz1iEGxcqz",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404968,
+        "modifiedTime": 1794186404968,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Fxy5hIa03eAf04LC.FpgoJLRtn5AzT5Yf"
+    },
+    {
+      "_id": "redekaEmSHGAShHu",
+      "name": "Beautiful Mythical Beast Hide, 800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (800G, material card Gold Red A).</p><p>Dropped by: Amethyst Tapir, Brutal Varg, Charm Bear, Cherub, Elder Manticore, Great Varg, Grinning Cat, Hermit Manticore, Lesser Manticore, Varg</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red A"
+          },
+          "monsterLoot": {
+            "key": "beautiful-mythical-beast-hide-800g-gold-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.Zua8GQH7f8Qi6OEM",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404968,
+        "modifiedTime": 1794186404968,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Fxy5hIa03eAf04LC.redekaEmSHGAShHu"
+    },
+    {
+      "_id": "rkZfCB4XwX2Tib02",
+      "name": "Magnificent Mythical Beast Hide, 2100G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (2100G, material card Gold Red S).</p><p>Dropped by: Amethyst Tapir, Grinning Cat</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "2100",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red S"
+          },
+          "monsterLoot": {
+            "key": "magnificent-mythical-beast-hide-2100g-gold-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.ogzXYwdDsie4hzSb",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404968,
+        "modifiedTime": 1794186404968,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Fxy5hIa03eAf04LC.rkZfCB4XwX2Tib02"
+    }
+  ],
+  "effects": [],
+  "folder": "Elw8Z39GV747jtaN",
+  "sort": 5000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 9,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 9,
+      "reputation": 16,
+      "weakness": 20,
+      "weakPoint": "Water/Ice damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 16,
+      "movement": {
+        "ground": 6,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 11,
+        "fixed": 18
+      },
+      "willpower": {
+        "value": 13,
+        "fixed": 20
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Claws",
+          "count": 1,
+          "accuracy": {
+            "value": 12,
+            "fixed": 19
+          },
+          "damage": "2d+9",
+          "evasion": {
+            "value": 12,
+            "fixed": 19
+          },
+          "defense": 7,
+          "hp": 74,
+          "hpValue": null,
+          "mp": 82,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Claws",
+      "uniqueSkills": [
+        {
+          "name": "Abyssal Magic 9 Level/Magic Power 11 (18)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Extended effects can be used until the second round.</p>",
+          "magic": {
+            "school": "abyssal",
+            "level": 9,
+            "power": {
+              "value": 11,
+              "fixed": 18
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "passive",
+            "declared",
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use Combat Feats [Targeting], [Magic Convergence], [Magic Control], [Hawk Eye], [Universal Metamagic], and [Wordbreak].</p>"
+        },
+        {
+          "name": "Dissolve into Space (Shallow)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This effect can only be used within a Shallow Abyss.</p><p>Grinning Cat disappears by melding into space. While in this disappeared state, it cannot be affected by any interference from others. While it can perceive its surroundings, it cannot directly interact with others. If the Shallow Grinning Cat was in collapses while it is in this state, it will be transported to either a random location in the world or another Shallow at random, where it will be forced to materialize.</p>"
+        },
+        {
+          "name": "Appear in Space (Shallow)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This effect can only be used while being invisible through [►Dissolve into Space (Shallow)].</p><p>Grinning Cat can appear at any location within its current Shallow Abyss that it has physically visited before.</p><p>Many Grinning Cats are intimately familiar with their Shallow domain. In essence, they freely move about within the Shallow by teleporting at will.</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "abyssal",
+          "level": 9,
+          "power": {
+            "fixed": 18
+          },
+          "fairies": [],
+          "from": "Abyssal Magic 9 Level/Magic Power 11 (18)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Grinning Cat Claws",
+          "price": 400,
+          "materialCard": "Gold Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.y1E26psz1iEGxcqz"
+        },
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Beautiful Mythical Beast Hide",
+          "price": 800,
+          "materialCard": "Gold Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.Zua8GQH7f8Qi6OEM"
+        },
+        {
+          "roll": "9+",
+          "min": 9,
+          "max": null,
+          "always": false,
+          "item": "Magnificent Mythical Beast Hide",
+          "price": 2100,
+          "materialCard": "Gold Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.ogzXYwdDsie4hzSb"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Grinning Cat is a mythical beast, a large cat with purple fur who always wears a grinning smile showing its teeth. It possesses the supernatural ability to make itself invisible or appear at will, and loves using this power to tease others. However, its purpose is merely to enjoy watching others become confused and flustered, and it rarely attacks with clear malicious intent.</p><p>Perhaps finding the environment of Shallow Abysses suitable, since the emergence of the Abyss, it has taken to wandering between Shallows in search of comfortable ones, settling in those it likes. Through this process, it has deepened its understanding of the Shallow and even acquired Abyssal Magic. Its claws are natural Abyssal Knives, and are traded at high prices among practitioners of Abyssal Magic.</p>",
+      "source": "Wiki: Grinning Cat. AB, p. 118",
+      "monsterType": "Mythical Beast",
+      "intelligence": "Average",
+      "perception": "Five senses (Darkvision)",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [
+        "Trade Common",
+        "Barbaric",
+        "Daemonic",
+        "Sylvan"
+      ],
+      "habitat": [
+        "Shallows"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 6
+    },
+    "description": "<p>Grinning Cat is a mythical beast, a large cat with purple fur who always wears a grinning smile showing its teeth. It possesses the supernatural ability to make itself invisible or appear at will, and loves using this power to tease others. However, its purpose is merely to enjoy watching others become confused and flustered, and it rarely attacks with clear malicious intent.</p><p>Perhaps finding the environment of Shallow Abysses suitable, since the emergence of the Abyss, it has taken to wandering between Shallows in search of comfortable ones, settling in those it likes. Through this process, it has deepened its understanding of the Shallow and even acquired Abyssal Magic. Its claws are natural Abyssal Knives, and are traded at high prices among practitioners of Abyssal Magic.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "grinning-cat",
+      "data": {
+        "slug": "grinning-cat",
+        "name": "Grinning Cat",
+        "type": "monster",
+        "level": 9,
+        "baseSlug": "grinning-cat",
+        "variant": null,
+        "category": "Mythical Beasts",
+        "sourceFile": "grinning-cat.md",
+        "portrait": "grinning-cat-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186404968,
+    "modifiedTime": 1794186405037,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!Fxy5hIa03eAf04LC"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "6STjH23yGowNyzm5",
+  "name": "Unranked",
+  "type": "Item",
+  "folder": "Kc9SFuETP3s72487",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Mount Barding and Armaments/Rider/Unranked",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716149732,
+    "modifiedTime": 1793716149732,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!6STjH23yGowNyzm5"
+}

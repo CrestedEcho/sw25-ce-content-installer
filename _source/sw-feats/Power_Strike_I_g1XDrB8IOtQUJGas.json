@@ -1,0 +1,164 @@
+{
+  "_id": "g1XDrB8IOtQUJGas",
+  "name": "Power Strike I",
+  "flags": {
+    "sw25-ce": {
+      "slug": "power-strike-i",
+      "data": {
+        "slug": "power-strike-i",
+        "name": "Power Strike I",
+        "type": "feat",
+        "category": "combat",
+        "source": "Wiki: Power Strike I",
+        "prereq": "None",
+        "use": "-",
+        "summary": "Declared melee attack +4 damage; Evasion -2",
+        "description": "Declared at the time of any melee attack, effective for that attack. If it hits, damage +4. Risk: Evasion checks take -2. If multiple characters are hit, one random target gets the bonus (chosen before damage).",
+        "rules": [
+          {
+            "key": "attack.extraDamage",
+            "mode": "add",
+            "value": 4,
+            "level_min": 1,
+            "predicate": [
+              "declared:power-strike",
+              "attack.melee"
+            ],
+            "label": "Power Strike I +4 damage"
+          },
+          {
+            "key": "check.evasion",
+            "mode": "add",
+            "value": -2,
+            "level_min": 1,
+            "predicate": [
+              "declared:power-strike",
+              "duration:1round"
+            ],
+            "label": "Power Strike I risk"
+          }
+        ],
+        "autoFeats": [],
+        "application": "1 melee attack",
+        "risk": "Evasion Check -2"
+      }
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/power-strike-i.webp",
+  "system": {
+    "description": "<p>Declared melee attack +4 damage; Evasion -2</p><p>Declared at the time of any melee attack, effective for that attack. If it hits, damage +4. Risk: Evasion checks take -2. If multiple characters are hit, one random target gets the bonus (chosen before damage).</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "attack.extraDamage",
+        "mode": "add",
+        "value": 4,
+        "level_min": 1,
+        "predicate": [
+          "declared:power-strike",
+          "attack.melee"
+        ],
+        "label": "Power Strike I +4 damage"
+      },
+      {
+        "key": "check.evasion",
+        "mode": "add",
+        "value": -2,
+        "level_min": 1,
+        "predicate": [
+          "declared:power-strike",
+          "duration:1round"
+        ],
+        "label": "Power Strike I risk"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": false,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": true,
+    "overview": "",
+    "level": 1,
+    "type": "declaration",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "-",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": []
+  },
+  "effects": [],
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792906153112,
+    "modifiedTime": 1796073055656,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!g1XDrB8IOtQUJGas"
+}

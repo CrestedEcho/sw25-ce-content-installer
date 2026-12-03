@@ -1,0 +1,28 @@
+{
+  "_id": "02894a4271586fc6",
+  "name": "Miakis",
+  "type": "Item",
+  "folder": "13d496ee0e71f895",
+  "sorting": "m",
+  "sort": 3100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Racial Abilities/Miakis",
+      "bundle": "races-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886177,
+    "modifiedTime": 1794012886177,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!02894a4271586fc6"
+}

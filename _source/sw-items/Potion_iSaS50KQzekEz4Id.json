@@ -1,0 +1,28 @@
+{
+  "_id": "iSaS50KQzekEz4Id",
+  "name": "Potion",
+  "type": "Item",
+  "folder": "4BYSJNb2BblEL6rP",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Consumables/Potion",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716151220,
+    "modifiedTime": 1793716151220,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!iSaS50KQzekEz4Id"
+}

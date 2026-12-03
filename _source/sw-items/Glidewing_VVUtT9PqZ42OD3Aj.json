@@ -1,0 +1,174 @@
+{
+  "_id": "VVUtT9PqZ42OD3Aj",
+  "name": "Glidewing",
+  "type": "item",
+  "img": "assets/sw25-content/items/glidewing.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 900,
+  "system": {
+    "description": "<p><strong>Price:</strong> 4,000G/400G<br><strong>Purchase / rental:</strong> 4000G / 400G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 0 - 2<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>None</td><td>None</td><td>Physical Damage +2 pts.</td><td>- / 20 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>0</td><td>None</td><td>-</td><td>-</td><td>0</td><td>3</td><td>20</td><td>-</td><td>3</td><td>3</td></tr><tr><td>1</td><td>None</td><td>-</td><td>-</td><td>2</td><td>3</td><td>20</td><td>-</td><td>3</td><td>3</td></tr><tr><td>2</td><td>None</td><td>-</td><td>-</td><td>3</td><td>3</td><td>20</td><td>-</td><td>3</td><td>3</td></tr></table><p>This is a small flying Magitech for personal use that has been used since the Magitech Civilization Period, similar to the Glidefeather. It is powered and can fly and ascend freely. It also has an autopilot and landing function that allows beginners to drive it without letting go of it.</p><p><small>Source: SW2.5 wiki mounts/glidewing - Glidewing (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 4000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Vehicle/Attachment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "glidewing",
+      "key": "mounts/vehicle-attachment/glidewing",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "glidewing",
+        "path": "assets/sw25-content/items/glidewing.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/vehicle-attachment/glidewing",
+        "name": "Glidewing",
+        "category": "mounts",
+        "subcategory": "vehicle/attachment",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 0 - 2",
+        "price": {
+          "raw": "4,000G/400G",
+          "value": 4000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 4000,
+          "rental": 400
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "None",
+          "Language": "None",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "- / 20 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "0",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "0",
+            "Defense": "3",
+            "HP": "20",
+            "MP": "-",
+            "Fort": "3",
+            "Will": "3"
+          },
+          {
+            "Level": "1",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "2",
+            "Defense": "3",
+            "HP": "20",
+            "MP": "-",
+            "Fort": "3",
+            "Will": "3"
+          },
+          {
+            "Level": "2",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "3",
+            "Defense": "3",
+            "HP": "20",
+            "MP": "-",
+            "Fort": "3",
+            "Will": "3"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/glidewing",
+        "sources": [
+          "mounts/glidewing#L5"
+        ],
+        "tableCaption": "Glidewing",
+        "iconSlug": "glidewing"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188485,
+    "modifiedTime": 1793722886731,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!VVUtT9PqZ42OD3Aj"
+}

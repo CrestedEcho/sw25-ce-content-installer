@@ -1,0 +1,130 @@
+{
+  "_id": "P68wvAkcmsAs2HA4",
+  "name": "Blank Book",
+  "type": "item",
+  "img": "assets/sw25-content/items/blank-book.webp",
+  "folder": "cXARJrEpRPWndLhJ",
+  "sort": 900,
+  "system": {
+    "description": "<p><strong>Summary:</strong> 20 pages.</p><p><strong>Price:</strong> 30<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Miscellaneous (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 30,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "20 pages.",
+    "isMagicitem": false,
+    "info": {
+      "category": "Miscellaneous",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "blank-book",
+      "key": "other/miscellaneous/blank-book",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "blank-book",
+        "path": "assets/sw25-content/items/blank-book.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/miscellaneous/blank-book",
+        "name": "Blank Book",
+        "category": "other",
+        "subcategory": "miscellaneous",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "30",
+          "value": 30,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "20 pages.",
+        "innate": false,
+        "sourcePage": "other/general-equipment-and-supplies",
+        "sources": [
+          "other/general-equipment-and-supplies#L91"
+        ],
+        "tableCaption": "Miscellaneous",
+        "iconSlug": "blank-book"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183105,
+    "modifiedTime": 1793722877474,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!P68wvAkcmsAs2HA4"
+}

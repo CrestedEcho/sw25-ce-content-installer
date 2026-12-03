@@ -1,0 +1,123 @@
+{
+  "_id": "hwyfn3Vmd9RDtVd6",
+  "name": "Strasford",
+  "flags": {
+    "sw25-ce": {
+      "slug": "strasford",
+      "rank": "minor",
+      "data": {
+        "slug": "strasford",
+        "name": "Strasford",
+        "title": "God of Railroads",
+        "rank": "minor",
+        "sword": "first",
+        "domain": "God of Railroads",
+        "holySymbol": "two figure-eight tracks superimposed in the form of a cross",
+        "alignmentRaceNotes": "Worshipped mainly in the Kingslay Republic (Kingsfall's state religion).",
+        "sayings": [
+          "The railroad stretches as far as it will go.",
+          "Do not fear the unknown, but make a path between the known and the unknown.",
+          "Devise a way to a better tomorrow."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Grease",
+            "slug": "grease",
+            "description": "Limited Move Distance +2m",
+            "ref": "divine-strasford/grease"
+          },
+          {
+            "level": 4,
+            "name": "Drive Away",
+            "slug": "drive-away",
+            "description": "-1 per check to Evasion or Willpower (max -4/round)",
+            "ref": "divine-strasford/drive-away"
+          },
+          {
+            "level": 7,
+            "name": "Blast the Wall",
+            "slug": "blast-the-wall",
+            "description": "Breaks down walls",
+            "ref": "divine-strasford/blast-the-wall"
+          },
+          {
+            "level": 10,
+            "name": "Go the Way",
+            "slug": "go-the-way",
+            "description": "Create a track of light while walking through the air",
+            "ref": "divine-strasford/go-the-way"
+          },
+          {
+            "level": 13,
+            "name": "Control Train",
+            "slug": "control-train",
+            "description": "Manipulate objects that move on wheels",
+            "ref": "divine-strasford/control-train"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); Kingsfall. Rank/sword and spells: Magus Arts p118 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "80wTikqHgKFPG6Vk",
+      "name": "Strasford",
+      "type": "text",
+      "text": {
+        "content": "<p>God of Railroads. God of Railroads. Holy symbol: two figure-eight tracks superimposed in the form of a cross. Worshipped mainly in the Kingslay Republic (Kingsfall's state religion).</p><ul><li>The railroad stretches as far as it will go.</li><li>Do not fear the unknown, but make a path between the known and the unknown.</li><li>Devise a way to a better tomorrow.</li></ul><p>Special spells: Lv2 Grease, Lv4 Drive Away, Lv7 Blast the Wall, Lv10 Go the Way, Lv13 Control Train</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!hwyfn3Vmd9RDtVd6.80wTikqHgKFPG6Vk"
+    }
+  ],
+  "folder": "huHjZZ3R3fWm1gVy",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172015,
+    "modifiedTime": 1793203821907,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!hwyfn3Vmd9RDtVd6"
+}

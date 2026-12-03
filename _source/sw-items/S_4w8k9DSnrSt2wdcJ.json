@@ -1,0 +1,28 @@
+{
+  "_id": "4w8k9DSnrSt2wdcJ",
+  "name": "S",
+  "type": "Item",
+  "folder": "4icK2UZxP9G6KGVX",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Shields/Any Class/S",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716165281,
+    "modifiedTime": 1793716165281,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!4w8k9DSnrSt2wdcJ"
+}

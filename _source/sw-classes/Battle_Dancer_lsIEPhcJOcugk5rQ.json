@@ -1,0 +1,121 @@
+{
+  "_id": "lsIEPhcJOcugk5rQ",
+  "name": "Battle Dancer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "battle-dancer",
+      "data": {
+        "slug": "battle-dancer",
+        "name": "Battle Dancer",
+        "type": "skill",
+        "category": "major",
+        "tier": "warrior",
+        "exptable": "A",
+        "source": "Wiki: Battle Dancer (Major). BM p. 12, p. 92",
+        "restrictions": {
+          "weapon": "none; may also equip Wrestling weapons",
+          "armor": "Only items marked 'Grapplers may equip' or 'Grapplers only'",
+          "shield": "May not equip"
+        },
+        "classSkills": [
+          {
+            "check": "accuracy",
+            "limit": [
+              "melee",
+              "wrestling",
+              "thrown"
+            ]
+          },
+          {
+            "check": "evasion"
+          }
+        ],
+        "description": "A nimble warrior who eschews heavy armor and relies on dance-like movements, many Combat Feats and multiple attacks.",
+        "rules": [],
+        "autoFeats": [
+          {
+            "choose": "feat",
+            "options": [
+              "decoy-attack-i",
+              "repeated-strike-i",
+              "aimed-attack-i",
+              "power-strike-i",
+              "taunting-strike-i",
+              "lethal-strike-i",
+              "mana-strike",
+              "shadow-step-i",
+              "desperate-strike-i",
+              "herald-strike",
+              "wild-strike-i"
+            ],
+            "level": 1,
+            "note": "Bonus Active Combat Feat, applies to Battle Dancer only; shadow-step-i, desperate-strike-i, herald-strike, wild-strike-i Vagrants only"
+          }
+        ],
+        "todo": "Base: class level is added to damage as Extra Damage when attacking with this class (sheet already does this, no rule). Bonus feat applies only to Battle Dancer class (not shared) – needs feat scoping.",
+        "exptableSource": "Battle Mastery p12 (PDF): Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>A nimble warrior who eschews heavy armor and relies on dance-like movements, many Combat Feats and multiple attacks.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "fighterskill",
+    "skillmod": 0,
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "choose": "feat",
+        "options": [
+          "decoy-attack-i",
+          "repeated-strike-i",
+          "aimed-attack-i",
+          "power-strike-i",
+          "taunting-strike-i",
+          "lethal-strike-i",
+          "mana-strike",
+          "shadow-step-i",
+          "desperate-strike-i",
+          "herald-strike",
+          "wild-strike-i"
+        ],
+        "level": 1,
+        "note": "Bonus Active Combat Feat, applies to Battle Dancer only; shadow-step-i, desperate-strike-i, herald-strike, wild-strike-i Vagrants only"
+      }
+    ],
+    "dedicated": false
+  },
+  "effects": [],
+  "folder": "NL4T3dVs1iY3A7jZ",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.28-release",
+    "createdTime": 1792906150388,
+    "modifiedTime": 1795446044869,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!lsIEPhcJOcugk5rQ"
+}

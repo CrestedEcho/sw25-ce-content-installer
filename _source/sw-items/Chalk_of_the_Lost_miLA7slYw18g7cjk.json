@@ -1,0 +1,135 @@
+{
+  "_id": "miLA7slYw18g7cjk",
+  "name": "Chalk of the Lost",
+  "type": "item",
+  "img": "assets/sw25-content/items/chalk-of-the-lost.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> When you pass in front of it again, it emits light to let you know (Details below)</p><p><strong>Price:</strong> 1,200<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> White chalk<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>If a mark is left on a wall using this chalk, it will emit a strong light when the person who made the mark passes by it again. The user will thus know that they have passed by this place before.</p><p>The light continues to emit light in the same way for three or more passes. The intensity and color of the light do not change, and it is impossible to determine how many times a mark has been passed.</p><p>One piece of chalk can be used more than 100 times. The mark left behind will remain for about 1 month.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "When you pass in front of it again, it emits light to let you know (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "White chalk",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "chalk-of-the-lost",
+      "key": "other/adventure-tools/chalk-of-the-lost",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "chalk-of-the-lost",
+        "path": "assets/sw25-content/items/chalk-of-the-lost.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/chalk-of-the-lost",
+        "name": "Chalk of the Lost",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,200",
+          "value": 1200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "When you pass in front of it again, it emits light to let you know (Details below)",
+        "appearance": "White chalk",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L316"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "chalk-of-the-lost"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181157,
+    "modifiedTime": 1793722872577,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!miLA7slYw18g7cjk"
+}

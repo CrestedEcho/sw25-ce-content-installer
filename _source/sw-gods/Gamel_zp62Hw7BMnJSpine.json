@@ -1,0 +1,123 @@
+{
+  "_id": "zp62Hw7BMnJSpine",
+  "name": "Gamel",
+  "flags": {
+    "sw25-ce": {
+      "slug": "gamel",
+      "rank": "ancient",
+      "data": {
+        "slug": "gamel",
+        "name": "Gamel",
+        "title": "God of Money",
+        "rank": "ancient",
+        "sword": "first",
+        "domain": "God of Money",
+        "holySymbol": "five overlapping rings of different sizes",
+        "alignmentRaceNotes": "Most followers are Humans; also Dwarven artisans and Lildraken merchants.",
+        "sayings": [
+          "Money saved is money wasted; it is only valuable when used properly.",
+          "It is not wrong to owe a debt, but it is wrong not to repay it.",
+          "Great wealth should be used for great purposes. Money spent wisely brings happiness and eventually returns as great value."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Detect True Coin",
+            "slug": "detect-true-coin",
+            "description": "Determines the authenticity of a coin",
+            "ref": "divine-gamel/detect-true-coin"
+          },
+          {
+            "level": 4,
+            "name": "Fair Price",
+            "slug": "fair-price",
+            "description": "Shows the monetary value of goods",
+            "ref": "divine-gamel/fair-price"
+          },
+          {
+            "level": 7,
+            "name": "Guard Trading",
+            "slug": "guard-trading",
+            "description": "Protecting caster's trading",
+            "ref": "divine-gamel/guard-trading"
+          },
+          {
+            "level": 10,
+            "name": "Lucky Coin",
+            "slug": "lucky-coin",
+            "description": "Can slightly avert a deadly situation",
+            "ref": "divine-gamel/lucky-coin"
+          },
+          {
+            "level": 13,
+            "name": "Life Insurance",
+            "slug": "life-insurance",
+            "description": "Spend gamel to get a bonus to Death Check",
+            "ref": "divine-gamel/life-insurance"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p111 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "7NktLrwRqyhDPBX5",
+      "name": "Gamel",
+      "type": "text",
+      "text": {
+        "content": "<p>God of Money. God of Money. Holy symbol: five overlapping rings of different sizes. Most followers are Humans; also Dwarven artisans and Lildraken merchants.</p><ul><li>Money saved is money wasted; it is only valuable when used properly.</li><li>It is not wrong to owe a debt, but it is wrong not to repay it.</li><li>Great wealth should be used for great purposes. Money spent wisely brings happiness and eventually returns as great value.</li></ul><p>Special spells: Lv2 Detect True Coin, Lv4 Fair Price, Lv7 Guard Trading, Lv10 Lucky Coin, Lv13 Life Insurance</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821910,
+        "modifiedTime": 1793203821910,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!zp62Hw7BMnJSpine.7NktLrwRqyhDPBX5"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172006,
+    "modifiedTime": 1793203821909,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!zp62Hw7BMnJSpine"
+}

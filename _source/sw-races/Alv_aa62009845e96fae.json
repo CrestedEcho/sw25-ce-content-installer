@@ -1,0 +1,85 @@
+{
+  "_id": "aa62009845e96fae",
+  "name": "Alv",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>The Alves are a rare race inhabiting the northern part of the Alframe continent. They have waxy white skin, black sclera, and golden or red irises. Despite being only slightly taller than Humans, they are often slender, and have high intelligence but low vitality. Alves are also born with one Soulscar. Due to their appearance, their Soulscar, and their way of life, Alves are frequently mistaken for Barbarous and subject to discrimination. As a result, they tend to live in seclusion, and sightings of them are rare. Their most distinctive feature is their inability to survive without the mana of others. Alves can extract mana from anyone they touch, a process they must perform at least once per week for 1 MP minimum. This makes it challenging for them to live completely apart from Humanoid settlements, as they cannot extract from their own kind and must seek out other sources. As a result, they prefer to live in isolated villages or urban areas with a partner, where they are better understood. Due to this characteristic, they often hide their true nature to avoid being mistaken for Barbarous. Some believe that they are reincarnated vampires under the guidance of the Guiding Star Harula, and many Harula believers can be found among them. Alves are considered adults at the age of 15 and can live for approximately 250 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d+3, C 2d+3, D 2d, E 1d+6, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Alves can speak, read and write Regional Dialect and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.56e3d647f23fe70c]{Darkvision}, @UUID[Compendium.world.sw-races.Item.37e9ba9812b8aeab]{Spirit Drain}, @UUID[Compendium.world.sw-races.Item.656d7c9a23a0ccd6]{Spirit Drain (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.2ad3c4cc441c7882]{Spirit Drain (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: OPB, p. 30; AR. p. 26</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "OPB, p. 30; AR. p. 26",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d+3",
+      "str": "2d+3",
+      "vit": "2d",
+      "int": "1d+6",
+      "mnd": "1d"
+    },
+    "languages": "Alves can speak, read and write Regional Dialect and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.56e3d647f23fe70c",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.37e9ba9812b8aeab",
+        "name": "Spirit Drain",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.656d7c9a23a0ccd6",
+        "name": "Spirit Drain (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.2ad3c4cc441c7882",
+        "name": "Spirit Drain (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>The Alves are a rare race inhabiting the northern part of the Alframe continent. They have waxy white skin, black sclera, and golden or red irises. Despite being only slightly taller than Humans, they are often slender, and have high intelligence but low vitality. Alves are also born with one Soulscar. Due to their appearance, their Soulscar, and their way of life, Alves are frequently mistaken for Barbarous and subject to discrimination. As a result, they tend to live in seclusion, and sightings of them are rare. Their most distinctive feature is their inability to survive without the mana of others. Alves can extract mana from anyone they touch, a process they must perform at least once per week for 1 MP minimum. This makes it challenging for them to live completely apart from Humanoid settlements, as they cannot extract from their own kind and must seek out other sources. As a result, they prefer to live in isolated villages or urban areas with a partner, where they are better understood. Due to this characteristic, they often hide their true nature to avoid being mistaken for Barbarous. Some believe that they are reincarnated vampires under the guidance of the Guiding Star Harula, and many Harula believers can be found among them. Alves are considered adults at the age of 15 and can live for approximately 250 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/alv-m.webp",
+      "female": "assets/sw25-content/races/alv-f.webp",
+      "f": "assets/sw25-content/races/alv-f.webp",
+      "m": "assets/sw25-content/races/alv-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "alv",
+      "key": "races-v1/alv",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "alv",
+        "kind": "race",
+        "baseRace": "alv",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886390,
+    "modifiedTime": 1794013781813,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!aa62009845e96fae"
+}

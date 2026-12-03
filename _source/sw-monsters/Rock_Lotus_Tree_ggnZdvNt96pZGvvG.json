@@ -1,0 +1,881 @@
+{
+  "_id": "ggnZdvNt96pZGvvG",
+  "name": "Rock Lotus Tree",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/rock-lotus-tree-portrait.webp",
+  "prototypeToken": {
+    "name": "Rock Lotus Tree",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/rock-lotus-tree-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "3FbjR6vUI2L9IRMa",
+      "name": "Abyss Shard, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G).</p><p>Dropped by: Diablo Cadet (Human Form).</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": ""
+          },
+          "monsterLoot": {
+            "key": "abyss-shard-200g-none",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.ZQpfTxtHRc6PedYt",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405020,
+        "modifiedTime": 1794186405020,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ggnZdvNt96pZGvvG.3FbjR6vUI2L9IRMa"
+    },
+    {
+      "_id": "0Fzo6PTS3LW2jyus",
+      "name": "Wood, 150G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (150G, material card Green A).</p><p>Dropped by: Rock Lotus Tree</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "150",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green A"
+          },
+          "monsterLoot": {
+            "key": "wood-150g-green-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.lyfZm72dLuJX3Uk9",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405020,
+        "modifiedTime": 1794186405020,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ggnZdvNt96pZGvvG.0Fzo6PTS3LW2jyus"
+    },
+    {
+      "_id": "UYyvunPDBaYGdV17",
+      "name": "Hard Wood, 300G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (300G, material card Green A).</p><p>Dropped by: Rock Lotus Tree</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "300",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green A"
+          },
+          "monsterLoot": {
+            "key": "hard-wood-300g-green-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.9fz3YhKMFJ9GfR8m",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405020,
+        "modifiedTime": 1794186405020,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ggnZdvNt96pZGvvG.UYyvunPDBaYGdV17"
+    },
+    {
+      "_id": "ggh13DBzc3ekaHv7",
+      "name": "Super Hard Wood, 900G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (900G, material card Green Black A).</p><p>Dropped by: Rock Lotus Tree</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "900",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green Black A"
+          },
+          "monsterLoot": {
+            "key": "super-hard-wood-900g-green-black-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.QRUsjEELgCwbebPz",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405020,
+        "modifiedTime": 1794186405020,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ggnZdvNt96pZGvvG.ggh13DBzc3ekaHv7"
+    }
+  ],
+  "effects": [],
+  "folder": "ja4UXUSfLIhHIEXj",
+  "sort": 5000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 8,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 8,
+      "reputation": 15,
+      "weakness": 17,
+      "weakPoint": "Physical damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 13,
+      "movement": {
+        "ground": 8,
+        "groundMode": "3 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 11,
+        "fixed": 18
+      },
+      "willpower": {
+        "value": 10,
+        "fixed": 17
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "(section) Branch",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 9,
+          "hp": 76,
+          "hpValue": null,
+          "mp": 29,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "(Trunk) Aerial",
+          "count": 1,
+          "accuracy": {
+            "value": 11,
+            "fixed": 18
+          },
+          "damage": "2d+9",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 10,
+          "hp": 71,
+          "hpValue": null,
+          "mp": 14,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "",
+      "uniqueSkills": [
+        {
+          "name": "Psychic Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Cleave I",
+          "tags": [
+            "declared"
+          ],
+          "part": "Trunk",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It can attack up to 3 characters with melee attacks that can be reached, but the damage will be reduced by -3.</p>"
+        },
+        {
+          "name": "Fluff Release",
+          "tags": [
+            "minor"
+          ],
+          "part": "Trunk",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Releases \"1d\" Rockwool Fluff. The released Rockwool Fluff begins acting immediately.</p><p>When using this effect, Trunk section takes fixed damage equal to the number of released Rockwool Fluff.</p><p>This effect can only be used once per turn and cannot be used in consecutive turns.</p>"
+        },
+        {
+          "name": "Fluff Detonate",
+          "tags": [
+            "minor"
+          ],
+          "part": "Trunk",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Within \"Range: Caster,\" simultaneously reduces the HP of Rockwool Fluff within 2-3 areas (10m radius / All) to \"0.\"</p><p>In resolving individual [◯Fluff Burst] effects triggered by this, other Rockwool Fluff whose HP was reduced to 0 simultaneously cannot become targets of this ability (meaning no double triggering).</p><p>This monster's own Trunk and Root sections can become targets (though they don't take damage).</p><p>Root</p>"
+        },
+        {
+          "name": "Attack Obstacle =+4 • None",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Size hinders attacks.</p><p>Trunk section gains a +4 bonus to Evasion checks against melee attacks. This effect is lost when 2 or more Root sections have 0 or less HP.</p>"
+        },
+        {
+          "name": "Painful Strike",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the result of 2d for damage determination is 10 or higher, increase the damage by an additional +8 points.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Abyss Shard",
+          "price": 200,
+          "materialCard": "",
+          "uuid": "Compendium.world.sw-monster-loot.Item.ZQpfTxtHRc6PedYt"
+        },
+        {
+          "roll": "2-7",
+          "min": 2,
+          "max": 7,
+          "always": false,
+          "item": "Wood",
+          "price": 150,
+          "materialCard": "Green A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.lyfZm72dLuJX3Uk9"
+        },
+        {
+          "roll": "8-11",
+          "min": 8,
+          "max": 11,
+          "always": false,
+          "item": "Hard Wood",
+          "price": 300,
+          "materialCard": "Green A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.9fz3YhKMFJ9GfR8m"
+        },
+        {
+          "roll": "12+",
+          "min": 12,
+          "max": null,
+          "always": false,
+          "item": "Super Hard Wood",
+          "price": 900,
+          "materialCard": "Green Black A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.QRUsjEELgCwbebPz"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a tree that walks slowly using its thick roots like legs, reaching a height of 3-4m and a diameter of 7-8m. It is called \"Tree\" because it is covered with stiff bark from near the base to the trunk, reminiscent of a turtle's shell. It contains an Abyss Shard inside its body. The tips of its hemispherically spread branches are covered with countless Rockwool Fluffs.</p><p>Additional source data:</p><p>Reference text retained: unparsed table text: Roots (Root x 3)</p>",
+      "source": "Wiki: Rock Lotus Tree. AB, p. 96",
+      "monsterType": "Plant",
+      "intelligence": "None",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Plains",
+        "Forests",
+        "Shallows"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 8
+    },
+    "description": "<p>This is a tree that walks slowly using its thick roots like legs, reaching a height of 3-4m and a diameter of 7-8m. It is called \"Tree\" because it is covered with stiff bark from near the base to the trunk, reminiscent of a turtle's shell. It contains an Abyss Shard inside its body. The tips of its hemispherically spread branches are covered with countless Rockwool Fluffs.</p><p>Additional source data:</p><p>Reference text retained: unparsed table text: Roots (Root x 3)</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "rock-lotus-tree",
+      "data": {
+        "slug": "rock-lotus-tree",
+        "name": "Rock Lotus Tree",
+        "type": "monster",
+        "level": 8,
+        "baseSlug": "rock-lotus-tree",
+        "variant": null,
+        "category": "Plants",
+        "sourceFile": "rock-lotus-tree.md",
+        "portrait": "rock-lotus-tree-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186405020,
+    "modifiedTime": 1794186405062,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!ggnZdvNt96pZGvvG"
+}

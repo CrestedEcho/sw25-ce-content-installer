@@ -1,0 +1,123 @@
+{
+  "_id": "g53NKcEGEW40Y6bs",
+  "name": "Myles",
+  "flags": {
+    "sw25-ce": {
+      "slug": "myles",
+      "rank": "major",
+      "data": {
+        "slug": "myles",
+        "name": "Myles",
+        "title": "Divine Chef",
+        "rank": "major",
+        "sword": "first",
+        "domain": "Divine Chef",
+        "holySymbol": "a knife and forked spear on a platter (double circle)",
+        "alignmentRaceNotes": "Dwarves and Lildrakens most common; some Kobolds.",
+        "sayings": [
+          "Love begets joy when given with time and effort.",
+          "Happiness and dining are truly delicious when shared.",
+          "Exclusivity breeds strife and self-destruction, much like gluttony."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Dexterous Fingers",
+            "slug": "dexterous-fingers",
+            "description": "Checks to create something +2",
+            "ref": "divine-myles/dexterous-fingers"
+          },
+          {
+            "level": 4,
+            "name": "Delicious Satisfaction",
+            "slug": "delicious-satisfaction",
+            "description": "100 gamel worth of meals provide +3 max HP",
+            "ref": "divine-myles/delicious-satisfaction"
+          },
+          {
+            "level": 7,
+            "name": "Enticing Aroma",
+            "slug": "enticing-aroma",
+            "description": "Distracts by the aroma of the meal, action checks -2",
+            "ref": "divine-myles/enticing-aroma"
+          },
+          {
+            "level": 10,
+            "name": "Adiposity",
+            "slug": "adiposity",
+            "description": "Halves Dexterity, Agility and Defense -4",
+            "ref": "divine-myles/adiposity"
+          },
+          {
+            "level": 13,
+            "name": "Cornucopia",
+            "slug": "cornucopia",
+            "description": "Create goat horn that produces endless food",
+            "ref": "divine-myles/cornucopia"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p116 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "t3najno4jIB0KwEZ",
+      "name": "Myles",
+      "type": "text",
+      "text": {
+        "content": "<p>Divine Chef. Divine Chef. Holy symbol: a knife and forked spear on a platter (double circle). Dwarves and Lildrakens most common; some Kobolds.</p><ul><li>Love begets joy when given with time and effort.</li><li>Happiness and dining are truly delicious when shared.</li><li>Exclusivity breeds strife and self-destruction, much like gluttony.</li></ul><p>Special spells: Lv2 Dexterous Fingers, Lv4 Delicious Satisfaction, Lv7 Enticing Aroma, Lv10 Adiposity, Lv13 Cornucopia</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821907,
+        "modifiedTime": 1793203821907,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!g53NKcEGEW40Y6bs.t3najno4jIB0KwEZ"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172012,
+    "modifiedTime": 1793203821907,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!g53NKcEGEW40Y6bs"
+}

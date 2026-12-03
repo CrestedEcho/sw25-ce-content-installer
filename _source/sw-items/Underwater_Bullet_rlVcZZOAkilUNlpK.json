@@ -1,0 +1,136 @@
+{
+  "_id": "rlVcZZOAkilUNlpK",
+  "name": "Underwater Bullet",
+  "type": "item",
+  "img": "assets/sw25-content/items/bullet.webp",
+  "folder": "6W3umQLcmOssWbNv",
+  "sort": 1500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Any gun can shoot these bullets underwater (Details below)</p><p><strong>Price:</strong> 210<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Bullets with a piece of a pearl on the tip<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p>Ammunition that can be shot with a Gun. This bullet can be used in or under water as well as on the ground.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 210,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Any gun can shoot these bullets underwater (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Ammunition",
+      "popularity": "8",
+      "shape": "Bullets with a piece of a pearl on the tip",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "underwater-bullet",
+      "key": "weapons/ammunition/underwater-bullet",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bullet",
+        "path": "assets/sw25-content/items/bullet.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/ammunition/underwater-bullet",
+        "name": "Underwater Bullet",
+        "category": "weapons",
+        "subcategory": "ammunition",
+        "weaponType": "ammunition",
+        "equipSlot": "ammo",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "210",
+          "value": 210,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Weapon": "Gun"
+        },
+        "notes": "Any gun can shoot these bullets underwater (Details below)",
+        "appearance": "Bullets with a piece of a pearl on the tip",
+        "popularity": "8",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "weapons/ammunition",
+        "sources": [
+          "weapons/ammunition#L3",
+          "weapons/ammunition#L292"
+        ],
+        "tableCaption": "Ammunition",
+        "iconSlug": "bullet",
+        "iconVariant": "underwater bullet"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183936,
+    "modifiedTime": 1793722881033,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!rlVcZZOAkilUNlpK"
+}

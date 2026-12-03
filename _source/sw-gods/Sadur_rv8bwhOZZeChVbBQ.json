@@ -1,0 +1,123 @@
+{
+  "_id": "rv8bwhOZZeChVbBQ",
+  "name": "Sadur",
+  "flags": {
+    "sw25-ce": {
+      "slug": "sadur",
+      "rank": "minor",
+      "data": {
+        "slug": "sadur",
+        "name": "Sadur",
+        "title": "Wandering God",
+        "rank": "minor",
+        "sword": "first",
+        "domain": "Wandering God",
+        "holySymbol": "a footprint with arrows pointing in all directions, often of wood or stone",
+        "alignmentRaceNotes": "Travelers and long-distance merchants; not limited to Humans.",
+        "sayings": [
+          "Live as lightly as the wind, as freely as the water, as fiercely as the fire, and as grounded as the earth.",
+          "The path named \"the way\" is not the true way. The path you step on is the path you should walk on.",
+          "No road is long with good company."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Long Strider",
+            "slug": "long-strider",
+            "description": "Target movement +5",
+            "ref": "divine-sadur/long-strider"
+          },
+          {
+            "level": 4,
+            "name": "Hidden Stranger",
+            "slug": "hidden-stranger",
+            "description": "Hide check for moving target +2",
+            "ref": "divine-sadur/hidden-stranger"
+          },
+          {
+            "level": 7,
+            "name": "Air Walk",
+            "slug": "air-walk",
+            "description": "Allows target to walk on air",
+            "ref": "divine-sadur/air-walk"
+          },
+          {
+            "level": 10,
+            "name": "Detect Enemy",
+            "slug": "detect-enemy",
+            "description": "Know the direction of any hostile characters",
+            "ref": "divine-sadur/detect-enemy"
+          },
+          {
+            "level": 13,
+            "name": "Emergency Arrival",
+            "slug": "emergency-arrival",
+            "description": "Move instantly to target in case of danger",
+            "ref": "divine-sadur/emergency-arrival"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p119 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "Pyi1TOWkBm70wxlZ",
+      "name": "Sadur",
+      "type": "text",
+      "text": {
+        "content": "<p>Wandering God. Wandering God. Holy symbol: a footprint with arrows pointing in all directions, often of wood or stone. Travelers and long-distance merchants; not limited to Humans.</p><ul><li>Live as lightly as the wind, as freely as the water, as fiercely as the fire, and as grounded as the earth.</li><li>The path named \"the way\" is not the true way. The path you step on is the path you should walk on.</li><li>No road is long with good company.</li></ul><p>Special spells: Lv2 Long Strider, Lv4 Hidden Stranger, Lv7 Air Walk, Lv10 Detect Enemy, Lv13 Emergency Arrival</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!rv8bwhOZZeChVbBQ.Pyi1TOWkBm70wxlZ"
+    }
+  ],
+  "folder": "huHjZZ3R3fWm1gVy",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172014,
+    "modifiedTime": 1793203821908,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!rv8bwhOZZeChVbBQ"
+}

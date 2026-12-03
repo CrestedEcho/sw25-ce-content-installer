@@ -1,0 +1,70 @@
+{
+  "_id": "UO5KDupJEptGFI6v",
+  "name": "Skill Check Basics",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 1000,
+  "pages": [
+    {
+      "_id": "ZkdAOS8TyHltrCuX",
+      "name": "Skill Check Basics",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 90</em></p>\n<p>The GM decides when something is uncertain enough to need a roll, picks the check, and sets how hard it is. Simple things like walking on flat ground need no roll, and impossible things can't be attempted.</p>\n<h2>The formulas</h2>\n<ul><li><strong>Standard Value</strong> = Class Level + Ability Modifier. Checks anyone can make use Adventurer Level + Ability Modifier.</li><li><strong>Success Value</strong> = Standard Value + 2d.</li><li><strong>Success Value ≥ Target Number</strong> means success. Anything lower fails.</li></ul>\n<h2>Straight rolls</h2>\n<p>You can attempt a check without the class, but your class level counts as 0 and you can't add the ability modifier either. The Success Value is just the 2d roll. Bonuses and penalties still apply.</p>\n<h2>Bonuses and penalties</h2>\n<ul><li>They are applied to the Success Value after rolling, and all modifiers that apply are cumulative.</li><li>A Success Value can't go below 0.</li><li>In data, \"+1 to X checks\" means a +1 bonus to the Success Value.</li></ul>\n<table><thead><tr><th>Guideline</th><th>Modifier</th></tr></thead><tbody><tr><td>Slight advantage / disadvantage</td><td>+1 / −1</td></tr><tr><td>Clear advantage / disadvantage</td><td>+2 / −2</td></tr><tr><td>Severe advantage / disadvantage</td><td>+3 / −3</td></tr><tr><td>Overwhelming advantage / disadvantage</td><td>+4 / −4</td></tr></tbody></table>\n<p>Suitable tools or relevant knowledge are worth +1 to +4. Situational penalties normally apply only to @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.7NlcUvw9F65fwNN2]{Action Checks}, not to Death, Fortitude or Willpower.</p>\n<p>See also @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.NlsRA62lrNSevoDZ]{Automatic Success and Failure}, @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.YuZHRkMAaEOX7nWH]{Target Numbers}, @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.c4mM62urHZjD748u]{Contested Checks}, @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.YCwE4paw6otwhWj9]{Visibility and Mobility Penalties}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829175,
+        "modifiedTime": 1793203829175,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!UO5KDupJEptGFI6v.ZkdAOS8TyHltrCuX"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "skill-check-basics",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "90"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207911,
+    "modifiedTime": 1793203829175,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!UO5KDupJEptGFI6v"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "Eh6BlQsjcVKPXQuO",
+  "name": "Resisting Spells",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 6000,
+  "pages": [
+    {
+      "_id": "DtzFIRJevbiFy9uE",
+      "name": "Resisting Spells",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 167</em></p>\n<table><thead><tr><th>Resistance</th><th>Result</th></tr></thead><tbody><tr><td>Can't</td><td>No resistance. Works unless the cast is an Automatic Failure.</td></tr><tr><td>Optional</td><td>A willing target can refuse it automatically.</td></tr><tr><td>None</td><td>Targets an object or point, not a character. Works unless the cast is an Automatic Failure.</td></tr><tr><td>Neg</td><td>A Willpower success avoids it completely. This also covers other Success Value comparisons in a spell's text.</td></tr><tr><td>Half</td><td>A Willpower success halves the damage. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.6eO3wZOMTD6txuSF]{Spell Damage}.</td></tr></tbody></table>\n<h2>Willpower checks (Neg and Half)</h2>\n<ul><li><strong>Willpower</strong> = Adventurer level + Spirit modifier. The target is the <strong>passive</strong> side.</li><li>The caster needs a <strong>higher</strong> Success Value. A tie or less means the target resists.</li><li>With multiple targets, the caster rolls <strong>once</strong>, and each target rolls Willpower separately.</li><li>If the cast is an Automatic Failure, nobody needs to roll.</li></ul>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.c4mM62urHZjD748u]{Contested Checks}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829172,
+        "modifiedTime": 1793203829172,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!Eh6BlQsjcVKPXQuO.DtzFIRJevbiFy9uE"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "resisting-spells",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "167"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207909,
+    "modifiedTime": 1793203829172,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!Eh6BlQsjcVKPXQuO"
+}

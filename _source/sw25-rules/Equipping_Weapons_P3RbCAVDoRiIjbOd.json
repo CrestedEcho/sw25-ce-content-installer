@@ -1,0 +1,70 @@
+{
+  "_id": "P3RbCAVDoRiIjbOd",
+  "name": "Equipping Weapons",
+  "folder": "ZpNyrGZEaUCe4HxH",
+  "sort": 4000,
+  "pages": [
+    {
+      "_id": "sEXMw52jQlRJfUSp",
+      "name": "Equipping Weapons",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 151</em></p>\n<ul><li>Equipping needs a free hand. As a Minor Action, it can only be done before your first Major Action.</li><li><strong>Minimum Strength:</strong> your Str must meet the weapon's requirement. <strong>Fencers</strong> use half their Str (rounded up). Check each item separately.</li><li><strong>Rank:</strong> B is open to everyone. <strong>A</strong> needs [Weapon Proficiency A/(category)]. S and SS don't appear in Core Rulebook I.</li><li><strong>Grapplers</strong> attack only with wrestling weapons:</li><li><strong>Punch enhancers</strong> come as a pair. Equipping them takes two hands, holding them takes one, and picking up or handing them over takes one Major Action.</li><li><strong>Kick enhancers</strong> go on the feet, one pair at a time.</li><li>You can carry a weapon you can't wield. It still takes up hands but gives no benefit.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829175,
+        "modifiedTime": 1793203829175,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!P3RbCAVDoRiIjbOd.sEXMw52jQlRJfUSp"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "equipping-weapons",
+      "chapter": "06-items-and-money",
+      "source": "Core Rulebook I",
+      "page": "151"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207895,
+    "modifiedTime": 1793203829174,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!P3RbCAVDoRiIjbOd"
+}

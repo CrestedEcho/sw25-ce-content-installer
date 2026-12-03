@@ -1,0 +1,70 @@
+{
+  "_id": "e1t4HHH1XHRYAWoC",
+  "name": "Ability Score Growth",
+  "folder": "CB7KT9GQqYSLy5Hq",
+  "sort": 2000,
+  "pages": [
+    {
+      "_id": "X3Mhdq4CscPbaBys",
+      "name": "Ability Score Growth",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 190</em></p>\n<p>After <strong>every</strong> session, whatever the XP or outcome:</p>\n<ol><li>Roll 2 dice and read each die separately.</li><li>Pick <strong>one</strong> of the two indicated abilities and add +1 to its Growth box. If both dice match, there's no choice.</li></ol>\n<table><thead><tr><th>Die</th><th>Ability</th><th>Die</th><th>Ability</th></tr></thead><tbody><tr><td>1</td><td>Dexterity</td><td>4</td><td>Vitality</td></tr><tr><td>2</td><td>Agility</td><td>5</td><td>Intelligence</td></tr><tr><td>3</td><td>Strength</td><td>6</td><td>Spirit</td></tr></tbody></table>\n<ul><li>There's no upper limit.</li><li>Afterwards, recalculate: Agility → movement, Vitality → max HP, Spirit → max MP. Any modifier change affects Accuracy, Magic Power and so on.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829179,
+        "modifiedTime": 1793203829179,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!e1t4HHH1XHRYAWoC.X3Mhdq4CscPbaBys"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "ability-growth",
+      "chapter": "05-character-growth",
+      "source": "Core Rulebook I",
+      "page": "190"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207882,
+    "modifiedTime": 1793203829179,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!e1t4HHH1XHRYAWoC"
+}

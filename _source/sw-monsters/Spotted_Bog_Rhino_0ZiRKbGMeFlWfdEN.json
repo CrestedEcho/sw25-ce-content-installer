@@ -1,0 +1,791 @@
+{
+  "_id": "0ZiRKbGMeFlWfdEN",
+  "name": "Spotted Bog Rhino",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/spotted-bog-rhino-portrait.webp",
+  "prototypeToken": {
+    "name": "Spotted Bog Rhino",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/spotted-bog-rhino-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "4TAgUkXNwBkMayju",
+      "name": "Broken Big Horn, 630G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (630G, material card Red A).</p><p>Dropped by: Spotted Bog Rhino</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "630",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "broken-big-horn-630g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.1rUJvUw5MSpLWcoE",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403282,
+        "modifiedTime": 1794186403282,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!0ZiRKbGMeFlWfdEN.4TAgUkXNwBkMayju"
+    },
+    {
+      "_id": "OCJBpYWHVNFVQ0GT",
+      "name": "Spotted Skin, 190G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (190G, material card Red A).</p><p>Dropped by: Spotted Bog Rhino, Spotted Rhino</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "190",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "spotted-skin-190g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.LNA1QgMZLMu4hcnF",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403282,
+        "modifiedTime": 1794186403282,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!0ZiRKbGMeFlWfdEN.OCJBpYWHVNFVQ0GT"
+    },
+    {
+      "_id": "hua4DXrkgSYdh16a",
+      "name": "Slimy Skin, 680G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (680G, material card Red A).</p><p>Dropped by: Catoblepas, Spotted Bog Rhino</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "680",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "slimy-skin-680g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.GumqrQIXxEhNUvH2",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403282,
+        "modifiedTime": 1794186403282,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!0ZiRKbGMeFlWfdEN.hua4DXrkgSYdh16a"
+    }
+  ],
+  "effects": [],
+  "folder": "502gQureQkO2Duo0",
+  "sort": 2000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 12,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 12,
+      "reputation": 18,
+      "weakness": 21,
+      "weakPoint": "Fire damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 18,
+      "movement": {
+        "ground": 15,
+        "groundMode": "4 Legs",
+        "other": 20,
+        "otherMode": "Swimming"
+      },
+      "fortitude": {
+        "value": 15,
+        "fixed": 22
+      },
+      "willpower": {
+        "value": 13,
+        "fixed": 20
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Head (Horn)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+13",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 15,
+          "hp": 102,
+          "hpValue": null,
+          "mp": 24,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Right Side (Trample)",
+          "count": 1,
+          "accuracy": {
+            "value": 15,
+            "fixed": 22
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 9,
+          "hp": 118,
+          "hpValue": null,
+          "mp": 15,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Left Side (Trample)",
+          "count": 1,
+          "accuracy": {
+            "value": 15,
+            "fixed": 22
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 9,
+          "hp": 118,
+          "hpValue": null,
+          "mp": 15,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 3,
+      "coreParts": "Head (Horn)",
+      "uniqueSkills": [
+        {
+          "name": "Underwater Aptitude",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Charge",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 14,
+            "fixed": 21
+          },
+          "resist": "Dodge",
+          "resistResult": "disappear",
+          "description": "<p>The Spotted Bog Rhino runs forward with \"Range/Area: 2(45m) / Breakthrough\" dealing 2d+22 physical damage and knocking them prone.</p><p>To use this ability, the Spotted Bog Rhino must be able to make a Full Move, and all Sections of its body must be capable of making Major Actions. The use of this ability is declared before the movement, and once it has taken place, all Sections are considered to have taken their Major Actions and the Rhino suffers a -4 penalty to its Evasion for the next 10 seconds (1 round).</p>"
+        },
+        {
+          "name": "Stinky Breath",
+          "tags": [
+            "major"
+          ],
+          "part": "Head (Horn)",
+          "check": {
+            "value": 14,
+            "fixed": 21
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>Spotted Bog Rhino exhales a strong odor with \"Range/Area: 2(20m) / Shot\" in \"Target: 1 area (3m Radius) / 5\", dealing 2d+16 Poison magic damage to the target. In addition, the target who fails the resistance is overwhelmed by the smell for 1 day and suffers a -2 penalty for all Skill Checks that use the Intelligence modifier for Standard Value calculation. This effect is lost if the target washes their entire body with water for 1 hour.</p><p>This ability cannot be used on consecutive turns.</p><p>Body</p>"
+        },
+        {
+          "name": "Kick Away",
+          "tags": [
+            "major"
+          ],
+          "part": "Head (Horn)",
+          "check": {
+            "value": 14,
+            "fixed": 21
+          },
+          "resist": "Dodge",
+          "resistResult": "disappear",
+          "description": "<p>Kicks \"Target: 1 Character\" at \"Range: Touch.\" The target will be moved one area to the rear of the Rhino (Simplified Combat) or 20m in an arbitrarily determined direction (Standard/Advanced Combat). The victim receives 20 falling damage and will be knocked prone.</p>"
+        },
+        {
+          "name": "Attack Obstacle = +4 • None",
+          "tags": [
+            "passive"
+          ],
+          "part": "Head (Horn)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>A Spotted Rhino's height prevents enemies from attacking it. The head receives a +4 bonus to Evasion checks against melee attacks. When the Body section HP falls to 0 or lower, this effect disappears.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Broken Big Horn",
+          "price": 630,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.1rUJvUw5MSpLWcoE"
+        },
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Spotted Skin",
+          "price": 190,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.LNA1QgMZLMu4hcnF"
+        },
+        {
+          "roll": "7+",
+          "min": 7,
+          "max": null,
+          "always": false,
+          "item": "Slimy Skin",
+          "price": 680,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.GumqrQIXxEhNUvH2"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>A subspecies of the Spotted Rhino, this is a very large aquatic rhinoceros that can grow up to 7 meters in length. The skin is still spotted, but the shading is more distinct.</p><p>They prefer to live in places where the flow is stagnant. When they digest food in their bodies, they produce a foul-smelling gas that they disperse and contaminate their surroundings.</p>",
+      "source": "Wiki: Spotted Bog Rhino. BM",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five senses",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Swamps"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 15
+    },
+    "description": "<p>A subspecies of the Spotted Rhino, this is a very large aquatic rhinoceros that can grow up to 7 meters in length. The skin is still spotted, but the shading is more distinct.</p><p>They prefer to live in places where the flow is stagnant. When they digest food in their bodies, they produce a foul-smelling gas that they disperse and contaminate their surroundings.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "spotted-bog-rhino",
+      "data": {
+        "slug": "spotted-bog-rhino",
+        "name": "Spotted Bog Rhino",
+        "type": "monster",
+        "level": 12,
+        "baseSlug": "spotted-bog-rhino",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "spotted-bog-rhino.md",
+        "portrait": "spotted-bog-rhino-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403282,
+    "modifiedTime": 1794186403357,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!0ZiRKbGMeFlWfdEN"
+}

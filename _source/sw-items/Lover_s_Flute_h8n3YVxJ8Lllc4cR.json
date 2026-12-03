@@ -1,0 +1,135 @@
+{
+  "_id": "h8n3YVxJ8Lllc4cR",
+  "name": "Lover's Flute",
+  "type": "item",
+  "img": "assets/sw25-content/items/lovers-flute.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Produce a sound that can be heard by a specific \"Lover's Receiver\" (Details below).</p><p><strong>Price:</strong> 400<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Little silver flute<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This flute is of very simple construction and can only produce a single note. The flute was originally made for lovers to communicate secretly, and the sound it makes can only be heard by those equipped with a specific Lover's Receiver. The flute and receiver are usually treated as a set, with the same specific \"tone\" set for each. This way, the sound of the flute can only be heard by that particular receiver.</p><p>In some cities, it has become a boom for lovers to send each other a set of \"flute\" and \"receiver\" set to each other. Since their tone setting can be changed as many times as desired and do not have to be done in sets, sometimes there will be a lost love who laments that no matter how much they call, their lover no longer responds (the other party has changed the settings).</p><p>There are not so many tone patterns that can be set (about 50 tones), so accidents sometimes occur when the wrong person hears the wrong tone due to a mix-up in settings.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 400,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Produce a sound that can be heard by a specific \"Lover's Receiver\" (Details below).",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "8",
+      "shape": "Little silver flute",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lovers-flute",
+      "key": "other/adventure-tools/lovers-flute",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "lovers-flute",
+        "path": "assets/sw25-content/items/lovers-flute.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/lovers-flute",
+        "name": "Lover's Flute",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "400",
+          "value": 400,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Produce a sound that can be heard by a specific \"Lover's Receiver\" (Details below).",
+        "appearance": "Little silver flute",
+        "popularity": "8",
+        "itemClass": "Adventure Tools",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L153"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "lovers-flute"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181155,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!h8n3YVxJ8Lllc4cR"
+}

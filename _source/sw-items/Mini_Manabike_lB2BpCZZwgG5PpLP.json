@@ -1,0 +1,163 @@
+{
+  "_id": "lB2BpCZZwgG5PpLP",
+  "name": "Mini Manabike",
+  "type": "item",
+  "img": "assets/sw25-content/items/manabike.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Price:</strong> 3,000G/300G<br><strong>Purchase / rental:</strong> 3000G / 300G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 1 - 2<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Magic Damage +2 pts.</td><td>30 (Wheels)/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>1</td><td>Tackle</td><td>3</td><td>2d+2</td><td>1</td><td>3</td><td>25</td><td>-</td><td>3</td><td>3</td></tr><tr><td>2</td><td>Tackle</td><td>4</td><td>2d+3</td><td>2</td><td>3</td><td>25</td><td>-</td><td>3</td><td>3</td></tr></table><p>It is a small, easy-to-use Magitech for beginner riders and is available outside of the Rider's Guild.</p><p><small>Source: SW2.5 wiki mounts/mini-manabike - Mini Manabike (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 3000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "mini-manabike",
+      "key": "mounts/magitech-mount/mini-manabike",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "manabike",
+        "path": "assets/sw25-content/items/manabike.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/mini-manabike",
+        "name": "Mini Manabike",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 1 - 2",
+        "price": {
+          "raw": "3,000G/300G",
+          "value": 3000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 3000,
+          "rental": 300
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "30 (Wheels)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "1",
+            "F Style": "Tackle",
+            "Accuracy": "3",
+            "Damage": "2d+2",
+            "Evasion": "1",
+            "Defense": "3",
+            "HP": "25",
+            "MP": "-",
+            "Fort": "3",
+            "Will": "3"
+          },
+          {
+            "Level": "2",
+            "F Style": "Tackle",
+            "Accuracy": "4",
+            "Damage": "2d+3",
+            "Evasion": "2",
+            "Defense": "3",
+            "HP": "25",
+            "MP": "-",
+            "Fort": "3",
+            "Will": "3"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/mini-manabike",
+        "sources": [
+          "mounts/mini-manabike#L5"
+        ],
+        "tableCaption": "Mini Manabike",
+        "iconSlug": "manabike",
+        "iconVariant": "mini"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188487,
+    "modifiedTime": 1793722886732,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!lB2BpCZZwgG5PpLP"
+}

@@ -1,0 +1,810 @@
+{
+  "_id": "vVLXtHtF8mU62iqK",
+  "name": "Artificer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "artificer",
+      "data": {
+        "slug": "artificer",
+        "name": "Artificer",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Artificer (Major). CR I p. 89; ET p. 32; MA p. 125",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "none",
+          "shield": "none",
+          "other": "Must vocalize and have a correctly sized Magisphere equipped; Limited Move only when casting. Only class able to use Guns (accuracy uses Marksman). Learns Magitech (speak/read/write)."
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "magitech"
+            ]
+          }
+        ],
+        "description": "Caster of Magitech using magispheres. Casts any Magitech spell of their Artificer level or lower. Bullet spells are cast on bullets in a gun; gun Extra Damage is the Magitech Magic Power.",
+        "rules": [],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "flashlight",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "mana-search",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "signal-bullet",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "solid-bullet",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "sound-bomb",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "targeting-sight",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "critical-bullet",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "explorer-aid",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "healing-bullet",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "knocker-bomb",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "shadow-body",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "sound-recorder",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "effect-weapon",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "element-bullet",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "glue-bomb",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "jump-boots",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "shock-bomb",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "tear-gas-bullet",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "analyze",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "auto-guard",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "automobile",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "quick-loader",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "smoke-bomb",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "grenade",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "life-signal",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "shotgun-bullet",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "unchained-bomb",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "wire-anchor",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "burst-shot",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "create-weapon",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "resist-bomb",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "set-disguise",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "weakness",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "automobile-ii",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "life-sensor",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "stun-bullet",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "telescope",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "timer-clock",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "airtight-armor",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "flash-bomb",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "glider-cloak",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "mana-camera",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "pile-shooter",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "hybrid",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "laser-bullet",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "mana-dictionary",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "medical-kit",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "telephony",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "holography",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "homing-laser",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "manapoly",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "mind-bomb",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "treat-bullet",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "panacea-light",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "prism-effect",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "skybike",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "sniper-range",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "auto-guard-ii",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "cannon-bullet",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "chaff-grenade",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "sphere-shed",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "double-up",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "effect-protector",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "return",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "shower-of-healing-bullets",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "machine-repair",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "mana-house",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "minimum-leap",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "omega-shooter",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "genocide-bullet",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "photonic-barrier",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "skyship",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "supernova-bomb",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Magitech) = Artificer level + INT mod and MP += 3 x Artificer level (sheet already does both; no rule). Gun damage = Magitech power (not class level) – needs weapon logic, not a rule.",
+        "exptableSource": "CR I p188: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Caster of Magitech using magispheres. Casts any Magitech spell of their Artificer level or lower. Bullet spells are cast on bullets in a gun; gun Extra Damage is the Magitech Magic Power.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "flashlight",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "mana-search",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "signal-bullet",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "solid-bullet",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "sound-bomb",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "targeting-sight",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "critical-bullet",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "explorer-aid",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "healing-bullet",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "knocker-bomb",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "shadow-body",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "sound-recorder",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "effect-weapon",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "element-bullet",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "glue-bomb",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "jump-boots",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "shock-bomb",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "tear-gas-bullet",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "analyze",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "auto-guard",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "automobile",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "quick-loader",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "smoke-bomb",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "grenade",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "life-signal",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "shotgun-bullet",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "unchained-bomb",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "wire-anchor",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "burst-shot",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "create-weapon",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "resist-bomb",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "set-disguise",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "weakness",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "automobile-ii",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "life-sensor",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "stun-bullet",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "telescope",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "timer-clock",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "airtight-armor",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "flash-bomb",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "glider-cloak",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "mana-camera",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "pile-shooter",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "hybrid",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "laser-bullet",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "mana-dictionary",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "medical-kit",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "telephony",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "holography",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "homing-laser",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "manapoly",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "mind-bomb",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "treat-bullet",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "panacea-light",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "prism-effect",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "skybike",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "sniper-range",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "auto-guard-ii",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "cannon-bullet",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "chaff-grenade",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "sphere-shed",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "double-up",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "effect-protector",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "return",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "shower-of-healing-bullets",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "machine-repair",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "mana-house",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "minimum-leap",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "omega-shooter",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "genocide-bullet",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "photonic-barrier",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "skyship",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "supernova-bomb",
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150386,
+    "modifiedTime": 1793203803755,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vVLXtHtF8mU62iqK"
+}

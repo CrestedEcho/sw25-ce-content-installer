@@ -1,0 +1,28 @@
+{
+  "_id": "x8vzRuAvO8R2j95R",
+  "name": "Unranked",
+  "type": "Item",
+  "folder": "1xPkq92BtatzXGWh",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Neck/Any Class/Unranked",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716140541,
+    "modifiedTime": 1793716140541,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!x8vzRuAvO8R2j95R"
+}

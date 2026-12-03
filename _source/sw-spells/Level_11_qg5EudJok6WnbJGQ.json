@@ -1,0 +1,27 @@
+{
+  "_id": "qg5EudJok6WnbJGQ",
+  "name": "Level 11",
+  "type": "Item",
+  "folder": "WBPRtjD70Bu5HmFY",
+  "sorting": "m",
+  "sort": 1100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Magitech/Level 11"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909110858,
+    "modifiedTime": 1792909110858,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!qg5EudJok6WnbJGQ"
+}

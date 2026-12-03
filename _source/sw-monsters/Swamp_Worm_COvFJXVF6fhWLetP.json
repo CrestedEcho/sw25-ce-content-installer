@@ -1,0 +1,826 @@
+{
+  "_id": "COvFJXVF6fhWLetP",
+  "name": "Swamp Worm",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/swamp-worm-portrait.webp",
+  "prototypeToken": {
+    "name": "Swamp Worm",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/swamp-worm-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "c0Tb4EU0WjDMqsfj",
+      "name": "Mud Stone, 100G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (100G, material card Gold Black A).</p><p>Dropped by: Swamp Worm</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "100",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Black A"
+          },
+          "monsterLoot": {
+            "key": "mud-stone-100g-gold-black-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.IynmagEsGirKi2RN",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403284,
+        "modifiedTime": 1794186403284,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!COvFJXVF6fhWLetP.c0Tb4EU0WjDMqsfj"
+    },
+    {
+      "_id": "LoZMOnk9PTJ5QbS5",
+      "name": "Brown Mud Stone, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G, material card Red Black A).</p><p>Dropped by: Swamp Worm</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red Black A"
+          },
+          "monsterLoot": {
+            "key": "brown-mud-stone-200g-red-black-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.WTV9ptF7bbOOmKSQ",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403284,
+        "modifiedTime": 1794186403284,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!COvFJXVF6fhWLetP.LoZMOnk9PTJ5QbS5"
+    },
+    {
+      "_id": "OjFAV5NTrZt2anh5",
+      "name": "Black Mud Stone, 1600G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1600G, material card Red Black S).</p><p>Dropped by: Swamp Worm</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1600",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red Black S"
+          },
+          "monsterLoot": {
+            "key": "black-mud-stone-1600g-red-black-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.SLkyymX1l50bvPxq",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403284,
+        "modifiedTime": 1794186403284,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!COvFJXVF6fhWLetP.OjFAV5NTrZt2anh5"
+    }
+  ],
+  "effects": [],
+  "folder": "502gQureQkO2Duo0",
+  "sort": 3000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 12,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 12,
+      "reputation": 19,
+      "weakness": 22,
+      "weakPoint": "Bludgeoning damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 17,
+      "movement": {
+        "ground": 10,
+        "groundMode": "Crawling",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 16,
+        "fixed": 23
+      },
+      "willpower": {
+        "value": 14,
+        "fixed": 21
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Mouth (Mouth)",
+          "count": 1,
+          "accuracy": {
+            "value": 16,
+            "fixed": 23
+          },
+          "damage": "2d+18",
+          "evasion": {
+            "value": 15,
+            "fixed": 22
+          },
+          "defense": 12,
+          "hp": 111,
+          "hpValue": null,
+          "mp": 25,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Body (Slam)",
+          "count": 1,
+          "accuracy": {
+            "value": 15,
+            "fixed": 22
+          },
+          "damage": "2d+16",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 10,
+          "hp": 103,
+          "hpValue": null,
+          "mp": 21,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Body (Slam)",
+          "count": 1,
+          "accuracy": {
+            "value": 15,
+            "fixed": 22
+          },
+          "damage": "2d+16",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 10,
+          "hp": 103,
+          "hpValue": null,
+          "mp": 21,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Body (Slam)",
+          "count": 1,
+          "accuracy": {
+            "value": 15,
+            "fixed": 22
+          },
+          "damage": "2d+16",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 10,
+          "hp": 103,
+          "hpValue": null,
+          "mp": 21,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Tail (Tail)",
+          "count": 1,
+          "accuracy": {
+            "value": 16,
+            "fixed": 23
+          },
+          "damage": "2d+14",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 8,
+          "hp": 94,
+          "hpValue": null,
+          "mp": 13,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 5,
+      "coreParts": "",
+      "uniqueSkills": [
+        {
+          "name": "Underwater Aptitude",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Swamp Monster Body",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Damage from bludgeoning weapons is treated as if Defense were 5 points higher.</p>"
+        },
+        {
+          "name": "Bloodsucking",
+          "tags": [
+            "passive"
+          ],
+          "part": "Mouth (Mouth)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the Mouth attack hits, the HP of any one section of this monster is recovered by a value equal to the applied damage. Which section is recovered can be selected after each attack and after all the damage determination processes are completed. However, the section with HP below 0 cannot be selected.</p><p>Body</p>"
+        },
+        {
+          "name": "Fluid Eruption",
+          "tags": [
+            "major"
+          ],
+          "part": "Mouth (Mouth)",
+          "check": {
+            "value": 16,
+            "fixed": 23
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>With \"Range: Caster\" and \"Target: 1 area (3m Radius) / 5\", it spurts out bodily fluids to blind the target.</p><p>If the target fails resistance, it becomes blind. This state can be removed with an effect that cures blindness or by the target wiping its face with Major Action.</p><p>This unique skill can only be used when the HP of the Body section is less than half of the maximum value (rounded up), and when used, it consumes 10 HP. The body section can lower its HP to 0 or lower, with this ability becoming disabled.</p>"
+        },
+        {
+          "name": "Foot Scooping",
+          "tags": [
+            "major"
+          ],
+          "part": "Tail (Tail)",
+          "check": {
+            "value": 12,
+            "fixed": 19
+          },
+          "resist": null,
+          "resistResult": "disappear",
+          "description": "<p>Area/Target: Danger Sense</p><p>Its tail crawls underground and attacks the feet of the target. With \"Range: Touch,\" Tail makes up to 5 characters fall prone. This effect only applies to bipedal characters with only one section.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Mud Stone",
+          "price": 100,
+          "materialCard": "Gold Black A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.IynmagEsGirKi2RN"
+        },
+        {
+          "roll": "7-11",
+          "min": 7,
+          "max": 11,
+          "always": false,
+          "item": "Brown Mud Stone",
+          "price": 200,
+          "materialCard": "Red Black A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.WTV9ptF7bbOOmKSQ"
+        },
+        {
+          "roll": "12+",
+          "min": 12,
+          "max": null,
+          "always": false,
+          "item": "Black Mud Stone",
+          "price": 1600,
+          "materialCard": "Red Black S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.SLkyymX1l50bvPxq"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a giant earthworm that inhabits the swamps of the Alframe continent. The length of the body, from the mouth to the tip of the tail, is about 20 meters, with the largest exceeding 30 meters.</p><p>It is said that when they leave the swamp where they were born while still young and move to a spring or pond filled with fresh water, they dig up the bottom of the water and turn it into a muddy swamp, making it their new home.</p>",
+      "source": "Wiki: Swamp Worm. CR II p. 363",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five senses",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Swamp"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 10
+    },
+    "description": "<p>This is a giant earthworm that inhabits the swamps of the Alframe continent. The length of the body, from the mouth to the tip of the tail, is about 20 meters, with the largest exceeding 30 meters.</p><p>It is said that when they leave the swamp where they were born while still young and move to a spring or pond filled with fresh water, they dig up the bottom of the water and turn it into a muddy swamp, making it their new home.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "swamp-worm",
+      "data": {
+        "slug": "swamp-worm",
+        "name": "Swamp Worm",
+        "type": "monster",
+        "level": 12,
+        "baseSlug": "swamp-worm",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "swamp-worm.md",
+        "portrait": "swamp-worm-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403284,
+    "modifiedTime": 1794186403357,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!COvFJXVF6fhWLetP"
+}

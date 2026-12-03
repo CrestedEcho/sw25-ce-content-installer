@@ -1,0 +1,123 @@
+{
+  "_id": "ZDdSITLuL20PWUJy",
+  "name": "Aurmata",
+  "flags": {
+    "sw25-ce": {
+      "slug": "aurmata",
+      "rank": "major",
+      "data": {
+        "slug": "aurmata",
+        "name": "Aurmata",
+        "title": "Armored Goddess",
+        "rank": "major",
+        "sword": "first",
+        "domain": "Armored Goddess",
+        "holySymbol": "a large mallet inside a large shield",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Don't look for a fight, but if you have to fight, fight until the end.",
+          "Don't only strive for victory. Strive for what lies beyond it.",
+          "Turn the battlefield into a prison. Keep all evil within its walls. Don't let anyone you love become a prisoner."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Machina Greaves",
+            "slug": "machina-greaves",
+            "description": "Immune to poor foothold penalty, Kick damage +2",
+            "ref": "divine-aurmata/machina-greaves"
+          },
+          {
+            "level": 4,
+            "name": "Machina Armor",
+            "slug": "machina-armor",
+            "description": "Halves damage received (rounded up), HP is restored immediately",
+            "ref": "divine-aurmata/machina-armor"
+          },
+          {
+            "level": 7,
+            "name": "Machina Wings",
+            "slug": "machina-wings",
+            "description": "Possible to fly with movement 30",
+            "ref": "divine-aurmata/machina-wings"
+          },
+          {
+            "level": 10,
+            "name": "Machina Hammer",
+            "slug": "machina-hammer",
+            "description": "Deals Power 20, target falls prone",
+            "ref": "divine-aurmata/machina-hammer"
+          },
+          {
+            "level": 13,
+            "name": "Machina Cannon",
+            "slug": "machina-cannon",
+            "description": "Deals Power 50 damage",
+            "ref": "divine-aurmata/machina-cannon"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p116 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "NCCDyYvh9VMq3x0E",
+      "name": "Aurmata",
+      "type": "text",
+      "text": {
+        "content": "<p>Armored Goddess. Armored Goddess. Holy symbol: a large mallet inside a large shield</p><ul><li>Don't look for a fight, but if you have to fight, fight until the end.</li><li>Don't only strive for victory. Strive for what lies beyond it.</li><li>Turn the battlefield into a prison. Keep all evil within its walls. Don't let anyone you love become a prisoner.</li></ul><p>Special spells: Lv2 Machina Greaves, Lv4 Machina Armor, Lv7 Machina Wings, Lv10 Machina Hammer, Lv13 Machina Cannon</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ZDdSITLuL20PWUJy.NCCDyYvh9VMq3x0E"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172001,
+    "modifiedTime": 1793203821905,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!ZDdSITLuL20PWUJy"
+}

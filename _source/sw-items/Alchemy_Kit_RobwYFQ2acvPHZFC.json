@@ -1,0 +1,130 @@
+{
+  "_id": "RobwYFQ2acvPHZFC",
+  "name": "Alchemy Kit",
+  "type": "item",
+  "img": "assets/sw25-content/items/alchemy-kit.webp",
+  "folder": "txMZhq0qm9aMIKbK",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Allows use of Evocations</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Alchemist<br><strong>Equip:</strong> equip:R Hand, L Hand, Waist, Other</p><table><tr><th>Stance</th></tr><tr><td>R Hand, L Hand, Waist, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Allows use of Evocations",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-specific Items",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "alchemy-kit",
+      "key": "other/class-specific-items/alchemy-kit",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "alchemy-kit",
+        "path": "assets/sw25-content/items/alchemy-kit.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/alchemy-kit",
+        "name": "Alchemy Kit",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:R Hand, L Hand, Waist, Other",
+        "classRestriction": "Alchemist",
+        "rank": null,
+        "price": {
+          "raw": "200",
+          "value": 200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "R Hand, L Hand, Waist, Other"
+        },
+        "notes": "Allows use of Evocations",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "alchemy-kit"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182295,
+    "modifiedTime": 1793722875390,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!RobwYFQ2acvPHZFC"
+}

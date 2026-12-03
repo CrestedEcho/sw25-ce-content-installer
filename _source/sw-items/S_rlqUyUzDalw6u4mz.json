@@ -1,0 +1,28 @@
+{
+  "_id": "rlqUyUzDalw6u4mz",
+  "name": "S",
+  "type": "Item",
+  "folder": "9Vh54DsVF5GUOSCR",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Weapons: One-Handed/Any Class/S",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716170540,
+    "modifiedTime": 1793716170540,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!rlqUyUzDalw6u4mz"
+}

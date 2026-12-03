@@ -1,0 +1,143 @@
+{
+  "_id": "5xsIoSIynrQXuCk9",
+  "name": "Aimed Attack I",
+  "flags": {
+    "sw25-ce": {
+      "slug": "aimed-attack-i",
+      "data": {
+        "slug": "aimed-attack-i",
+        "name": "Aimed Attack I",
+        "type": "feat",
+        "category": "combat",
+        "source": "CR I p. 257",
+        "prereq": "None",
+        "use": "-",
+        "summary": "Accuracy +1, Critical Threshold +1",
+        "description": "Declare on a melee or ranged attack (applies to every target of a simultaneous multi-attack). Accuracy +1, but Critical Threshold +1; at 13 or more the attack can't crit.",
+        "rules": [
+          {
+            "key": "attack.critThreshold",
+            "mode": "add",
+            "value": 1,
+            "level_min": 1,
+            "predicate": [
+              "declared:aimed-attack"
+            ],
+            "label": "Aimed Attack I crit +1"
+          }
+        ],
+        "autoFeats": [],
+        "featType": "declared",
+        "application": "1 weapon attack",
+        "risk": "None",
+        "todo": "Proposed key: check.accuracy (+1)."
+      },
+      "todo": "Proposed key: check.accuracy (+1)."
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/aimed-attack-i.webp",
+  "system": {
+    "description": "<p>Accuracy +1, Critical Threshold +1</p><p>Declare on a melee or ranged attack (applies to every target of a simultaneous multi-attack). Accuracy +1, but Critical Threshold +1; at 13 or more the attack can't crit.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "attack.critThreshold",
+        "mode": "add",
+        "value": 1,
+        "level_min": 1,
+        "predicate": [
+          "declared:aimed-attack"
+        ],
+        "label": "Aimed Attack I crit +1"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": false,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": true,
+    "overview": "",
+    "level": 1,
+    "type": "declaration",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "-",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": []
+  },
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792934266237,
+    "modifiedTime": 1796073055653,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!5xsIoSIynrQXuCk9"
+}

@@ -1,0 +1,86 @@
+{
+  "_id": "56941121e7f0169f",
+  "name": "Broken Drake",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Within the Barbarous, there are Drakes who act as rulers, but some are born deprived of that status. These are the \"Drake without a magic sword\" - the Broken Drakes. Drakes are oviparous and are born embracing a magic sword. This magic sword is directly connected to the Drake's life and allows them to undergo Dragonification. As the Drake ages, the magic sword grows, becoming a powerful weapon but also a weakness. A Drake whose magic sword is broken often loses their life. However, there are very rare cases where a Drake is born without a magic sword. Even rarer are those who survive despite having their magic sword broken or lost. These individuals are mocked and scorned as Broken Drakes. Without a magic sword, they can only maintain a Human form, and their wings are small and atrophied, rendering them unable to fly. However, by using an item called a \"Sword Crystal,\" they can temporarily regain their dragon form, enabling them to fly and fight using their [Breath of Light]. Broken Drakes are considered adults at the age of 15. They look ageless and are said to have a lifespan exceeding 1,000 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d, C 2d, D 2d, E 2d+6, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Broken Drakes can speak, read, and write Barbaric, Trade Common, and Drakish.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.8721e2c231dd510a]{Darkvision}, @UUID[Compendium.world.sw-races.Item.66fb98d84a1e9003]{Limited Dragonification}, @UUID[Compendium.world.sw-races.Item.03dfb1a8fa5799cf]{Limited Dragonification (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.900c968ecf1d8b64]{Limited Dragonification (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Barbarous Saga (WIP)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Barbarous Saga (WIP)",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d+6",
+      "mnd": "2d"
+    },
+    "languages": "Broken Drakes can speak, read, and write Barbaric, Trade Common, and Drakish.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.8721e2c231dd510a",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.66fb98d84a1e9003",
+        "name": "Limited Dragonification",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.03dfb1a8fa5799cf",
+        "name": "Limited Dragonification (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.900c968ecf1d8b64",
+        "name": "Limited Dragonification (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Within the Barbarous, there are Drakes who act as rulers, but some are born deprived of that status. These are the \"Drake without a magic sword\" - the Broken Drakes. Drakes are oviparous and are born embracing a magic sword. This magic sword is directly connected to the Drake's life and allows them to undergo Dragonification. As the Drake ages, the magic sword grows, becoming a powerful weapon but also a weakness. A Drake whose magic sword is broken often loses their life. However, there are very rare cases where a Drake is born without a magic sword. Even rarer are those who survive despite having their magic sword broken or lost. These individuals are mocked and scorned as Broken Drakes. Without a magic sword, they can only maintain a Human form, and their wings are small and atrophied, rendering them unable to fly. However, by using an item called a \"Sword Crystal,\" they can temporarily regain their dragon form, enabling them to fly and fight using their [Breath of Light]. Broken Drakes are considered adults at the age of 15. They look ageless and are said to have a lifespan exceeding 1,000 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/broken-drake-m.webp",
+      "female": "assets/sw25-content/races/broken-drake-f.webp",
+      "f": "assets/sw25-content/races/broken-drake-f.webp",
+      "m": "assets/sw25-content/races/broken-drake-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "broken-drake",
+      "key": "races-v1/broken-drake",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "broken-drake",
+        "kind": "race",
+        "baseRace": "broken-drake",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781814,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!56941121e7f0169f"
+}

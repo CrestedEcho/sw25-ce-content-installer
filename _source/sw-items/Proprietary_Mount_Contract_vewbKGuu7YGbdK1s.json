@@ -1,0 +1,128 @@
+{
+  "_id": "vewbKGuu7YGbdK1s",
+  "name": "Proprietary Mount Contract",
+  "type": "item",
+  "img": "assets/sw25-content/items/proprietary-mount-contract.webp",
+  "folder": "jDPaM9U6pvc1fzCP",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Allows jockey to carry a purchased Animal or Mythical Beast mount (Details CR III, p. 93)</p><p><strong>Price:</strong> 0<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> carried</p><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Carry Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 0,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Allows jockey to carry a purchased Animal or Mythical Beast mount (Details CR III, p. 93)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Mount Carry Item",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "proprietary-mount-contract",
+      "key": "armor/mount-carry-item/proprietary-mount-contract",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "proprietary-mount-contract",
+        "path": "assets/sw25-content/items/proprietary-mount-contract.webp",
+        "fallback": "assets/sw25-content/items/_cat-armor.webp"
+      },
+      "data": {
+        "id": "armor/mount-carry-item/proprietary-mount-contract",
+        "name": "Proprietary Mount Contract",
+        "category": "armor",
+        "subcategory": "mount carry item",
+        "equipSlot": "carried",
+        "classRestriction": "Rider",
+        "rank": null,
+        "price": {
+          "raw": "0",
+          "value": 0,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {},
+        "notes": "Allows jockey to carry a purchased Animal or Mythical Beast mount (Details CR III, p. 93)",
+        "innate": false,
+        "sourcePage": "armor/mount-items-weapons-armor",
+        "sources": [
+          "armor/mount-items-weapons-armor#L5"
+        ],
+        "tableCaption": "Mount Carry Items",
+        "iconSlug": "proprietary-mount-contract"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716179894,
+    "modifiedTime": 1793722870549,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vewbKGuu7YGbdK1s"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "39d4604a8979ec70",
+  "name": "Runefolk",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>The Runefolk were not born naturally, but arose 2,000 years ago, as a race of constructs that were created by the Magitech civilization. Fundamentally similar in shape to Humans, they must also eat and sleep like them as well. The male models mostly have larger builds, while most of the female models are smaller in stature. They can still be differentiated from Humans, however, as their necks are always covered by a hardened material. They usually also have similar features somewhere else on their body, for example, their ears, parts of their face, legs, or arms might also be made of this hardened material (the specifics are left up to the player). Runefolk excel in terms of physical strength and dexterity, which makes them excellent warriors and archers. Because of their artificial souls, they cannot see spirits or hear the voices of the Gods, so there are no Fairy Tamers, Priests, or Druids among them. However, due to their Magitech origins, they commonly become Artificers. Their lifespan is measured by their operational time. They can operate stably for about 50 years, but at some time thereafter, they will suddenly cease to operate (i.e. die). From the time they are born to the time they die their appearance does not change, and there are some who become adventurers immediately after they are born. Despite their Magitech origins, Runefolk are considered Humanoids for all purposes.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 2d, E 2d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Runefolk can speak, read and write Magitech and Trade Common.<br><strong>Restricted classes:</strong> Fairy Tamer, Priest, and Druid.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.d23c292e075772ab]{Darkvision}, @UUID[Compendium.world.sw-races.Item.6ee707ede9ae2ecf]{HP Conversion}, @UUID[Compendium.world.sw-races.Item.a1df996f931dc251]{HP Conversion (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.5ee8e641956a4318]{HP Conversion (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Combat Type Runefolk, Guardian Type Runefolk. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 67; CR II, p. 265; AR, p. 38 &amp; 77; AR, p. 39 &amp; 77</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 67; CR II, p. 265; AR, p. 38 & 77; AR, p. 39 & 77",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "1d"
+    },
+    "languages": "Runefolk can speak, read and write Magitech and Trade Common.",
+    "restricted": "Fairy Tamer, Priest, and Druid.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.d23c292e075772ab",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.6ee707ede9ae2ecf",
+        "name": "HP Conversion",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.a1df996f931dc251",
+        "name": "HP Conversion (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.5ee8e641956a4318",
+        "name": "HP Conversion (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>The Runefolk were not born naturally, but arose 2,000 years ago, as a race of constructs that were created by the Magitech civilization. Fundamentally similar in shape to Humans, they must also eat and sleep like them as well. The male models mostly have larger builds, while most of the female models are smaller in stature. They can still be differentiated from Humans, however, as their necks are always covered by a hardened material. They usually also have similar features somewhere else on their body, for example, their ears, parts of their face, legs, or arms might also be made of this hardened material (the specifics are left up to the player). Runefolk excel in terms of physical strength and dexterity, which makes them excellent warriors and archers. Because of their artificial souls, they cannot see spirits or hear the voices of the Gods, so there are no Fairy Tamers, Priests, or Druids among them. However, due to their Magitech origins, they commonly become Artificers. Their lifespan is measured by their operational time. They can operate stably for about 50 years, but at some time thereafter, they will suddenly cease to operate (i.e. die). From the time they are born to the time they die their appearance does not change, and there are some who become adventurers immediately after they are born. Despite their Magitech origins, Runefolk are considered Humanoids for all purposes.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/runefolk-m.webp",
+      "female": "assets/sw25-content/races/runefolk-f.webp",
+      "f": "assets/sw25-content/races/runefolk-f.webp",
+      "m": "assets/sw25-content/races/runefolk-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "runefolk",
+      "key": "races-v1/runefolk",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "runefolk",
+        "kind": "race",
+        "baseRace": "runefolk",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781818,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!39d4604a8979ec70"
+}

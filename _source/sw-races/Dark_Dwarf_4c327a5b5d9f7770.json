@@ -1,0 +1,85 @@
+{
+  "_id": "4c327a5b5d9f7770",
+  "name": "Dark Dwarf",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>The Dark Dwarves are the descendants of ancient Dwarves who betrayed the human race during the War of the Gods and swore allegiance to the Barbarous kings. However, they don't have Soulscars and are essentially Humanoids. Dark Dwarves do not look much different from ordinary Dwarves. However, because they have been living in the underworld for a long time, their skin is pale, and their hair is mostly white, silver, or light gold. On the other hand, their eyes are usually red or black, and their pupils are so large that the whites of their eyes may not be visible in some cases. They are short and muscular, and males have beards. Females, like most dwarves, stop growing when they are about the size of a young Human girl. In Barbarous society, the Dark Dwarves hold a prominent position as blacksmiths and are constantly developing new weapons and armor. As a result, some come to the surface in search of new knowledge and skills that cannot be obtained in the underworld. Dark Dwarves who become PCs are those who, while living with Humanoids on the surface, have remembered that they are Humanoids. These Dark Dwarves have given up on returning to the underworld and have become adventurers to gain the trust of the people. They live to be about 200 years old and are considered adults at 15.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 1d, E 1d, F 2d+6 (the player rolls each score)<br><strong>Starting languages:</strong> Dark Dwarves can speak, read and write Trade Common, Barbaric, and Dwarven.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.026e4e5dd243dc98]{Darkvision}, @UUID[Compendium.world.sw-races.Item.009f3ffaa7b67cc0]{Black Flame Master}, @UUID[Compendium.world.sw-races.Item.800e08e1d48d579c]{Black Flame Master (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.99d61878c53b4d58]{Black Flame Master (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: AR, p. 24 &amp; 76</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "AR, p. 24 & 76",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "1d",
+      "int": "1d",
+      "mnd": "2d+6"
+    },
+    "languages": "Dark Dwarves can speak, read and write Trade Common, Barbaric, and Dwarven.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.026e4e5dd243dc98",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.009f3ffaa7b67cc0",
+        "name": "Black Flame Master",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.800e08e1d48d579c",
+        "name": "Black Flame Master (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.99d61878c53b4d58",
+        "name": "Black Flame Master (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>The Dark Dwarves are the descendants of ancient Dwarves who betrayed the human race during the War of the Gods and swore allegiance to the Barbarous kings. However, they don't have Soulscars and are essentially Humanoids. Dark Dwarves do not look much different from ordinary Dwarves. However, because they have been living in the underworld for a long time, their skin is pale, and their hair is mostly white, silver, or light gold. On the other hand, their eyes are usually red or black, and their pupils are so large that the whites of their eyes may not be visible in some cases. They are short and muscular, and males have beards. Females, like most dwarves, stop growing when they are about the size of a young Human girl. In Barbarous society, the Dark Dwarves hold a prominent position as blacksmiths and are constantly developing new weapons and armor. As a result, some come to the surface in search of new knowledge and skills that cannot be obtained in the underworld. Dark Dwarves who become PCs are those who, while living with Humanoids on the surface, have remembered that they are Humanoids. These Dark Dwarves have given up on returning to the underworld and have become adventurers to gain the trust of the people. They live to be about 200 years old and are considered adults at 15.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/dark-dwarf-m.webp",
+      "female": "assets/sw25-content/races/dark-dwarf-f.webp",
+      "f": "assets/sw25-content/races/dark-dwarf-f.webp",
+      "m": "assets/sw25-content/races/dark-dwarf-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dark-dwarf",
+      "key": "races-v1/dark-dwarf",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "dark-dwarf",
+        "kind": "race",
+        "baseRace": "dark-dwarf",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781814,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4c327a5b5d9f7770"
+}

@@ -1,0 +1,147 @@
+{
+  "_id": "vWk1i7mjRRazODOk",
+  "name": "Ability-Enhancing Ring (Agility)",
+  "type": "accessory",
+  "img": "assets/sw25-content/items/ability-enhancing-ring.webp",
+  "folder": "aA6GHY0vU3O48VsT",
+  "sort": 1000,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Agility +1; book name: Ring of the Fleet-footed, purple gem; break after a roll: +13 to that roll instead</p><p><strong>Price:</strong> 500<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Magic item:</strong> yes</p><p>This ring raises Agility by +1.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "ability.agi.bonus",
+        "mode": "upgrade",
+        "value": "@agi+1",
+        "priority": 25,
+        "label": "Ability-Enhancing Ring (Agility)"
+      }
+    ],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "",
+    "rank": "",
+    "reqstr": "",
+    "accpart": "rhand",
+    "deffect": "",
+    "overview": "Agility +1; book name: Ring of the Fleet-footed, purple gem; break after a roll: +13 to that roll instead",
+    "isMagicitem": true,
+    "info": {
+      "category": "Hand/Arm",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "ability-enhancing-ring-agility",
+      "key": "accessories/hand-arm/ability-enhancing-ring-agility",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "ability-enhancing-ring",
+        "path": "assets/sw25-content/items/ability-enhancing-ring.webp",
+        "fallback": "assets/sw25-content/items/_cat-accessories.webp"
+      },
+      "data": {
+        "id": "accessories/hand-arm/ability-enhancing-ring-agility",
+        "name": "Ability-Enhancing Ring (Agility)",
+        "category": "accessories",
+        "subcategory": "hand/arm",
+        "equipSlot": "accessory:hand/arm",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "500",
+          "value": 500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {},
+        "notes": "Agility +1; book name: Ring of the Fleet-footed, purple gem; break after a roll: +13 to that roll instead",
+        "innate": false,
+        "sourcePage": "accessories/accessories-detailed-descriptions",
+        "sources": [
+          "accessories/accessories-detailed-descriptions#L2067",
+          "accessories/accessories-hand-arm#L3",
+          "accessories/accessories-back#L269",
+          "accessories/accessories-detailed-descriptions#L1327"
+        ],
+        "tableCaption": "Accessories: Hand/Arm",
+        "iconSlug": "ability-enhancing-ring",
+        "splitFrom": "accessories/hand-arm/ability-enhancing-ring",
+        "ability": {
+          "score": "Agility",
+          "bonus": 1
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716178741,
+    "modifiedTime": 1793722868905,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vWk1i7mjRRazODOk"
+}

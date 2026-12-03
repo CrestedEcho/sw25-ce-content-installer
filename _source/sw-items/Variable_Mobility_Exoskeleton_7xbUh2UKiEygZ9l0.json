@@ -1,0 +1,186 @@
+{
+  "_id": "7xbUh2UKiEygZ9l0",
+  "name": "Variable Mobility Exoskeleton",
+  "type": "item",
+  "img": "assets/sw25-content/items/variable-mobility-exoskeleton.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 1000,
+  "system": {
+    "description": "<p><strong>Price:</strong> 180,000G/18,000G<br><strong>Purchase / rental:</strong> 180000G / 18000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 12 - 15<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Magic Damage +2 pts.</td><td>50 (Wheeled)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>12</td><td>Magic Cannon</td><td>15</td><td>2d+8</td><td>15</td><td>15</td><td>125</td><td>-</td><td>16</td><td>16</td></tr><tr><td>13</td><td>Magic Cannon</td><td>17</td><td>2d+10</td><td>16</td><td>15</td><td>125</td><td>-</td><td>16</td><td>16</td></tr><tr><td>14</td><td>Magic Cannon</td><td>18</td><td>2d+12</td><td>18</td><td>15</td><td>125</td><td>-</td><td>16</td><td>16</td></tr><tr><td>15</td><td>Magic Cannon</td><td>19</td><td>2d+14</td><td>19</td><td>15</td><td>125</td><td>-</td><td>16</td><td>16</td></tr></table><p>This Magitech was created while researching and developing weapons and armor for the fight against the Barbarous. The goal was to achieve rapid movement to the battlefield and immediate combat response. The Manabike was equipped with manatite steel plates to fulfill this purpose, allowing it to function as an exoskeleton armor.</p><p>In Manabike Form, the excessive appearance of the steel plate armor is noticeable, along with the impressive magic cannons mounted on both sides of the front wheels. In Exoskeleton Form, the vehicle covers the front of the user. Each plate forms rear and limb armoring, with the wheels moving to the rear and being covered and protected by the manatite armoring. The magic cannons are positioned on both arms, similar to a cuirass.</p><p>Although the design fulfilled its concept, its complexity limited its usability to only a few individuals. Mass production was not feasible due to cost considerations. However, when it appeared on the battlefield, it gained a reputation as the ultimate weapon, causing havoc.</p><p><small>Source: SW2.5 wiki mounts/variable-mobility-exoskeleton - Variable Mobility Exoskeleton (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 180000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "variable-mobility-exoskeleton",
+      "key": "mounts/magitech-mount/variable-mobility-exoskeleton",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "variable-mobility-exoskeleton",
+        "path": "assets/sw25-content/items/variable-mobility-exoskeleton.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/variable-mobility-exoskeleton",
+        "name": "Variable Mobility Exoskeleton",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 12 - 15",
+        "price": {
+          "raw": "180,000G/18,000G",
+          "value": 180000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 180000,
+          "rental": 18000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "50 (Wheeled)"
+        },
+        "levelTable": [
+          {
+            "Level": "12",
+            "F Style": "Magic Cannon",
+            "Accuracy": "15",
+            "Damage": "2d+8",
+            "Evasion": "15",
+            "Defense": "15",
+            "HP": "125",
+            "MP": "-",
+            "Fort": "16",
+            "Will": "16"
+          },
+          {
+            "Level": "13",
+            "F Style": "Magic Cannon",
+            "Accuracy": "17",
+            "Damage": "2d+10",
+            "Evasion": "16",
+            "Defense": "15",
+            "HP": "125",
+            "MP": "-",
+            "Fort": "16",
+            "Will": "16"
+          },
+          {
+            "Level": "14",
+            "F Style": "Magic Cannon",
+            "Accuracy": "18",
+            "Damage": "2d+12",
+            "Evasion": "18",
+            "Defense": "15",
+            "HP": "125",
+            "MP": "-",
+            "Fort": "16",
+            "Will": "16"
+          },
+          {
+            "Level": "15",
+            "F Style": "Magic Cannon",
+            "Accuracy": "19",
+            "Damage": "2d+14",
+            "Evasion": "19",
+            "Defense": "15",
+            "HP": "125",
+            "MP": "-",
+            "Fort": "16",
+            "Will": "16"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/variable-mobility-exoskeleton",
+        "sources": [
+          "mounts/variable-mobility-exoskeleton#L5"
+        ],
+        "tableCaption": "Variable Mobility Exoskeleton",
+        "iconSlug": "variable-mobility-exoskeleton"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188490,
+    "modifiedTime": 1793722886734,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!7xbUh2UKiEygZ9l0"
+}

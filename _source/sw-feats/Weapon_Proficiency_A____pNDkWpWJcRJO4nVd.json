@@ -1,0 +1,159 @@
+{
+  "_id": "pNDkWpWJcRJO4nVd",
+  "name": "Weapon Proficiency A/**",
+  "flags": {
+    "sw25-ce": {
+      "slug": "weapon-proficiency-a",
+      "data": {
+        "slug": "weapon-proficiency-a",
+        "name": "Weapon Proficiency A/**",
+        "type": "feat",
+        "category": "combat",
+        "source": "Wiki: Weapon Proficiency A/**",
+        "prereq": "None",
+        "use": "-",
+        "summary": "Damage +1 for weapons in a selected category, can equip A-Rank weapons in that category",
+        "description": "Choose a weapon category (e.g. Swords, Axes) on acquiring. With weapons of that category, +1 damage and may wield A-rank weapons. Can be learned multiple times for different categories. Prerequisite of Weapon Proficiency S/**.",
+        "rules": [
+          {
+            "key": "attack.extraDamage",
+            "mode": "add",
+            "value": 1,
+            "level_min": 1,
+            "predicate": [
+              "weapon.category:@choice"
+            ],
+            "label": "Weapon Proficiency +1 damage"
+          },
+          {
+            "key": "equip.rankAllowed",
+            "mode": "add",
+            "value": "A",
+            "level_min": 1,
+            "predicate": [
+              "weapon.category:@choice"
+            ],
+            "label": "Can wield A-rank"
+          }
+        ],
+        "autoFeats": [],
+        "choose": "weaponCategory"
+      }
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/weapon-proficiency-a.webp",
+  "system": {
+    "description": "<p>Damage +1 for weapons in a selected category, can equip A-Rank weapons in that category</p><p>Choose a weapon category (e.g. Swords, Axes) on acquiring. With weapons of that category, +1 damage and may wield A-rank weapons. Can be learned multiple times for different categories. Prerequisite of Weapon Proficiency S/**.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "attack.extraDamage",
+        "mode": "add",
+        "value": 1,
+        "level_min": 1,
+        "predicate": [
+          "weapon.category:@choice"
+        ],
+        "label": "Weapon Proficiency +1 damage"
+      },
+      {
+        "key": "equip.rankAllowed",
+        "mode": "add",
+        "value": "A",
+        "level_min": 1,
+        "predicate": [
+          "weapon.category:@choice"
+        ],
+        "label": "Can wield A-rank"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": true,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": false,
+    "overview": "",
+    "level": 1,
+    "type": "allways",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "-",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": []
+  },
+  "effects": [],
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792906153114,
+    "modifiedTime": 1796073055657,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!pNDkWpWJcRJO4nVd"
+}

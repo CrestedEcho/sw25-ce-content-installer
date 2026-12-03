@@ -1,0 +1,150 @@
+{
+  "_id": "l3sNFjpoqygjeIZd",
+  "name": "Glidefeather",
+  "type": "item",
+  "img": "assets/sw25-content/items/glidefeather.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Price:</strong> 2,000G/50G<br><strong>Purchase / rental:</strong> 2000G / 50G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 0<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>None</td><td>None</td><td>Physical Damage +2 pts.</td><td>- / 15 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>0</td><td>None</td><td>-</td><td>-</td><td>0</td><td>1</td><td>10</td><td>-</td><td>0</td><td>0</td></tr></table><p>This small, unpowered Magitech was used during the Magitech Civilization Period to cross from floating rock to floating rock. It has the ability to fly to its destination automatically without the Rider's control and has a safe, automatic landing function. It can only glide and basically cannot ascend.</p><p>This Mount is mainly for Cyrecode tourists and is a \"one-time only\" rental. You can rent it only until you return it at any Rider's Guild. You can use it unless you return it, but once you go down to the bottom of Gazat'oriko, you have no choice but to return it there.</p><p><small>Source: SW2.5 wiki mounts/glidefeather - Glidefeather (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Vehicle/Attachment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "glidefeather",
+      "key": "mounts/vehicle-attachment/glidefeather",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "glidefeather",
+        "path": "assets/sw25-content/items/glidefeather.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/vehicle-attachment/glidefeather",
+        "name": "Glidefeather",
+        "category": "mounts",
+        "subcategory": "vehicle/attachment",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 0",
+        "price": {
+          "raw": "2,000G/50G",
+          "value": 2000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 2000,
+          "rental": 50
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "None",
+          "Language": "None",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "- / 15 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "0",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "0",
+            "Defense": "1",
+            "HP": "10",
+            "MP": "-",
+            "Fort": "0",
+            "Will": "0"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/glidefeather",
+        "sources": [
+          "mounts/glidefeather#L5"
+        ],
+        "tableCaption": "Glidefeather",
+        "iconSlug": "glidefeather"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188485,
+    "modifiedTime": 1793722886731,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!l3sNFjpoqygjeIZd"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "YCwE4paw6otwhWj9",
+  "name": "Visibility and Mobility Penalties",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 4000,
+  "pages": [
+    {
+      "_id": "v7e8UuI7INgNLOi6",
+      "name": "Visibility and Mobility Penalties",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 97</em></p>\n<p>These are sample penalties. They apply only to @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.7NlcUvw9F65fwNN2]{Action Checks}.</p>\n<table><thead><tr><th>Poor visibility</th><th>Modifier</th></tr></thead><tbody><tr><td>Outdoors at night, moon or starlight only*</td><td>−2</td></tr><tr><td>Indoors or underground, no light*</td><td>−4</td></tr><tr><td>Thick fog, sandstorm, etc.</td><td>−2</td></tr><tr><td>One eye unusable</td><td>−1</td></tr><tr><td>Both eyes unusable</td><td>−4</td></tr></tbody></table>\n<p>*Darkvision (from race, magic or an item) removes these.</p>\n<table><thead><tr><th>Poor mobility</th><th>Modifier</th></tr></thead><tbody><tr><td>Prone, or just stood up (until end of that turn)</td><td>−2</td></tr><tr><td>Bad footing (mud, ice)</td><td>−2</td></tr><tr><td>One arm or leg unusable</td><td>−2</td></tr><tr><td>Both arms or legs unusable</td><td>−4</td></tr><tr><td>Entangled in mud, vines, a net</td><td>−2</td></tr><tr><td>Waist-deep water**</td><td>−2</td></tr><tr><td>Fully underwater**</td><td>−4</td></tr></tbody></table>\n<p>**No penalty for Elves, characters under [Sword Blessing/Gentle Water], or anyone with a magic item for moving freely underwater.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829177,
+        "modifiedTime": 1793203829177,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!YCwE4paw6otwhWj9.v7e8UuI7INgNLOi6"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "visibility-and-mobility-penalties",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "97"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207922,
+    "modifiedTime": 1793203829176,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!YCwE4paw6otwhWj9"
+}

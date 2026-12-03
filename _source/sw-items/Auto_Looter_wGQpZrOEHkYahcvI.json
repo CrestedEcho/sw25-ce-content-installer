@@ -1,0 +1,135 @@
+{
+  "_id": "wGQpZrOEHkYahcvI",
+  "name": "Auto Looter",
+  "type": "item",
+  "img": "assets/sw25-content/items/auto-looter.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1000,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Automatically rake up loot (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Magitech packed in the box<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A large number of small loot-collecting Magitechs skitter out of the box to efficiently collect loot from enemies. The loot can be collected from up to 10 characters (sections) in 1 minute.</p><p>However, since they collect loot without any regard, all the loot rolls are just 2d6 and cannot be affected by divinations, combat feats, or items.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Automatically rake up loot (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "8",
+      "shape": "Magitech packed in the box",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "auto-looter",
+      "key": "other/adventure-tools/auto-looter",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "auto-looter",
+        "path": "assets/sw25-content/items/auto-looter.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/auto-looter",
+        "name": "Auto Looter",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Automatically rake up loot (Details below)",
+        "appearance": "Magitech packed in the box",
+        "popularity": "8",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L248"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "auto-looter"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181156,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!wGQpZrOEHkYahcvI"
+}

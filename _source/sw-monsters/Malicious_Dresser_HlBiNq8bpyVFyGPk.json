@@ -1,0 +1,713 @@
+{
+  "_id": "HlBiNq8bpyVFyGPk",
+  "name": "Malicious Dresser",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/malicious-dresser-portrait.webp",
+  "prototypeToken": {
+    "name": "Malicious Dresser",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/malicious-dresser-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "6qdoLj3d0KJW696s",
+      "name": "Fragments of Mirror, 330G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (330G, material card Black White A).</p><p>Dropped by: Malicious Dresser</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "330",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White A"
+          },
+          "monsterLoot": {
+            "key": "fragments-of-mirror-330g-black-white-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.MuxXJ7go4GZBRsYe",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403335,
+        "modifiedTime": 1794186403335,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!HlBiNq8bpyVFyGPk.6qdoLj3d0KJW696s"
+    },
+    {
+      "_id": "pNTDdcmnYGYY4xa4",
+      "name": "Large Fragments of Mirror, 1220G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1220G, material card Black White S).</p><p>Dropped by: Malicious Dresser</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1220",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White S"
+          },
+          "monsterLoot": {
+            "key": "large-fragments-of-mirror-1220g-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.wROQBldBnScvu7is",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403335,
+        "modifiedTime": 1794186403335,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!HlBiNq8bpyVFyGPk.pNTDdcmnYGYY4xa4"
+    }
+  ],
+  "effects": [],
+  "folder": "G1dtUpUwvlvTJ2Af",
+  "sort": 4000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 8,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 8,
+      "reputation": 16,
+      "weakness": 19,
+      "weakPoint": "Physical damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 14,
+      "movement": {
+        "ground": 10,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 10,
+        "fixed": 17
+      },
+      "willpower": {
+        "value": 11,
+        "fixed": 18
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Mirror (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 5,
+          "hp": 61,
+          "hpValue": null,
+          "mp": 33,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Mirror (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 5,
+          "hp": 61,
+          "hpValue": null,
+          "mp": 33,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Mirror (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 5,
+          "hp": 61,
+          "hpValue": null,
+          "mp": 33,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Foundation (Kick)",
+          "count": 1,
+          "accuracy": {
+            "value": 11,
+            "fixed": 18
+          },
+          "damage": "2d+12",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 8,
+          "hp": 69,
+          "hpValue": null,
+          "mp": 15,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 4,
+      "coreParts": "",
+      "uniqueSkills": [
+        {
+          "name": "Poison Immunity, ◯Disease Immunity, ◯Psychic Type Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Limited Healing",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Effects which can heal Construct HP are very limited, and mostly come from Spiritualism Magic and some special items.</p><p>Healing effects such as Divine Magic, Fairy Magic, and Nature Magic cannot restore a Construct's HP.</p>"
+        },
+        {
+          "name": "Can Be Detected",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Constructs can be detected with the [Sense Magic] spell and similar effects.</p><p>Mirror</p>"
+        },
+        {
+          "name": "Invitation to the Reversed World",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 10,
+            "fixed": 17
+          },
+          "resist": "Mndres",
+          "resistResult": "disappear",
+          "description": "<p>Engulfs the person reflected in the mirror, making it impossible to interfere with the real world.</p><p>Engulfs \"Target: 1 Character\" in the mirror within \"Range: Touch.\" The captured target will not be able to perform any movement or actions (Major Action, Minor Action). The target can attempt to escape at the beginning of its turn by comparing the success value of the ability to its Willpower (with the escaping player being the active player). If the success value is higher than the ability value, the target is released and can continue its turn. Otherwise, the target suffers 2d+5 Curse magic damage.</p><p>This effect is automatically canceled when the HP of the Mirror section that used this ability becomes 0 or less or the target dies.</p><p>A Mirror section that already captured another character cannot use this ability.</p><p>As a general rule, this ability does not allow a character in multiple sections to be the target. However, suppose multiple Mirror sections have not engulfed the character. In that case, using this ability, it is possible to take in as many sections of the target by the same number of Mirror sections. Each check of this ability and each check of escape attempts is performed only once to compare to the success value. Damage incurred in case of escape failure is given to each section individually.</p>"
+        },
+        {
+          "name": "Mirroring",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This ability can only be used if another character has been taken in by [►Invitation to the Reversed World].</p><p>The mirror creates the shadow of the character captured in the mirror and manipulated at will. The abilities and numerical values of the character captured in the mirror are used as they are. The GM controls the shadow.</p><p>When a shadow performs an action involving an item's consumption, it does so by consuming that item from the character captured in the mirror (but it does not needlessly discard items, etc.).</p><p>The shadow itself has no HP or MP, and if it must be dealt damage or consumed, the HP and MP of the Mirror section controlling it are reduced instead.</p><p>When Mirror's turn is over, the shadow disappears.</p><p>Only one Mirror section can perform the [►Mirroring] per turn. Once one Mirror section has done so, no other section Mirror can use it.</p><p>When multiple Mirror section is used to capture the character with multiple sections, it is possible to create the shadow of only one of the sections.</p>"
+        },
+        {
+          "name": "Oak Wood Body",
+          "tags": [
+            "passive"
+          ],
+          "part": "Foundation (Kick)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It is immune to a critical hit from edged weapons.</p>"
+        },
+        {
+          "name": "Attack Obstacle = +4 • None",
+          "tags": [
+            "passive"
+          ],
+          "part": "Foundation (Kick)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Size prevents enemies from attacking it.</p><p>All Mirror sections receive a +4 bonus to Evasion checks against melee attacks.</p><p>This effect disappears when the Foundation section falls to 0 HP or lower.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-10",
+          "min": 2,
+          "max": 10,
+          "always": false,
+          "item": "Fragments of Mirror",
+          "price": 330,
+          "materialCard": "Black White A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.MuxXJ7go4GZBRsYe"
+        },
+        {
+          "roll": "11+",
+          "min": 11,
+          "max": null,
+          "always": false,
+          "item": "Large Fragments of Mirror",
+          "price": 1220,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.wROQBldBnScvu7is"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a runaway construct of a magical mirror stand used by the nobility in the Magic Civilization Period. It is equipped with three large mirrors reflecting the whole body and is supported by a sturdy base.</p><p>Its original purpose was to place the reflected image outside the mirror in order to be able to check it from all angles, but what is now running amok in ruins is to take the reflected character into the mirror and manipulate only its shadow.</p>",
+      "source": "Wiki: Malicious Dresser. CR III p. 382",
+      "monsterType": "Construct",
+      "intelligence": "Low",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [
+        "Arcana"
+      ],
+      "habitat": [
+        "Ruins"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 10
+    },
+    "description": "<p>This is a runaway construct of a magical mirror stand used by the nobility in the Magic Civilization Period. It is equipped with three large mirrors reflecting the whole body and is supported by a sturdy base.</p><p>Its original purpose was to place the reflected image outside the mirror in order to be able to check it from all angles, but what is now running amok in ruins is to take the reflected character into the mirror and manipulate only its shadow.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "malicious-dresser",
+      "data": {
+        "slug": "malicious-dresser",
+        "name": "Malicious Dresser",
+        "type": "monster",
+        "level": 8,
+        "baseSlug": "malicious-dresser",
+        "variant": null,
+        "category": "Constructs",
+        "sourceFile": "malicious-dresser.md",
+        "portrait": "malicious-dresser-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403335,
+    "modifiedTime": 1794186403383,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!HlBiNq8bpyVFyGPk"
+}

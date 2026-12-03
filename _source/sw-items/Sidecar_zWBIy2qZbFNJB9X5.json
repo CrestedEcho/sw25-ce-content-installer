@@ -1,0 +1,150 @@
+{
+  "_id": "zWBIy2qZbFNJB9X5",
+  "name": "Sidecar",
+  "type": "item",
+  "img": "assets/sw25-content/items/sidecar.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Price:</strong> 3,000G/300G<br><strong>Purchase / rental:</strong> 3000G / 300G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 3<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>None</td><td>None Reputation: 11</td><td>None Number of Sections Required: 1</td><td>-5</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>3</td><td>None (Sidecar)</td><td>-</td><td>-</td><td>5</td><td>5</td><td>50</td><td>-</td><td>6</td><td>6</td></tr></table><p>This is an additional section added to the side of a Manabike. It has enough space for one character to sit and ride and can be used to add additional armaments to the Mount.</p><p><small>Source: SW2.5 wiki mounts/sidecar - Sidecar (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 3000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Vehicle/Attachment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sidecar",
+      "key": "mounts/vehicle-attachment/sidecar",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sidecar",
+        "path": "assets/sw25-content/items/sidecar.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/vehicle-attachment/sidecar",
+        "name": "Sidecar",
+        "category": "mounts",
+        "subcategory": "vehicle/attachment",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 3",
+        "price": {
+          "raw": "3,000G/300G",
+          "value": 3000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 3000,
+          "rental": 300
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "None",
+          "Language": "None Reputation: 11",
+          "Weak Point": "None Number of Sections Required: 1",
+          "Movement Speed": "-5"
+        },
+        "levelTable": [
+          {
+            "Level": "3",
+            "F Style": "None (Sidecar)",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "5",
+            "Defense": "5",
+            "HP": "50",
+            "MP": "-",
+            "Fort": "6",
+            "Will": "6"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/sidecar",
+        "sources": [
+          "mounts/sidecar#L8"
+        ],
+        "tableCaption": "Sidecar",
+        "iconSlug": "sidecar"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188489,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!zWBIy2qZbFNJB9X5"
+}

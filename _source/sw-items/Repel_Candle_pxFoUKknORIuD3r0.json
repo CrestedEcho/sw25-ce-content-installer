@@ -1,0 +1,135 @@
+{
+  "_id": "pxFoUKknORIuD3r0",
+  "name": "Repel Candle",
+  "type": "item",
+  "img": "assets/sw25-content/items/repel-candle.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 2000,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Weakens the unique skills of the animals (Details below)</p><p><strong>Price:</strong> 2,130<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Red candle<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>When this candle is lit, its scent dampens an animal's ability to act. When an Animal monster within 2-3 areas (10m radius) from the candle's fire uses unique skills, its success value is reduced by a -4 penalty. This effect has \"Resistance: Can't\".</p><p>To light the candle in combat is a Major Action, and blowing it out is a Minor Action. A candle can be lit for a cumulative total of 10 minutes (60 rounds). If the candle itself is exposed to attack, it is treated as a structure with 0 Defense and 1 HP (see CR III, p. 120).</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2130,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Weakens the unique skills of the animals (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "Red candle",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "repel-candle",
+      "key": "other/adventure-tools/repel-candle",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "repel-candle",
+        "path": "assets/sw25-content/items/repel-candle.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/repel-candle",
+        "name": "Repel Candle",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "2,130",
+          "value": 2130,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Weakens the unique skills of the animals (Details below)",
+        "appearance": "Red candle",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L440"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "repel-candle"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182285,
+    "modifiedTime": 1793722875384,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!pxFoUKknORIuD3r0"
+}

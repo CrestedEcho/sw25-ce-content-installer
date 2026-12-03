@@ -1,0 +1,142 @@
+{
+  "_id": "24lTQKeEETJrm3fU",
+  "name": "Frenzy Drink",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/frenzy-drink.webp",
+  "folder": "iSaS50KQzekEz4Id",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Damage to HP can be redirected by MP (Details below)</p><p><strong>Price:</strong> 980<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Dark alcohol<br><strong>Item class:</strong> Potion<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This potion is effective for 1 day after it is taken (until 6:00 AM the next morning). If the character receives damage to HP while under this potion's effect, the character can choose to have some or all of the applied damage decrease MP instead of HP. In this case, MP cannot be reduced to less than 0. This effect can be used only once for the duration of the potion.</p><p>If this is taken again within the duration, whether or not the effect has already been used, the character immediately becomes unconscious and will not awaken for a period of 24 hours. However, those with the combat feat [Indomitable] do not suffer this penalty and can again receive the same effect within the next 24 hours.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Potions (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "potion",
+    "price": 980,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Damage to HP can be redirected by MP (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Potion",
+      "popularity": "8",
+      "shape": "Dark alcohol",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "frenzy-drink",
+      "key": "consumables/potion/frenzy-drink",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "frenzy-drink",
+        "path": "assets/sw25-content/items/frenzy-drink.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/potion/frenzy-drink",
+        "name": "Frenzy Drink",
+        "category": "consumables",
+        "subcategory": "potion",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "980",
+          "value": 980,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Damage to HP can be redirected by MP (Details below)",
+        "appearance": "Dark alcohol",
+        "popularity": "8",
+        "itemClass": "Potion",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L22",
+          "consumables/herbs-potions-chemicals-repair-tools#L111"
+        ],
+        "tableCaption": "Potions",
+        "iconSlug": "frenzy-drink"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181152,
+    "modifiedTime": 1793722872575,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!24lTQKeEETJrm3fU"
+}

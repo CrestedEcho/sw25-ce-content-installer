@@ -1,0 +1,192 @@
+{
+  "_id": "jIe96aXNSvSa9lfD",
+  "name": "Shellbreaker",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/shellbreaker.webp",
+  "folder": "2PqWwi11ZHxnfvxX",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Price:</strong> 1,080<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (1H†, 2H)<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H†</td><td>18</td><td>+1</td><td>28</td><td>⑫</td><td>-</td></tr><tr><td>2H</td><td>18</td><td>+1</td><td>38</td><td>⑫</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H†</td><td>2</td><td>3</td><td>4</td><td>6</td><td>6</td><td>8</td><td>9</td><td>9</td><td>10</td><td>10</td></tr><tr><td>2H</td><td>3</td><td>5</td><td>6</td><td>7</td><td>8</td><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td></tr></table><p><small>Source: SW2.5 wiki weapons/maces - A-Rank Maces (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 1080,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 28,
+    "cvalue": 12,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "mace",
+    "rank": "A",
+    "reqstr": 18,
+    "usage": "1HB",
+    "hit": 1,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Mace",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 2,
+    "pt4": 3,
+    "pt5": 4,
+    "pt6": 6,
+    "pt7": 6,
+    "pt8": 8,
+    "pt9": 9,
+    "pt10": 9,
+    "pt11": 10,
+    "pt12": 10
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "shellbreaker",
+      "key": "weapons/mace/shellbreaker",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "shellbreaker",
+        "path": "assets/sw25-content/items/shellbreaker.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/mace/shellbreaker",
+        "name": "Shellbreaker",
+        "category": "weapons",
+        "subcategory": "mace",
+        "weaponType": "mace",
+        "equipSlot": "weapon (1H†, 2H)",
+        "classRestriction": "any",
+        "rank": "A",
+        "price": {
+          "raw": "1,080",
+          "value": 1080,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H†",
+          "Min STR": "18",
+          "Acc": {
+            "": "+1"
+          },
+          "Power": "28",
+          "Crit": "⑫",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "2",
+            "3",
+            "4",
+            "6",
+            "6",
+            "8",
+            "9",
+            "9",
+            "10",
+            "10"
+          ]
+        },
+        "altModes": [
+          {
+            "Stance": "2H",
+            "Min STR": "18",
+            "Acc": {
+              "": "+1"
+            },
+            "Power": "38",
+            "Crit": "⑫",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "3",
+              "5",
+              "6",
+              "7",
+              "8",
+              "10",
+              "10",
+              "11",
+              "12",
+              "13"
+            ]
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "weapons/maces",
+        "sources": [
+          "weapons/maces#L22"
+        ],
+        "tableCaption": "A-Rank Maces",
+        "iconSlug": "shellbreaker"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716186252,
+    "modifiedTime": 1793722882911,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!jIe96aXNSvSa9lfD"
+}

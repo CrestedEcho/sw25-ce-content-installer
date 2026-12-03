@@ -1,0 +1,132 @@
+{
+  "_id": "RKT2b2ZXiYUFgbYc",
+  "name": "Ornate Jewelry",
+  "type": "item",
+  "img": "assets/sw25-content/items/ornate-jewelry.webp",
+  "folder": "3SuHLnKXvDJG8jsq",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.</p><p><strong>Price:</strong> 200 + 20 reputation<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-specific Items",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "isHonoritem": true,
+    "honor": 20
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "ornate-jewelry",
+      "key": "other/class-specific-items/ornate-jewelry",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "ornate-jewelry",
+        "path": "assets/sw25-content/items/ornate-jewelry.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/ornate-jewelry",
+        "name": "Ornate Jewelry",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:Any",
+        "classRestriction": "Fairy Tamer",
+        "rank": null,
+        "price": {
+          "raw": "200 + 20 reputation",
+          "value": 200,
+          "notForSale": false,
+          "reputation": 20
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "Any"
+        },
+        "notes": "Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "ornate-jewelry"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182291,
+    "modifiedTime": 1793722875388,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!RKT2b2ZXiYUFgbYc"
+}

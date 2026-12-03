@@ -1,0 +1,27 @@
+{
+  "_id": "Rp1QcyrKGSXWqIuN",
+  "name": "Summoning Magic",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 700000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Summoning Magic"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909065021,
+    "modifiedTime": 1792909065021,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Rp1QcyrKGSXWqIuN"
+}

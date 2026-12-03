@@ -1,0 +1,27 @@
+{
+  "_id": "rx9DmgobzMnsJg1f",
+  "name": "Level 5",
+  "type": "Actor",
+  "folder": "wvmKyTBW2W9aCaI3",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Barbarous/Level 5"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793579681134,
+    "modifiedTime": 1793579681134,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!rx9DmgobzMnsJg1f"
+}

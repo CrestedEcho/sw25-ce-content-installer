@@ -1,0 +1,28 @@
+{
+  "_id": "d914e099a3dfdb53",
+  "name": "Magitech Angel",
+  "type": "Item",
+  "folder": "13d496ee0e71f895",
+  "sorting": "m",
+  "sort": 2900000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Racial Abilities/Magitech Angel",
+      "bundle": "races-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886172,
+    "modifiedTime": 1794012886172,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!d914e099a3dfdb53"
+}

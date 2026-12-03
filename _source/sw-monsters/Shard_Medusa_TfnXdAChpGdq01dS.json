@@ -1,0 +1,808 @@
+{
+  "_id": "TfnXdAChpGdq01dS",
+  "name": "Shard Medusa",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/shard-medusa-portrait.webp",
+  "prototypeToken": {
+    "name": "Shard Medusa",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/shard-medusa-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "KtBBz4pD0CDyHaEt",
+      "name": "Medusa's Curse, 400G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (400G, material card Red A).</p><p>Dropped by: Shard Medusa.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "400",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "medusas-curse-400g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.VVBGELKX3xOWuJQb",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674526994,
+        "modifiedTime": 1793674526994,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!TfnXdAChpGdq01dS.KtBBz4pD0CDyHaEt"
+    },
+    {
+      "_id": "waPBkEQ3wqGTATL9",
+      "name": "Gem, 150G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (150G, material card Red A).</p><p>Dropped by: Medusa.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "150",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "gem-150g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.xeUXumYiEQRtheiI",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674526994,
+        "modifiedTime": 1793674526994,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!TfnXdAChpGdq01dS.waPBkEQ3wqGTATL9"
+    },
+    {
+      "_id": "ZIyHS256DnydOpuv",
+      "name": "Shard Petrifying Eyes, 4100G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (4100G, material card Gold Red Black S).</p><p>Dropped by: Shard Medusa.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "4100",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red Black S"
+          },
+          "monsterLoot": {
+            "key": "shard-petrifying-eyes-4100g-gold-red-black-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.Qmzo3T2v5HhuKtRV",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674526994,
+        "modifiedTime": 1793674526994,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!TfnXdAChpGdq01dS.ZIyHS256DnydOpuv"
+    }
+  ],
+  "effects": [],
+  "folder": "Zlq8HFkL0Lp7efF0",
+  "sort": 20000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 9,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 9,
+      "reputation": 15,
+      "weakness": 20,
+      "weakPoint": "Physical damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 17,
+      "movement": {
+        "ground": 16,
+        "groundMode": "",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 10,
+        "fixed": 17
+      },
+      "willpower": {
+        "value": 12,
+        "fixed": 19
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Hair (Snake Hair)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 3,
+          "hp": 45,
+          "hpValue": null,
+          "mp": 22,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Body (Claws)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 12,
+            "fixed": 19
+          },
+          "defense": 8,
+          "hp": 73,
+          "hpValue": null,
+          "mp": 45,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Body (Claws)",
+      "uniqueSkills": [
+        {
+          "name": "Poison Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Eyes of Stone",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": {
+            "value": 10,
+            "fixed": 17
+          },
+          "resist": "Mndres",
+          "resistResult": "disappear",
+          "description": "<p>At the end of each round, if a character faces a Medusa, they need to roll a Willpower Check or receive effects of Petrification (Dexterity, Agility / -6) (see ML, p. 71).</p><p>If an ability score drops to 0 or below due to this ability, the target turns into a mineral formation similar to giant Abyss Shard.</p><p>This effect is treated as Curse type.</p>"
+        },
+        {
+          "name": "Attack Obstacle = +2 • +2",
+          "tags": [
+            "passive"
+          ],
+          "part": "Hair (Snake Hair)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Countless moving serpentine strands of hair conceal the body. Section Body gains a +2 bonus to Evasion checks against melee attacks and ranged attacks.</p><p>This effect is lost when the Hair section's HP falls to 0 or below.</p>"
+        },
+        {
+          "name": "Simultaneous Attack",
+          "tags": [
+            "major"
+          ],
+          "part": "Hair (Snake Hair)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>A Medusa's Snake Hair attacks all characters in the skirmish area, but a separate Accuracy Check is needed for each character.</p>"
+        },
+        {
+          "name": "Snake Venom",
+          "tags": [
+            "passive"
+          ],
+          "part": "Hair (Snake Hair)",
+          "check": {
+            "value": 11,
+            "fixed": 18
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>If the Snake Hair attack hits, it inflicts 6 Poison magic damage to the target.</p>"
+        },
+        {
+          "name": "Abyssal Magic 9 Level/Magic Power 11 (18)",
+          "tags": [
+            "major"
+          ],
+          "part": "Body (Claws)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The enhancement effect can be used up to 2 rounds.</p>",
+          "magic": {
+            "school": "abyssal",
+            "level": 9,
+            "power": {
+              "value": 11,
+              "fixed": 18
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "passive",
+            "declared"
+          ],
+          "part": "Body (Claws)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use Combat Feats [Multi-Action], [Targeting], [Metamagic/Targets], [Magic Convergence], and [Magic Control].</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "abyssal",
+          "level": 9,
+          "power": {
+            "fixed": 18
+          },
+          "fairies": [],
+          "from": "Abyssal Magic 9 Level/Magic Power 11 (18)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Medusa's Curse",
+          "price": 400,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.VVBGELKX3xOWuJQb"
+        },
+        {
+          "roll": "2-10",
+          "min": 2,
+          "max": 10,
+          "always": false,
+          "item": "Gem x 1d",
+          "price": 150,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.xeUXumYiEQRtheiI"
+        },
+        {
+          "roll": "11+",
+          "min": 11,
+          "max": null,
+          "always": false,
+          "item": "Shard Petrifying Eyes",
+          "price": 4100,
+          "materialCard": "Gold Red Black S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.Qmzo3T2v5HhuKtRV"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a Medusa variant adapted to the Shallow environment. Compared to previously known Medusae, it is notably larger, and those caught in the magic power of its snake hair transform into mineral-like entities equivalent to Abyss Shards. Furthermore, they have mastered Abyssal Magic, and their high magic power is recognized as a threat.</p><p>While their intelligence is thought to be on par with an average Human, they harbor an intense hatred for Humanoids, and there are no reported instances of it engaging in conversation.</p><p>While there are many differences compared to the original Medusa, and similarities have been noted between its mineralizing magic power and that of the Basilisk, this monster is believed to never reveal these secrets to Humanoids.</p>",
+      "source": "Wiki: Shard Medusa. AB, p. 91",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five senses (Darkvision)",
+      "disposition": "Hostile",
+      "soulscars": 4,
+      "languages": [
+        "Barbaric",
+        "Youma",
+        "Daemonic"
+      ],
+      "habitat": [
+        "Labyrinths",
+        "Shallows"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 16
+    },
+    "description": "<p>This is a Medusa variant adapted to the Shallow environment. Compared to previously known Medusae, it is notably larger, and those caught in the magic power of its snake hair transform into mineral-like entities equivalent to Abyss Shards. Furthermore, they have mastered Abyssal Magic, and their high magic power is recognized as a threat.</p><p>While their intelligence is thought to be on par with an average Human, they harbor an intense hatred for Humanoids, and there are no reported instances of it engaging in conversation.</p><p>While there are many differences compared to the original Medusa, and similarities have been noted between its mineralizing magic power and that of the Basilisk, this monster is believed to never reveal these secrets to Humanoids.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "shard-medusa",
+      "data": {
+        "slug": "shard-medusa",
+        "name": "Shard Medusa",
+        "type": "monster",
+        "level": 9,
+        "baseSlug": "shard-medusa",
+        "variant": null,
+        "fixes": [],
+        "portrait": "shard-medusa-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674526994,
+    "modifiedTime": 1793674527094,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!TfnXdAChpGdq01dS"
+}

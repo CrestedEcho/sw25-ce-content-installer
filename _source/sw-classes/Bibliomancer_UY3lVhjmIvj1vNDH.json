@@ -1,0 +1,122 @@
+{
+  "_id": "UY3lVhjmIvj1vNDH",
+  "name": "Bibliomancer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "bibliomancer",
+      "data": {
+        "slug": "bibliomancer",
+        "name": "Bibliomancer",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Bibliomancer (Major). TC p. 16",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting metal armor; -2 non-metal armor Min STR 10+",
+          "shield": "none",
+          "other": "Must vocalize, have Grimoire equipped, trace its characters with one finger; Limited Move only when casting. Learns Arcana. May replace Sorcerer/Conjurer in backgrounds."
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "arcane"
+            ]
+          }
+        ],
+        "description": "Wields Arcane Magic from Grimoires. Spells are NOT auto-acquired: each must be obtained (bought or found) and transcribed. Prepared slot count/rank depends on level (see table).",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          },
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -2,
+            "level_min": 1,
+            "predicate": [
+              "armor.nonMetal",
+              "armor.minStr>=10"
+            ],
+            "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+          }
+        ],
+        "autoFeats": [],
+        "todo": "Magic Power (Arcane) = Bibliomancer level + INT mod and MP += 3 x Bibliomancer level (sheet already does both; no rule). No auto spells (player acquires). Spell slot table (1xR1 at 1 ... 3xR1-5 at 15; emergency slot rank 1/2/3/4/5 at L1/4/7/10/13) not encoded – needs spellSlots data structure. Arcane list is under embargo on wiki.",
+        "exptableSource": "Tyrants' Crypts p14 (PDF): Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Wields Arcane Magic from Grimoires. Spells are NOT auto-acquired: each must be obtained (bought or found) and transcribed. Prepared slot count/rank depends on level (see table).</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      },
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -2,
+        "level_min": 1,
+        "predicate": [
+          "armor.nonMetal",
+          "armor.minStr>=10"
+        ],
+        "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": []
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150388,
+    "modifiedTime": 1793203803752,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!UY3lVhjmIvj1vNDH"
+}

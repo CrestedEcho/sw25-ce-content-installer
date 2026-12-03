@@ -1,0 +1,170 @@
+{
+  "_id": "ya3bu25zfuPECVQv",
+  "name": "Dodge",
+  "flags": {
+    "sw25-ce": {
+      "slug": "dodge",
+      "data": {
+        "slug": "dodge",
+        "name": "Dodge",
+        "type": "feat",
+        "category": "combat",
+        "source": "Wiki: Dodge",
+        "prereq": "None",
+        "use": "Shield",
+        "summary": "Each successful Evasion check with a shield in melee lowers the Critical Threshold of the next attack by -1",
+        "description": "Count successful Evasion checks against enemy melee attacks during a round while a shield is equipped. On your first melee attack of your turn, Critical Threshold is reduced by that number (minimum 8); one target only if multiple are damaged; no effect on second or later melee attacks. Shield need not be equipped when attacking.",
+        "rules": [
+          {
+            "key": "counter.track",
+            "mode": "override",
+            "value": "dodge.evasions",
+            "level_min": 1,
+            "predicate": [
+              "on:evasionSuccess",
+              "attack.incoming.melee",
+              "shield.equipped",
+              "reset:round"
+            ],
+            "label": "Dodge: count shield evasions"
+          },
+          {
+            "key": "attack.critThreshold",
+            "mode": "add",
+            "value": "-@counter:dodge.evasions",
+            "level_min": 1,
+            "predicate": [
+              "attack.melee",
+              "attack.firstMeleeThisTurn",
+              "min:8",
+              "singleTarget"
+            ],
+            "label": "Dodge: Crit Threshold -1 per evasion"
+          }
+        ],
+        "autoFeats": []
+      }
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/dodge.webp",
+  "system": {
+    "description": "<p>Each successful Evasion check with a shield in melee lowers the Critical Threshold of the next attack by -1</p><p>Count successful Evasion checks against enemy melee attacks during a round while a shield is equipped. On your first melee attack of your turn, Critical Threshold is reduced by that number (minimum 8); one target only if multiple are damaged; no effect on second or later melee attacks. Shield need not be equipped when attacking.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "counter.track",
+        "mode": "override",
+        "value": "dodge.evasions",
+        "level_min": 1,
+        "predicate": [
+          "on:evasionSuccess",
+          "attack.incoming.melee",
+          "shield.equipped",
+          "reset:round"
+        ],
+        "label": "Dodge: count shield evasions"
+      },
+      {
+        "key": "attack.critThreshold",
+        "mode": "add",
+        "value": "-@counter:dodge.evasions",
+        "level_min": 1,
+        "predicate": [
+          "attack.melee",
+          "attack.firstMeleeThisTurn",
+          "min:8",
+          "singleTarget"
+        ],
+        "label": "Dodge: Crit Threshold -1 per evasion"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": true,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": false,
+    "overview": "",
+    "level": 1,
+    "type": "allways",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "Shield",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": []
+  },
+  "effects": [],
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792906153111,
+    "modifiedTime": 1796073055658,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ya3bu25zfuPECVQv"
+}

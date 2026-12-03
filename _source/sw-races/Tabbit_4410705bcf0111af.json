@@ -1,0 +1,81 @@
+{
+  "_id": "4410705bcf0111af",
+  "name": "Tabbit",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>are a species about one meter tall, upright, and rabbit-like in appearance. Their body hair varies in color and they have paw pads on their hands and feet, but they are still able to use tools and wear shoes just like Humans. They love to gather knowledge and devote themselves to the search for truth. Tabbits have a great talent for the arcane, being capable of wielding almost any kind of magic. However, they are for some reason unable to learn Divine magic. Many Tabbits believe this is because they are the descendants of gods who were defeated and cursed in the war of the gods (the veracity of these claims are, however, unknown). Although they show great talent in magic, they move slowly and clumsily, due to their short arms and legs. They are considered adults at the age of 10, and their lifespan is about 50 years. Most become adventurers at the premature age of five and remain adventurers until their deaths.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d, C 1d, D 2d, E 2d+6, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Tabbits can read Ancient Celestial, and can speak, read and write Trade Common.<br><strong>Restricted classes:</strong> Priest.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.e8afc654c4f58377]{Sixth Sense}, @UUID[Compendium.world.sw-races.Item.5314cc2c60243b88]{Sixth Sense (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.eee1130b9621a740]{Sixth Sense (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Lupus Tabbit, Pico Tabbit. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 66; CR II, p. 264; AR, p. 36 &amp; 76; AR, p. 37 &amp; 77</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 66; CR II, p. 264; AR, p. 36 & 76; AR, p. 37 & 77",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d",
+      "str": "1d",
+      "vit": "2d",
+      "int": "2d+6",
+      "mnd": "2d"
+    },
+    "languages": "Tabbits can read Ancient Celestial, and can speak, read and write Trade Common.",
+    "restricted": "Priest.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.e8afc654c4f58377",
+        "name": "Sixth Sense",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.5314cc2c60243b88",
+        "name": "Sixth Sense (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.eee1130b9621a740",
+        "name": "Sixth Sense (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>are a species about one meter tall, upright, and rabbit-like in appearance. Their body hair varies in color and they have paw pads on their hands and feet, but they are still able to use tools and wear shoes just like Humans. They love to gather knowledge and devote themselves to the search for truth. Tabbits have a great talent for the arcane, being capable of wielding almost any kind of magic. However, they are for some reason unable to learn Divine magic. Many Tabbits believe this is because they are the descendants of gods who were defeated and cursed in the war of the gods (the veracity of these claims are, however, unknown). Although they show great talent in magic, they move slowly and clumsily, due to their short arms and legs. They are considered adults at the age of 10, and their lifespan is about 50 years. Most become adventurers at the premature age of five and remain adventurers until their deaths.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/tabbit-m.webp",
+      "female": "assets/sw25-content/races/tabbit-f.webp",
+      "f": "assets/sw25-content/races/tabbit-f.webp",
+      "m": "assets/sw25-content/races/tabbit-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "tabbit",
+      "key": "races-v1/tabbit",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "tabbit",
+        "kind": "race",
+        "baseRace": "tabbit",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886436,
+    "modifiedTime": 1794013811606,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4410705bcf0111af"
+}

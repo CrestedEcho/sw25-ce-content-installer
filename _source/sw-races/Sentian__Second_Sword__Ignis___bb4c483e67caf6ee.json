@@ -1,0 +1,105 @@
+{
+  "_id": "bb4c483e67caf6ee",
+  "name": "Sentian (Second Sword (Ignis))",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Sentians are souls entrusted with carrying out missions for the gods, sent to inhabit sacred statues and stone figures. The process of animating these works of art is quite transformative, with the resulting Sentian looking almost exactly like a human and not the stony figure it once was. Once animated, they move with a focus on carrying out the divine will, acting to accomplish the goal they were called for. Somewhere upon their body is the symbol of the god that gave them their mission, and it glows faintly when the Sentian performs any sort of Divine Magic. As this symbol acts as a Priest's Holy Symbol, the Sentian can cast Divine spells without having to have a Holy Symbol in hand. As Sentians are extensions of their god's will, their classification changes depending upon which god has animated them. For gods of either the First Sword, Lumiere, or the Third Sword, Cardia, the Sentian is considered to be a Humanoid. However, if the god is one of the Second Sword, Ignis, the Sentian is considered Barbarous instead. Appearance-wise, they are the same as the original statue, though Sentians aren't able to reproduce and have only fleeting knowledge of concepts such as family. From the moment they incarnate, they have as much common sense and knowledge of the world around them as an average adult but speak with an old-fashioned accent and manner. Their maximum lifespan cannot be confirmed by any reliable source, and even their appearance doesn't change throughout the years, but they eat and sleep like any other living being.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d, C 2d, D 1d+6, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> A Sentian can write in Ancient Celestial and speak, read, and write either Trade Common (if Humanoid) or Drakish and Barbaric (if Barbarous).<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.ac5db4ef11ee7d1c]{Engraved Symbol — Second Sword, Ignis}, @UUID[Compendium.world.sw-races.Item.177b66003db283ac]{Darkvision — Second Sword, Ignis}, @UUID[Compendium.world.sw-races.Item.71b22326979fe11f]{Soldier of God — Second Sword, Ignis}, @UUID[Compendium.world.sw-races.Item.b125f8e467ea4387]{Divine Glorification — Second Sword, Ignis}, @UUID[Compendium.world.sw-races.Item.fec5fdc613f133c3]{Weakness — Second Sword, Ignis}, @UUID[Compendium.world.sw-races.Item.084ce6cfb08edb71]{Divine Glorification — Second Sword, Ignis (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.ff69718411946056]{Divine Glorification — Second Sword, Ignis (Lv11)} (Lv11), @UUID[Compendium.world.sw-races.Item.c65d30a05ad545ab]{Divine Glorification — Second Sword, Ignis (Lv16)} (Lv16)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Raxia God Book (2.0 supplement) p. 13</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Raxia God Book (2.0 supplement) p. 13",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d",
+      "str": "2d",
+      "vit": "1d+6",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "A Sentian can write in Ancient Celestial and speak, read, and write either Trade Common (if Humanoid) or Drakish and Barbaric (if Barbarous).",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.ac5db4ef11ee7d1c",
+        "name": "Engraved Symbol — Second Sword, Ignis",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.177b66003db283ac",
+        "name": "Darkvision — Second Sword, Ignis",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.71b22326979fe11f",
+        "name": "Soldier of God — Second Sword, Ignis",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.b125f8e467ea4387",
+        "name": "Divine Glorification — Second Sword, Ignis",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.fec5fdc613f133c3",
+        "name": "Weakness — Second Sword, Ignis",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.084ce6cfb08edb71",
+        "name": "Divine Glorification — Second Sword, Ignis (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.ff69718411946056",
+        "name": "Divine Glorification — Second Sword, Ignis (Lv11)",
+        "level": 11
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.c65d30a05ad545ab",
+        "name": "Divine Glorification — Second Sword, Ignis (Lv16)",
+        "level": 16
+      }
+    ],
+    "appearance": "<p>Sentians are souls entrusted with carrying out missions for the gods, sent to inhabit sacred statues and stone figures. The process of animating these works of art is quite transformative, with the resulting Sentian looking almost exactly like a human and not the stony figure it once was. Once animated, they move with a focus on carrying out the divine will, acting to accomplish the goal they were called for. Somewhere upon their body is the symbol of the god that gave them their mission, and it glows faintly when the Sentian performs any sort of Divine Magic. As this symbol acts as a Priest's Holy Symbol, the Sentian can cast Divine spells without having to have a Holy Symbol in hand. As Sentians are extensions of their god's will, their classification changes depending upon which god has animated them. For gods of either the First Sword, Lumiere, or the Third Sword, Cardia, the Sentian is considered to be a Humanoid. However, if the god is one of the Second Sword, Ignis, the Sentian is considered Barbarous instead. Appearance-wise, they are the same as the original statue, though Sentians aren't able to reproduce and have only fleeting knowledge of concepts such as family. From the moment they incarnate, they have as much common sense and knowledge of the world around them as an average adult but speak with an old-fashioned accent and manner. Their maximum lifespan cannot be confirmed by any reliable source, and even their appearance doesn't change throughout the years, but they eat and sleep like any other living being.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/sentian-m.webp",
+      "female": "assets/sw25-content/races/sentian-f.webp",
+      "f": "assets/sw25-content/races/sentian-f.webp",
+      "m": "assets/sw25-content/races/sentian-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sentian-second-sword-ignis",
+      "key": "races-v1/sentian-second-sword-ignis",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "sentian-second-sword-ignis",
+        "kind": "race",
+        "baseRace": "sentian",
+        "variant": "Sentian:Sentians of the Second Sword, Ignis"
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886395,
+    "modifiedTime": 1794013781818,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bb4c483e67caf6ee"
+}

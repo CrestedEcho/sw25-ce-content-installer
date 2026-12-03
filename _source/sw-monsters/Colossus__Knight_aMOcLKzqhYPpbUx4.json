@@ -1,0 +1,870 @@
+{
+  "_id": "aMOcLKzqhYPpbUx4",
+  "name": "Colossus: Knight",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/colossus-knight-portrait.webp",
+  "prototypeToken": {
+    "name": "Colossus: Knight",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/colossus-knight-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "fu36ZJ2JYUTuUH2f",
+      "name": "Colossus Blue Core, 8000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (8000G, material card Gold Black White S).</p><p>Dropped by: Colossus: Knight</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "8000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Black White S"
+          },
+          "monsterLoot": {
+            "key": "colossus-blue-core-8000g-gold-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.CF97Vb2VcBllSgSv",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404640,
+        "modifiedTime": 1794186404640,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!aMOcLKzqhYPpbUx4.fu36ZJ2JYUTuUH2f"
+    },
+    {
+      "_id": "9LGM62A1FIHRilKH",
+      "name": "Mysterious Magitech Components, 2400G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (2400G, material card Black White S).</p><p>Dropped by: Barba Kagner, Colossus: Knight, Colossus: Pawn, Dimateravia, Domsva, Dragon Fortress, Eltrias, Gardes Dorn, Gaspica, Gavan DOOM, Gershuls, Lang Kagner, Maginohek, Maris Barba, Material Dealer, Railway Cannon, Star Sniper</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "2400",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White S"
+          },
+          "monsterLoot": {
+            "key": "mysterious-magitech-components-2400g-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.vlZgDlumPlMrt73P",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404640,
+        "modifiedTime": 1794186404640,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!aMOcLKzqhYPpbUx4.9LGM62A1FIHRilKH"
+    },
+    {
+      "_id": "jR1Z8idBGFauhcyw",
+      "name": "Trove of Magical Components, 7600G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (7600G, material card Black White S).</p><p>Dropped by: Barba Kagner, Colossus: Knight, Colossus: Pawn, Dragon Fortress, Gershuls, Material Dealer, Railway Cannon, Rock Pestle, Zerlay Dorn</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "7600",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White S"
+          },
+          "monsterLoot": {
+            "key": "trove-of-magical-components-7600g-black-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.dMEjoCxs9AgIFx2a",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404640,
+        "modifiedTime": 1794186404640,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!aMOcLKzqhYPpbUx4.jR1Z8idBGFauhcyw"
+    }
+  ],
+  "effects": [],
+  "folder": "pqJga0iO3I4rDpQZ",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 16,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 16,
+      "reputation": 19,
+      "weakness": 26,
+      "weakPoint": "Physical damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 23,
+      "movement": {
+        "ground": 50,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 21,
+        "fixed": 28
+      },
+      "willpower": {
+        "value": 20,
+        "fixed": 27
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Right Upper Body (Spear)",
+          "count": 1,
+          "accuracy": {
+            "value": 20,
+            "fixed": 27
+          },
+          "damage": "2d+24",
+          "evasion": {
+            "value": 19,
+            "fixed": 26
+          },
+          "defense": 15,
+          "hp": 140,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Lower Upper Body (Spear)",
+          "count": 1,
+          "accuracy": {
+            "value": 20,
+            "fixed": 27
+          },
+          "damage": "2d+24",
+          "evasion": {
+            "value": 19,
+            "fixed": 26
+          },
+          "defense": 15,
+          "hp": 140,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Front Lower Body (Hooves)",
+          "count": 1,
+          "accuracy": {
+            "value": 18,
+            "fixed": 25
+          },
+          "damage": "2d+28",
+          "evasion": {
+            "value": 18,
+            "fixed": 25
+          },
+          "defense": 18,
+          "hp": 160,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Rear Lower Body (Hooves)",
+          "count": 1,
+          "accuracy": {
+            "value": 18,
+            "fixed": 25
+          },
+          "damage": "2d+28",
+          "evasion": {
+            "value": 18,
+            "fixed": 25
+          },
+          "defense": 18,
+          "hp": 160,
+          "hpValue": null,
+          "mp": null,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 4,
+      "coreParts": "",
+      "uniqueSkills": [
+        {
+          "name": "Mechanical Body",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It is immune to criticals from edged weapons.</p>"
+        },
+        {
+          "name": "Mana Coating (4)",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Reduces magic damage received by -4.</p>"
+        },
+        {
+          "name": "Colossus Trample",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Colossus: Knight attacks with \"Area: Breakthrough\".</p><p>All targets within range will be hit with Colossus: Knight, one of the sections' Melee Attacks. All section Accuracy checks gain a +2 bonus, and damage is increased by +6.</p>"
+        },
+        {
+          "name": "Poison Immunity, ◯Disease Immunity, ◯Psychic Type Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Limited Healing",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Effects which can heal Magitech HP are very limited, and mostly come from Spiritualism Magic and some special items.</p><p>Healing effects such as Divine Magic, Fairy Magic, and Nature Magic cannot restore a Magitech's HP.</p>"
+        },
+        {
+          "name": "Can Be Detected",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Magitech can be detected with the [Sense Magic] spell and similar effects.</p><p>Right Upper Body/Left Upper Body</p>"
+        },
+        {
+          "name": "Twin Strike & Double Attack",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It can make two Spear attacks each round, though each attack requires its own Accuracy check. They may choose to attack different characters with each attack.</p><p>Front Lower Body/Rear Lower Body</p>"
+        },
+        {
+          "name": "Stranded",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the HP of the Front Lower Body or Rear Lower Body section is 0 or less, Right Upper Body and Left Upper Body sections suffer a -2 penalty on the Evasion check.</p><p>If both of them have 0 or less HP, the penalty is -4.</p><p>Front Lower Body</p>"
+        },
+        {
+          "name": "Eradicating Ray",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 19,
+            "fixed": 26
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>The Front Lower Body fires ray of light at \"Range/Area: 2 (50m)/Line\", dealing 2d+20 Energy magic damage.</p><p>This unique skill cannot be used on consecutive turns.</p><p>Rear Lower Body</p>"
+        },
+        {
+          "name": "Emergency Maintenance",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It restores its own body. This effect restores the HP of one of the sections by 2dx5 points.</p><p>This effect cannot be used on consecutive turns.</p>"
+        },
+        {
+          "name": "Smoke Cover",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The monster creates a cloud of smoke around it, making it difficult to see. For 10 seconds (1 round), the monster's Evasion, Fortitude, and Willpower checks for all sections of this monster are increased by +2 against characters who are in another area (Simplified Combat) or 10m or more away (Standard Combat, Advanced Combat) from Colossus: Knight.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Colossus Blue Core",
+          "price": 8000,
+          "materialCard": "Gold Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.CF97Vb2VcBllSgSv"
+        },
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Mysterious Magitech Components",
+          "price": 2400,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.vlZgDlumPlMrt73P"
+        },
+        {
+          "roll": "9+",
+          "min": 9,
+          "max": null,
+          "always": false,
+          "item": "Trove of Magical Components",
+          "price": 7600,
+          "materialCard": "Black White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.dMEjoCxs9AgIFx2a"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a Colossus, a figure that is relatively small figuratively speaking, although its overall height is over 10 meters. Designed for mobility, it has a warrior-like appearance of a Centaur, with a horse-like lower body and an armed humanoid upper body.</p><p>Its main role was to forcefully trample armies and break enemy formations with its long spears and rushing power. Equipped with destructive ray weapons, it was difficult to approach even from close range.</p><p>The Colossus may roam the wilderness or deserts in search of enemies, but it is reported to ignore only small numbers of opponents. It may be sleeping in ruins, attacking those who enter. When it awakens, it heads straight for its destination, causing serious damage to settlements and towns along the way.</p><p>Some Colossi were defective, or the hangars were targeted by the Barbarous, and if found in ruins, Colossi should be neutralized or destroyed as soon as possible. However, there have been past tragedies where people have awakened them by trying to destroy them, and now Knights still roam the surrounding lands.</p><p>Additional source data:</p><p>Reference text retained: stray line: Rear Lower Body)</p>",
+      "source": "Wiki: Colossus: Knight. Monstrous Lore p. 173",
+      "monsterType": "Magitech",
+      "intelligence": "Servant",
+      "perception": "Mechanical",
+      "disposition": "Instructed",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Various"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 50
+    },
+    "description": "<p>This is a Colossus, a figure that is relatively small figuratively speaking, although its overall height is over 10 meters. Designed for mobility, it has a warrior-like appearance of a Centaur, with a horse-like lower body and an armed humanoid upper body.</p><p>Its main role was to forcefully trample armies and break enemy formations with its long spears and rushing power. Equipped with destructive ray weapons, it was difficult to approach even from close range.</p><p>The Colossus may roam the wilderness or deserts in search of enemies, but it is reported to ignore only small numbers of opponents. It may be sleeping in ruins, attacking those who enter. When it awakens, it heads straight for its destination, causing serious damage to settlements and towns along the way.</p><p>Some Colossi were defective, or the hangars were targeted by the Barbarous, and if found in ruins, Colossi should be neutralized or destroyed as soon as possible. However, there have been past tragedies where people have awakened them by trying to destroy them, and now Knights still roam the surrounding lands.</p><p>Additional source data:</p><p>Reference text retained: stray line: Rear Lower Body)</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "colossus-knight",
+      "data": {
+        "slug": "colossus-knight",
+        "name": "Colossus: Knight",
+        "type": "monster",
+        "level": 16,
+        "baseSlug": "colossus-knight",
+        "variant": null,
+        "category": "Magitech",
+        "sourceFile": "colossus-knight.md",
+        "portrait": "colossus-knight-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186404640,
+    "modifiedTime": 1794186404697,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!aMOcLKzqhYPpbUx4"
+}

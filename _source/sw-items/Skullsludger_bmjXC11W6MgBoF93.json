@@ -1,0 +1,192 @@
+{
+  "_id": "bmjXC11W6MgBoF93",
+  "name": "Skullsludger",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/skullsludger.webp",
+  "folder": "AETh9FImqDLqGNPa",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> ※1: Slayer +3 (Humanoids, Barbarous, Animals, Mythical Beasts)</p><p><strong>Price:</strong> 63,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (1H†, 2H)<br><strong>Damage type:</strong> blunt<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H†</td><td>20</td><td>+2</td><td>40</td><td>⑫</td><td>+1</td></tr><tr><td>2H</td><td>20</td><td>+2</td><td>50</td><td>⑫</td><td>+3</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H†</td><td>4</td><td>5</td><td>6</td><td>7</td><td>9</td><td>10</td><td>11</td><td>11</td><td>12</td><td>13</td></tr><tr><td>2H</td><td>4</td><td>6</td><td>8</td><td>10</td><td>10</td><td>12</td><td>12</td><td>13</td><td>15</td><td>15</td></tr></table><p><small>Source: SW2.5 wiki weapons/maces - SS-Rank Maces (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 63000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 40,
+    "cvalue": 12,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "mace",
+    "rank": "SS",
+    "reqstr": 20,
+    "usage": "1HB",
+    "hit": 2,
+    "dmod": 1,
+    "range": "",
+    "overview": "※1: Slayer +3 (Humanoids, Barbarous, Animals, Mythical Beasts)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Mace",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 4,
+    "pt4": 5,
+    "pt5": 6,
+    "pt6": 7,
+    "pt7": 9,
+    "pt8": 10,
+    "pt9": 11,
+    "pt10": 11,
+    "pt11": 12,
+    "pt12": 13
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "skullsludger",
+      "key": "weapons/mace/skullsludger",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "skullsludger",
+        "path": "assets/sw25-content/items/skullsludger.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/mace/skullsludger",
+        "name": "Skullsludger",
+        "category": "weapons",
+        "subcategory": "mace",
+        "weaponType": "mace",
+        "equipSlot": "weapon (1H†, 2H)",
+        "classRestriction": "any",
+        "rank": "SS",
+        "price": {
+          "raw": "63,000",
+          "value": 63000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H†",
+          "Min STR": "20",
+          "Acc": {
+            "": "+2"
+          },
+          "Power": "40",
+          "Crit": "⑫",
+          "Add'l Dmg": "+1",
+          "powerTable": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "9",
+            "10",
+            "11",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        "altModes": [
+          {
+            "Stance": "2H",
+            "Min STR": "20",
+            "Acc": {
+              "": "+2"
+            },
+            "Power": "50",
+            "Crit": "⑫",
+            "Add'l Dmg": "+3",
+            "powerTable": [
+              "4",
+              "6",
+              "8",
+              "10",
+              "10",
+              "12",
+              "12",
+              "13",
+              "15",
+              "15"
+            ]
+          }
+        ],
+        "notes": "※1: Slayer +3 (Humanoids, Barbarous, Animals, Mythical Beasts)",
+        "innate": false,
+        "sourcePage": "weapons/maces",
+        "sources": [
+          "weapons/maces#L53"
+        ],
+        "tableCaption": "SS-Rank Maces",
+        "iconSlug": "skullsludger"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716186255,
+    "modifiedTime": 1793722882912,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bmjXC11W6MgBoF93"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "yPvDCltkLCxlleIB",
+  "name": "Sien",
+  "flags": {
+    "sw25-ce": {
+      "slug": "sien",
+      "rank": "major",
+      "data": {
+        "slug": "sien",
+        "name": "Sien",
+        "title": "Goddess of the Moon",
+        "rank": "major",
+        "sword": "first",
+        "domain": "Goddess of the Moon",
+        "holySymbol": "a crescent moon",
+        "alignmentRaceNotes": "Mainly Humans, also Elves and Lykans; many Nightmares become Priests of Sien.",
+        "sayings": [
+          "Reach out to those who are lost in darkness like the light of the moon.",
+          "Night is peaceful, and rest will come to all.",
+          "Compassion and warmth for all, mind and body."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Nightwalker",
+            "slug": "nightwalker",
+            "description": "Enables the target to see in the dark",
+            "ref": "divine-sien/nightwalker"
+          },
+          {
+            "level": 4,
+            "name": "Blindness",
+            "slug": "blindness",
+            "description": "Robs the target of sight",
+            "ref": "divine-sien/blindness"
+          },
+          {
+            "level": 7,
+            "name": "Shatter Symbol",
+            "slug": "shatter-symbol",
+            "description": "Destroy holy symbol to recover 30 HP",
+            "ref": "divine-sien/shatter-symbol"
+          },
+          {
+            "level": 10,
+            "name": "Crescent Shine",
+            "slug": "crescent-shine",
+            "description": "Greatly reduces damage in the area",
+            "ref": "divine-sien/crescent-shine"
+          },
+          {
+            "level": 13,
+            "name": "Wishing Star",
+            "slug": "wishing-star",
+            "description": "Automatic successes on Fortitude or Willpower",
+            "ref": "divine-sien/wishing-star"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p327. Rank/sword and spells: Magus Arts p112 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "DfwJUGajDe2N4CPI",
+      "name": "Sien",
+      "type": "text",
+      "text": {
+        "content": "<p>Goddess of the Moon. Goddess of the Moon. Holy symbol: a crescent moon. Mainly Humans, also Elves and Lykans; many Nightmares become Priests of Sien.</p><ul><li>Reach out to those who are lost in darkness like the light of the moon.</li><li>Night is peaceful, and rest will come to all.</li><li>Compassion and warmth for all, mind and body.</li></ul><p>Special spells: Lv2 Nightwalker, Lv4 Blindness, Lv7 Shatter Symbol, Lv10 Crescent Shine, Lv13 Wishing Star</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!yPvDCltkLCxlleIB.DfwJUGajDe2N4CPI"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172015,
+    "modifiedTime": 1793203821909,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!yPvDCltkLCxlleIB"
+}

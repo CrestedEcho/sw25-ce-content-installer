@@ -1,0 +1,210 @@
+{
+  "_id": "Up9v2Jc9wQRLhgN0",
+  "name": "Tilgris",
+  "type": "item",
+  "img": "assets/sw25-content/items/tilgris.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 1500,
+  "system": {
+    "description": "<p><strong>Price:</strong> 60,000G/6,000G/3,000G<br><strong>Purchase / rental:</strong> 60000G / 6000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 8 - 10<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Slashing Damage +3 pts.</td><td>30 (4 Legs)/-</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>8</td><td>Claws (Front)</td><td>11</td><td>2d+8</td><td>11</td><td>8</td><td>69</td><td>24</td><td>11</td><td>10</td></tr><tr><td></td><td>Tail (Back)</td><td>10</td><td>2d+10</td><td>10</td><td>8</td><td>77</td><td>12</td><td>-</td><td>-</td></tr><tr><td>9</td><td>Claws (Front)</td><td>12</td><td>2d+9</td><td>12</td><td>9</td><td>76</td><td>28</td><td>12</td><td>11</td></tr><tr><td></td><td>Tail (Back)</td><td>11</td><td>2d+12</td><td>11</td><td>9</td><td>84</td><td>14</td><td>-</td><td>-</td></tr><tr><td>10</td><td>Claws (Front)</td><td>13</td><td>2d+11</td><td>13</td><td>10</td><td>83</td><td>32</td><td>13</td><td>12</td></tr><tr><td></td><td>Tail (Back)</td><td>12</td><td>2d+14</td><td>12</td><td>10</td><td>93</td><td>16</td><td>-</td><td>-</td></tr></table><p>Tilgris resembles a large tiger and is known as a territorial and reclusive Mythical Beast. They live in deep forests and mountains. However, it is also known to be an excellent mount, willing to let its backs to those with whom it has a rapport.</p><p>For the monster version of this creature, see Tilgris.</p><p>Source: CR III</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 60000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "tilgris",
+      "key": "mounts/creature-mount/tilgris",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "tilgris",
+        "path": "assets/sw25-content/items/tilgris.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/tilgris",
+        "name": "Tilgris",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 8 - 10",
+        "price": {
+          "raw": "60,000G/6,000G/3,000G",
+          "value": 60000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 60000,
+          "rental": 6000,
+          "other": [
+            "3,000G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Slashing Damage +3 pts.",
+          "Movement Speed": "30 (4 Legs)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "8",
+            "F Style (section)": "Claws (Front)",
+            "Accuracy": "11",
+            "Damage": "2d+8",
+            "Evasion": "11",
+            "Defense": "8",
+            "HP": "69",
+            "MP": "24",
+            "Fort": "11",
+            "Will": "10"
+          },
+          {
+            "F Style (section)": "Tail (Back)",
+            "Accuracy": "10",
+            "Damage": "2d+10",
+            "Evasion": "10",
+            "Defense": "8",
+            "HP": "77",
+            "MP": "12",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "9",
+            "F Style (section)": "Claws (Front)",
+            "Accuracy": "12",
+            "Damage": "2d+9",
+            "Evasion": "12",
+            "Defense": "9",
+            "HP": "76",
+            "MP": "28",
+            "Fort": "12",
+            "Will": "11"
+          },
+          {
+            "F Style (section)": "Tail (Back)",
+            "Accuracy": "11",
+            "Damage": "2d+12",
+            "Evasion": "11",
+            "Defense": "9",
+            "HP": "84",
+            "MP": "14",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "10",
+            "F Style (section)": "Claws (Front)",
+            "Accuracy": "13",
+            "Damage": "2d+11",
+            "Evasion": "13",
+            "Defense": "10",
+            "HP": "83",
+            "MP": "32",
+            "Fort": "13",
+            "Will": "12"
+          },
+          {
+            "F Style (section)": "Tail (Back)",
+            "Accuracy": "12",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "10",
+            "HP": "93",
+            "MP": "16",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L118"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "tilgris"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188478,
+    "modifiedTime": 1793722886729,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Up9v2Jc9wQRLhgN0"
+}

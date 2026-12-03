@@ -1,0 +1,186 @@
+{
+  "_id": "mEjlPwKEF2rmT77P",
+  "name": "Legendary Horse",
+  "type": "item",
+  "img": "assets/sw25-content/items/legendary-horse.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Price:</strong> 20,000G/2,000G<br><strong>Purchase / rental:</strong> 20000G / 2000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 7 - 10<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Physical Damage +2 pts.</td><td>25 (4 Legs)/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>7</td><td>Hoof</td><td>10</td><td>2d+10</td><td>9</td><td>8</td><td>62</td><td>25</td><td>11</td><td>11</td></tr><tr><td>8</td><td>Hoof</td><td>11</td><td>2d+12</td><td>10</td><td>9</td><td>68</td><td>28</td><td>12</td><td>12</td></tr><tr><td>9</td><td>Hoof</td><td>13</td><td>2d+13</td><td>12</td><td>10</td><td>74</td><td>31</td><td>13</td><td>13</td></tr><tr><td>10</td><td>Hoof</td><td>14</td><td>2d+15</td><td>13</td><td>11</td><td>80</td><td>34</td><td>15</td><td>14</td></tr></table><p>A well-traveled war horse that grew into a legendary figure. It has excellent capabilities when it comes to defending its rider and are often seen in the service of high-ranking generals and aristocrats.</p><p><small>Source: SW2.5 wiki mounts/legendary-horse - Legendary Horse (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 20000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "legendary-horse",
+      "key": "mounts/creature-mount/legendary-horse",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "legendary-horse",
+        "path": "assets/sw25-content/items/legendary-horse.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/legendary-horse",
+        "name": "Legendary Horse",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 7 - 10",
+        "price": {
+          "raw": "20,000G/2,000G",
+          "value": 20000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 20000,
+          "rental": 2000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "25 (4 Legs)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "7",
+            "F Style": "Hoof",
+            "Accuracy": "10",
+            "Damage": "2d+10",
+            "Evasion": "9",
+            "Defense": "8",
+            "HP": "62",
+            "MP": "25",
+            "Fort": "11",
+            "Will": "11"
+          },
+          {
+            "Level": "8",
+            "F Style": "Hoof",
+            "Accuracy": "11",
+            "Damage": "2d+12",
+            "Evasion": "10",
+            "Defense": "9",
+            "HP": "68",
+            "MP": "28",
+            "Fort": "12",
+            "Will": "12"
+          },
+          {
+            "Level": "9",
+            "F Style": "Hoof",
+            "Accuracy": "13",
+            "Damage": "2d+13",
+            "Evasion": "12",
+            "Defense": "10",
+            "HP": "74",
+            "MP": "31",
+            "Fort": "13",
+            "Will": "13"
+          },
+          {
+            "Level": "10",
+            "F Style": "Hoof",
+            "Accuracy": "14",
+            "Damage": "2d+15",
+            "Evasion": "13",
+            "Defense": "11",
+            "HP": "80",
+            "MP": "34",
+            "Fort": "15",
+            "Will": "14"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/legendary-horse",
+        "sources": [
+          "mounts/legendary-horse#L5"
+        ],
+        "tableCaption": "Legendary Horse",
+        "iconSlug": "legendary-horse"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188486,
+    "modifiedTime": 1793722886732,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!mEjlPwKEF2rmT77P"
+}

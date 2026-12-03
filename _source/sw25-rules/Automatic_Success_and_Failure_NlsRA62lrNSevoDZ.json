@@ -1,0 +1,70 @@
+{
+  "_id": "NlsRA62lrNSevoDZ",
+  "name": "Automatic Success and Failure",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 2000,
+  "pages": [
+    {
+      "_id": "NjMmbIpwCnycqtny",
+      "name": "Automatic Success and Failure",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 91</em></p>\n<ul><li><strong>Double 6s</strong> is an Automatic Success. It succeeds no matter the Target Number or modifiers, including on a straight roll.</li><li><strong>Double 1s</strong> is an Automatic Failure. It fails no matter what.</li><li>MP and items spent on the check are used up either way, unless something specifically says otherwise.</li><li>An Automatic Failure immediately gives the character <strong>50 experience points</strong>, even on a straight roll. An Automatic Success gives none.</li></ul>\n<h2>When a Success Value is still needed</h2>\n<table><thead><tr><th>Result</th><th>Success Value used</th></tr></thead><tbody><tr><td>Automatic Success</td><td>Standard Value + 12 + 5</td></tr><tr><td>Automatic Failure</td><td>0</td></tr></tbody></table>\n<p>Even if this number falls short of the Target Number, an Automatic Success still succeeds.</p>\n<p><strong>Exception:</strong> on the @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.vXToi1mICm30I4FI]{Initiative and Initial Placement} check, double 6s is just a 12. It is not an Automatic Success and doesn't get the +5. Double 1s is still an Automatic Failure.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829174,
+        "modifiedTime": 1793203829174,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NlsRA62lrNSevoDZ.NjMmbIpwCnycqtny"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "automatic-success-and-failure",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "91"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207887,
+    "modifiedTime": 1793203829174,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!NlsRA62lrNSevoDZ"
+}

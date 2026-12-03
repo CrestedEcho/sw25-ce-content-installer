@@ -1,0 +1,135 @@
+{
+  "_id": "50GUOxefsCq5hKH0",
+  "name": "Surveyor's Wand",
+  "type": "item",
+  "img": "assets/sw25-content/items/surveyors-wand.webp",
+  "folder": "HJ98m9yG2B0O7n4b",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> \"Area: Line\" spells can be cast from any start and end point. (Details below)</p><p><strong>Price:</strong> 4,200<br><strong>Class:</strong> Sorcerer/Conjurer<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Wand with engraved scales<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This wand can be used as a magical implement. If a character uses this wand to cast the spell with \"Area: Line\", they can launch the spell from any point within the \"Range\" in any direction. The end point can also be arbitrarily defined in \"Range\".</p><p>- For Simplified Combat</p><p>\"Frontline Area only\" and \"Enemy Rearguard Area only\" can be specified. To specify \"Enemy Rearguard Area only\", the area must be visible.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 4200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "\"Area: Line\" spells can be cast from any start and end point. (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "10",
+      "shape": "Wand with engraved scales",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "surveyors-wand",
+      "key": "other/class-specific-items/surveyors-wand",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "surveyors-wand",
+        "path": "assets/sw25-content/items/surveyors-wand.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/surveyors-wand",
+        "name": "Surveyor's Wand",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:1H",
+        "classRestriction": "Sorcerer/Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "4,200",
+          "value": 4200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "\"Area: Line\" spells can be cast from any start and end point. (Details below)",
+        "appearance": "Wand with engraved scales",
+        "popularity": "10",
+        "itemClass": "Class-Specific Items",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L96"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "surveyors-wand"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182289,
+    "modifiedTime": 1793722875387,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!50GUOxefsCq5hKH0"
+}

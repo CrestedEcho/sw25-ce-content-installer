@@ -1,0 +1,137 @@
+{
+  "_id": "8DBgqfgbAH23HGLt",
+  "name": "Shield Insignia",
+  "type": "item",
+  "img": "assets/sw25-content/items/shield-insignia.webp",
+  "folder": "CdXk4Ex5A8bFVlgW",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Converts shield to Strategist Insignia, can accumulate 3 Edge in combat when wielder is injured (See below)</p><p><strong>Price:</strong> Shield + 1,000 + 20 reputation<br><strong>Class:</strong> Tactician<br><strong>Equip:</strong> equip:As shield<br><strong>Appearance:</strong> Metal plate with a noticeable design attached to the surface of the shield<br><strong>Item class:</strong> Adventure Tools/Personal Shield<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10</p><table><tr><th>Stance</th></tr><tr><td>As shield</td></tr></table><p>The shield with which this item is processed is called a Tactician Shield. Holding a Tactician Shield in hand is considered to be wearing a Strategist Insignia.</p><p>Once per combat, a Tactician with a Tactician Shield can accumulate 3 points of Edge during combat, on the condition that the Tactician's current HP is less than half of their maximum HP as a result of being damaged and losing at least 1 point of HP.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Converts shield to Strategist Insignia, can accumulate 3 Edge in combat when wielder is injured (See below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools/Personal Shield",
+      "popularity": "10",
+      "shape": "Metal plate with a noticeable design attached to the surface of the shield",
+      "create": "Magitech Civilization"
+    },
+    "isHonoritem": true,
+    "honor": 20
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "shield-insignia",
+      "key": "other/class-specific-items/shield-insignia",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "shield-insignia",
+        "path": "assets/sw25-content/items/shield-insignia.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/shield-insignia",
+        "name": "Shield Insignia",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:As shield",
+        "classRestriction": "Tactician",
+        "rank": null,
+        "price": {
+          "raw": "Shield + 1,000 + 20 reputation",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": 20
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "As shield"
+        },
+        "notes": "Converts shield to Strategist Insignia, can accumulate 3 Edge in combat when wielder is injured (See below)",
+        "appearance": "Metal plate with a noticeable design attached to the surface of the shield",
+        "popularity": "10",
+        "itemClass": "Adventure Tools/Personal Shield",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L647"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "shield-insignia"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182297,
+    "modifiedTime": 1793722875392,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8DBgqfgbAH23HGLt"
+}

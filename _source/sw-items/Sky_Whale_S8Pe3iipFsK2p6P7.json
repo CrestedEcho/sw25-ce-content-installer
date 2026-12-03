@@ -1,0 +1,243 @@
+{
+  "_id": "S8Pe3iipFsK2p6P7",
+  "name": "Sky Whale",
+  "type": "item",
+  "img": "assets/sw25-content/items/sky-whale.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Price:</strong> 40,000G/4,000G/1,200G<br><strong>Purchase / rental:</strong> 40000G / 4000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 10 - 12<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>Sea Animal</td><td>Wind Damage +3 pts.</td><td>-/20 (Floating)</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>10</td><td>Bite (Head)</td><td>13</td><td>2d+14</td><td>12</td><td>10</td><td>96</td><td>33</td><td>13</td><td>13</td></tr><tr><td></td><td>Slam (Body)</td><td>12</td><td>2d+16</td><td>12</td><td>8</td><td>88</td><td>31</td><td>-</td><td>-</td></tr><tr><td></td><td>Tail (Tail)</td><td>13</td><td>2d+12</td><td>13</td><td>7</td><td>68</td><td>25</td><td>-</td><td>-</td></tr><tr><td>11</td><td>Bite (Head)</td><td>14</td><td>2d+16</td><td>14</td><td>12</td><td>109</td><td>39</td><td>15</td><td>14</td></tr><tr><td></td><td>Slam (Body)</td><td>13</td><td>2d+18</td><td>13</td><td>10</td><td>98</td><td>36</td><td>-</td><td>-</td></tr><tr><td></td><td>Tail (Tail)</td><td>15</td><td>2d+13</td><td>14</td><td>9</td><td>77</td><td>30</td><td>-</td><td>-</td></tr><tr><td>12</td><td>Bite (Head)</td><td>16</td><td>2d+17</td><td>15</td><td>14</td><td>122</td><td>45</td><td>16</td><td>16</td></tr><tr><td></td><td>Slam (Body)</td><td>14</td><td>2d+20</td><td>14</td><td>12</td><td>108</td><td>41</td><td>-</td><td>-</td></tr><tr><td></td><td>Tail (Tail)</td><td>17</td><td>2d+15</td><td>16</td><td>11</td><td>86</td><td>35</td><td>-</td><td>-</td></tr></table><p>These flying whales are sometimes used as transportation to Floating Masses. They have gentle characteristics, and it is not so difficult to teach them. However, they do not like to be restrained, so they sometimes fly away when they find themselves in the company of a jockey whom they do not like.</p><p>For the monster version of this creature, see Sky Whale.</p><p>Source: CR II</p><p><small>Source: SW2.5 wiki mounts/mordondowles - Mordondowles (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 40000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sky-whale",
+      "key": "mounts/creature-mount/sky-whale",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sky-whale",
+        "path": "assets/sw25-content/items/sky-whale.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/sky-whale",
+        "name": "Sky Whale",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 10 - 12",
+        "price": {
+          "raw": "40,000G/4,000G/1,200G",
+          "value": 40000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 40000,
+          "rental": 4000,
+          "other": [
+            "1,200G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "Sea Animal",
+          "Weak Point": "Wind Damage +3 pts.",
+          "Movement Speed": "-/20 (Floating)"
+        },
+        "levelTable": [
+          {
+            "Level": "10",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "13",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "10",
+            "HP": "96",
+            "MP": "33",
+            "Fort": "13",
+            "Will": "13"
+          },
+          {
+            "F Style (section)": "Slam (Body)",
+            "Accuracy": "12",
+            "Damage": "2d+16",
+            "Evasion": "12",
+            "Defense": "8",
+            "HP": "88",
+            "MP": "31",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Tail (Tail)",
+            "Accuracy": "13",
+            "Damage": "2d+12",
+            "Evasion": "13",
+            "Defense": "7",
+            "HP": "68",
+            "MP": "25",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "11",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "14",
+            "Damage": "2d+16",
+            "Evasion": "14",
+            "Defense": "12",
+            "HP": "109",
+            "MP": "39",
+            "Fort": "15",
+            "Will": "14"
+          },
+          {
+            "F Style (section)": "Slam (Body)",
+            "Accuracy": "13",
+            "Damage": "2d+18",
+            "Evasion": "13",
+            "Defense": "10",
+            "HP": "98",
+            "MP": "36",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Tail (Tail)",
+            "Accuracy": "15",
+            "Damage": "2d+13",
+            "Evasion": "14",
+            "Defense": "9",
+            "HP": "77",
+            "MP": "30",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "12",
+            "F Style (section)": "Bite (Head)",
+            "Accuracy": "16",
+            "Damage": "2d+17",
+            "Evasion": "15",
+            "Defense": "14",
+            "HP": "122",
+            "MP": "45",
+            "Fort": "16",
+            "Will": "16"
+          },
+          {
+            "F Style (section)": "Slam (Body)",
+            "Accuracy": "14",
+            "Damage": "2d+20",
+            "Evasion": "14",
+            "Defense": "12",
+            "HP": "108",
+            "MP": "41",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Tail (Tail)",
+            "Accuracy": "17",
+            "Damage": "2d+15",
+            "Evasion": "16",
+            "Defense": "11",
+            "HP": "86",
+            "MP": "35",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/mordondowles",
+        "sources": [
+          "mounts/mordondowles#L242"
+        ],
+        "tableCaption": "Mordondowles",
+        "iconSlug": "sky-whale"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188489,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!S8Pe3iipFsK2p6P7"
+}

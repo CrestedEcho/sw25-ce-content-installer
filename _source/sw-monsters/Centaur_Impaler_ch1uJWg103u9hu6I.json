@@ -1,0 +1,732 @@
+{
+  "_id": "ch1uJWg103u9hu6I",
+  "name": "Centaur Impaler",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/centaur-impaler-portrait.webp",
+  "prototypeToken": {
+    "name": "Centaur Impaler",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/centaur-impaler-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "5TblkAjvG5McXYir",
+      "name": "Spear, 50G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (50G, material card Black White B).</p><p>Dropped by: Centaur Impaler.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "50",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White B"
+          },
+          "monsterLoot": {
+            "key": "spear-50g-black-white-b",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.869dgOmvaQ1T6wv7",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524541,
+        "modifiedTime": 1793674524541,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ch1uJWg103u9hu6I.5TblkAjvG5McXYir"
+    },
+    {
+      "_id": "nqckQ0IF2GShhrw0",
+      "name": "Heraldic Spear, 150G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (150G, material card Black White).</p><p>Dropped by: Centaur Impaler.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "150",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White"
+          },
+          "monsterLoot": {
+            "key": "heraldic-spear-150g-black-white",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.TkoWvwLetfD4OmnY",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524541,
+        "modifiedTime": 1793674524541,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ch1uJWg103u9hu6I.nqckQ0IF2GShhrw0"
+    },
+    {
+      "_id": "E1WajUMduuhdc2uQ",
+      "name": "Well-Balanced Spear, 600G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (600G, material card Black White A).</p><p>Dropped by: Centaur Impaler, Centaur Penetrator, Centaur Heavy Knight.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "600",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Black White A"
+          },
+          "monsterLoot": {
+            "key": "well-balanced-spear-600g-black-white-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.LgiJFYihJ3IPhnJ5",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524541,
+        "modifiedTime": 1793674524541,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ch1uJWg103u9hu6I.E1WajUMduuhdc2uQ"
+    }
+  ],
+  "effects": [],
+  "folder": "gvK3whU7oao7BYgN",
+  "sort": 3000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 6,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 6,
+      "reputation": 11,
+      "weakness": 17,
+      "weakPoint": "Earth damage + 3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 15,
+      "movement": {
+        "ground": 30,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 8,
+        "fixed": 15
+      },
+      "willpower": {
+        "value": 7,
+        "fixed": 14
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Weapon",
+          "count": 1,
+          "accuracy": {
+            "value": 8,
+            "fixed": 15
+          },
+          "damage": "2d+8",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 6,
+          "hp": 53,
+          "hpValue": null,
+          "mp": 28,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Weapon",
+      "uniqueSkills": [
+        {
+          "name": "Fairy Magic 4 Level/Magic Power 6 (13)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It can use Earth, Fire, Wind, and Light types.</p>",
+          "magic": {
+            "school": "fairy",
+            "level": 4,
+            "power": {
+              "value": 6,
+              "fixed": 13
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Charge",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 7,
+            "fixed": 14
+          },
+          "resist": "Dodge",
+          "resistResult": "disappear",
+          "description": "<p>This ability can only be used in the round in which the Normal Move is made.</p><p>Charges and spears 1 enemy character as with melee attack, dealing 2d+14 physical damage.</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "fairy",
+          "level": 4,
+          "power": {
+            "fixed": 13
+          },
+          "fairies": [],
+          "from": "Fairy Magic 4 Level/Magic Power 6 (13)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Spear",
+          "price": 50,
+          "materialCard": "Black White B",
+          "uuid": "Compendium.world.sw-monster-loot.Item.869dgOmvaQ1T6wv7"
+        },
+        {
+          "roll": "7-9",
+          "min": 7,
+          "max": 9,
+          "always": false,
+          "item": "Heraldic Spear",
+          "price": 150,
+          "materialCard": "Black White",
+          "uuid": "Compendium.world.sw-monster-loot.Item.TkoWvwLetfD4OmnY"
+        },
+        {
+          "roll": "10+",
+          "min": 10,
+          "max": null,
+          "always": false,
+          "item": "Well-Balanced Spear",
+          "price": 600,
+          "materialCard": "Black White A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.LgiJFYihJ3IPhnJ5"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Spear cavalry of Centaurs (see p. 74), Impalers are often young and anxious to show off their military training. Despite their youth, Centaur Impalers are the equivalent of knights in their hierarchy and will often have subordinates following their commands. In combat, a Centaur Impaler will often seek out and fight the most potent enemy in the skirmish, looking to prove themselves in battle.</p>",
+      "source": "Wiki: Centaur Impaler. CR II p. 336",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five senses",
+      "disposition": "Neutral",
+      "soulscars": 3,
+      "languages": [
+        "Barbaric",
+        "Centaur",
+        "Sylvan"
+      ],
+      "habitat": [
+        "Grasslands"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 30
+    },
+    "description": "<p>Spear cavalry of Centaurs (see p. 74), Impalers are often young and anxious to show off their military training. Despite their youth, Centaur Impalers are the equivalent of knights in their hierarchy and will often have subordinates following their commands. In combat, a Centaur Impaler will often seek out and fight the most potent enemy in the skirmish, looking to prove themselves in battle.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "centaur-impaler",
+      "data": {
+        "slug": "centaur-impaler",
+        "name": "Centaur Impaler",
+        "type": "monster",
+        "level": 6,
+        "baseSlug": "centaur-impaler",
+        "variant": null,
+        "fixes": [],
+        "portrait": "centaur-impaler-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674524541,
+    "modifiedTime": 1793674524653,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!ch1uJWg103u9hu6I"
+}

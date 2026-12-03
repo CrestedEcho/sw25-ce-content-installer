@@ -1,0 +1,28 @@
+{
+  "_id": "gPpeR6wOSuA3j1dH",
+  "name": "Level 7",
+  "type": "Actor",
+  "folder": "wvmKyTBW2W9aCaI3",
+  "sorting": "m",
+  "sort": 700000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Barbarous/Level 7",
+      "bundle": "monsters-barbarous-b2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674518234,
+    "modifiedTime": 1793674518234,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!gPpeR6wOSuA3j1dH"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "CFBnG2DA5gu4xHTB",
+  "name": "Combat Sequence",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 2000,
+  "pages": [
+    {
+      "_id": "qKYm1mlq5umWEGMO",
+      "name": "Combat Sequence",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 120</em></p>\n<ol><li><strong>Start of combat.</strong> The GM declares combat and assigns every character to one of two factions.</li><li><strong>Combat Preparation.</strong> The GM's side goes first, then the players. You may declare active feats marked △ (e.g. [Cover I], [Defensive Stance]), cast △ spells, and take Minor Actions allowed then (e.g. drawing weapons). You're limited to what one turn allows, so normally only one active feat. Effects started here count their first round as passing at the start of your first turn.</li><li><strong>Monster Knowledge</strong> check, if there are unknown foes.</li><li><strong>@UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.vXToi1mICm30I4FI]{Initiative}</strong> check.</li><li><strong>Initial placement.</strong> See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.vXToi1mICm30I4FI]{Initiative and Initial Placement}.</li><li><strong>The side that won initiative acts.</strong> Its characters take turns one at a time, in any order they choose. No one can act in the middle of someone else's turn.</li><li><strong>The side that lost initiative acts</strong> the same way.</li><li><strong>Check the state of combat.</strong> If both sides still have active characters willing to fight, go back to step 6. Turn order inside each faction can change every round.</li><li><strong>End of combat.</strong> Combat ends when one side is wiped out, surrenders, or escapes and isn't pursued. Then:</li></ol>\n<ul><li>Effects end, except ones measured in hours, days or permanent. The GM may keep short effects running if another fight follows right away.</li><li>You can @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.ivjcs9tQY7AHs9PZ]{Loot} the fallen.</li></ul>\n<p>If monsters ambush you, see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.H52I1at28XbHrUVo]{Surprise Attacks}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829172,
+        "modifiedTime": 1793203829172,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!CFBnG2DA5gu4xHTB.qKYm1mlq5umWEGMO"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "combat-sequence",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "120"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207890,
+    "modifiedTime": 1793203829172,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!CFBnG2DA5gu4xHTB"
+}

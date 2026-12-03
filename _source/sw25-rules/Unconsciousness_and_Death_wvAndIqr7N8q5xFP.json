@@ -1,0 +1,70 @@
+{
+  "_id": "wvAndIqr7N8q5xFP",
+  "name": "Unconsciousness and Death",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 18000,
+  "pages": [
+    {
+      "_id": "4G0SyZHVPBCj45Ub",
+      "name": "Unconsciousness and Death",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 185</em></p>\n<h2>At 0 HP or less</h2>\n<p>You fall <strong>unconscious</strong> and must make a <strong>Death Check</strong>:</p>\n<ul><li><strong>Standard Value:</strong> Adventurer level + Vitality modifier.</li><li><strong>TN:</strong> your current HP as a positive number (−5 HP means TN 5).</li><li><strong>Success:</strong> alive but unconscious.</li><li><strong>Failure:</strong> dead.</li><li><strong>Double 6s:</strong> you wake with 1 HP.</li></ul>\n<h2>Repeat checks</h2>\n<ul><li>Make a new Death Check whenever you lose more HP while unconscious, using the new total.</li><li>Make one every <strong>10 minutes</strong> you stay unconscious.</li><li>After an hour (six successful checks), you wake up with <strong>1 HP</strong>.</li></ul>\n<h2>Waking someone</h2>\n<ul><li>[Awaken], an Awake Potion, a @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.UsqgqEne1yj1yMUN]{First Aid} check, or rolling double 6s on a Death Check.</li><li><strong>Healing alone above 0 HP doesn't wake you.</strong></li><li>First Aid: TN 0 with a penalty equal to the target's negative HP. Success means they wake at 1 HP. Failure means another Death Check, since 10 minutes have passed.</li></ul>\n<h2>Monsters</h2>\n<p>Monsters and hostile NPCs die as soon as they hit 0 HP, unless the GM chooses to roll a Death Check using their Fortitude (p. 383).</p>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.4BCgCW49nXYg0EAy]{Resurrection and Soulscars} and @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.enieaaPtuKB7rFKy]{Multi-Section Monsters}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829182,
+        "modifiedTime": 1793203829182,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!wvAndIqr7N8q5xFP.4G0SyZHVPBCj45Ub"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "death-check",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "185"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207920,
+    "modifiedTime": 1793203829182,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!wvAndIqr7N8q5xFP"
+}

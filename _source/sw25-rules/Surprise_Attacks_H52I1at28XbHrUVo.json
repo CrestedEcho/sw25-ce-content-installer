@@ -1,0 +1,70 @@
+{
+  "_id": "H52I1at28XbHrUVo",
+  "name": "Surprise Attacks",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 15000,
+  "pages": [
+    {
+      "_id": "v9CPGahvQsETD34r",
+      "name": "Surprise Attacks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 144</em></p>\n<p>When monsters with an ambush ability pull off a surprise attack:</p>\n<ul><li>The monsters' side acts first.</li><li>Surprised PCs get <strong>no Combat Preparation</strong>.</li><li>They take <strong>−2 to every check</strong> until the start of their next turn.</li></ul>\n<p>Follow any special handling in the monster's data.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829173,
+        "modifiedTime": 1793203829173,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!H52I1at28XbHrUVo.v9CPGahvQsETD34r"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "surprise",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "144"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207918,
+    "modifiedTime": 1793203829173,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!H52I1at28XbHrUVo"
+}

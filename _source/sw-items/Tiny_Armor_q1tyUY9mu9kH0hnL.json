@@ -1,0 +1,135 @@
+{
+  "_id": "q1tyUY9mu9kH0hnL",
+  "name": "Tiny Armor",
+  "type": "item",
+  "img": "assets/sw25-content/items/tiny-armor.webp",
+  "folder": "HVQ6zIYh1S6TPfNe",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Familiar's Defense +3/+6 (Details below)</p><p><strong>Price:</strong> 2,120/6,120<br><strong>Class:</strong> Sorcerer<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Small Armor<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This armor can be equipped with familiars created by [Familiar] and [Familiar II], regardless of the familiar type. There are two kinds of armor, one is 2,120G, and the other is 6,120G. The former gives +3 points to Defense and the latter +6 points.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2120,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Familiar's Defense +3/+6 (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "12",
+      "shape": "Small Armor",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "tiny-armor",
+      "key": "other/class-specific-items/tiny-armor",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "tiny-armor",
+        "path": "assets/sw25-content/items/tiny-armor.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/tiny-armor",
+        "name": "Tiny Armor",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Sorcerer",
+        "rank": null,
+        "price": {
+          "raw": "2,120/6,120",
+          "value": 2120,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Familiar's Defense +3/+6 (Details below)",
+        "appearance": "Small Armor",
+        "popularity": "12",
+        "itemClass": "Class-Specific Items",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L135"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "tiny-armor"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182289,
+    "modifiedTime": 1793722875387,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!q1tyUY9mu9kH0hnL"
+}

@@ -1,0 +1,132 @@
+{
+  "_id": "333NHLVopm3aiqgz",
+  "name": "Light Quill Pen",
+  "type": "item",
+  "img": "assets/sw25-content/items/light-quill-pen.webp",
+  "folder": "cXARJrEpRPWndLhJ",
+  "sort": 1300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Writing speed +10%</p><p><strong>Price:</strong> 50 + 10 reputation<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Miscellaneous (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 50,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Writing speed +10%",
+    "isMagicitem": false,
+    "info": {
+      "category": "Miscellaneous",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "isHonoritem": true,
+    "honor": 10
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "light-quill-pen",
+      "key": "other/miscellaneous/light-quill-pen",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "light-quill-pen",
+        "path": "assets/sw25-content/items/light-quill-pen.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/miscellaneous/light-quill-pen",
+        "name": "Light Quill Pen",
+        "category": "other",
+        "subcategory": "miscellaneous",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "50 + 10 reputation",
+          "value": 50,
+          "notForSale": false,
+          "reputation": 10
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Writing speed +10%",
+        "innate": false,
+        "sourcePage": "other/general-equipment-and-supplies",
+        "sources": [
+          "other/general-equipment-and-supplies#L91"
+        ],
+        "tableCaption": "Miscellaneous",
+        "iconSlug": "light-quill-pen"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183103,
+    "modifiedTime": 1793722877473,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!333NHLVopm3aiqgz"
+}

@@ -1,0 +1,131 @@
+{
+  "_id": "t9062DtKKa9iYmI0",
+  "name": "Bulletproof Armor",
+  "type": "item",
+  "img": "assets/sw25-content/items/bulletproof-armor.webp",
+  "folder": "galbYonq1U2W3ecy",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Reduces magic arrow/quarrel or gun damage by armor's Defense. CR II, p. 244</p><p><strong>Price:</strong> 1,500/3,000/6,000/9,000<br><strong>Equip:</strong> enhancement (applied to armor)</p><table><tr><th>Applicable</th></tr><tr><td>Nonmetallic Armor, Metal Armor</td></tr></table><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Armor Enhancement List (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Reduces magic arrow/quarrel or gun damage by armor's Defense. CR II, p. 244",
+    "isMagicitem": false,
+    "info": {
+      "category": "Armor Enhancement",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "bulletproof-armor",
+      "key": "weapons/armor-enhancement/bulletproof-armor",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bulletproof-armor",
+        "path": "assets/sw25-content/items/bulletproof-armor.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/armor-enhancement/bulletproof-armor",
+        "name": "Bulletproof Armor",
+        "category": "weapons",
+        "subcategory": "armor enhancement",
+        "weaponType": "armor enhancement",
+        "equipSlot": "enhancement (applied to armor)",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,500/3,000/6,000/9,000",
+          "value": 1500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Applicable": "Nonmetallic Armor, Metal Armor"
+        },
+        "notes": "Reduces magic arrow/quarrel or gun damage by armor's Defense. CR II, p. 244",
+        "innate": false,
+        "sourcePage": "weapons/weapon-and-armor-enhancements",
+        "sources": [
+          "weapons/weapon-and-armor-enhancements#L51"
+        ],
+        "tableCaption": "Armor Enhancement List",
+        "iconSlug": "bulletproof-armor"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187282,
+    "modifiedTime": 1793722885001,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!t9062DtKKa9iYmI0"
+}

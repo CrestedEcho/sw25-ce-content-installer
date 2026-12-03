@@ -1,0 +1,142 @@
+{
+  "_id": "S3iYY1P7wXZnMWH2",
+  "name": "Sake Seeds (x10)",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/sake-seeds.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Turn water into sake (Details below)</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Sake-scented grain seeds<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 6<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This is a grain fruit bred by magic so that it can be drunk anywhere and at any time. In some regions, it is a local specialty, sold in small leather bags. One seed changes a mug full of water, dissolving completely, though multiple seeds will create stronger alcohol.</p><p>There are fruits that can produce different liquors as well, and rare Sake Seeds will fetch a high price at the market.</p><p>The more Sake Seeds you put in, the stronger the alcohol will be.</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Turn water into sake (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "6",
+      "shape": "Sake-scented grain seeds",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sake-seeds-x10",
+      "key": "consumables/adventure-tools-consumable/sake-seeds-x10",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sake-seeds",
+        "path": "assets/sw25-content/items/sake-seeds.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/sake-seeds-x10",
+        "name": "Sake Seeds (x10)",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Turn water into sake (Details below)",
+        "appearance": "Sake-scented grain seeds",
+        "popularity": "6",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L51"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "sake-seeds"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181140,
+    "modifiedTime": 1793722872570,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!S3iYY1P7wXZnMWH2"
+}

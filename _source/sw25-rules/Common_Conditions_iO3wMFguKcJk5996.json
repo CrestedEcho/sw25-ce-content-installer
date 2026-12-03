@@ -1,0 +1,70 @@
+{
+  "_id": "iO3wMFguKcJk5996",
+  "name": "Common Conditions",
+  "folder": "K0LZu11KK0FqBv4O",
+  "sort": 1000,
+  "pages": [
+    {
+      "_id": "PtU7O853SGWUxBH5",
+      "name": "Common Conditions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 127</em></p>\n<p>A quick reference to the states that come up in Core Rulebook I.</p>\n<table><thead><tr><th>State</th><th>Effect</th><th>Ends</th></tr></thead><tbody><tr><td><strong>Prone</strong> (e.g. after a [[weapon-attacks</td><td>Throw]])</td><td>You're on the ground</td><td>Stand up with a Minor Action, once per turn, taking −2 to Action Checks to the end of that turn. Not possible in the turn you fell.</td></tr><tr><td><strong>Unconscious</strong> (0 HP or less)</td><td>No actions. Make [[death-check</td><td>Death Checks]].</td><td>After 1 hour, [Awaken], an Awake Potion, First Aid, or a Death Check double 6</td></tr><tr><td><strong>Surprised</strong></td><td>No Combat Preparation, −2 to all checks</td><td>At the start of your next turn. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.H52I1at28XbHrUVo]{Surprise Attacks}.</td></tr><tr><td><strong>Hungry / sleepless</strong></td><td>Max HP and MP −1, −1 to all checks, per day missed</td><td>A full meal, or 6 hours of sleep. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Ea5EEixdt3LN5F48]{Food, Sleep and Natural Recovery}.</td></tr><tr><td><strong>Poison / Disease</strong> effects</td><td>As per the effect</td><td>[Cure Poison], [Cure Disease], Antidote Potion (Success Value ≤15)</td></tr><tr><td><strong>Psychic</strong> effects</td><td>As per the effect</td><td>[Sanity] and similar</td></tr><tr><td><strong>Psychic (Weak)</strong>, incl. sleep</td><td>As per the effect</td><td>Any HP or MP damage, or an ally's Major Action (Touch)</td></tr><tr><td><strong>Curse</strong></td><td>As per the effect</td><td>Only [Remove Curse]</td></tr></tbody></table>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.AVtbQhpzzcJ0hHyB]{Spell Types} and @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.2eMJXLvVLho8iciD]{Spell Duration and Removal}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829180,
+        "modifiedTime": 1793203829180,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!iO3wMFguKcJk5996.PtU7O853SGWUxBH5"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "conditions",
+      "chapter": "04-conditions-and-recovery",
+      "source": "Core Rulebook I",
+      "page": "127"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207891,
+    "modifiedTime": 1793203829180,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!iO3wMFguKcJk5996"
+}

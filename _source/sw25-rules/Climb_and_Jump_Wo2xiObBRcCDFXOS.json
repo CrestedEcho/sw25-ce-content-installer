@@ -1,0 +1,70 @@
+{
+  "_id": "Wo2xiObBRcCDFXOS",
+  "name": "Climb and Jump",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 7000,
+  "pages": [
+    {
+      "_id": "FF5PQ49dJ4eBDoJz",
+      "name": "Climb and Jump",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 112</em></p>\n<h2>Jump (Adventurer + Agility, 1 round)</h2>\n<p>TN 10. Failing means you land short or hit the obstacle.</p>\n<table><thead><tr><th>Situation</th><th>Modifier</th></tr></thead><tbody><tr><td>First 3 m long / 1 m high</td><td>±0</td></tr><tr><td>Each further 1 m long / 10 cm high</td><td>−2</td></tr><tr><td>Can't see the landing</td><td>−2</td></tr><tr><td>Strong wind</td><td>−2</td></tr><tr><td>Metal armour</td><td>−4</td></tr><tr><td>Carrying very little</td><td>+2</td></tr><tr><td>Run-up of 5 m or more</td><td>+2</td></tr></tbody></table>\n<h2>Climb (Adventurer + Strength, 1 minute; Scouts and Rangers may use their class + Agility)</h2>\n<p>TN 10. On a failure you fall. Work out @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Exzy7gBC5iYs32i4]{Falling} damage for half the attempted height, rounded up. You may split a climb into shorter stretches, but each one needs its own check and its own time.</p>\n<table><thead><tr><th>Situation</th><th>Modifier</th></tr></thead><tbody><tr><td>First 5 m</td><td>±0</td></tr><tr><td>Each further 5 m</td><td>−2</td></tr><tr><td>Steep, no handholds</td><td>−4</td></tr><tr><td>Free-hanging rope</td><td>−4</td></tr><tr><td>Metal armour</td><td>−4</td></tr><tr><td>Strong wind</td><td>−2</td></tr><tr><td>Carrying very little</td><td>+2</td></tr><tr><td>Ropes or climbing gear</td><td>+2</td></tr></tbody></table>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829176,
+        "modifiedTime": 1793203829176,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!Wo2xiObBRcCDFXOS.FF5PQ49dJ4eBDoJz"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "climb-and-jump",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "112"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207889,
+    "modifiedTime": 1793203829176,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!Wo2xiObBRcCDFXOS"
+}

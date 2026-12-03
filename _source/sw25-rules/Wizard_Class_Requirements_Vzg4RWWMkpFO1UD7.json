@@ -1,0 +1,70 @@
+{
+  "_id": "Vzg4RWWMkpFO1UD7",
+  "name": "Wizard Class Requirements",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 11000,
+  "pages": [
+    {
+      "_id": "6MahkBGHkmFMCC9Z",
+      "name": "Wizard Class Requirements",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 175</em></p>\n<h2>Sorcerer and Conjurer (Truespeech, Spiritualism)</h2>\n<ul><li>You need to <strong>speak</strong>, have a <strong>magical implement</strong>, and have a <strong>free arm</strong> (to trace the magic characters). A clearly immobilised arm means you can't cast.</li><li><strong>Implement options</strong> (any one serves both systems, and you can borrow one with no penalty):</li><li>A wand or rod held in one hand (no weapon or shield in that hand), 100G.</li><li>Any staff weapon, or any other weapon converted for +100G. This isn't possible for Punch, Kick, Throw or 1H#/2H# weapons.</li><li>A ring worn in the right hand, left hand or other slot, 100G.</li><li><strong>Armour penalty to Spellcasting:</strong> metal armour −4. Non-metal armour with a minimum Str of 10 or more −2.</li></ul>\n<h2>Priest (Divine Magic)</h2>\n<ul><li>You worship <strong>one</strong> god, chosen when you take the class.</li><li>Your <strong>holy symbol</strong> is worn as an accessory. Spares are allowed, and you can borrow one only from someone of the same faith.</li><li>You need to speak. There are no armour limits and no free arm needed.</li><li>Basic Divine spells are open to all priests. Specialised Divine spells are for your god only, gated by level.</li></ul>\n<h2>Artificer (Magitech)</h2>\n<ul><li>You need a <strong>magisphere</strong> worn as an accessory, and you need to speak. There are no armour limits and no free arm needed. It can be borrowed freely.</li></ul>\n<table><thead><tr><th>Magisphere</th><th>Slot</th><th>Notes</th></tr></thead><tbody><tr><td>Small</td><td>Any</td><td>Can float beside you</td></tr><tr><td>Medium</td><td>Waist, Back, Other</td><td>Handbag-sized</td></tr><tr><td>Large</td><td>Back, Other</td><td>Backpack-sized. Can stand in for a smaller one.</td></tr></tbody></table>\n<h2>Guns</h2>\n<ul><li><strong>Bullet spells</strong> (Target: Bullet / 3 bullets) go on a loaded gun in your hand. They're ⏩ spells that last 1 round, cast just before you fire.</li><li><strong>Accuracy</strong> uses Marksman. The <strong>power row</strong> comes from the bullet spell. The <strong>crit value</strong> is the gun's, adjusted by the spell. <strong>Extra Damage</strong> is the Artificer's Magic Power plus any gun bonus. That bonus also adds to healing bullets.</li><li>Gun damage is <strong>magical</strong>, so it ignores Defense. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.RQz6kkAyAbwQPu21]{Damage}.</li></ul>\n<h2>Nightmare [Alternate Form] and monsters</h2>\n<table><thead><tr><th></th><th>Limited Move</th><th>Medium</th><th>Voice and gestures</th><th>Armour penalty</th></tr></thead><tbody><tr><td>[Alternate Form]</td><td>Required</td><td>Required</td><td>Not required</td><td>Ignored</td></tr><tr><td>Monster</td><td>Required</td><td>Not required</td><td>Not required</td><td>Ignored</td></tr></tbody></table>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829176,
+        "modifiedTime": 1793203829176,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!Vzg4RWWMkpFO1UD7.6MahkBGHkmFMCC9Z"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "wizard-class-requirements",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "175"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207924,
+    "modifiedTime": 1793203829176,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!Vzg4RWWMkpFO1UD7"
+}

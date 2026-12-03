@@ -1,0 +1,171 @@
+{
+  "_id": "Wo0Lmo2MPowfuYkF",
+  "name": "Punch",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/innate-punch.webp",
+  "folder": "5qRtMVC4DXJwJ4Mg",
+  "sort": 900,
+  "system": {
+    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> B<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1HW</td><td>0</td><td>-</td><td>0</td><td>⑫</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1HW</td><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td></tr></table><p><small>Source: SW2.5 wiki weapons/wrestling - B-Rank Wrestling (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": "",
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 12,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "grapple",
+    "rank": "B",
+    "reqstr": 0,
+    "usage": "1HN",
+    "hit": 0,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Wrestling",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 0,
+    "pt4": 0,
+    "pt5": 0,
+    "pt6": 1,
+    "pt7": 2,
+    "pt8": 2,
+    "pt9": 3,
+    "pt10": 3,
+    "pt11": 4,
+    "pt12": 4
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "punch",
+      "key": "weapons/wrestling/punch",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "innate-punch",
+        "path": "assets/sw25-content/items/innate-punch.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/wrestling/punch",
+        "name": "Punch",
+        "category": "weapons",
+        "subcategory": "wrestling",
+        "weaponType": "wrestling",
+        "equipSlot": "innate",
+        "classRestriction": "any",
+        "otherRestrictions": [
+          "Barbarous innate / body attack, not purchasable"
+        ],
+        "rank": "B",
+        "price": {
+          "raw": "",
+          "value": null,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1HW",
+          "Min STR": "0",
+          "Acc": {
+            "": "-"
+          },
+          "Power": "0",
+          "Crit": "⑫",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "0",
+            "0",
+            "0",
+            "1",
+            "2",
+            "2",
+            "3",
+            "3",
+            "4",
+            "4"
+          ]
+        },
+        "notes": "",
+        "innate": true,
+        "sourcePage": "weapons/wrestling",
+        "sources": [
+          "weapons/wrestling#L5"
+        ],
+        "tableCaption": "B-Rank Wrestling",
+        "iconSlug": "innate-punch"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187283,
+    "modifiedTime": 1793722885002,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Wo0Lmo2MPowfuYkF"
+}

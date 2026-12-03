@@ -1,0 +1,70 @@
+{
+  "_id": "KtD6EvbD61cpJuRZ",
+  "name": "Minor-Action and Preparation Spells",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 10000,
+  "pages": [
+    {
+      "_id": "fU5jdmiLfS0ut44b",
+      "name": "Minor-Action and Preparation Spells",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 174</em></p>\n<h2>⏩ spells (Minor Action)</h2>\n<ul><li>You can cast as many as you like per turn, paying MP for each.</li><li>Casting needs (medium, voice, Limited Move) still apply.</li><li><strong>No Spellcasting check:</strong> it always works, its Success Value is <strong>0</strong>, and it can't fail.</li><li>You may cast it as a Major Action instead. Then you roll normally, which can fail.</li></ul>\n<h2>△ spells (Combat Preparation)</h2>\n<ul><li>These can be cast during @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.CFBnG2DA5gu4xHTB]{Combat Preparation}.</li><li>They follow the same rules as ⏩: no check, Success Value 0.</li><li>Each spell name can be cast <strong>only once</strong> during Preparation, though different spells are fine.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829174,
+        "modifiedTime": 1793203829174,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!KtD6EvbD61cpJuRZ.fU5jdmiLfS0ut44b"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "minor-and-preparation-spells",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "174"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207905,
+    "modifiedTime": 1793203829174,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!KtD6EvbD61cpJuRZ"
+}

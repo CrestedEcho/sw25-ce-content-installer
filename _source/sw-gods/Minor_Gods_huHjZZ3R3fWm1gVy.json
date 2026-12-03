@@ -1,0 +1,27 @@
+{
+  "_id": "huHjZZ3R3fWm1gVy",
+  "name": "Minor Gods",
+  "type": "JournalEntry",
+  "folder": null,
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Minor Gods"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909163216,
+    "modifiedTime": 1792909163216,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!huHjZZ3R3fWm1gVy"
+}

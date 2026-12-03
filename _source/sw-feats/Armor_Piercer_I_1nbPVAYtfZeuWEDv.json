@@ -1,0 +1,143 @@
+{
+  "_id": "1nbPVAYtfZeuWEDv",
+  "name": "Armor Piercer I",
+  "flags": {
+    "sw25-ce": {
+      "slug": "armor-piercer-i",
+      "data": {
+        "slug": "armor-piercer-i",
+        "name": "Armor Piercer I",
+        "type": "feat",
+        "category": "combat",
+        "source": "CR I p. 263",
+        "prereq": "None",
+        "use": "Grappler class",
+        "summary": "Halve target's Defense; Critical Threshold +1",
+        "description": "Declare on a melee attack; on a hit, the target's Defense counts as half (round up) but Critical Threshold rises by 1 (13+ means no crit). Against several targets, apply to one random hit target chosen before damage.",
+        "rules": [
+          {
+            "key": "attack.critThreshold",
+            "mode": "add",
+            "value": 1,
+            "level_min": 1,
+            "predicate": [
+              "declared:armor-piercer"
+            ],
+            "label": "Armor Piercer crit +1"
+          }
+        ],
+        "autoFeats": [],
+        "featType": "declared",
+        "application": "1 melee attack",
+        "risk": "None",
+        "todo": "Proposed key: target.defenseMultiplier 0.5 (roundUp)."
+      },
+      "todo": "Proposed key: target.defenseMultiplier 0.5 (roundUp)."
+    }
+  },
+  "type": "combatability",
+  "img": "assets/icons/feats/armor-piercer-i.webp",
+  "system": {
+    "description": "<p>Halve target's Defense; Critical Threshold +1</p><p>Declare on a melee attack; on a hit, the target's Defense counts as half (round up) but Critical Threshold rises by 1 (13+ means no crit). Against several targets, apply to one random hit target chosen before damage.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "attack.critThreshold",
+        "mode": "add",
+        "value": 1,
+        "level_min": 1,
+        "predicate": [
+          "declared:armor-piercer"
+        ],
+        "label": "Armor Piercer crit +1"
+      }
+    ],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": false,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": true,
+    "overview": "",
+    "level": 1,
+    "type": "declaration",
+    "vag": false,
+    "dancer": false,
+    "condtype": "",
+    "cond": "",
+    "use": "Grappler class",
+    "app": "",
+    "risk": "",
+    "secret": false,
+    "scholl": "",
+    "honercost": 0,
+    "sectype": "",
+    "limcond": "",
+    "featSource": "",
+    "featLevel": 0,
+    "nonCombat": false,
+    "autoFeats": []
+  },
+  "folder": "VGSgghKRCHubpTFm",
+  "sort": 0,
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.29-release",
+    "createdTime": 1792934266235,
+    "modifiedTime": 1796073055652,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!1nbPVAYtfZeuWEDv"
+}

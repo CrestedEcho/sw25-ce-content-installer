@@ -1,0 +1,28 @@
+{
+  "_id": "QVt7wVoIzm3SOyna",
+  "name": "Unranked",
+  "type": "Item",
+  "folder": "c9tLyB4jflYZpkSw",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Back/Any Class/Unranked",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716143372,
+    "modifiedTime": 1793716143372,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!QVt7wVoIzm3SOyna"
+}

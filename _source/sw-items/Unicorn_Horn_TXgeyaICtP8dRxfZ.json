@@ -1,0 +1,142 @@
+{
+  "_id": "TXgeyaICtP8dRxfZ",
+  "name": "Unicorn Horn",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/unicorn-horn.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 1700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Cures poison, disease, or deals damage to undead on touch (Details below)</p><p><strong>Price:</strong> Uses x 6,000<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Conical horn about 50 cm long<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Various<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>A horn poached from a Unicorn. It acts as a panacea for illnesses and injuries.</p><p>The item restores 50 HP to the target it touches and completely cures poison, disease, curse, petrification, etc., effects with success a success value of 17 or less. This effect does not work on Undead, Constructs, or Magitech characters.</p><p>Undead touched by the horn must make a Fortitude check against a value of 17. If this check fails, the target immediately takes 50 magic damage.</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 6000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Cures poison, disease, or deals damage to undead on touch (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "12",
+      "shape": "Conical horn about 50 cm long",
+      "create": "Various"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "unicorn-horn",
+      "key": "consumables/adventure-tools-consumable/unicorn-horn",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "unicorn-horn",
+        "path": "assets/sw25-content/items/unicorn-horn.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/unicorn-horn",
+        "name": "Unicorn Horn",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "Uses x 6,000",
+          "value": 6000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Cures poison, disease, or deals damage to undead on touch (Details below)",
+        "appearance": "Conical horn about 50 cm long",
+        "popularity": "12",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Various",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L368"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "unicorn-horn"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181145,
+    "modifiedTime": 1793722872572,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!TXgeyaICtP8dRxfZ"
+}

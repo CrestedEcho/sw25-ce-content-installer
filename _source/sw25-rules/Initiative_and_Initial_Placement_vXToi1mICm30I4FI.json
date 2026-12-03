@@ -1,0 +1,70 @@
+{
+  "_id": "vXToi1mICm30I4FI",
+  "name": "Initiative and Initial Placement",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 3000,
+  "pages": [
+    {
+      "_id": "BRee5vKODwM68637",
+      "name": "Initiative and Initial Placement",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 104</em></p>\n<h2>Initiative check</h2>\n<ul><li><strong>Standard Value:</strong> Scout level + Agility modifier.</li><li>One PC succeeding is enough for the PCs to act first. The GM sets the TN or uses the monsters' value.</li><li><strong>Double 6s</strong> is just 12. It is not an Automatic Success and doesn't get the +5. <strong>Double 1s</strong> is still an Automatic Failure.</li></ul>\n<h2>Initial placement (p. 122)</h2>\n<p>Each side decides who starts on the Frontline and who starts in its own Rearguard. The initiative winner places first.</p>\n<ul><li><strong>The winner</strong> may put any number of characters on the Frontline, including none.</li><li><strong>The loser</strong> must put at least one character on the Frontline. If the winner placed some there, the loser must place at least half that many (rounded up). If the loser doesn't have enough characters, all of them go to the Frontline.</li><li>Putting everyone on the Frontline is allowed.</li></ul>\n<p><strong>First-round restriction:</strong> on the winning side, characters who chose to start on the Frontline count as having taken a Normal Move in round 1. That means no spells or ranged attacks for them that round. This doesn't apply to the losing side or to later rounds.</p>\n<p><strong>Tip (p. 144):</strong> the winner may keep everyone back so they can cast Touch or area buffs first and then advance. The loser should put its frontliners forward from the start, or risk a @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.KXhWXZ7utYBiaBC4]{Frontline Breakthrough}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829182,
+        "modifiedTime": 1793203829182,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!vXToi1mICm30I4FI.BRee5vKODwM68637"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "initiative",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "104"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207901,
+    "modifiedTime": 1793203829182,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!vXToi1mICm30I4FI"
+}

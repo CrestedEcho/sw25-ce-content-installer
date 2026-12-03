@@ -1,0 +1,27 @@
+{
+  "_id": "b1i2wVbkmBGLJQDC",
+  "name": "Special: Paro",
+  "type": "Item",
+  "folder": "8tUMmAYfBw0Am2Vx",
+  "sorting": "m",
+  "sort": 2500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Special: Paro"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909095481,
+    "modifiedTime": 1792909095481,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!b1i2wVbkmBGLJQDC"
+}

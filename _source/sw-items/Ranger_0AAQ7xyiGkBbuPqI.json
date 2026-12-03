@@ -1,0 +1,28 @@
+{
+  "_id": "0AAQ7xyiGkBbuPqI",
+  "name": "Ranger",
+  "type": "Item",
+  "folder": "rbUY7rVqLXmg1Hwq",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Back/Ranger",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716143739,
+    "modifiedTime": 1793716143739,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!0AAQ7xyiGkBbuPqI"
+}

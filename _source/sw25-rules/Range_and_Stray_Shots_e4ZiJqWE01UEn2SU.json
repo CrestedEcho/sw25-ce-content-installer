@@ -1,0 +1,70 @@
+{
+  "_id": "e4ZiJqWE01UEn2SU",
+  "name": "Range and Stray Shots",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 8000,
+  "pages": [
+    {
+      "_id": "HM1ci7PKTJ8guVwo",
+      "name": "Range and Stray Shots",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 128</em></p>\n<h2>Range</h2>\n<table><thead><tr><th>What</th><th>Can target</th></tr></thead><tbody><tr><td>Melee, Range: Touch</td><td>Your own area only</td></tr><tr><td>Range 1 (ranged weapons and spells)</td><td>Your area or an adjacent one</td></tr><tr><td>Range 2</td><td>Also Rearguard to Rearguard. If enemies are on the Frontline you need [Hawk Eye].</td></tr></tbody></table>\n<h2>Stray shots</h2>\n<p>A ranged attack, or an <strong>Area: Shot</strong> spell or effect, aimed <strong>from outside</strong> a Skirmish Area at someone <strong>inside</strong> it goes astray. The actual target is picked at random from everyone in that Skirmish, friend and foe alike.</p>\n<ul><li>No stray shot if you're in the same Skirmish as your target.</li><li>[Targeting] removes stray shots entirely.</li><li><strong>Area: Target</strong> spells never stray.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829179,
+        "modifiedTime": 1793203829179,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!e4ZiJqWE01UEn2SU.HM1ci7PKTJ8guVwo"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "stray-shots",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "128"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207908,
+    "modifiedTime": 1793203829179,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!e4ZiJqWE01UEn2SU"
+}

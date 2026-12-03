@@ -1,0 +1,167 @@
+{
+  "_id": "kYoNJWNh5A6bdaOg",
+  "name": "Great Barrier",
+  "type": "armor",
+  "img": "assets/sw25-content/items/great-barrier.webp",
+  "folder": "b6qht3c6aV8H1nw3",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can be used as a weapon, data below</p><p><strong>Price:</strong> 3,300<br><strong>Rank:</strong> A<br><strong>Equip:</strong> shield</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>2H</td><td>30</td><td>+1</td><td>3/3</td></tr></table><table><tr><th>stats</th><th>altModes</th><th>notes</th><th>line</th></tr><tr><td>{'Stance': '2H', 'Min STR': '30', 'Acc.': '-', 'Power': '40', 'Crit': '⑫', \"Add'l Dmg\": '-', 'powerTable': ['4', '5', '6', '7', '9', '10', '11', '11', '12', '13']}</td><td>[]</td><td></td><td>54</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - A-Rank Shields (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 3300,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "shield",
+    "rank": "A",
+    "reqstr": 30,
+    "dodge": 1,
+    "pp": 3,
+    "mpp": 0,
+    "overview": "Can be used as a weapon, data below",
+    "isMagicitem": false,
+    "info": {
+      "category": "Shield",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "usage": "2H"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "great-barrier",
+      "key": "shields/shield/great-barrier",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "great-barrier",
+        "path": "assets/sw25-content/items/great-barrier.webp",
+        "fallback": "assets/sw25-content/items/_cat-shields.webp"
+      },
+      "data": {
+        "id": "shields/shield/great-barrier",
+        "name": "Great Barrier",
+        "category": "shields",
+        "subcategory": "shield",
+        "equipSlot": "shield",
+        "classRestriction": "any",
+        "rank": "A",
+        "price": {
+          "raw": "3,300",
+          "value": 3300,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "2H",
+          "Min STR": "30",
+          "Evasion": "+1",
+          "Defense": "3/3"
+        },
+        "weaponData": [
+          {
+            "stats": {
+              "Stance": "2H",
+              "Min STR": "30",
+              "Acc": {
+                "": "-"
+              },
+              "Power": "40",
+              "Crit": "⑫",
+              "Add'l Dmg": "-",
+              "powerTable": [
+                "4",
+                "5",
+                "6",
+                "7",
+                "9",
+                "10",
+                "11",
+                "11",
+                "12",
+                "13"
+              ]
+            },
+            "altModes": [],
+            "notes": "",
+            "line": 54
+          }
+        ],
+        "notes": "Can be used as a weapon, data below",
+        "innate": false,
+        "sourcePage": "shields/shields",
+        "sources": [
+          "shields/shields#L40"
+        ],
+        "tableCaption": "A-Rank Shields",
+        "iconSlug": "great-barrier"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183109,
+    "modifiedTime": 1793722877476,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!kYoNJWNh5A6bdaOg"
+}

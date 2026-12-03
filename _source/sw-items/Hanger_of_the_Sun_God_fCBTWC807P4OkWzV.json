@@ -1,0 +1,135 @@
+{
+  "_id": "fCBTWC807P4OkWzV",
+  "name": "Hanger of the Sun God",
+  "type": "item",
+  "img": "assets/sw25-content/items/hanger-of-the-sun-god.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Wet clothes dry in one hour. (Details below)</p><p><strong>Price:</strong> 1,300<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Yellowish-white hanger<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>When clothes are hung on this hanger, they will dry in an hour, even if they are soaked. In order to dry, the clothes must be hung properly, and they will not dry if they are folded or rolled up in the hanger.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1300,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Wet clothes dry in one hour. (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "Yellowish-white hanger",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "hanger-of-the-sun-god",
+      "key": "other/adventure-tools/hanger-of-the-sun-god",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "hanger-of-the-sun-god",
+        "path": "assets/sw25-content/items/hanger-of-the-sun-god.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/hanger-of-the-sun-god",
+        "name": "Hanger of the Sun God",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,300",
+          "value": 1300,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Wet clothes dry in one hour. (Details below)",
+        "appearance": "Yellowish-white hanger",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L337"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "hanger-of-the-sun-god"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181157,
+    "modifiedTime": 1793722872577,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!fCBTWC807P4OkWzV"
+}

@@ -1,0 +1,865 @@
+{
+  "_id": "OUGZMiIMVghdY6vf",
+  "name": "Murder Hornet",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/murder-hornet-portrait.webp",
+  "prototypeToken": {
+    "name": "Murder Hornet",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/murder-hornet-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "eEbcdTS1mRtRpCHk",
+      "name": "Deadly Poisonous Needle, 2400G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (2400G, material card Red S).</p><p>Dropped by: Murder Hornet</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "2400",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red S"
+          },
+          "monsterLoot": {
+            "key": "deadly-poisonous-needle-2400g-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.aRr40FcR424T6kKo",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403276,
+        "modifiedTime": 1794186403276,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!OUGZMiIMVghdY6vf.eEbcdTS1mRtRpCHk"
+    },
+    {
+      "_id": "HnMJa6swqLik4tkp",
+      "name": "Bag of Silver, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G).</p><p>Dropped by: Ogre Berserker.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": ""
+          },
+          "monsterLoot": {
+            "key": "bag-of-silver-200g-none",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.lm2E5GplxKTCnGOm",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403276,
+        "modifiedTime": 1794186403276,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!OUGZMiIMVghdY6vf.HnMJa6swqLik4tkp"
+    },
+    {
+      "_id": "j9fbrE20vWeRLlXw",
+      "name": "Gems, 500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (500G, material card Gold A).</p><p>Dropped by: Ogre Berserker.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold A"
+          },
+          "monsterLoot": {
+            "key": "gems-500g-gold-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.AaqmN7NifViRb23d",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403276,
+        "modifiedTime": 1794186403276,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!OUGZMiIMVghdY6vf.j9fbrE20vWeRLlXw"
+    },
+    {
+      "_id": "YzcqzxLZrEl0CsjT",
+      "name": "Golden Berserker Accessory, 4500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (4500G, material card Gold White S).</p><p>Dropped by: Ogre Berserker.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "4500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold White S"
+          },
+          "monsterLoot": {
+            "key": "golden-berserker-accessory-4500g-gold-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.LdvZewAl4v1J8f0o",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403276,
+        "modifiedTime": 1794186403276,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!OUGZMiIMVghdY6vf.YzcqzxLZrEl0CsjT"
+    }
+  ],
+  "effects": [],
+  "folder": "2cIedmnKbJDSt2vr",
+  "sort": 4000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 11,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 11,
+      "reputation": 17,
+      "weakness": 20,
+      "weakPoint": "Physical damage +2 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 21,
+      "movement": {
+        "ground": null,
+        "groundMode": "",
+        "other": 40,
+        "otherMode": "Flying"
+      },
+      "fortitude": {
+        "value": 14,
+        "fixed": 21
+      },
+      "willpower": {
+        "value": 13,
+        "fixed": 20
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Needle",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 8,
+          "hp": 97,
+          "hpValue": null,
+          "mp": 33,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Needle",
+      "uniqueSkills": [
+        {
+          "name": "Flight",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>A Murder Hornet receives a +1 bonus to Accuracy and Evasion only for melee attacks.</p>"
+        },
+        {
+          "name": "Vital Strike",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the 2d roll determining damage is 9 or more, the damage is increased by +8 points.</p>"
+        },
+        {
+          "name": "Deadly Poisonous Needle",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": {
+            "value": 14,
+            "fixed": 21
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>If the Needle hits, it deals 2d+6 Poison magic damage.</p>"
+        },
+        {
+          "name": "Murderous Wing Noise",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 13,
+            "fixed": 20
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>The Murder Hornet flaps its wings at high speed and sprays deafening noise to \"Target: 2-3 areas (10m radius) / All\" within \"Range: Caster\", which interferes with the concentration. The targets lose their hearing, and at the same time, suffers a -2 penalty to Spellcasting check and action checks.</p><p>This effect is of Psychic type. It cannot be used for consecutive turns.</p><p>Ogre Berserker Level 11 Barbarous</p><p>Intelligence: Low Perception: Five senses (Darkvision) Disposition: Hostile Soulscars: 4 Language: Barbaric, Ogre, Drakish Habitat: Various</p><p>Reputation/Weakness: 15/19 Weak Point: +2 Magic Damage</p><p>Initiative: 17 Movement Speed: 19</p><p>Fortitude: 16 (23) Willpower: 13 (20)</p><p>Although they have no shapeshift ability and cannot cast spells, they are a subspecies of Ogres, boasting a strong body twice the size of a normal Ogre and formidable strength. Because of their low intellect, they are used by Ogres and Drakes, but as long as they can fight, Ogre Berserkers are happy.</p><p>Source: CR III p. 333</p><p>Fighting Style   Accuracy   Damage       Evasion   Defense       HP    MP Weapon           15 (22)    2d+18        12 (19)   13            103   13</p>"
+        },
+        {
+          "name": "Continuous Attack II",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If an Ogre Berserker successfully hits a target in melee, they may make a second attack. They can make a third attack against the same target if a second attack hits.</p>"
+        },
+        {
+          "name": "Power Strike II",
+          "tags": [
+            "declared"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>An Ogre Berserker can deal an additional +12 damage on their next attack. However, any Evasion Check made by the Ogre Berserker this turn receives a -2 penalty.</p><p>This declaration should have been made at the time of the first attack. It cannot be made during an additional attack from the [◯Continuous Attack II].</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Deadly Poisonous Needle",
+          "price": 2400,
+          "materialCard": "Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.aRr40FcR424T6kKo"
+        },
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Bag of Silver",
+          "price": 200,
+          "materialCard": "",
+          "uuid": "Compendium.world.sw-monster-loot.Item.lm2E5GplxKTCnGOm"
+        },
+        {
+          "roll": "9-12",
+          "min": 9,
+          "max": 12,
+          "always": false,
+          "item": "Gems x 1d",
+          "price": 500,
+          "materialCard": "Gold A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.AaqmN7NifViRb23d"
+        },
+        {
+          "roll": "13+",
+          "min": 13,
+          "max": null,
+          "always": false,
+          "item": "Golden Berserker Accessory",
+          "price": 4500,
+          "materialCard": "Gold White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.LdvZewAl4v1J8f0o"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Enormous bees, each one measuring a staggering 2 meters, roam the forests and grasslands of the northern Alframe continent. These majestic creatures hunt larger animals and build nests so massive that they could easily be mistaken for flying boulders.</p><p>So great is their weight that ancient structures and towering trees alike are said to have collapsed under their burden. But it is not just their size that is awe-inspiring. The needle on their abdomen is equally massive, nearly 20 cm in length, and coated with a deadly poison that can blind with a single touch.</p><p>Source: Monstrous Lore p.121</p>",
+      "source": "Wiki: Murder Hornet. ",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five Senses",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Forests",
+        "Grassland"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": null
+    },
+    "description": "<p>Enormous bees, each one measuring a staggering 2 meters, roam the forests and grasslands of the northern Alframe continent. These majestic creatures hunt larger animals and build nests so massive that they could easily be mistaken for flying boulders.</p><p>So great is their weight that ancient structures and towering trees alike are said to have collapsed under their burden. But it is not just their size that is awe-inspiring. The needle on their abdomen is equally massive, nearly 20 cm in length, and coated with a deadly poison that can blind with a single touch.</p><p>Source: Monstrous Lore p.121</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "murder-hornet",
+      "data": {
+        "slug": "murder-hornet",
+        "name": "Murder Hornet",
+        "type": "monster",
+        "level": 11,
+        "baseSlug": "murder-hornet",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "murder-hornet.md",
+        "portrait": "murder-hornet-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403276,
+    "modifiedTime": 1794186403355,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!OUGZMiIMVghdY6vf"
+}

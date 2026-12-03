@@ -1,0 +1,70 @@
+{
+  "_id": "UsqgqEne1yj1yMUN",
+  "name": "Skill Check List",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 6000,
+  "pages": [
+    {
+      "_id": "mnEnaDUaq90upHkD",
+      "name": "Skill Check List",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 102</em></p>\n<p>Standard Value = the listed class level + the modifier for the ability heading the group. \"Adventurer\" means Adventurer Level. Checks marked † are Ranger-only in a natural environment (see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.323ROw1ejOKIYnBT]{Natural Environment}). Every metal-armour penalty listed here is −4.</p>\n<h2>Dexterity</h2>\n<table><thead><tr><th>Check</th><th>Class</th><th>Time</th><th>Notes</th></tr></thead><tbody><tr><td>Conceal</td><td>Scout/Ranger</td><td>1 min</td><td>Hide tracks, items or entrances. Opposed by Search or Notice.</td></tr><tr><td>First Aid</td><td>Ranger</td><td>10 min</td><td>Wakes an unconscious character: TN 0 with a penalty equal to their negative HP. Success means they wake at 1 HP. Failure means a @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.wvAndIqr7N8q5xFP]{Unconsciousness and Death}.</td></tr><tr><td>Disable Device</td><td>Scout/Ranger†</td><td>1 min</td><td>Locks and traps. A Scout without Scout's Tools takes −4.</td></tr><tr><td>Pickpocket</td><td>Scout</td><td>1 round</td><td>Active side vs Danger Sense. Failing means you are caught.</td></tr><tr><td>Disguise</td><td>Scout</td><td>10 min</td><td>−4 when disguising someone else.</td></tr><tr><td>Accuracy</td><td>Warrior-type</td><td>Instant</td><td>Weapon attacks vs Evasion.</td></tr><tr><td>Set Trap</td><td>Scout/Ranger†</td><td>10 min</td><td>Always succeeds unless it is an Automatic Failure. The Success Value is what others contest against. A Scout without tools takes −4.</td></tr></tbody></table>\n<h2>Agility (Tumble, Hide, Acrobatics and Follow take −4 in metal armour)</h2>\n<table><thead><tr><th>Check</th><th>Class</th><th>Time</th><th>Notes</th></tr></thead><tbody><tr><td>Tumble</td><td>Scout/Ranger</td><td>Instant</td><td>Reduces @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Exzy7gBC5iYs32i4]{Falling} damage by the Success Value.</td></tr><tr><td>Hide</td><td>Scout/Ranger</td><td>1 min</td><td>−2 if there was no minute to prepare.</td></tr><tr><td>Evasion</td><td>Fighter/Grappler/Fencer</td><td>Instant</td><td>Passive side vs Accuracy.</td></tr><tr><td>Acrobatics</td><td>Scout/Ranger</td><td>1 min</td><td>Cross about a minute's travel on bad footing. Failing means falling prone.</td></tr><tr><td>Initiative</td><td>Scout</td><td>Instant</td><td>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.vXToi1mICm30I4FI]{Initiative and Initial Placement}.</td></tr><tr><td>Climb</td><td>Scout/Ranger</td><td>1 min</td><td>Same as the Adventurer [[climb-and-jump</td><td>Climb]] but with this Standard Value.</td></tr><tr><td>Follow</td><td>Scout/Ranger</td><td>10 min</td><td>Opposed by Danger Sense.</td></tr></tbody></table>\n<h2>Intelligence</h2>\n<table><thead><tr><th>Check</th><th>Class</th><th>Time</th><th>Notes</th></tr></thead><tbody><tr><td>Track</td><td>Scout/Ranger</td><td>1 min</td><td>Age and direction of traces.</td></tr><tr><td>Notice</td><td>Scout/Ranger†</td><td>Instant</td><td>Called by the GM: spotting something odd.</td></tr><tr><td>Listen</td><td>Scout/Ranger</td><td>1 round</td><td>Hear through walls or at a distance.</td></tr><tr><td>Danger Sense</td><td>Scout/Ranger</td><td>Instant</td><td>Called by the GM: imminent danger.</td></tr><tr><td>Insight</td><td>Sage</td><td>Instant</td><td>Recall knowledge.</td></tr><tr><td>Search</td><td>Scout/Ranger†</td><td>10 min</td><td>Traps, hidden doors, hidden objects.</td></tr><tr><td>Cartography</td><td>Scout/Ranger†/Sage</td><td>10 min</td><td>Map what you have explored.</td></tr><tr><td>Meteorology</td><td>Scout/Ranger</td><td>1 min</td><td>Weather about an hour ahead is easy; a day ahead is hard.</td></tr><tr><td>Pathology</td><td>Ranger/Sage</td><td>10 min</td><td>Identify a disease and its treatment.</td></tr><tr><td>Literature</td><td>Sage</td><td>10 min</td><td>Find texts or passages.</td></tr><tr><td>Engineering</td><td>Sage</td><td>10 min</td><td>Which era a building or object comes from.</td></tr><tr><td>Appraise</td><td>Scout/Sage</td><td>10 min</td><td>Learn an item's data (a Scout learns only its value). Instant at −4.</td></tr><tr><td>Spellcasting</td><td>Wizard-type</td><td>Instant</td><td>Magic Power, per class. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.8hx8aR32uhbmFF7a]{Casting Spells}.</td></tr><tr><td>Monster Knowledge</td><td>Sage</td><td>Instant</td><td>Identify monsters (p. 382).</td></tr><tr><td>Herbology</td><td>Ranger/Sage</td><td>1 min</td><td>Judge herbs and medicines, or detect poison and learn its cure.</td></tr><tr><td>Spot Traps</td><td>Scout/Ranger†</td><td>Instant</td><td>Called by the GM: notice a trap just before it triggers.</td></tr></tbody></table>\n<p>Notice, Danger Sense and Spot Traps are called by the GM. Their TN is normally 4 higher than the equivalent Search.</p>\n<h2>Vitality and Spirit</h2>\n<table><thead><tr><th>Check</th><th>Standard Value</th><th>Notes</th></tr></thead><tbody><tr><td>Death Check</td><td>Adventurer + Vit</td><td>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.wvAndIqr7N8q5xFP]{Unconsciousness and Death}.</td></tr><tr><td>Fortitude</td><td>Adventurer + Vit</td><td>Passive side vs poison and disease. Success negates or halves, as the effect says.</td></tr><tr><td>Willpower</td><td>Adventurer + Spi</td><td>Passive side vs mental and magical effects.</td></tr></tbody></table>\n<h2>Adventurer checks</h2>\n<p>Detect (Int, 1 round) is called by the GM. It exposes lies, disguises, illusions and mimicking monsters. Also see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Wo2xiObBRcCDFXOS]{Climb and Jump} and Strength (Str, 1 round, GM sets the TN).</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829176,
+        "modifiedTime": 1793203829176,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!UsqgqEne1yj1yMUN.mnEnaDUaq90upHkD"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "skill-check-list",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "102"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207913,
+    "modifiedTime": 1793203829175,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!UsqgqEne1yj1yMUN"
+}

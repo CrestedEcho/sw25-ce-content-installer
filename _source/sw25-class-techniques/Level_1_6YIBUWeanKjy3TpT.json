@@ -1,0 +1,27 @@
+{
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "PeFtApdtsOcWjbIS",
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Maneuvers/Level 1"
+    }
+  },
+  "_id": "6YIBUWeanKjy3TpT",
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.30-release",
+    "createdTime": 1796095258556,
+    "modifiedTime": 1796095258556,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!6YIBUWeanKjy3TpT"
+}

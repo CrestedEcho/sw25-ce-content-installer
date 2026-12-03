@@ -1,0 +1,123 @@
+{
+  "_id": "fS2XWGXBJ3VxdqC1",
+  "name": "Kilhia",
+  "flags": {
+    "sw25-ce": {
+      "slug": "kilhia",
+      "rank": "ancient",
+      "data": {
+        "slug": "kilhia",
+        "name": "Kilhia",
+        "title": "God of Wisdom",
+        "rank": "ancient",
+        "sword": "third",
+        "domain": "God of Wisdom",
+        "holySymbol": "a simple crystal ball",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Learn, think, practice.",
+          "Record and study, but stay open to surprises and inspiration.",
+          "The fruit of the mind is only beneficial when accompanied by wisdom. Beware the dangers of thoughtlessness."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Penetrate",
+            "slug": "penetrate",
+            "description": "Monster Knowledge check +2",
+            "ref": "divine-kilhia/penetrate"
+          },
+          {
+            "level": 4,
+            "name": "Weak Point",
+            "slug": "weak-point",
+            "description": "Reduces Critical Threshold by -1",
+            "ref": "divine-kilhia/weak-point"
+          },
+          {
+            "level": 7,
+            "name": "Inspiration",
+            "slug": "inspiration",
+            "description": "Automatically succeed on any Observation or Knowledge check",
+            "ref": "divine-kilhia/inspiration"
+          },
+          {
+            "level": 10,
+            "name": "Precognition",
+            "slug": "precognition",
+            "description": "Roll for any skill check 8 instead of 2d",
+            "ref": "divine-kilhia/precognition"
+          },
+          {
+            "level": 13,
+            "name": "Completion",
+            "slug": "completion",
+            "description": "Temporarily learn magic by seeing through Kilhia's eyes",
+            "ref": "divine-kilhia/completion"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p325. Rank/sword and spells: Magus Arts p112 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "eC59BwATGZaEXtT8",
+      "name": "Kilhia",
+      "type": "text",
+      "text": {
+        "content": "<p>God of Wisdom. God of Wisdom. Holy symbol: a simple crystal ball</p><ul><li>Learn, think, practice.</li><li>Record and study, but stay open to surprises and inspiration.</li><li>The fruit of the mind is only beneficial when accompanied by wisdom. Beware the dangers of thoughtlessness.</li></ul><p>Special spells: Lv2 Penetrate, Lv4 Weak Point, Lv7 Inspiration, Lv10 Precognition, Lv13 Completion</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!fS2XWGXBJ3VxdqC1.eC59BwATGZaEXtT8"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172009,
+    "modifiedTime": 1793203821906,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!fS2XWGXBJ3VxdqC1"
+}

@@ -1,0 +1,174 @@
+{
+  "_id": "6lwYFilOIpNtN755",
+  "name": "Dowles",
+  "type": "item",
+  "img": "assets/sw25-content/items/dowles.webp",
+  "folder": "GK9EzqmKhuM2nPYD",
+  "sort": 1000,
+  "system": {
+    "description": "<p><strong>Price:</strong> 4,500G/300G<br><strong>Purchase / rental:</strong> 4500G / 300G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 2 - 4<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Magic Damage +2 pts.</td><td>20/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>2</td><td>Tail</td><td>4</td><td>2d+3</td><td>2</td><td>4</td><td>20</td><td>5</td><td>4</td><td>2</td></tr><tr><td>3</td><td>Tail</td><td>5</td><td>2d+4</td><td>3</td><td>5</td><td>24</td><td>6</td><td>5</td><td>4</td></tr><tr><td>4</td><td>Tail</td><td>6</td><td>2d+5</td><td>4</td><td>6</td><td>28</td><td>7</td><td>6</td><td>5</td></tr></table><p>Dowles are a large bipedal reptile (more than 2m tall) that inhabits the plains of the Alframe continent. They are herbivorous and mild-mannered, and tend to stay in groups. In the wild, they move slowly, but those acclimated and rented out at Rider's Guild are as agile as small horses after training.</p><p><small>Source: SW2.5 wiki mounts/dowles - Dowles (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 4500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dowles",
+      "key": "mounts/creature-mount/dowles",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "dowles",
+        "path": "assets/sw25-content/items/dowles.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/dowles",
+        "name": "Dowles",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 2 - 4",
+        "price": {
+          "raw": "4,500G/300G",
+          "value": 4500,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 4500,
+          "rental": 300
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "20/-"
+        },
+        "levelTable": [
+          {
+            "Level": "2",
+            "F Style": "Tail",
+            "Accuracy": "4",
+            "Damage": "2d+3",
+            "Evasion": "2",
+            "Defense": "4",
+            "HP": "20",
+            "MP": "5",
+            "Fort": "4",
+            "Will": "2"
+          },
+          {
+            "Level": "3",
+            "F Style": "Tail",
+            "Accuracy": "5",
+            "Damage": "2d+4",
+            "Evasion": "3",
+            "Defense": "5",
+            "HP": "24",
+            "MP": "6",
+            "Fort": "5",
+            "Will": "4"
+          },
+          {
+            "Level": "4",
+            "F Style": "Tail",
+            "Accuracy": "6",
+            "Damage": "2d+5",
+            "Evasion": "4",
+            "Defense": "6",
+            "HP": "28",
+            "MP": "7",
+            "Fort": "6",
+            "Will": "5"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/dowles",
+        "sources": [
+          "mounts/dowles#L5"
+        ],
+        "tableCaption": "Dowles",
+        "iconSlug": "dowles"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188483,
+    "modifiedTime": 1793722886731,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!6lwYFilOIpNtN755"
+}

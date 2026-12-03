@@ -1,0 +1,28 @@
+{
+  "_id": "WROEDcqK6LyBT4dI",
+  "name": "Level 14",
+  "type": "Actor",
+  "folder": "flxEJujsaxnXNPnz",
+  "sorting": "m",
+  "sort": 1400000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Mythical Beasts/Level 14",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402506,
+    "modifiedTime": 1794186402506,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!WROEDcqK6LyBT4dI"
+}

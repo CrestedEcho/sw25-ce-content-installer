@@ -1,0 +1,70 @@
+{
+  "_id": "Y6JhOjbyLHPR7YXq",
+  "name": "Healing with Herbs and Potions",
+  "folder": "K0LZu11KK0FqBv4O",
+  "sort": 2000,
+  "pages": [
+    {
+      "_id": "0CUGKjycYlBHR67S",
+      "name": "Healing with Herbs and Potions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 293</em></p>\n<h2>Herbs</h2>\n<ul><li>Applying a herb takes <strong>10 minutes</strong> of the healer's time. The patient can do other things meanwhile, such as looting.</li><li>Healing = herb power roll + the healer's <strong>Ranger level + Dex modifier</strong>.</li><li>Herb effects count as poison type.</li></ul>\n<table><thead><tr><th>Herb</th><th>Price</th><th>Restores</th></tr></thead><tbody><tr><td>Lifegrass</td><td>30G</td><td>Power 10 HP</td></tr><tr><td>Magic Herb</td><td>100G</td><td>Power 0 MP</td></tr></tbody></table>\n<h2>Potions</h2>\n<ul><li>You drink a potion as a <strong>Major Action</strong>. HP and MP potions add the <strong>Ranger level + Int modifier</strong> of the drinker, or of a Ranger helping them (helping isn't possible in combat).</li><li>Potions marked \"can be sprinkled\" can be poured on someone with Range: Touch as a Major Action, even in combat.</li><li>Potion effects count as poison type.</li></ul>\n<table><thead><tr><th>Potion</th><th>Price</th><th>Effect</th></tr></thead><tbody><tr><td>Healing Potion</td><td>100G</td><td>Power 20 HP</td></tr><tr><td>Healing Potion +1</td><td>200G</td><td>Power 20 HP, +1</td></tr><tr><td>Treat Potion</td><td>500G</td><td>Power 30 HP</td></tr><tr><td>Magic Perfume</td><td>600G</td><td>Restores MP (can be sprinkled)</td></tr><tr><td>Awake Potion</td><td>100G</td><td>As [Awaken] (can be sprinkled)</td></tr><tr><td>Antidote Potion</td><td>500G</td><td>Removes poison-type effects with Success Value ≤15</td></tr></tbody></table>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829176,
+        "modifiedTime": 1793203829176,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!Y6JhOjbyLHPR7YXq.0CUGKjycYlBHR67S"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "healing-items",
+      "chapter": "04-conditions-and-recovery",
+      "source": "Core Rulebook I",
+      "page": "293"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207901,
+    "modifiedTime": 1793203829176,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!Y6JhOjbyLHPR7YXq"
+}

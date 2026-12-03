@@ -1,0 +1,151 @@
+{
+  "_id": "ASA5PEAwO4BRW1E3",
+  "name": "Advanced Sidecar",
+  "type": "item",
+  "img": "assets/sw25-content/items/sidecar.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Price:</strong> 15,000G/1,500G<br><strong>Purchase / rental:</strong> 15000G / 1500G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 7<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>None</td><td>None Reputation: 14</td><td>None Number of Sections Required: 1</td><td>-5</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>7</td><td>None (Sidecar)</td><td>-</td><td>-</td><td>10</td><td>10</td><td>90</td><td>-</td><td>11</td><td>11</td></tr></table><p>This is an Additional Section of high quality, performance, and endurance, added to the side of a Manabike. It has enough space for one character to sit and ride and can be used to add additional armaments to the Mount.</p><p><small>Source: SW2.5 wiki mounts/advanced-sidecar - Advanced Sidecar (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 15000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Vehicle/Attachment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "advanced-sidecar",
+      "key": "mounts/vehicle-attachment/advanced-sidecar",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sidecar",
+        "path": "assets/sw25-content/items/sidecar.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/vehicle-attachment/advanced-sidecar",
+        "name": "Advanced Sidecar",
+        "category": "mounts",
+        "subcategory": "vehicle/attachment",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 7",
+        "price": {
+          "raw": "15,000G/1,500G",
+          "value": 15000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 15000,
+          "rental": 1500
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "None",
+          "Language": "None Reputation: 14",
+          "Weak Point": "None Number of Sections Required: 1",
+          "Movement Speed": "-5"
+        },
+        "levelTable": [
+          {
+            "Level": "7",
+            "F Style": "None (Sidecar)",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "10",
+            "Defense": "10",
+            "HP": "90",
+            "MP": "-",
+            "Fort": "11",
+            "Will": "11"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/advanced-sidecar",
+        "sources": [
+          "mounts/advanced-sidecar#L8"
+        ],
+        "tableCaption": "Advanced Sidecar",
+        "iconSlug": "sidecar",
+        "iconVariant": "advanced"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188476,
+    "modifiedTime": 1793722886728,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ASA5PEAwO4BRW1E3"
+}

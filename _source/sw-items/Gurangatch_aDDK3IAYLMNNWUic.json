@@ -1,0 +1,210 @@
+{
+  "_id": "aDDK3IAYLMNNWUic",
+  "name": "Gurangatch",
+  "type": "item",
+  "img": "assets/sw25-content/items/gurangatch.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Price:</strong> 55,000G/5,500G/2,500G<br><strong>Purchase / rental:</strong> 55000G / 5500G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 11 - 13<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Low</td><td>Five Senses (Darkvision)</td><td>Sea Animal, Sylvan</td><td>Earth Damage +3 pts.</td><td>20(Crawling)/40(Swimming)</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>11</td><td>Front Legs (Front)</td><td>14</td><td>2d+15</td><td>13</td><td>14</td><td>105</td><td>66</td><td>14</td><td>13</td></tr><tr><td></td><td>Tail (Back)</td><td>13</td><td>2d+12</td><td>14</td><td>10</td><td>92</td><td>23</td><td>-</td><td>-</td></tr><tr><td>12</td><td>Front Legs (Front)</td><td>15</td><td>2d+16</td><td>15</td><td>15</td><td>118</td><td>73</td><td>15</td><td>15</td></tr><tr><td></td><td>Tail (Back)</td><td>15</td><td>2d+13</td><td>15</td><td>11</td><td>101</td><td>28</td><td>-</td><td>-</td></tr><tr><td>13</td><td>Front Legs (Front)</td><td>17</td><td>2d+18</td><td>16</td><td>16</td><td>131</td><td>80</td><td>17</td><td>16</td></tr><tr><td></td><td>Tail (Back)</td><td>16</td><td>2d+15</td><td>17</td><td>12</td><td>110</td><td>38</td><td>-</td><td>-</td></tr></table><p>The Gurangatch is a mythical beast that inhabits both the sea and rivers. It has the upper half of a crocodile and the lower half of a fish. It roams over a large territory and violently attacks those it perceives as violating its domain. However, it is neutral towards those it deems neither enemies nor prey and not interested in unnecessary prey. The Rider's Guild takes advantage of this and breeds Gurangatches that cooperate with Humanoids.</p><p>Their combat abilities are remarkable, and they can use various useful spells, especially in water and underwater battles.</p><p>For the monster version of this creature, see Gurangatch.</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 55000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "gurangatch",
+      "key": "mounts/creature-mount/gurangatch",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "gurangatch",
+        "path": "assets/sw25-content/items/gurangatch.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/gurangatch",
+        "name": "Gurangatch",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 11 - 13",
+        "price": {
+          "raw": "55,000G/5,500G/2,500G",
+          "value": 55000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 55000,
+          "rental": 5500,
+          "other": [
+            "2,500G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Low",
+          "Perception": "Five Senses (Darkvision)",
+          "Language": "Sea Animal, Sylvan",
+          "Weak Point": "Earth Damage +3 pts.",
+          "Movement Speed": "20(Crawling)/40(Swimming)"
+        },
+        "levelTable": [
+          {
+            "Level": "11",
+            "F Style (section)": "Front Legs (Front)",
+            "Accuracy": "14",
+            "Damage": "2d+15",
+            "Evasion": "13",
+            "Defense": "14",
+            "HP": "105",
+            "MP": "66",
+            "Fort": "14",
+            "Will": "13"
+          },
+          {
+            "F Style (section)": "Tail (Back)",
+            "Accuracy": "13",
+            "Damage": "2d+12",
+            "Evasion": "14",
+            "Defense": "10",
+            "HP": "92",
+            "MP": "23",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "12",
+            "F Style (section)": "Front Legs (Front)",
+            "Accuracy": "15",
+            "Damage": "2d+16",
+            "Evasion": "15",
+            "Defense": "15",
+            "HP": "118",
+            "MP": "73",
+            "Fort": "15",
+            "Will": "15"
+          },
+          {
+            "F Style (section)": "Tail (Back)",
+            "Accuracy": "15",
+            "Damage": "2d+13",
+            "Evasion": "15",
+            "Defense": "11",
+            "HP": "101",
+            "MP": "28",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "13",
+            "F Style (section)": "Front Legs (Front)",
+            "Accuracy": "17",
+            "Damage": "2d+18",
+            "Evasion": "16",
+            "Defense": "16",
+            "HP": "131",
+            "MP": "80",
+            "Fort": "17",
+            "Will": "16"
+          },
+          {
+            "F Style (section)": "Tail (Back)",
+            "Accuracy": "16",
+            "Damage": "2d+15",
+            "Evasion": "17",
+            "Defense": "12",
+            "HP": "110",
+            "MP": "38",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L236"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "gurangatch"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188479,
+    "modifiedTime": 1793722886729,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!aDDK3IAYLMNNWUic"
+}

@@ -1,0 +1,167 @@
+{
+  "_id": "sdcFZLdBr4xQQbpj",
+  "name": "Blade Killer",
+  "type": "armor",
+  "img": "assets/sw25-content/items/blade-killer.webp",
+  "folder": "4w8k9DSnrSt2wdcJ",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can be used as a weapon, data below</p><p><strong>Price:</strong> 7,300<br><strong>Rank:</strong> S<br><strong>Equip:</strong> shield</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>22</td><td>-</td><td>4/2</td></tr></table><table><tr><th>stats</th><th>altModes</th><th>notes</th><th>line</th></tr><tr><td>{'Stance': '2H', 'Min STR': '22', 'Acc.': '+1', 'Power': '42', 'Crit': '⑫', \"Add'l Dmg\": '-', 'powerTable': ['4', '6', '7', '7', '9', '10', '11', '12', '13', '13']}</td><td>[]</td><td></td><td>88</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - S-Rank Shields (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 7300,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "shield",
+    "rank": "S",
+    "reqstr": 22,
+    "dodge": 0,
+    "pp": 4,
+    "mpp": 0,
+    "overview": "Can be used as a weapon, data below",
+    "isMagicitem": false,
+    "info": {
+      "category": "Shield",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "usage": "1H"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "blade-killer",
+      "key": "shields/shield/blade-killer",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "blade-killer",
+        "path": "assets/sw25-content/items/blade-killer.webp",
+        "fallback": "assets/sw25-content/items/_cat-shields.webp"
+      },
+      "data": {
+        "id": "shields/shield/blade-killer",
+        "name": "Blade Killer",
+        "category": "shields",
+        "subcategory": "shield",
+        "equipSlot": "shield",
+        "classRestriction": "any",
+        "rank": "S",
+        "price": {
+          "raw": "7,300",
+          "value": 7300,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H",
+          "Min STR": "22",
+          "Evasion": "-",
+          "Defense": "4/2"
+        },
+        "weaponData": [
+          {
+            "stats": {
+              "Stance": "2H",
+              "Min STR": "22",
+              "Acc": {
+                "": "+1"
+              },
+              "Power": "42",
+              "Crit": "⑫",
+              "Add'l Dmg": "-",
+              "powerTable": [
+                "4",
+                "6",
+                "7",
+                "7",
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "13"
+              ]
+            },
+            "altModes": [],
+            "notes": "",
+            "line": 88
+          }
+        ],
+        "notes": "Can be used as a weapon, data below",
+        "innate": false,
+        "sourcePage": "shields/shields",
+        "sources": [
+          "shields/shields#L79"
+        ],
+        "tableCaption": "S-Rank Shields",
+        "iconSlug": "blade-killer"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183110,
+    "modifiedTime": 1793722877477,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!sdcFZLdBr4xQQbpj"
+}

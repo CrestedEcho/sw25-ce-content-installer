@@ -1,0 +1,846 @@
+{
+  "_id": "pognpcRujWLeEDbm",
+  "name": "Abyss Marchers",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/abyss-marchers-portrait.webp",
+  "prototypeToken": {
+    "name": "Abyss Marchers",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/abyss-marchers-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "qyZ6OHFYGzBdUbAd",
+      "name": "Abyss Shard, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G).</p><p>Dropped by: Diablo Cadet (Human Form).</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": ""
+          },
+          "monsterLoot": {
+            "key": "abyss-shard-200g-none",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.ZQpfTxtHRc6PedYt",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405530,
+        "modifiedTime": 1794186405530,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pognpcRujWLeEDbm.qyZ6OHFYGzBdUbAd"
+    },
+    {
+      "_id": "ur4bJXeZriG9Tcjx",
+      "name": "Artifacts of the Dead, 500G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (500G, material card White A).</p><p>Dropped by: Abyss Corpse, Abyss Marchers, Cure Kagner</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "500",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "White A"
+          },
+          "monsterLoot": {
+            "key": "artifacts-of-the-dead-500g-white-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.lth3Ppmxb4USEVJT",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405530,
+        "modifiedTime": 1794186405530,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pognpcRujWLeEDbm.ur4bJXeZriG9Tcjx"
+    },
+    {
+      "_id": "9HaqxeDI9nH0lrVN",
+      "name": "Valuable Heirloom, 1000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1000G, material card Gold White S).</p><p>Dropped by: Abyss Marchers</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold White S"
+          },
+          "monsterLoot": {
+            "key": "valuable-heirloom-1000g-gold-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.GirowDHWD0yPWrlW",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405530,
+        "modifiedTime": 1794186405530,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pognpcRujWLeEDbm.9HaqxeDI9nH0lrVN"
+    },
+    {
+      "_id": "vajyy9FtFdT90ys4",
+      "name": "Gorgeous Heirloom, 6000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (6000G, material card Gold White S).</p><p>Dropped by: Abyss Marchers</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "6000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold White S"
+          },
+          "monsterLoot": {
+            "key": "gorgeous-heirloom-6000g-gold-white-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.nrx9pUXzoPu7WXd2",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405530,
+        "modifiedTime": 1794186405530,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!pognpcRujWLeEDbm.vajyy9FtFdT90ys4"
+    }
+  ],
+  "effects": [],
+  "folder": "3bWEU4TcznCyiuJb",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 14,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 14,
+      "reputation": 17,
+      "weakness": 23,
+      "weakPoint": "HP Recovery Damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 19,
+      "movement": {
+        "ground": 12,
+        "groundMode": "Many Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 18,
+        "fixed": 25
+      },
+      "willpower": {
+        "value": 18,
+        "fixed": 25
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Arm",
+          "count": 1,
+          "accuracy": {
+            "value": 17,
+            "fixed": 24
+          },
+          "damage": "2d+16",
+          "evasion": {
+            "value": 14,
+            "fixed": 21
+          },
+          "defense": 4,
+          "hp": 140,
+          "hpValue": null,
+          "mp": 40,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Arm",
+      "uniqueSkills": [
+        {
+          "name": "Swarm Advance",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This monster is not affected by movement blocking and can leave the skirmish area without requiring a withdraw action.</p><p>It cannot be targeted by Throw or similar effects.</p><p>Cannot be affected by effects other than damage that target \"1 Character.\" It cannot be affected by \"target: 1 Character X\" effects.</p><p>When targeted by \"target: 1 Entire Character\" effects, it can automatically gain immunity by spending 1d HP points. This can be decided after resistance checks are performed.</p><p>When targeted by weapon attacks or effects that deal damage with \"Target: 1 Character\", it can automatically nullify them by spending \"1d\" HP points. This can be decided after calculating the applied damage.</p><p>When affected by wide-area effects with maximum target numbers or becoming the target of damage, it automatically becomes the target while all other characters in the area are removed from targeting. Combat Feat [Magic Control] and similar effects are nullified. If multiple characters with the [◯Swarm Advance] ability exist in the area, only one character is randomly selected to receive the effect.</p><p>When affected with \"Area: Line\" effects, applied damage is halved (rounded up) (quarter damage if succeeded on \"Resistance: Half\"). However, even if not selected as a target, it automatically gets caught in the effect.</p>"
+        },
+        {
+          "name": "Gloomy Chant",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": {
+            "value": 17,
+            "fixed": 24
+          },
+          "resist": "Mndres",
+          "resistResult": "halving",
+          "description": "<p>This effect triggers automatically once at the start of this monster's turn. Within \"Range: Caster,\" it sings a cursed hymn to \"Range: All Areas (50m radius) / All\", dealing magical damage to HP and MP. The damage is 2d+4 points inside the Shallow Abyss and 2d points outside of the Shallow.</p><p>Additionally, targets who fail their resistance check suffer a -1 penalty to all skill checks for the next 10 seconds (1 round), that is until this monster's turn comes again.</p><p>This effect and damage are of the psychic type. Furthermore, characters classified as \"Undead\" are immune to this effect and damage.</p>"
+        },
+        {
+          "name": "Simultaneous Attack",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Makes a melee attack against any number of characters in the same skirmish.</p>"
+        },
+        {
+          "name": "Breakthrough",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 16,
+            "fixed": 23
+          },
+          "resist": "Dodge",
+          "resistResult": "disappear",
+          "description": "<p>With \"Range/Area: 1(12m) / Breakthrough\", deals 2d+16 points of physical damage to the target and knocks them prone (note that this effect can be used even in a melee due to the [◯Swarm Advance] ability).</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Abyss Shard x 1d",
+          "price": 200,
+          "materialCard": "",
+          "uuid": "Compendium.world.sw-monster-loot.Item.ZQpfTxtHRc6PedYt"
+        },
+        {
+          "roll": "2-7",
+          "min": 2,
+          "max": 7,
+          "always": false,
+          "item": "Artifacts of the Dead",
+          "price": 500,
+          "materialCard": "White A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.lth3Ppmxb4USEVJT"
+        },
+        {
+          "roll": "9-11",
+          "min": 9,
+          "max": 11,
+          "always": false,
+          "item": "Valuable Heirloom",
+          "price": 1000,
+          "materialCard": "Gold White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.GirowDHWD0yPWrlW"
+        },
+        {
+          "roll": "12+",
+          "min": 12,
+          "max": null,
+          "always": false,
+          "item": "Gorgeous Heirloom",
+          "price": 6000,
+          "materialCard": "Gold White S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.nrx9pUXzoPu7WXd2"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Abyss Marchers are a funeral procession mourning the dead who were swallowed by the Shallow Abyss and became contaminated by the Abyss, turning them into the dead themselves.</p><p>They constantly lament both the original dead and themselves, finding solace in gloomy hymns. They continue their endless march, harboring resentment towards everything they encounter, especially envying the living.</p><p>While they are typically only encountered within a Shallow, if they were to emerge outside, it would surely cause great chaos.</p>",
+      "source": "Wiki: Abyss Marchers. AB, p. 101",
+      "monsterType": "Undead",
+      "intelligence": "Low",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [
+        "Trade common"
+      ],
+      "habitat": [
+        "Shallows"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 12
+    },
+    "description": "<p>Abyss Marchers are a funeral procession mourning the dead who were swallowed by the Shallow Abyss and became contaminated by the Abyss, turning them into the dead themselves.</p><p>They constantly lament both the original dead and themselves, finding solace in gloomy hymns. They continue their endless march, harboring resentment towards everything they encounter, especially envying the living.</p><p>While they are typically only encountered within a Shallow, if they were to emerge outside, it would surely cause great chaos.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "abyss-marchers",
+      "data": {
+        "slug": "abyss-marchers",
+        "name": "Abyss Marchers",
+        "type": "monster",
+        "level": 14,
+        "baseSlug": "abyss-marchers",
+        "variant": null,
+        "category": "Undead",
+        "sourceFile": "abyss-marchers.md",
+        "portrait": "abyss-marchers-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186405530,
+    "modifiedTime": 1794186405546,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!pognpcRujWLeEDbm"
+}

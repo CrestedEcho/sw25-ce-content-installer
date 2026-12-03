@@ -1,0 +1,174 @@
+{
+  "_id": "0ZVSbdkC7jLPDsGB",
+  "name": "Dondowles",
+  "type": "item",
+  "img": "assets/sw25-content/items/dondowles.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Price:</strong> 9,000G/900G<br><strong>Purchase / rental:</strong> 9000G / 900G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 5 - 7<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Magic Damage +2 pts.</td><td>20/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>5</td><td>Tail</td><td>8</td><td>2d+8</td><td>5</td><td>8</td><td>39</td><td>10</td><td>8</td><td>6</td></tr><tr><td>6</td><td>Tail</td><td>9</td><td>2d+9</td><td>6</td><td>9</td><td>45</td><td>12</td><td>9</td><td>8</td></tr><tr><td>7</td><td>Tail</td><td>10</td><td>2d+10</td><td>7</td><td>10</td><td>51</td><td>14</td><td>10</td><td>9</td></tr></table><p>Dowles are by nature quiet, but some have extremely powerful lungs, which they can use to exhale air and damage enemies. These are called Dondowles.</p><p><small>Source: SW2.5 wiki mounts/dondowles - Dondowles (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 9000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dondowles",
+      "key": "mounts/creature-mount/dondowles",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "dondowles",
+        "path": "assets/sw25-content/items/dondowles.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/dondowles",
+        "name": "Dondowles",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 5 - 7",
+        "price": {
+          "raw": "9,000G/900G",
+          "value": 9000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 9000,
+          "rental": 900
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "20/-"
+        },
+        "levelTable": [
+          {
+            "Level": "5",
+            "F Style": "Tail",
+            "Accuracy": "8",
+            "Damage": "2d+8",
+            "Evasion": "5",
+            "Defense": "8",
+            "HP": "39",
+            "MP": "10",
+            "Fort": "8",
+            "Will": "6"
+          },
+          {
+            "Level": "6",
+            "F Style": "Tail",
+            "Accuracy": "9",
+            "Damage": "2d+9",
+            "Evasion": "6",
+            "Defense": "9",
+            "HP": "45",
+            "MP": "12",
+            "Fort": "9",
+            "Will": "8"
+          },
+          {
+            "Level": "7",
+            "F Style": "Tail",
+            "Accuracy": "10",
+            "Damage": "2d+10",
+            "Evasion": "7",
+            "Defense": "10",
+            "HP": "51",
+            "MP": "14",
+            "Fort": "10",
+            "Will": "9"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/dondowles",
+        "sources": [
+          "mounts/dondowles#L5"
+        ],
+        "tableCaption": "Dondowles",
+        "iconSlug": "dondowles"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188483,
+    "modifiedTime": 1793722886731,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!0ZVSbdkC7jLPDsGB"
+}

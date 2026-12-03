@@ -1,0 +1,28 @@
+{
+  "_id": "NsjRc0HTkaIy0DN0",
+  "name": "Mount Barding and Armaments",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 1600000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Mount Barding and Armaments",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716148976,
+    "modifiedTime": 1795421052305,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!NsjRc0HTkaIy0DN0"
+}

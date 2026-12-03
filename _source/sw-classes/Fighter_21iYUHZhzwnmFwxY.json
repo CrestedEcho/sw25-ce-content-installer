@@ -1,0 +1,82 @@
+{
+  "_id": "21iYUHZhzwnmFwxY",
+  "name": "Fighter",
+  "flags": {
+    "sw25-ce": {
+      "slug": "fighter",
+      "data": {
+        "slug": "fighter",
+        "name": "Fighter",
+        "type": "skill",
+        "category": "major",
+        "tier": "warrior",
+        "exptable": "A",
+        "source": "Wiki: Fighter (Major). CR I p. 87; ET p. 18",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "none",
+          "shield": "none"
+        },
+        "classSkills": [
+          {
+            "check": "accuracy",
+            "limit": [
+              "melee",
+              "thrown"
+            ]
+          },
+          {
+            "check": "evasion"
+          }
+        ],
+        "description": "A warrior who stands on the frontline, fighting enemies with weapons. Provided that you meet the Minimum Strength and Rank proficiency, you can wield almost every melee and thrown weapon, with no particular limitations on armor or shields.",
+        "rules": [],
+        "autoFeats": [],
+        "todo": "Base: class level is added to damage as Extra Damage when attacking with this class (sheet already does this, no rule).",
+        "exptableSource": "CR I p188: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>A warrior who stands on the frontline, fighting enemies with weapons. Provided that you meet the Minimum Strength and Rank proficiency, you can wield almost every melee and thrown weapon, with no particular limitations on armor or shields.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "fighterskill",
+    "skillmod": 0,
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [],
+    "dedicated": false
+  },
+  "effects": [],
+  "folder": "NL4T3dVs1iY3A7jZ",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.28-release",
+    "createdTime": 1792906150393,
+    "modifiedTime": 1795998346786,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!21iYUHZhzwnmFwxY"
+}

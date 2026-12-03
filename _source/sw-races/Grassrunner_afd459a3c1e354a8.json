@@ -1,0 +1,85 @@
+{
+  "_id": "afd459a3c1e354a8",
+  "name": "Grassrunner",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Grassrunners are small Humanoids traveling through the steppes, well-known as cheerful and active wanderers. For some reason, they have an inherent ability that makes them less responsive to mana (the source of magic). Because of this, they are not very interested in magic. Where they come from and how they came to Raxia is a mystery. As they keep no records, their true origins remain shrouded. Grassrunner remains have been found near Daemons in underground labyrinths or in Shallow Abysses on rare occasions, which has sparked discussion about whether they come from another world. Even when fully grown, they can easily be mistaken for Human children. Regardless, they reach physical maturity at the age of 15, and their lifespan is said to be about 200 years. In many cases, curiosity ends their life before reaching old age.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 1d, D 2d+6, E 1d, F 2d+6 (the player rolls each score)<br><strong>Starting languages:</strong> Grassrunners can speak, read and write Grassrunner and Trade Common.<br><strong>Restricted classes:</strong> None; note, however, that many classes require MP, which for Grassrunners can only be provided via mako stones.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.7aa57c308e971619]{Mana Interference}, @UUID[Compendium.world.sw-races.Item.8970bdbec6bb01cf]{Natural Communication}, @UUID[Compendium.world.sw-races.Item.f1eb11fe472943bc]{Mana Interference (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.5efb4322967cced5]{Mana Interference (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR II, pp. 27 &amp; 268; AR, p. 46 &amp; 81; AR, p. 47 &amp; 81</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR II, pp. 27 & 268; AR, p. 46 & 81; AR, p. 47 & 81",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "2d+6",
+      "int": "1d",
+      "mnd": "2d+6"
+    },
+    "languages": "Grassrunners can speak, read and write Grassrunner and Trade Common.",
+    "restricted": "None; note, however, that many classes require MP, which for Grassrunners can only be provided via mako stones.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.7aa57c308e971619",
+        "name": "Mana Interference",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.8970bdbec6bb01cf",
+        "name": "Natural Communication",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.f1eb11fe472943bc",
+        "name": "Mana Interference (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.5efb4322967cced5",
+        "name": "Mana Interference (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Grassrunners are small Humanoids traveling through the steppes, well-known as cheerful and active wanderers. For some reason, they have an inherent ability that makes them less responsive to mana (the source of magic). Because of this, they are not very interested in magic. Where they come from and how they came to Raxia is a mystery. As they keep no records, their true origins remain shrouded. Grassrunner remains have been found near Daemons in underground labyrinths or in Shallow Abysses on rare occasions, which has sparked discussion about whether they come from another world. Even when fully grown, they can easily be mistaken for Human children. Regardless, they reach physical maturity at the age of 15, and their lifespan is said to be about 200 years. In many cases, curiosity ends their life before reaching old age.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/grassrunner-m.webp",
+      "female": "assets/sw25-content/races/grassrunner-f.webp",
+      "f": "assets/sw25-content/races/grassrunner-f.webp",
+      "m": "assets/sw25-content/races/grassrunner-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "grassrunner",
+      "key": "races-v1/grassrunner",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "grassrunner",
+        "kind": "race",
+        "baseRace": "grassrunner",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!afd459a3c1e354a8"
+}

@@ -1,0 +1,163 @@
+{
+  "_id": "uEBu5j1SsPYlen7W",
+  "name": "Rescue Grass",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/rescue-grass.webp",
+  "folder": "bKEhTtm5G1GVi5cN",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Restores Power 50 HP</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>-</td><td>50</td><td>None</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>-</td><td>4</td><td>6</td><td>8</td><td>10</td><td>10</td><td>12</td><td>12</td><td>13</td><td>15</td><td>15</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Herbs (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "herb",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 50,
+    "cvalue": 13,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Restores Power 50 HP",
+    "isMagicitem": false,
+    "info": {
+      "category": "Herb",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "dmod": 0,
+    "pt3": 4,
+    "pt4": 6,
+    "pt5": 8,
+    "pt6": 10,
+    "pt7": 10,
+    "pt8": 12,
+    "pt9": 12,
+    "pt10": 13,
+    "pt11": 15,
+    "pt12": 15
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "rescue-grass",
+      "key": "consumables/herb/rescue-grass",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "rescue-grass",
+        "path": "assets/sw25-content/items/rescue-grass.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/herb/rescue-grass",
+        "name": "Rescue Grass",
+        "category": "consumables",
+        "subcategory": "herb",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-",
+          "Power": "50",
+          "Crit": "None",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "4",
+            "6",
+            "8",
+            "10",
+            "10",
+            "12",
+            "12",
+            "13",
+            "15",
+            "15"
+          ]
+        },
+        "notes": "Restores Power 50 HP",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L5"
+        ],
+        "tableCaption": "Herbs",
+        "iconSlug": "rescue-grass"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181146,
+    "modifiedTime": 1793722872572,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!uEBu5j1SsPYlen7W"
+}

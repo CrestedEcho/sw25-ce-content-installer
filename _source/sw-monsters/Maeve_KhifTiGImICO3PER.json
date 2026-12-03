@@ -1,0 +1,472 @@
+{
+  "_id": "KhifTiGImICO3PER",
+  "name": "Maeve",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/maeve-portrait.webp",
+  "prototypeToken": {
+    "name": "Maeve",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/maeve-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": "Ot9VAhfSkUZuSN9e",
+  "sort": 3000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 17,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 17,
+      "reputation": 20,
+      "weakness": 23,
+      "weakPoint": "accuracy +1",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 25,
+      "movement": {
+        "ground": 15,
+        "groundMode": "",
+        "other": 15,
+        "otherMode": "Flying"
+      },
+      "fortitude": {
+        "value": 23,
+        "fixed": 30
+      },
+      "willpower": {
+        "value": 23,
+        "fixed": 30
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Upper Body (Fists)",
+          "count": 1,
+          "accuracy": {
+            "value": 23,
+            "fixed": 30
+          },
+          "damage": "2d+18",
+          "evasion": {
+            "value": 22,
+            "fixed": 29
+          },
+          "defense": 18,
+          "hp": 131,
+          "hpValue": null,
+          "mp": 135,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Lower Body (Kick)",
+          "count": 1,
+          "accuracy": {
+            "value": 23,
+            "fixed": 30
+          },
+          "damage": "2d+18",
+          "evasion": {
+            "value": 22,
+            "fixed": 29
+          },
+          "defense": 18,
+          "hp": 140,
+          "hpValue": null,
+          "mp": 110,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 2,
+      "coreParts": "Upper Body (Fists)",
+      "uniqueSkills": [
+        {
+          "name": "Type: Dark/Magic Power 24 (31)",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Only the Upper Body section can cast spells.</p>"
+        },
+        {
+          "name": "Flight",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They receive a +1 bonus to Accuracy and Evasion only for melee attacks.</p>"
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "passive",
+            "declared",
+            "major"
+          ],
+          "part": "Upper Body (Fists)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use the Combat Feats [Multi-Action], [Targeting], [Magic Convergence], [Magic Control], [Hawk Eye], [Wordbreak], and [Rune Master].</p>"
+        },
+        {
+          "name": "Veil of Darkness",
+          "tags": [
+            "minor"
+          ],
+          "part": "Upper Body (Fists)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Maeve's Robe can absorb damage using mana and absorb mana of others.</p><p>When the Upper Body section receives physical or magical damage, applied damage can be split to HP and MP.</p><p>If the Upper Body section deals physical damage to another character, it is applied to MP.</p><p>This effect lasts for 10 seconds (1 round).</p>"
+        },
+        {
+          "name": "Cocoon of Darkness",
+          "tags": [
+            "major"
+          ],
+          "part": "Upper Body (Fists)",
+          "check": null,
+          "resist": null,
+          "resistResult": "decide",
+          "description": "<p>This skill creates a giant cocoon of darkness and makes it burst. It inflicts magic damage within \"Range: Caster\" to the \"Target: All Areas (Radius 30m)/All\", and its damage is equal to the maximum MP value of the target minus the current MP value.</p><p>This ability cannot be used on consecutive turns. Also, when Maeve uses this ability, it costs 30 MP to the Upper Body.</p>"
+        },
+        {
+          "name": "Realm of Darkness",
+          "tags": [
+            "passive"
+          ],
+          "part": "Lower Body (Kick)",
+          "check": {
+            "value": 23,
+            "fixed": 30
+          },
+          "resist": "Mndres",
+          "resistResult": "halving",
+          "description": "<p>The surrounding area around Maeve is covered with darkness.</p><p>All characters in the same skirmish area as Maeve need to do a Willpower save at the end of their turn, losing 10 MP if they fail.</p><p>This effect is treated as Psychic type.</p>"
+        },
+        {
+          "name": "Attack Obstacle = Impossible • +4",
+          "tags": [
+            "passive"
+          ],
+          "part": "Lower Body (Kick)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Maeve's enormous size hinders attack.</p><p>The Upper Body cannot be attacked in melee. Against any ranged attacks, Head receives a +4 bonus to Evasion checks.</p><p>This effect disappears when the Lower Body falls to 0 HP or lower.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Maeve appears as an old woman with pale skin and a black cloak. She doesn't have a particular preferred habitat and lives alone in impoverished places with rich histories.</p><p>She delights in creating feelings of dread and fear in everyone she meets, and is associated with gloom.</p><p>Maeve's appearance sometimes leads people to mistake her for an Undead or Daemon, but it will show its sympathy to those who mistake her.</p>",
+      "source": "Wiki: Maeve. Monstrous Lore p. 199",
+      "monsterType": "Fairy",
+      "intelligence": "High",
+      "perception": "Five senses",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [
+        "Sylvan"
+      ],
+      "habitat": [
+        "Various"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 15
+    },
+    "description": "<p>Maeve appears as an old woman with pale skin and a black cloak. She doesn't have a particular preferred habitat and lives alone in impoverished places with rich histories.</p><p>She delights in creating feelings of dread and fear in everyone she meets, and is associated with gloom.</p><p>Maeve's appearance sometimes leads people to mistake her for an Undead or Daemon, but it will show its sympathy to those who mistake her.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "maeve",
+      "data": {
+        "slug": "maeve",
+        "name": "Maeve",
+        "type": "monster",
+        "level": 17,
+        "baseSlug": "maeve",
+        "variant": null,
+        "category": "Fairies",
+        "sourceFile": "maeve.md",
+        "portrait": "maeve-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403972,
+    "modifiedTime": 1794186404016,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!KhifTiGImICO3PER"
+}

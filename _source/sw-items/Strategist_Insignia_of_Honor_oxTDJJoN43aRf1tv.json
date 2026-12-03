@@ -1,0 +1,137 @@
+{
+  "_id": "oxTDJJoN43aRf1tv",
+  "name": "Strategist Insignia of Honor",
+  "type": "item",
+  "img": "assets/sw25-content/items/strategist-insignia-of-honor.webp",
+  "folder": "CdXk4Ex5A8bFVlgW",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Insignia which accumulates Edge (Details below)</p><p><strong>Price:</strong> 20,000 + 100 reputation<br><strong>Class:</strong> Tactician<br><strong>Equip:</strong> equip:Head, Neck, Back, R Hand, L Hand, Waist<br><strong>Appearance:</strong> A palm-sized badge with a gorgeous design<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12</p><table><tr><th>Stance</th></tr><tr><td>Head, Neck, Back, R Hand, L Hand, Waist</td></tr></table><p>This item has the abilities of a Strategist Insignia.</p><p>Once per combat, a Tactician with a Strategist Insignia of Honor can accumulate 2 points of Edge with a Minor Action if two or more of their allies are affected by a Rank 5 Stratagem created by the wearer.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 20000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Insignia which accumulates Edge (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "12",
+      "shape": "A palm-sized badge with a gorgeous design",
+      "create": "Magitech Civilization"
+    },
+    "isHonoritem": true,
+    "honor": 100
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "strategist-insignia-of-honor",
+      "key": "other/class-specific-items/strategist-insignia-of-honor",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "strategist-insignia-of-honor",
+        "path": "assets/sw25-content/items/strategist-insignia-of-honor.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/strategist-insignia-of-honor",
+        "name": "Strategist Insignia of Honor",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:Head, Neck, Back, R Hand, L Hand, Waist",
+        "classRestriction": "Tactician",
+        "rank": null,
+        "price": {
+          "raw": "20,000 + 100 reputation",
+          "value": 20000,
+          "notForSale": false,
+          "reputation": 100
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "Head, Neck, Back, R Hand, L Hand, Waist"
+        },
+        "notes": "Insignia which accumulates Edge (Details below)",
+        "appearance": "A palm-sized badge with a gorgeous design",
+        "popularity": "12",
+        "itemClass": "Class-Specific Item",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L458"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "strategist-insignia-of-honor"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182295,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!oxTDJJoN43aRf1tv"
+}

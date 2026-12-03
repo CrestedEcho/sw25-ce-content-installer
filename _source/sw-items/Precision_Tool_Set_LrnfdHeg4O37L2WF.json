@@ -1,0 +1,134 @@
+{
+  "_id": "LrnfdHeg4O37L2WF",
+  "name": "Precision Tool Set",
+  "type": "item",
+  "img": "assets/sw25-content/items/precision-tool-set.webp",
+  "folder": "GwutVb76bK43aZtv",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Scout's Tools that add +1 to Scout Technique checks; breaks on automatic failure (Details below)</p><p><strong>Price:</strong> 2,500<br><strong>Class:</strong> Scout<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A small box containing fine tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A set of precision-made tools or items that can be used as Scout's Tools, granting a +1 bonus when performing a Scout Technique check with them.</p><p>The very high precision of this product makes it fragile. If an automatic failure is rolled during use, they will break. However, the tools can still be used as general Scout's Tools by using the other tools in the set. There is no further disadvantage, even if another automatic failure occurs. 1,000 gamel is required to restore a damaged Precision Tool Set (regardless of the number of automatic failures).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2500,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Scout's Tools that add +1 to Scout Technique checks; breaks on automatic failure (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-specific Items",
+      "popularity": "0",
+      "shape": "A small box containing fine tools",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "precision-tool-set",
+      "key": "other/class-specific-items/precision-tool-set",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "precision-tool-set",
+        "path": "assets/sw25-content/items/precision-tool-set.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/precision-tool-set",
+        "name": "Precision Tool Set",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Scout",
+        "rank": null,
+        "price": {
+          "raw": "2,500",
+          "value": 2500,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Scout's Tools that add +1 to Scout Technique checks; breaks on automatic failure (Details below)",
+        "appearance": "A small box containing fine tools",
+        "popularity": "0",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L274"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "precision-tool-set"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182293,
+    "modifiedTime": 1793722875389,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!LrnfdHeg4O37L2WF"
+}

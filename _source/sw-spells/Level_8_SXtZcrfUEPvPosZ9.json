@@ -1,0 +1,27 @@
+{
+  "_id": "SXtZcrfUEPvPosZ9",
+  "name": "Level 8",
+  "type": "Item",
+  "folder": "TjnDZh5tiGSgKi6N",
+  "sorting": "m",
+  "sort": 800000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Abyssal Magic/Level 8"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909089718,
+    "modifiedTime": 1793192657868,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!SXtZcrfUEPvPosZ9"
+}

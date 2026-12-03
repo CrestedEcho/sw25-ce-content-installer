@@ -1,0 +1,135 @@
+{
+  "_id": "4rIgCJ6PXFmFhyjw",
+  "name": "Smoke Grapher",
+  "type": "item",
+  "img": "assets/sw25-content/items/smoke-grapher.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Reproduce short-duration images with smoke (Details below).</p><p><strong>Price:</strong> 1,700<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Thick-skinned pipe<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>The pipe allows the smoker to create the image they envision with the exhaled smoke. The images are not accompanied by color or sound, animation (if any) is limited to a repetition of about one minute, and the maximum size of the smoke cloud is about the size of a small room. It is evident that it is made of smoke and cannot be used to deceive others.</p><p>This smoke-induced image will persist indefinitely if nothing disturbs the air, but it is easily dispelled if the user wants to intentionally end the effect. The cloud can also be broken by air movement stronger than a gentle breeze.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1700,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Reproduce short-duration images with smoke (Details below).",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "Thick-skinned pipe",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "smoke-grapher",
+      "key": "other/adventure-tools/smoke-grapher",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "smoke-grapher",
+        "path": "assets/sw25-content/items/smoke-grapher.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/smoke-grapher",
+        "name": "Smoke Grapher",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,700",
+          "value": 1700,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Reproduce short-duration images with smoke (Details below).",
+        "appearance": "Thick-skinned pipe",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L351"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "smoke-grapher"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182285,
+    "modifiedTime": 1793722875384,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4rIgCJ6PXFmFhyjw"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "NnG77dRFcUfBicl2",
+  "name": "Grendal",
+  "flags": {
+    "sw25-ce": {
+      "slug": "grendal",
+      "rank": "ancient",
+      "data": {
+        "slug": "grendal",
+        "name": "Grendal",
+        "title": "Blazing Emperor",
+        "rank": "ancient",
+        "sword": "first",
+        "domain": "Blazing Emperor",
+        "holySymbol": "a sword encircled by a blazing fire",
+        "alignmentRaceNotes": "Believed to have created Dwarves and is worshipped by many of them.",
+        "sayings": [
+          "Flames forge iron. Hardship and adversity train people.",
+          "Fire is not only a destructive force. It is a force that warms and inspires change.",
+          "Be creative. Think. Savagery will keep you from victory."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Signature Torch",
+            "slug": "signature-torch",
+            "description": "Marks the target with a flame, Evasion -2",
+            "ref": "divine-grendal/signature-torch"
+          },
+          {
+            "level": 4,
+            "name": "Heat Weapon",
+            "slug": "heat-weapon",
+            "description": "Heats the caster's weapon to incredible temperatures, +2 damage",
+            "ref": "divine-grendal/heat-weapon"
+          },
+          {
+            "level": 7,
+            "name": "Burning Soul",
+            "slug": "burning-soul",
+            "description": "Covers the caster in a fiery shield",
+            "ref": "divine-grendal/burning-soul"
+          },
+          {
+            "level": 10,
+            "name": "Flame Burst",
+            "slug": "flame-burst",
+            "description": "Deals Power 30 damage",
+            "ref": "divine-grendal/flame-burst"
+          },
+          {
+            "level": 13,
+            "name": "Offensive Fire",
+            "slug": "offensive-fire",
+            "description": "Deals Power 90 damage",
+            "ref": "divine-grendal/offensive-fire"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p326. Rank/sword and spells: Magus Arts p111 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "CQ6Bqb3v03Ywp3nb",
+      "name": "Grendal",
+      "type": "text",
+      "text": {
+        "content": "<p>Blazing Emperor. Blazing Emperor. Holy symbol: a sword encircled by a blazing fire. Believed to have created Dwarves and is worshipped by many of them.</p><ul><li>Flames forge iron. Hardship and adversity train people.</li><li>Fire is not only a destructive force. It is a force that warms and inspires change.</li><li>Be creative. Think. Savagery will keep you from victory.</li></ul><p>Special spells: Lv2 Signature Torch, Lv4 Heat Weapon, Lv7 Burning Soul, Lv10 Flame Burst, Lv13 Offensive Fire</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821905,
+        "modifiedTime": 1793203821905,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NnG77dRFcUfBicl2.CQ6Bqb3v03Ywp3nb"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172006,
+    "modifiedTime": 1793203821905,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!NnG77dRFcUfBicl2"
+}

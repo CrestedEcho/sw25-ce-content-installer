@@ -1,0 +1,536 @@
+{
+  "_id": "dkrYQQoIdrAyOtfG",
+  "name": "Fallen Wizard (F)",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/fallen-wizard-f-portrait-f.webp",
+  "prototypeToken": {
+    "name": "Fallen Wizard (F)",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/fallen-wizard-f-portrait-f.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "1WmfmE6CVMGh0I8s",
+      "name": "Bag of Silver, 50G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (50G).</p><p>Dropped by: Goblin Lord, Fomor, Goblin High King, Dowi Fomor.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "50",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": ""
+          },
+          "monsterLoot": {
+            "key": "bag-of-silver-50g-none",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.sGVaQbaKnp1rnJ9L",
+            "bundle": "creatures-v1"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186404002,
+        "modifiedTime": 1794186404002,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!dkrYQQoIdrAyOtfG.1WmfmE6CVMGh0I8s"
+    }
+  ],
+  "effects": [],
+  "folder": "EC4DmmmwEpcg2cTx",
+  "sort": 9000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 3,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 3,
+      "reputation": 6,
+      "weakness": null,
+      "weakPoint": "None",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 11,
+      "movement": {
+        "ground": 14,
+        "groundMode": "",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 4,
+        "fixed": 11
+      },
+      "willpower": {
+        "value": 5,
+        "fixed": 12
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Weapon",
+          "count": 1,
+          "accuracy": {
+            "value": 3,
+            "fixed": 10
+          },
+          "damage": "2d+2",
+          "evasion": {
+            "value": 4,
+            "fixed": 11
+          },
+          "defense": 3,
+          "hp": 17,
+          "hpValue": null,
+          "mp": 23,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Weapon",
+      "uniqueSkills": [
+        {
+          "name": "Sword's Grace/Change Fate",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Once per day, they may choose to change the result of a Skill Check or Damage roll, by switching the faces of the rolled 2d to the opposite sides.</p>"
+        },
+        {
+          "name": "Magic (1 System) Level 3/Magic Power 5 (12)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Wizard has mastered one of the following: Truespeech Magic, Spiritualism Magic, Fairy Magic, Magitech, Nature Magic or Summoning Arts up to Level 3.</p>",
+          "magic": {
+            "school": null,
+            "level": 3,
+            "power": {
+              "value": 5,
+              "fixed": 12
+            }
+          }
+        },
+        {
+          "name": "Magical Aptitude",
+          "tags": [
+            "passive",
+            "declared"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Wizard has learned the Combat Feats [Targeting] and [Metamagic/Targets].</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-9",
+          "min": 2,
+          "max": 9,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "10+",
+          "min": 10,
+          "max": null,
+          "always": false,
+          "item": "Bag of Silver x 1d",
+          "price": 50,
+          "materialCard": "",
+          "uuid": "Compendium.world.sw-monster-loot.Item.sGVaQbaKnp1rnJ9L"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>Homebrew (F) variant: female Fallen Wizard. Pattern: caster (Magic Power +1, Accuracy −1). Everything else as Fallen Wizard.</p><p>A Humanoid magician who has lost sight of the true purpose of magic and uses their power for selfish gain. The GM should decide on their specific magic type in advance. If this monster appears in solo play, it should be treated as having learned Truespeech Magic, unless otherwise specified.</p>",
+      "source": "Wiki: Fallen Wizard. GR, Battle Mastery p. 152",
+      "monsterType": "Humanoid",
+      "intelligence": "Average",
+      "perception": "Five Senses",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [
+        "Trade Common",
+        "Regional Dialect",
+        "Learned Magic Language"
+      ],
+      "habitat": [
+        "Various"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 14
+    },
+    "description": "<p>Homebrew (F) variant: female Fallen Wizard. Pattern: caster (Magic Power +1, Accuracy −1). Everything else as Fallen Wizard.</p><p>A Humanoid magician who has lost sight of the true purpose of magic and uses their power for selfish gain. The GM should decide on their specific magic type in advance. If this monster appears in solo play, it should be treated as having learned Truespeech Magic, unless otherwise specified.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "fallen-wizard-f",
+      "data": {
+        "slug": "fallen-wizard-f",
+        "name": "Fallen Wizard (F)",
+        "type": "monster",
+        "level": 3,
+        "baseSlug": "fallen-wizard",
+        "variant": {
+          "kind": "F",
+          "pattern": "caster",
+          "change": "Magic Power +1, Accuracy −1"
+        },
+        "category": "Humanoids",
+        "sourceFile": "fallen-wizard.md",
+        "portrait": "fallen-wizard-f-portrait-f.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186404002,
+    "modifiedTime": 1794186404035,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!dkrYQQoIdrAyOtfG"
+}

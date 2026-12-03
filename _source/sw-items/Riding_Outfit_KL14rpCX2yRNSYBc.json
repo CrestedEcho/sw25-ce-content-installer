@@ -1,0 +1,130 @@
+{
+  "_id": "KL14rpCX2yRNSYBc",
+  "name": "Riding Outfit",
+  "type": "item",
+  "img": "assets/sw25-content/items/riding-outfit.webp",
+  "folder": "EsKbgpHZRaddEs3q",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Top and bottom included.</p><p><strong>Price:</strong> 100+<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Clothing (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Top and bottom included.",
+    "isMagicitem": false,
+    "info": {
+      "category": "Clothing",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "riding-outfit",
+      "key": "other/clothing/riding-outfit",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "riding-outfit",
+        "path": "assets/sw25-content/items/riding-outfit.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/clothing/riding-outfit",
+        "name": "Riding Outfit",
+        "category": "other",
+        "subcategory": "clothing",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100+",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Top and bottom included.",
+        "innate": false,
+        "sourcePage": "other/general-equipment-and-supplies",
+        "sources": [
+          "other/general-equipment-and-supplies#L64"
+        ],
+        "tableCaption": "Clothing",
+        "iconSlug": "riding-outfit"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183102,
+    "modifiedTime": 1793722877473,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!KL14rpCX2yRNSYBc"
+}

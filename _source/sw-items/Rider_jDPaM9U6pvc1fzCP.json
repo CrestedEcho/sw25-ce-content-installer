@@ -1,0 +1,28 @@
+{
+  "_id": "jDPaM9U6pvc1fzCP",
+  "name": "Rider",
+  "type": "Item",
+  "folder": "IJ5Aq1hBo3vRpBXT",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Mount Carry Items/Rider",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716147761,
+    "modifiedTime": 1793716147761,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!jDPaM9U6pvc1fzCP"
+}

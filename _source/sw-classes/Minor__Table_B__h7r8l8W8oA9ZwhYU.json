@@ -1,0 +1,27 @@
+{
+  "_id": "h7r8l8W8oA9ZwhYU",
+  "name": "Minor (Table B)",
+  "type": "Item",
+  "folder": "XIcvLBQqSkh1Cn2x",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Other Classes/Minor (Table B)"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909057465,
+    "modifiedTime": 1792909057465,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!h7r8l8W8oA9ZwhYU"
+}

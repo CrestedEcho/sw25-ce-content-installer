@@ -1,0 +1,123 @@
+{
+  "_id": "L7cu34QTVFrMCCTM",
+  "name": "Mirtabar",
+  "flags": {
+    "sw25-ce": {
+      "slug": "mirtabar",
+      "rank": "major",
+      "data": {
+        "slug": "mirtabar",
+        "name": "Mirtabar",
+        "title": "Divine Hand",
+        "rank": "major",
+        "sword": "third",
+        "domain": "Divine Hand",
+        "holySymbol": "a large key, often with a fist-shaped key head",
+        "alignmentRaceNotes": "Worshipped by adventurers, thieves, researchers and scholars.",
+        "sayings": [
+          "It is a sacrilege to keep valuables in secret.",
+          "Train your fingers and deepen your knowledge; you will see the truth.",
+          "Do not suppress your curiosity."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Retry",
+            "slug": "retry",
+            "description": "Reroll technique checks that take more than 1 minute to Mirtabar leads the hands of the caster to prevent mistakes.",
+            "ref": "divine-mirtabar/retry"
+          },
+          {
+            "level": 4,
+            "name": "Appraisal",
+            "slug": "appraisal",
+            "description": "Appraise check +4",
+            "ref": "divine-mirtabar/appraisal"
+          },
+          {
+            "level": 7,
+            "name": "Quick Giving",
+            "slug": "quick-giving",
+            "description": "Pass items target needs",
+            "ref": "divine-mirtabar/quick-giving"
+          },
+          {
+            "level": 10,
+            "name": "Divine Hand",
+            "slug": "divine-hand",
+            "description": "Dexterity-related Skill Checks are automatic successes on 11-12",
+            "ref": "divine-mirtabar/divine-hand"
+          },
+          {
+            "level": 13,
+            "name": "Hyper Acceleration",
+            "slug": "hyper-acceleration",
+            "description": "Dexterity +12, Agility +12",
+            "ref": "divine-mirtabar/hyper-acceleration"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p327. Rank/sword and spells: Magus Arts p113 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "yhckBXNU5rtC5bSA",
+      "name": "Mirtabar",
+      "type": "text",
+      "text": {
+        "content": "<p>Divine Hand. Divine Hand. Holy symbol: a large key, often with a fist-shaped key head. Worshipped by adventurers, thieves, researchers and scholars.</p><ul><li>It is a sacrilege to keep valuables in secret.</li><li>Train your fingers and deepen your knowledge; you will see the truth.</li><li>Do not suppress your curiosity.</li></ul><p>Special spells: Lv2 Retry, Lv4 Appraisal, Lv7 Quick Giving, Lv10 Divine Hand, Lv13 Hyper Acceleration</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!L7cu34QTVFrMCCTM.yhckBXNU5rtC5bSA"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172012,
+    "modifiedTime": 1793203821904,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!L7cu34QTVFrMCCTM"
+}

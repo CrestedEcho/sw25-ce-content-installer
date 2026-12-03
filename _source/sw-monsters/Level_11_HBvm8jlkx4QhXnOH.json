@@ -1,0 +1,28 @@
+{
+  "_id": "HBvm8jlkx4QhXnOH",
+  "name": "Level 11",
+  "type": "Actor",
+  "folder": "nZJ4hkUlnoKVIhzO",
+  "sorting": "m",
+  "sort": 1100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Undead/Level 11",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402713,
+    "modifiedTime": 1794186402713,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!HBvm8jlkx4QhXnOH"
+}

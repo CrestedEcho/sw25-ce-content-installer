@@ -1,0 +1,70 @@
+{
+  "_id": "LirAuHdF5Q72EHl5",
+  "name": "Gaining Combat Feats",
+  "folder": "CB7KT9GQqYSLy5Hq",
+  "sort": 3000,
+  "pages": [
+    {
+      "_id": "zd5X8W5UZnICRXEw",
+      "name": "Gaining Combat Feats",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 180</em></p>\n<h2>Learning slots</h2>\n<table><thead><tr><th>Adventurer level</th><th>Slots</th></tr></thead><tbody><tr><td>1</td><td>1</td></tr><tr><td>3</td><td>2</td></tr><tr><td>5</td><td>3</td></tr></tbody></table>\n<p>You get one slot per odd level. You <strong>must fill a new slot right away</strong>, since slots can't be saved. Each feat can be learned only once.</p>\n<h2>Prerequisites</h2>\n<ul><li>Level up first, then check prerequisites. These can be Adventurer level, class level, other feats, or a mix, and you must meet all of them.</li><li><strong>Automatic feats</strong> come for free (no slot) when the listed class level is reached: Scout, Ranger and Sage at level 5, and Grappler at level 1.</li></ul>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.yxkVOHIAe4qpTDrZ]{Using Combat Feats}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829174,
+        "modifiedTime": 1793203829174,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!LirAuHdF5Q72EHl5.zd5X8W5UZnICRXEw"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "combat-feat-acquisition",
+      "chapter": "05-character-growth",
+      "source": "Core Rulebook I",
+      "page": "180"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207900,
+    "modifiedTime": 1793203829174,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!LirAuHdF5Q72EHl5"
+}

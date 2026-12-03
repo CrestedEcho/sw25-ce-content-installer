@@ -1,0 +1,70 @@
+{
+  "_id": "ejLAz8atpilhq2gL",
+  "name": "Critical Hits",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 11000,
+  "pages": [
+    {
+      "_id": "vdYBubjDloge2nlC",
+      "name": "Critical Hits",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 136</em></p>\n<ul><li>Each weapon has a <strong>Critical Value</strong> (also called the crit threshold). If the 2d power-table roll is <strong>at or above</strong> it, roll the table again and add the result. Keep going as long as rolls stay at or above the value.</li><li>Extra Damage is added <strong>once</strong>, however many times you crit.</li><li><strong>Double 1s on a follow-up roll:</strong> stop and keep what you have. There's no XP for it.</li><li><strong>Modifiers:</strong> attacking with Fencer is −1. [Aimed Attack I] is +1. [Critical Bullet] is −1 on guns. All modifiers stack.</li><li><strong>Limits:</strong> the final value can never be lower than <strong>8</strong> (anything lower counts as 8). At <strong>13 or more</strong>, no crit is possible.</li><li><strong>Spells</strong> crit at 10 unless the spell says otherwise. They can't crit if the target succeeded at resisting a Resistance: Half spell. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.6eO3wZOMTD6txuSF]{Spell Damage}.</li><li>Monster \"2d+X\" attacks never crit.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829180,
+        "modifiedTime": 1793203829180,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ejLAz8atpilhq2gL.vdYBubjDloge2nlC"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "critical-hits",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "136"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207894,
+    "modifiedTime": 1793203829180,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!ejLAz8atpilhq2gL"
+}

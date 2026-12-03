@@ -1,0 +1,123 @@
+{
+  "_id": "HHOBuKINJNx5UA8e",
+  "name": "Miritsa",
+  "flags": {
+    "sw25-ce": {
+      "slug": "miritsa",
+      "rank": "major",
+      "data": {
+        "slug": "miritsa",
+        "name": "Miritsa",
+        "title": "Goddess of Love and Vengeance",
+        "rank": "major",
+        "sword": "first",
+        "domain": "Goddess of Love and Vengeance",
+        "holySymbol": "a medal with a goddess profile in relief within a circle of fire",
+        "alignmentRaceNotes": "Believed in by all races, especially Humans.",
+        "sayings": [
+          "Protect and nurture the weak.",
+          "Let love, kindness, and strength dwell in your hearts.",
+          "Vengeance must be just and swift."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Redirect Wounds",
+            "slug": "redirect-wounds",
+            "description": "Caster takes up to 5 points of damage that the target would otherwise take",
+            "ref": "divine-miritsa/redirect-wounds"
+          },
+          {
+            "level": 4,
+            "name": "Revenge Force",
+            "slug": "revenge-force",
+            "description": "Accuracy Spellcasting +2 when damaged",
+            "ref": "divine-miritsa/revenge-force"
+          },
+          {
+            "level": 7,
+            "name": "Distress Reading",
+            "slug": "distress-reading",
+            "description": "Know the target's problems and suffering",
+            "ref": "divine-miritsa/distress-reading"
+          },
+          {
+            "level": 10,
+            "name": "Treat Pain",
+            "slug": "treat-pain",
+            "description": "-5 Poison-, Disease-, and Curse-type damage",
+            "ref": "divine-miritsa/treat-pain"
+          },
+          {
+            "level": 13,
+            "name": "Scapegoat",
+            "slug": "scapegoat",
+            "description": "Caster takes all damage in area",
+            "ref": "divine-miritsa/scapegoat"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p115 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "51gzJuFMWEX2tFAs",
+      "name": "Miritsa",
+      "type": "text",
+      "text": {
+        "content": "<p>Goddess of Love and Vengeance. Goddess of Love and Vengeance. Holy symbol: a medal with a goddess profile in relief within a circle of fire. Believed in by all races, especially Humans.</p><ul><li>Protect and nurture the weak.</li><li>Let love, kindness, and strength dwell in your hearts.</li><li>Vengeance must be just and swift.</li></ul><p>Special spells: Lv2 Redirect Wounds, Lv4 Revenge Force, Lv7 Distress Reading, Lv10 Treat Pain, Lv13 Scapegoat</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821903,
+        "modifiedTime": 1793203821903,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!HHOBuKINJNx5UA8e.51gzJuFMWEX2tFAs"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172011,
+    "modifiedTime": 1793203821903,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!HHOBuKINJNx5UA8e"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "efa6763f43e93383",
+  "name": "Newman",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>The Newman race was created during the Ancient Magic Civilization era in an attempt to evolve humans using magic. They were thought to have become extinct during the Magitech Civilization Period. However, the Diabolic Triumph awakened small pockets of Newmen, who had been preserved in a dormant state in underground ruins. Though their population has grown modestly since then, Newmen remain extremely rare. However, their brilliant minds and high Magic Power make them a very useful addition to any Magician's or Adventurer's Guild. A Newman's skin and hair are as white as snow, and their eyes are a pale red or blue. They are born with a small magic circle somewhere on their body, which glows faintly when they cast spells, converging with their mana. They are characterized by their superior intelligence and high Magic Power. They have a talent for magic but are often not very good with Magitech. Newmen are considered adults at age 15 and have a lifespan of only about 30 years. One day around their thirtieth year, their heart simply stops beating, and they die. They have no Soulscars.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 1d, E 1d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Newmen can speak, read and write Arcana and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.a6e935446c9b040c]{Child of Magic}, @UUID[Compendium.world.sw-races.Item.9894fcae8489a10f]{Déjà Vu}, @UUID[Compendium.world.sw-races.Item.d48e607fc68c76b3]{Child of Magic (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.43b46e669da1ec0d]{Child of Magic (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: AR, p. 20</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "AR, p. 20",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "1d",
+      "int": "1d",
+      "mnd": "1d"
+    },
+    "languages": "Newmen can speak, read and write Arcana and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.a6e935446c9b040c",
+        "name": "Child of Magic",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.9894fcae8489a10f",
+        "name": "Déjà Vu",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.d48e607fc68c76b3",
+        "name": "Child of Magic (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.43b46e669da1ec0d",
+        "name": "Child of Magic (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>The Newman race was created during the Ancient Magic Civilization era in an attempt to evolve humans using magic. They were thought to have become extinct during the Magitech Civilization Period. However, the Diabolic Triumph awakened small pockets of Newmen, who had been preserved in a dormant state in underground ruins. Though their population has grown modestly since then, Newmen remain extremely rare. However, their brilliant minds and high Magic Power make them a very useful addition to any Magician's or Adventurer's Guild. A Newman's skin and hair are as white as snow, and their eyes are a pale red or blue. They are born with a small magic circle somewhere on their body, which glows faintly when they cast spells, converging with their mana. They are characterized by their superior intelligence and high Magic Power. They have a talent for magic but are often not very good with Magitech. Newmen are considered adults at age 15 and have a lifespan of only about 30 years. One day around their thirtieth year, their heart simply stops beating, and they die. They have no Soulscars.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/newman-m.webp",
+      "female": "assets/sw25-content/races/newman-f.webp",
+      "f": "assets/sw25-content/races/newman-f.webp",
+      "m": "assets/sw25-content/races/newman-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "newman",
+      "key": "races-v1/newman",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "newman",
+        "kind": "race",
+        "baseRace": "newman",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781817,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!efa6763f43e93383"
+}

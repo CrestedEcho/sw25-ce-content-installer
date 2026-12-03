@@ -1,0 +1,123 @@
+{
+  "_id": "fxZtgotLtJG6tGvJ",
+  "name": "Zoras-Valles",
+  "flags": {
+    "sw25-ce": {
+      "slug": "zoras-valles",
+      "rank": "major",
+      "data": {
+        "slug": "zoras-valles",
+        "name": "Zoras-Valles",
+        "title": "Earth Storm",
+        "rank": "major",
+        "sword": "second",
+        "domain": "Earth Storm",
+        "holySymbol": "a circle and an eight-pointed star (the twin gods Zoras and Valles)",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Think hard to live and win.",
+          "Victories may be won by chance, but defeats come by necessity.",
+          "Accept the irrational, for there is no despair in resignation."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Weather Forecast",
+            "slug": "weather-forecast",
+            "description": "Meteorology check +4",
+            "ref": "divine-zoras-valles/weather-forecast"
+          },
+          {
+            "level": 4,
+            "name": "Fall Lightning",
+            "slug": "fall-lightning",
+            "description": "Damages random character with Power 10",
+            "ref": "divine-zoras-valles/fall-lightning"
+          },
+          {
+            "level": 7,
+            "name": "Presage Disaster",
+            "slug": "presage-disaster",
+            "description": "Predicts the effect of random target selection",
+            "ref": "divine-zoras-valles/presage-disaster"
+          },
+          {
+            "level": 10,
+            "name": "Confusing Fog",
+            "slug": "confusing-fog",
+            "description": "Makes it impossible to distinguish friend from foe",
+            "ref": "divine-zoras-valles/confusing-fog"
+          },
+          {
+            "level": 13,
+            "name": "Phantom Flood",
+            "slug": "phantom-flood",
+            "description": "Deals Power 50 damage, causes targets to fall prone",
+            "ref": "divine-zoras-valles/phantom-flood"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p123 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "2Ya9Ygzk0U1LiQZi",
+      "name": "Zoras-Valles",
+      "type": "text",
+      "text": {
+        "content": "<p>Earth Storm. Earth Storm. Holy symbol: a circle and an eight-pointed star (the twin gods Zoras and Valles)</p><ul><li>Think hard to live and win.</li><li>Victories may be won by chance, but defeats come by necessity.</li><li>Accept the irrational, for there is no despair in resignation.</li></ul><p>Special spells: Lv2 Weather Forecast, Lv4 Fall Lightning, Lv7 Presage Disaster, Lv10 Confusing Fog, Lv13 Phantom Flood</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821907,
+        "modifiedTime": 1793203821907,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!fxZtgotLtJG6tGvJ.2Ya9Ygzk0U1LiQZi"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172017,
+    "modifiedTime": 1793203821907,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!fxZtgotLtJG6tGvJ"
+}

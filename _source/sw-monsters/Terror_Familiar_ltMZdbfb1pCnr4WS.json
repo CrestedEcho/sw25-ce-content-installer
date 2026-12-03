@@ -1,0 +1,541 @@
+{
+  "_id": "ltMZdbfb1pCnr4WS",
+  "name": "Terror Familiar",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/terror-familiar-portrait.webp",
+  "prototypeToken": {
+    "name": "Terror Familiar",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/terror-familiar-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "IDM0uxgbNlVHkFxc",
+      "name": "Crystallized Daemon's Blood, 800G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (800G, material card Red A).</p><p>Dropped by: Abyss Crosser, Abyss Gazer Betrayer, Aprerousa, Barraganbuk, Bugaradre, Cerberus, Dark Bully, Ergacleo, Ezerve, Foregone, Gannibaso, Godbell, Lunzemase, Mahatiga, Melbiz, Paryoma, Ragnakang, Rigogan, Sallytegane, Sevaseva, Shabalay, Terror Familiar, Tiki Tiki, Tikira</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "800",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "crystallized-daemons-blood-800g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.zA9Ac0MKZbxStwEy",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403329,
+        "modifiedTime": 1794186403329,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ltMZdbfb1pCnr4WS.IDM0uxgbNlVHkFxc"
+    }
+  ],
+  "effects": [],
+  "folder": "peGH7blDjuZ1Wb7W",
+  "sort": 7000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 14,
+      "weakness": 17,
+      "weakPoint": "Slashing type damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 14,
+      "movement": {
+        "ground": 20,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": null,
+      "willpower": null,
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Bite",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+8",
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 7,
+          "hp": 59,
+          "hpValue": null,
+          "mp": 22,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Bite",
+      "uniqueSkills": [
+        {
+          "name": "Daemon Familiar",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The following abilities are common to these familiars. For individual details, see CR I, p. 432, ML. p. 235.</p><p>[◯Poison Immunity], [◯Disease Immunity], [◯Psychic Immunity], [◯Can be Detected], [◯Familiar Contract], [◯Familiars Knowledge = Sorcerers], [◯Shared MP], [◯Resistance Sharing], and [◯Senses Sharing]</p>"
+        },
+        {
+          "name": "Free Will",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Unlike regular Familiars ([◯Will-less]), Terror Familiars possess their own will. They are capable of communication through Arcana and Daemonic. However, they maintain unwavering loyalty to their master and will never take actions that would constitute betrayal.</p>"
+        },
+        {
+          "name": "Shared Visibility",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The caster can use this monster's line of sight to cast spells. However, the point of origin for spell casting is always the caster. When considering range distance, it must be calculated from the caster's position, and spells with \"Area: Shot\" or \"Area: Line\" are fired from the caster.</p><p>When casting spells from the familiar's viewpoint as a Major Action, both the master and this monster complete their Major Actions. When cast as a Minor Action, both are considered to have performed Minor Actions.</p>"
+        },
+        {
+          "name": "Invisibility",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>This effect requires 5 MP points to use.</p><p>Against characters with \"Perception: Five Senses\" or \"Perception: Mechanical\", it becomes invisible. Characters with \"Perception: Magic\" can still detect its presence.</p><p>Invisibility is maintained unless it performs a Full Move or Major Action, in which case it automatically ends immediately after.</p>"
+        },
+        {
+          "name": "Desperate Self-Destruct II",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": "decide",
+          "description": "<p>This effect can only be used when its current HP is at or below one-fourth (rounded up) of its maximum HP.</p><p>Makes a special attack against \"Target: 1 area (3m radius) / 5\" with \"Range/Area: 2 (20m) / Shot\" and self-destructs. Deals 2d+15 points of Fire magic damage to the target. When using this effect, Terror Familiar's HP automatically becomes \"0\" and it is destroyed.</p>"
+        },
+        {
+          "name": "Regeneration = 7 points (Shallow)",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>At the end of its turn, HP recovers by 7 points. This effect only appears when this monster is inside a Shallow Abyss.</p><p>When HP drops to 0 or below, this ability is lost.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Crystallized Daemon's Blood",
+          "price": 800,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.zA9Ac0MKZbxStwEy"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>The Terror Familiar is a higher-level familiar than the Familiar from Beyond, created by Daemons of level 11 or higher who use Truespeech Magic and their own blood to craft this familiar. It inherits and enhances the abilities of the Familiar from Beyond. The [◯Shared Visibility] is no longer limited to the Shallow Abysses. Like its predecessor, it will sacrifice itself to protect its master, though this trait has become even more dangerous.</p><p>While its form is modeled after a Terror Beast, it does not instill fear merely by its appearance and lacks the ability to use Divine Magic.</p><p>Within a Shallow, it manifests a troublesome HP regeneration ability.</p>",
+      "source": "Wiki: Terror Familiar. AB, p. 104",
+      "monsterType": "Construct",
+      "intelligence": "Low",
+      "perception": "Shared with Caster",
+      "disposition": "Instructed",
+      "soulscars": 0,
+      "languages": [
+        "Daemonic",
+        "Arcana"
+      ],
+      "habitat": [
+        "Various",
+        "Shallows"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 20
+    },
+    "description": "<p>The Terror Familiar is a higher-level familiar than the Familiar from Beyond, created by Daemons of level 11 or higher who use Truespeech Magic and their own blood to craft this familiar. It inherits and enhances the abilities of the Familiar from Beyond. The [◯Shared Visibility] is no longer limited to the Shallow Abysses. Like its predecessor, it will sacrifice itself to protect its master, though this trait has become even more dangerous.</p><p>While its form is modeled after a Terror Beast, it does not instill fear merely by its appearance and lacks the ability to use Divine Magic.</p><p>Within a Shallow, it manifests a troublesome HP regeneration ability.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "terror-familiar",
+      "data": {
+        "slug": "terror-familiar",
+        "name": "Terror Familiar",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "terror-familiar",
+        "variant": null,
+        "category": "Constructs",
+        "sourceFile": "terror-familiar.md",
+        "portrait": "terror-familiar-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403329,
+    "modifiedTime": 1794186403381,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!ltMZdbfb1pCnr4WS"
+}

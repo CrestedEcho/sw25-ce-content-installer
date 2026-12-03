@@ -1,0 +1,27 @@
+{
+  "_id": "3up77YwoQBlyI64k",
+  "name": "Special: Aurmata",
+  "type": "Item",
+  "folder": "8tUMmAYfBw0Am2Vx",
+  "sorting": "m",
+  "sort": 400000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Special: Aurmata"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909068582,
+    "modifiedTime": 1792909068582,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!3up77YwoQBlyI64k"
+}

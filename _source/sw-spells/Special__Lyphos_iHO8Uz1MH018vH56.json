@@ -1,0 +1,27 @@
+{
+  "_id": "iHO8Uz1MH018vH56",
+  "name": "Special: Lyphos",
+  "type": "Item",
+  "folder": "8tUMmAYfBw0Am2Vx",
+  "sorting": "m",
+  "sort": 1900000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Divine Magic/Special: Lyphos"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909102339,
+    "modifiedTime": 1792909102339,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!iHO8Uz1MH018vH56"
+}

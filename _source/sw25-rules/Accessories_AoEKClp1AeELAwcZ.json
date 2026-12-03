@@ -1,0 +1,70 @@
+{
+  "_id": "AoEKClp1AeELAwcZ",
+  "name": "Accessories",
+  "folder": "ZpNyrGZEaUCe4HxH",
+  "sort": 6000,
+  "pages": [
+    {
+      "_id": "YuOMG9Dm3lOwns3A",
+      "name": "Accessories",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 154</em></p>\n<h2>Slots</h2>\n<p>There are nine: <strong>Head, Face, Neck, Back, Right Hand, Left Hand, Waist, Feet, Other</strong>.</p>\n<ul><li>Each slot holds <strong>one</strong> accessory.</li><li><strong>Other</strong> takes any accessory. Accessories listed as <strong>Any</strong> fit any slot.</li><li>Items with the <strong>same name don't stack</strong>: two Black Belts still give only +1. Arrow cases are the exception, holding 12 + 12 arrows.</li><li><strong>Swapping</strong> an accessory in combat is a Major Action. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.qDdOFfmuJPfRjTNy]{Major Actions}.</li><li>Holy symbols, magispheres and implement rings are worn here. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Vzg4RWWMkpFO1UD7]{Wizard Class Requirements}.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829171,
+        "modifiedTime": 1793203829171,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!AoEKClp1AeELAwcZ.YuOMG9Dm3lOwns3A"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "accessories",
+      "chapter": "06-items-and-money",
+      "source": "Core Rulebook I",
+      "page": "154"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207883,
+    "modifiedTime": 1793203829170,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!AoEKClp1AeELAwcZ"
+}

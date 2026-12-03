@@ -1,0 +1,28 @@
+{
+  "_id": "DfHG4NQB6f02eCHS",
+  "name": "Unranked",
+  "type": "Item",
+  "folder": "Y3ORHrqXzsAgPlxp",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Waist/Grappler/Unranked",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716142159,
+    "modifiedTime": 1793716142159,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!DfHG4NQB6f02eCHS"
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "7eeff745465a9442",
+  "name": "Dawn",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Dawns are Barbarous, covered in dark-colored fur, and have a similar stature to Humans. They excel in stealthy actions and infiltrate the territories and towns of Humanoids using skilled disguises. In many cases, they hide in slum areas and back alleys, dressed in robes with hoods that also hide their faces, and act at night. Known for their loyalty, they often serve the Upper Barbarous. Their subdued, emotional expression is considered ideal for their primary role as shadows. Accomplished Dawns showcase their talents not just as spies but also as assassins. Dawns are agile and capable of eliminating large numbers of pursuers single-handedly. Dawns are also known for their strong faith, directed towards the gods of the Second Sword, such as War God Dalkhrem, Immortal Queen Zeides, and Sea Snatcher Eiryak. They strive to remain faithful to their teachings. They maintain deep connections with temples that worship these god. These temples quietly root themselves in Humanoid society, and the Dawns work to spread their teachings. Dawns are considered adults at the age of 10 and have a lifespan of about 70 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d+6, B 2d, C 1d, D 2d, E 2d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Dawns can speak, read, and write Barbaric and Trade Common.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.cb27e9e906fb3acc]{Darkvision}, @UUID[Compendium.world.sw-races.Item.6d7733f613e972fd]{Assassination Skills}, @UUID[Compendium.world.sw-races.Item.d75e299f51f61b0b]{Familiar Darkness}, @UUID[Compendium.world.sw-races.Item.ac8b5adbd03ec538]{Assassination Skills (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.f472a91603f84f17]{Assassination Skills (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 44</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 44",
+    "dice": {
+      "dex": "2d+6",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "1d"
+    },
+    "languages": "Dawns can speak, read, and write Barbaric and Trade Common.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.cb27e9e906fb3acc",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.6d7733f613e972fd",
+        "name": "Assassination Skills",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.d75e299f51f61b0b",
+        "name": "Familiar Darkness",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.ac8b5adbd03ec538",
+        "name": "Assassination Skills (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f472a91603f84f17",
+        "name": "Assassination Skills (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Dawns are Barbarous, covered in dark-colored fur, and have a similar stature to Humans. They excel in stealthy actions and infiltrate the territories and towns of Humanoids using skilled disguises. In many cases, they hide in slum areas and back alleys, dressed in robes with hoods that also hide their faces, and act at night. Known for their loyalty, they often serve the Upper Barbarous. Their subdued, emotional expression is considered ideal for their primary role as shadows. Accomplished Dawns showcase their talents not just as spies but also as assassins. Dawns are agile and capable of eliminating large numbers of pursuers single-handedly. Dawns are also known for their strong faith, directed towards the gods of the Second Sword, such as War God Dalkhrem, Immortal Queen Zeides, and Sea Snatcher Eiryak. They strive to remain faithful to their teachings. They maintain deep connections with temples that worship these god. These temples quietly root themselves in Humanoid society, and the Dawns work to spread their teachings. Dawns are considered adults at the age of 10 and have a lifespan of about 70 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/dawn-m.webp",
+      "female": "assets/sw25-content/races/dawn-f.webp",
+      "f": "assets/sw25-content/races/dawn-f.webp",
+      "m": "assets/sw25-content/races/dawn-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "dawn",
+      "key": "races-v1/dawn",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "dawn",
+        "kind": "race",
+        "baseRace": "dawn",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781815,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!7eeff745465a9442"
+}

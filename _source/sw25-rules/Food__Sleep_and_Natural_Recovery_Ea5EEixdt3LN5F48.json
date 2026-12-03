@@ -1,0 +1,70 @@
+{
+  "_id": "Ea5EEixdt3LN5F48",
+  "name": "Food, Sleep and Natural Recovery",
+  "folder": "K0LZu11KK0FqBv4O",
+  "sort": 3000,
+  "pages": [
+    {
+      "_id": "dKCRaJzBtpNCXN3E",
+      "name": "Food, Sleep and Natural Recovery",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 184</em></p>\n<h2>Going without</h2>\n<p>If a new day starts (6:00 a.m.) and you didn't eat at all the day before, <strong>or</strong> didn't sleep at least 3 hours, then for <strong>each</strong> missed meal-day and sleep-day (they stack):</p>\n<ul><li>Max HP −1 and max MP −1.</li><li>−1 to all skill checks.</li></ul>\n<p>Eating your fill, or sleeping 6 hours straight, removes the penalty.</p>\n<h2>Resting</h2>\n<p>You need decent food and a safe place to sleep (shelter and bedding).</p>\n<table><thead><tr><th>Sleep (continuous)</th><th>HP</th><th>MP</th></tr></thead><tbody><tr><td>3 hours</td><td>10% of max (round up)</td><td>Half of max (round up)</td></tr><tr><td>6 hours</td><td>20% of max (round up)</td><td>All</td></tr></tbody></table>\n<p>Sleep beyond 6 hours a day gives no extra recovery.</p>\n<h2>Once per day</h2>\n<p>\"Once per day\" abilities come back at sunrise (6:00 a.m.).</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829172,
+        "modifiedTime": 1793203829172,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!Ea5EEixdt3LN5F48.dKCRaJzBtpNCXN3E"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "food-and-sleep",
+      "chapter": "04-conditions-and-recovery",
+      "source": "Core Rulebook I",
+      "page": "184"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207898,
+    "modifiedTime": 1793203829172,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!Ea5EEixdt3LN5F48"
+}

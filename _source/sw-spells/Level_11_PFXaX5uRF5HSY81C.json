@@ -1,0 +1,27 @@
+{
+  "_id": "PFXaX5uRF5HSY81C",
+  "name": "Level 11",
+  "type": "Item",
+  "folder": "GeJJBcsFQ4MmqMiK",
+  "sorting": "m",
+  "sort": 1100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Nature Magic/Level 11"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909086415,
+    "modifiedTime": 1792909086415,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!PFXaX5uRF5HSY81C"
+}

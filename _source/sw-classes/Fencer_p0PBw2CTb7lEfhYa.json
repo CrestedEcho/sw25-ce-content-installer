@@ -1,0 +1,126 @@
+{
+  "_id": "p0PBw2CTb7lEfhYa",
+  "name": "Fencer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "fencer",
+      "data": {
+        "slug": "fencer",
+        "name": "Fencer",
+        "type": "skill",
+        "category": "minor",
+        "tier": "warrior",
+        "exptable": "B",
+        "source": "Wiki: Fencer (Minor). CR I p. 88; ET p. 22",
+        "restrictions": {
+          "weapon": "1/2 STR (round up) for Minimum Strength",
+          "armor": "1/2 STR (round up) for Minimum Strength",
+          "shield": "1/2 STR (round up) for Minimum Strength"
+        },
+        "classSkills": [
+          {
+            "check": "accuracy",
+            "limit": [
+              "melee",
+              "thrown"
+            ]
+          },
+          {
+            "check": "evasion"
+          }
+        ],
+        "description": "Although inferior to Fighters and Grapplers in raw offense and defense, the Fencer comes with varied attacks and the potential to unleash incredible one-hit damage. The Fencer's Strength Score is halved (rounding up) to determine which Minimum Strength requirements they meet when equipping weapons, armors, and shields, but Fencers benefit from an increased chance of critical damage with any weapon they wield.",
+        "rules": [
+          {
+            "key": "equip.minStrMultiplier",
+            "mode": "override",
+            "value": 0.5,
+            "level_min": 1,
+            "predicate": [
+              "roundUp"
+            ],
+            "label": "Half Strength (round up) for Minimum Strength on weapons, armor and shields"
+          },
+          {
+            "key": "attack.critThreshold",
+            "mode": "add",
+            "value": -1,
+            "level_min": 1,
+            "predicate": [
+              "attack.usesThisClass",
+              "min:8"
+            ],
+            "label": "-1 Critical Threshold (minimum 8)"
+          }
+        ],
+        "autoFeats": [],
+        "todo": "Base: class level is added to damage as Extra Damage (sheet already does this, no rule).",
+        "exptableSource": "CR I p188: Minor Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Although inferior to Fighters and Grapplers in raw offense and defense, the Fencer comes with varied attacks and the potential to unleash incredible one-hit damage. The Fencer's Strength Score is halved (rounding up) to determine which Minimum Strength requirements they meet when equipping weapons, armors, and shields, but Fencers benefit from an increased chance of critical damage with any weapon they wield.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "equip.minStrMultiplier",
+        "mode": "override",
+        "value": 0.5,
+        "level_min": 1,
+        "predicate": [
+          "roundUp"
+        ],
+        "label": "Half Strength (round up) for Minimum Strength on weapons, armor and shields"
+      },
+      {
+        "key": "attack.critThreshold",
+        "mode": "add",
+        "value": -1,
+        "level_min": 1,
+        "predicate": [
+          "attack.usesThisClass",
+          "min:8"
+        ],
+        "label": "-1 Critical Threshold (minimum 8)"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "B",
+    "skilltype": "fighterskill",
+    "skillmod": 0,
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [],
+    "dedicated": false
+  },
+  "effects": [],
+  "folder": "GSLHIFYuC1Ugl5KE",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1792906150393,
+    "modifiedTime": 1794017806911,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!p0PBw2CTb7lEfhYa"
+}

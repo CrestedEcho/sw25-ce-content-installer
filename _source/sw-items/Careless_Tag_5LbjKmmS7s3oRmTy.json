@@ -1,0 +1,135 @@
+{
+  "_id": "5LbjKmmS7s3oRmTy",
+  "name": "Careless Tag",
+  "type": "item",
+  "img": "assets/sw25-content/items/careless-tag.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 2300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Lost-and-found packing tags that make a loud noise when misplaced (Details below)</p><p><strong>Price:</strong> 2,800<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Sealed packing tags printed with bells<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>These tags are to be signed by the user in their own handwriting. Once signed, as soon as the signer is more than 30 meters away, the bell on the tag makes a loud sound that echoes in a 50-meter radius to assert its presence. The sound will not cease until the signer touches it again.</p><p>This sound has the effect of [Curiosity], equivalent to a success value of 17.</p><p>These tags are designed to be attached to other items. It can be reapplied many times, but it is Major Action that applies or removes the tag.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2800,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Lost-and-found packing tags that make a loud noise when misplaced (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "8",
+      "shape": "Sealed packing tags printed with bells",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "careless-tag",
+      "key": "other/adventure-tools/careless-tag",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "careless-tag",
+        "path": "assets/sw25-content/items/careless-tag.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/careless-tag",
+        "name": "Careless Tag",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "2,800",
+          "value": 2800,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Lost-and-found packing tags that make a loud noise when misplaced (Details below)",
+        "appearance": "Sealed packing tags printed with bells",
+        "popularity": "8",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L500"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "careless-tag"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182286,
+    "modifiedTime": 1793722875385,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!5LbjKmmS7s3oRmTy"
+}

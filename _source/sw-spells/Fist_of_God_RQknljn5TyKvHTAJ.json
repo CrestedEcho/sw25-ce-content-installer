@@ -1,0 +1,275 @@
+{
+  "_id": "RQknljn5TyKvHTAJ",
+  "name": "Fist of God",
+  "flags": {
+    "sw25-ce": {
+      "slug": "fist-of-god",
+      "data": {
+        "slug": "fist-of-god",
+        "name": "Fist of God",
+        "type": "spell",
+        "school": "divine",
+        "level": 8,
+        "class": "priest",
+        "source": "MA (PDF p106) per book text; wiki list MA pp. 104-109; text via Wiki: Fist of God",
+        "mpCost": 8,
+        "target": "1 Character",
+        "rangeArea": "1 (10m) / Shot",
+        "duration": "Instant",
+        "resistance": "Half",
+        "spellType": "Bludgeoning",
+        "preparationTime": "None",
+        "castingTime": "1 Major Action",
+        "summary": "Deals Power 20-40 damage",
+        "description": "Manifests a divine fist dealing Power 20-40 + Magic Power magic damage. MP cost, power, and critical value depend on the caster's deity (see power table/note). A successful resistance check halves the damage.",
+        "power": null,
+        "powerCrit": null,
+        "powerByDeityRank": {
+          "ancient": {
+            "mpCost": 12,
+            "power": 40,
+            "table": {
+              "3": 4,
+              "4": 5,
+              "5": 6,
+              "6": 7,
+              "7": 9,
+              "8": 10,
+              "9": 11,
+              "10": 11,
+              "11": 12,
+              "12": 13
+            },
+            "crit": 11
+          },
+          "major": {
+            "mpCost": 10,
+            "power": 30,
+            "table": {
+              "3": 2,
+              "4": 4,
+              "5": 4,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 9,
+              "10": 10,
+              "11": 10,
+              "12": 10
+            },
+            "crit": 10
+          },
+          "minor": {
+            "mpCost": 8,
+            "power": 20,
+            "table": {
+              "3": 1,
+              "4": 2,
+              "5": 3,
+              "6": 4,
+              "7": 5,
+              "8": 6,
+              "9": 7,
+              "10": 8,
+              "11": 9,
+              "12": 10
+            },
+            "crit": 9
+          }
+        },
+        "mpNote": "MP depends on the caster's deity rank: Ancient MP12 / Major MP10 / Minor MP8 (see powerByDeityRank). mpCost holds the minimum (8) as a numeric fallback.",
+        "mpRule": {
+          "base": 8,
+          "variable": true,
+          "byDeityRank": {
+            "ancient": 12,
+            "major": 10,
+            "minor": 8
+          },
+          "see": "powerByDeityRank"
+        }
+      },
+      "mp": {
+        "raw": "8",
+        "base": 8,
+        "flag": null
+      }
+    }
+  },
+  "type": "spell",
+  "img": "assets/icons/spells/_placeholder.webp",
+  "system": {
+    "description": "<p>Deals Power 20-40 damage</p><p>Manifests a divine fist dealing Power 20-40 + Magic Power magic damage. MP cost, power, and critical value depend on the caster's deity (see power table/note). A successful resistance check halves the damage.</p>",
+    "clickitem": "all",
+    "rules": [],
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "constant": false,
+    "prep": false,
+    "main": false,
+    "aux": false,
+    "decla": false,
+    "overview": "",
+    "level": 1,
+    "type": "priest",
+    "basempcost": 8,
+    "mpcost": 8,
+    "target": "1 Character",
+    "rangeshape": "",
+    "time": "Instant",
+    "resist": "Half",
+    "prop": "",
+    "faith": "",
+    "sect": "",
+    "magispfere": "",
+    "fairytype": "",
+    "fairyprop": "",
+    "hpresist": false,
+    "excost1": "",
+    "extime1": "",
+    "expansion1": "",
+    "excost2": "",
+    "extime2": "",
+    "expansion2": "",
+    "efallmgpmod": 0,
+    "range": "",
+    "status": {
+      "id": "",
+      "label": "",
+      "rounds": 0,
+      "review": false,
+      "note": "",
+      "description": "",
+      "buff": false,
+      "changes": []
+    },
+    "tags": [],
+    "tagsReview": false,
+    "mpcostText": "8",
+    "element": "",
+    "mpRule": {
+      "base": 8,
+      "variable": true,
+      "byDeityRank": {
+        "ancient": 12,
+        "major": 10,
+        "minor": 8
+      },
+      "see": "powerByDeityRank"
+    },
+    "powerByDeityRank": {
+      "ancient": {
+        "mpCost": 12,
+        "power": 40,
+        "table": {
+          "3": 4,
+          "4": 5,
+          "5": 6,
+          "6": 7,
+          "7": 9,
+          "8": 10,
+          "9": 11,
+          "10": 11,
+          "11": 12,
+          "12": 13
+        },
+        "crit": 11
+      },
+      "major": {
+        "mpCost": 10,
+        "power": 30,
+        "table": {
+          "3": 2,
+          "4": 4,
+          "5": 4,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 10,
+          "12": 10
+        },
+        "crit": 10
+      },
+      "minor": {
+        "mpCost": 8,
+        "power": 20,
+        "table": {
+          "3": 1,
+          "4": 2,
+          "5": 3,
+          "6": 4,
+          "7": 5,
+          "8": 6,
+          "9": 7,
+          "10": 8,
+          "11": 9,
+          "12": 10
+        },
+        "crit": 9
+      }
+    }
+  },
+  "effects": [],
+  "folder": "eYSk4Hm5dsv01dHV",
+  "sort": 80234,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.17-test",
+    "createdTime": 1792906161301,
+    "modifiedTime": 1793203812249,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!RQknljn5TyKvHTAJ"
+}

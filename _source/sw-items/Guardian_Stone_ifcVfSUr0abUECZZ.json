@@ -1,0 +1,142 @@
+{
+  "_id": "ifcVfSUr0abUECZZ",
+  "name": "Guardian Stone",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/guardian-stone.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Reduces Magic Damage (Details below)</p><p><strong>Price:</strong> 100+<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Glossy small blue stone<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 13<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A shiny blue stone, about the size of the tip of a thumb, this stone is able to absorb magical damage that would otherwise affect the caster.</p><p>The price of this item is determined by the amount of HP it has, with “HP x HP x 100G” being the base price (for example, 5 HP stone would cost 2,500 G).</p><p>If the owner suffers magic damage, some or all of the applied damage can be allocated to this item at will. However, it can only be allocated to one item at a time, and it cannot be allocated to reduce the HP of this item to less than 0. This item's HP cannot be recovered, and when it reaches 0, it will crumble into dust.</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Reduces Magic Damage (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "13",
+      "shape": "Glossy small blue stone",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "guardian-stone",
+      "key": "consumables/adventure-tools-consumable/guardian-stone",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "guardian-stone",
+        "path": "assets/sw25-content/items/guardian-stone.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/guardian-stone",
+        "name": "Guardian Stone",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100+",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Reduces Magic Damage (Details below)",
+        "appearance": "Glossy small blue stone",
+        "popularity": "13",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L95"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "guardian-stone"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181141,
+    "modifiedTime": 1793722872570,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ifcVfSUr0abUECZZ"
+}

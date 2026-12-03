@@ -1,0 +1,173 @@
+{
+  "_id": "b5mjaNoantO2zNsk",
+  "name": "Destructive Drill",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/innate-drill.webp",
+  "folder": "akpJKBprvMGZalRk",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> edged/blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H#</td><td>1</td><td>-</td><td>46</td><td>⑪</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H#</td><td>4</td><td>6</td><td>7</td><td>9</td><td>10</td><td>10</td><td>12</td><td>13</td><td>13</td><td>14</td></tr></table><p><small>Source: SW2.5 wiki weapons/innate-weapons - SS-Rank Wrestling (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "both",
+    "price": "",
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 46,
+    "cvalue": 11,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "grapple",
+    "rank": "SS",
+    "reqstr": 1,
+    "usage": "1H#",
+    "hit": 0,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Innate",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 4,
+    "pt4": 6,
+    "pt5": 7,
+    "pt6": 9,
+    "pt7": 10,
+    "pt8": 10,
+    "pt9": 12,
+    "pt10": 13,
+    "pt11": 13,
+    "pt12": 14
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "destructive-drill",
+      "key": "weapons/innate/destructive-drill",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "innate-drill",
+        "path": "assets/sw25-content/items/innate-drill.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/innate/destructive-drill",
+        "name": "Destructive Drill",
+        "category": "weapons",
+        "subcategory": "innate",
+        "weaponType": "innate",
+        "equipSlot": "innate",
+        "classRestriction": "any",
+        "otherRestrictions": [
+          "Barbarous innate / body attack, not purchasable"
+        ],
+        "rank": "SS",
+        "price": {
+          "raw": "-",
+          "value": null,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "edged",
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H#",
+          "Min STR": "1",
+          "Acc": {
+            "": "-"
+          },
+          "Power": "46",
+          "Crit": "⑪",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "4",
+            "6",
+            "7",
+            "9",
+            "10",
+            "10",
+            "12",
+            "13",
+            "13",
+            "14"
+          ]
+        },
+        "notes": "",
+        "innate": true,
+        "sourcePage": "weapons/innate-weapons",
+        "sources": [
+          "weapons/innate-weapons#L56"
+        ],
+        "tableCaption": "SS-Rank Wrestling",
+        "iconSlug": "innate-drill",
+        "iconVariant": "destructive drill"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716186246,
+    "modifiedTime": 1793722882910,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!b5mjaNoantO2zNsk"
+}

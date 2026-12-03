@@ -1,0 +1,28 @@
+{
+  "_id": "maWf0l4ETxYE5a81",
+  "name": "Level 15",
+  "type": "Actor",
+  "folder": "JZslmXzjvfa2ZQMX",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Fairies/Level 15",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402239,
+    "modifiedTime": 1794186402239,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!maWf0l4ETxYE5a81"
+}

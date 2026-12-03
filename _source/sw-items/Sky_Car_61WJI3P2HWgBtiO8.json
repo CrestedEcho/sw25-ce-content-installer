@@ -1,0 +1,207 @@
+{
+  "_id": "61WJI3P2HWgBtiO8",
+  "name": "Sky Car",
+  "type": "item",
+  "img": "assets/sw25-content/items/sky-car.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Price:</strong> 100,000G/10,000G<br><strong>Purchase / rental:</strong> 100000G / 10000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 13 - 15<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Lightning Damage +3 pts.</td><td>30 / 30 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>13</td><td>Slam (Right)</td><td>17</td><td>2d+18</td><td>15</td><td>17</td><td>165</td><td>-</td><td>17</td><td>17</td></tr><tr><td></td><td>None (Left)</td><td>17</td><td>2d+18</td><td>15</td><td>17</td><td>165</td><td>-</td><td>-</td><td>-</td></tr><tr><td>14</td><td>Slam (Right)</td><td>18</td><td>2d+20</td><td>17</td><td>17</td><td>165</td><td>-</td><td>17</td><td>17</td></tr><tr><td></td><td>None (Left)</td><td>18</td><td>2d+20</td><td>17</td><td>17</td><td>165</td><td>-</td><td>-</td><td>-</td></tr><tr><td>15</td><td>Slam (Right)</td><td>19</td><td>2d+22</td><td>18</td><td>17</td><td>165</td><td>-</td><td>17</td><td>17</td></tr><tr><td></td><td>None (Left)</td><td>19</td><td>2d+22</td><td>18</td><td>17</td><td>165</td><td>-</td><td>-</td><td>-</td></tr></table><p>This is a flying Magitech Car with even higher performance than the Sport Magitech Car, and a price to match. It is capable of taking on Barbarous gangs and dragons on its own.</p><p><small>Source: SW2.5 wiki mounts/sky-car - Sky Car (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sky-car",
+      "key": "mounts/magitech-mount/sky-car",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sky-car",
+        "path": "assets/sw25-content/items/sky-car.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/sky-car",
+        "name": "Sky Car",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 13 - 15",
+        "price": {
+          "raw": "100,000G/10,000G",
+          "value": 100000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 100000,
+          "rental": 10000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Lightning Damage +3 pts.",
+          "Movement Speed": "30 / 30 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "13",
+            "F Style": "Slam (Right)",
+            "Accuracy": "17",
+            "Damage": "2d+18",
+            "Evasion": "15",
+            "Defense": "17",
+            "HP": "165",
+            "MP": "-",
+            "Fort": "17",
+            "Will": "17"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "17",
+            "Damage": "2d+18",
+            "Evasion": "15",
+            "Defense": "17",
+            "HP": "165",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "14",
+            "F Style": "Slam (Right)",
+            "Accuracy": "18",
+            "Damage": "2d+20",
+            "Evasion": "17",
+            "Defense": "17",
+            "HP": "165",
+            "MP": "-",
+            "Fort": "17",
+            "Will": "17"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "18",
+            "Damage": "2d+20",
+            "Evasion": "17",
+            "Defense": "17",
+            "HP": "165",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "15",
+            "F Style": "Slam (Right)",
+            "Accuracy": "19",
+            "Damage": "2d+22",
+            "Evasion": "18",
+            "Defense": "17",
+            "HP": "165",
+            "MP": "-",
+            "Fort": "17",
+            "Will": "17"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "19",
+            "Damage": "2d+22",
+            "Evasion": "18",
+            "Defense": "17",
+            "HP": "165",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/sky-car",
+        "sources": [
+          "mounts/sky-car#L5"
+        ],
+        "tableCaption": "Sky Car",
+        "iconSlug": "sky-car"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188489,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!61WJI3P2HWgBtiO8"
+}

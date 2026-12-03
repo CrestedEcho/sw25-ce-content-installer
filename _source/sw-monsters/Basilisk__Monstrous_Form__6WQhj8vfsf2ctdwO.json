@@ -1,0 +1,841 @@
+{
+  "_id": "6WQhj8vfsf2ctdwO",
+  "name": "Basilisk (Monstrous Form)",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/basilisk-monstrous-form-portrait.webp",
+  "prototypeToken": {
+    "name": "Basilisk (Monstrous Form)",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/basilisk-monstrous-form-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "CsKYNddqWzdICJV1",
+      "name": "Basilisk Blood, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G, material card Red A).</p><p>Dropped by: Basilisk (Human Form), Basilisk (Monstrous Form).</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "basilisk-blood-200g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.zTLteqwFeyZExccb",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524645,
+        "modifiedTime": 1793674524645,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!6WQhj8vfsf2ctdwO.CsKYNddqWzdICJV1"
+    },
+    {
+      "_id": "LreWxlyFCwJW0pat",
+      "name": "Petrifying Eyes, 1200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1200G, material card Gold Red Black S).</p><p>Dropped by: Basilisk (Human Form), Basilisk (Monstrous Form).</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red Black S"
+          },
+          "monsterLoot": {
+            "key": "petrifying-eyes-1200g-gold-red-black-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.87askEshkpuBhK6o",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524645,
+        "modifiedTime": 1793674524645,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!6WQhj8vfsf2ctdwO.LreWxlyFCwJW0pat"
+    },
+    {
+      "_id": "42J0gJ94jDd69aVT",
+      "name": "Petrifying Fangs, 3200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (3200G, material card Gold Red Black S).</p><p>Dropped by: Basilisk (Monstrous Form).</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "3200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold Red Black S"
+          },
+          "monsterLoot": {
+            "key": "petrifying-fangs-3200g-gold-red-black-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.cidP0He7HpdzztzS",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524645,
+        "modifiedTime": 1793674524645,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!6WQhj8vfsf2ctdwO.42J0gJ94jDd69aVT"
+    }
+  ],
+  "effects": [],
+  "folder": "Zlq8HFkL0Lp7efF0",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 9,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 9,
+      "reputation": 11,
+      "weakness": 16,
+      "weakPoint": "Water/Ice damage + 3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 15,
+      "movement": {
+        "ground": 12,
+        "groundMode": "Many Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 10,
+        "fixed": 17
+      },
+      "willpower": {
+        "value": 10,
+        "fixed": 17
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Evil Eye (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 13,
+            "fixed": 20
+          },
+          "defense": 3,
+          "hp": 45,
+          "hpValue": null,
+          "mp": 22,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Head (Bite)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 12,
+            "fixed": 19
+          },
+          "defense": 8,
+          "hp": 73,
+          "hpValue": null,
+          "mp": 45,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Body (Talon)",
+          "count": 1,
+          "accuracy": {
+            "value": 12,
+            "fixed": 19
+          },
+          "damage": "2d+14",
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 10,
+          "hp": 82,
+          "hpValue": null,
+          "mp": 33,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 3,
+      "coreParts": "Head (Bite)",
+      "uniqueSkills": [
+        {
+          "name": "Poison Immunity, ◯Disease Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Poison Blood",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": {
+            "value": 12,
+            "fixed": 19
+          },
+          "resist": "Vitres",
+          "resistResult": "disappear",
+          "description": "<p>It is the same as the unique skill of Basilisk (Human Form), except for a different target number.</p>"
+        },
+        {
+          "name": "Petrifying Gaze",
+          "tags": [
+            "minor"
+          ],
+          "part": "Evil Eye (None)",
+          "check": {
+            "value": 10,
+            "fixed": 17
+          },
+          "resist": "Mndres",
+          "resistResult": "disappear",
+          "description": "<p>It is the same as the unique petrifaction skill of Basilisk (Human Form), except for a different target number.</p>"
+        },
+        {
+          "name": "Truespeech Magic 7 Level/Magic Power 8 (15)",
+          "tags": [
+            "major"
+          ],
+          "part": "Head (Bite)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "",
+          "magic": {
+            "school": "truespeech",
+            "level": 7,
+            "power": {
+              "value": 8,
+              "fixed": 15
+            }
+          },
+          "magicMoved": true
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "declared",
+            "major"
+          ],
+          "part": "Head (Bite)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use the Combat Feats [Multi-Action], [Universal Metamagic], and [Wordbreak].</p>"
+        },
+        {
+          "name": "Instant Humanification",
+          "tags": [
+            "minor",
+            "prep"
+          ],
+          "part": "Body (Talon)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It instantly transforms into Human form. Refer to Basilisk (Human Form) for data on the Human form. If the Body section has suffered HP or MP damage or has been affected by magic or other effects, these are carried over to the Human form. If its HP is less than 0, it immediately falls unconscious.</p><p>[⏩△Instant Humanification] cannot be used for 1 hour immediately after using [►Monstrous Form].</p>"
+        },
+        {
+          "name": "Weakening",
+          "tags": [
+            "passive"
+          ],
+          "part": "Body (Talon)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>When the Body section is reduced to 0 HP or fewer, the Evil Eye and Head sections of the Basilisk (Monstrous Form) receive a -2 penalty for Evasion.</p>"
+        }
+      ],
+      "magic": [
+        {
+          "school": "truespeech",
+          "level": 7,
+          "power": {
+            "fixed": 15
+          },
+          "fairies": [],
+          "from": "Truespeech Magic 7 Level/Magic Power 8 (15)"
+        }
+      ],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Basilisk Blood",
+          "price": 200,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.zTLteqwFeyZExccb"
+        },
+        {
+          "roll": "2-10",
+          "min": 2,
+          "max": 10,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "11-12",
+          "min": 11,
+          "max": 12,
+          "always": false,
+          "item": "Petrifying Eyes",
+          "price": 1200,
+          "materialCard": "Gold Red Black S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.87askEshkpuBhK6o"
+        },
+        {
+          "roll": "13+",
+          "min": 13,
+          "max": null,
+          "always": false,
+          "item": "Petrifying Fangs",
+          "price": 3200,
+          "materialCard": "Gold Red Black S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.cidP0He7HpdzztzS"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>The true identity of a Basilisk, this eight-legged beast looks like a lizard 5m long. While the Basilisk's intelligence and speed are a little lower in this form, the ability to petrify foes has increased, making the Basilisk even more dangerous.</p><p>Most Basilisks feel that this form is quite ugly and hate being seen by others in this form. As such, they will almost certainly try to kill or petrify those who see this hideous form.</p><p>For the Human form of this monster, see Basilisk (Human Form).</p>",
+      "source": "Wiki: Basilisk (Monstrous Form). CR II p. 343",
+      "monsterType": "Barbarous",
+      "intelligence": "Low",
+      "perception": "Five senses",
+      "disposition": "Hostile",
+      "soulscars": 4,
+      "languages": [
+        "Trade Common",
+        "Barbaric",
+        "Basilisk",
+        "Drakish",
+        "Youma",
+        "Arcana"
+      ],
+      "habitat": [
+        "Desert",
+        "Ruins"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 12
+    },
+    "description": "<p>The true identity of a Basilisk, this eight-legged beast looks like a lizard 5m long. While the Basilisk's intelligence and speed are a little lower in this form, the ability to petrify foes has increased, making the Basilisk even more dangerous.</p><p>Most Basilisks feel that this form is quite ugly and hate being seen by others in this form. As such, they will almost certainly try to kill or petrify those who see this hideous form.</p><p>For the Human form of this monster, see Basilisk (Human Form).</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "basilisk-monstrous-form",
+      "data": {
+        "slug": "basilisk-monstrous-form",
+        "name": "Basilisk (Monstrous Form)",
+        "type": "monster",
+        "level": 9,
+        "baseSlug": "basilisk-monstrous-form",
+        "variant": null,
+        "fixes": [],
+        "portrait": "basilisk-monstrous-form-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674524645,
+    "modifiedTime": 1793674524701,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!6WQhj8vfsf2ctdwO"
+}

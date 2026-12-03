@@ -1,0 +1,696 @@
+{
+  "_id": "Fa5feFoHxwmsLnNn",
+  "name": "Killer Cedar",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/killer-cedar-portrait.webp",
+  "prototypeToken": {
+    "name": "Killer Cedar",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/killer-cedar-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "ZOmLWnGViCl6HoZj",
+      "name": "Hard Tree Bark, 330G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (330G, material card Green A).</p><p>Dropped by: Killer Cedar</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "330",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green A"
+          },
+          "monsterLoot": {
+            "key": "hard-tree-bark-330g-green-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.Mx6V1CWGFTNY8Sfe",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405012,
+        "modifiedTime": 1794186405012,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Fa5feFoHxwmsLnNn.ZOmLWnGViCl6HoZj"
+    },
+    {
+      "_id": "yXWFPg8Wd9CUB8WV",
+      "name": "Pollen Ball, 60G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (60G, material card Green B).</p><p>Dropped by: Killer Cedar, Poison Pollen</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "60",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Green B"
+          },
+          "monsterLoot": {
+            "key": "pollen-ball-60g-green-b",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.8kb9uG44Jre5vik2",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186405012,
+        "modifiedTime": 1794186405012,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Fa5feFoHxwmsLnNn.yXWFPg8Wd9CUB8WV"
+    }
+  ],
+  "effects": [],
+  "folder": "g4EiJ61hgdDkVakN",
+  "sort": 4000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 13,
+      "weakness": 16,
+      "weakPoint": "Fire Damage +3",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 12,
+      "movement": {
+        "ground": 10,
+        "groundMode": "",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 10,
+        "fixed": 17
+      },
+      "willpower": {
+        "value": 8,
+        "fixed": 15
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Trunk (Root)",
+          "count": 1,
+          "accuracy": {
+            "value": 9,
+            "fixed": 16
+          },
+          "damage": "2d+10",
+          "evasion": {
+            "value": 8,
+            "fixed": 15
+          },
+          "defense": 7,
+          "hp": 83,
+          "hpValue": null,
+          "mp": 11,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Branch (Branch)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+7",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 5,
+          "hp": 58,
+          "hpValue": null,
+          "mp": 9,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Branch (Branch)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+7",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 5,
+          "hp": 58,
+          "hpValue": null,
+          "mp": 9,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Branch (Branch)",
+          "count": 1,
+          "accuracy": {
+            "value": 10,
+            "fixed": 17
+          },
+          "damage": "2d+7",
+          "evasion": {
+            "value": 7,
+            "fixed": 14
+          },
+          "defense": 5,
+          "hp": 58,
+          "hpValue": null,
+          "mp": 9,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 4,
+      "coreParts": "Trunk (Root)",
+      "uniqueSkills": [
+        {
+          "name": "Poison, Disease, Psychic Immunity",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": ""
+        },
+        {
+          "name": "Twin Strike & Double Action",
+          "tags": [
+            "major"
+          ],
+          "part": "Trunk (Root)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Killer Cedar attacks twice with countless roots. After the results of the first attack are determined, the target for the second attack can be decided.</p><p>Branch</p>"
+        },
+        {
+          "name": "Painful Strike",
+          "tags": [
+            "passive"
+          ],
+          "part": "Trunk (Root)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the 2d roll of the damage roll is 10 or more, the damage is increased by an additional +6 points.</p>"
+        },
+        {
+          "name": "Poison Pollen Production",
+          "tags": [
+            "major"
+          ],
+          "part": "Trunk (Root)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>The Killer Cedar shakes its branches and spawns a Poison Pollen. Once created, the Poison Pollen can immediately take its turn.</p><p>This ability cannot be used by the same Branch section in consecutive turns, nor can it be used by more than one Branch section on the same turn.</p><p>When this ability is used, the Branch section that uses it loses 10 HP.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Hard Tree Bark",
+          "price": 330,
+          "materialCard": "Green A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.Mx6V1CWGFTNY8Sfe"
+        },
+        {
+          "roll": "2-8",
+          "min": 2,
+          "max": 8,
+          "always": false,
+          "item": "Pollen Ball x 1d",
+          "price": 60,
+          "materialCard": "Green B",
+          "uuid": "Compendium.world.sw-monster-loot.Item.8kb9uG44Jre5vik2"
+        },
+        {
+          "roll": "9+",
+          "min": 9,
+          "max": null,
+          "always": false,
+          "item": "Pollen Ball x 2d",
+          "price": 60,
+          "materialCard": "Green B",
+          "uuid": "Compendium.world.sw-monster-loot.Item.8kb9uG44Jre5vik2"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>A huge coniferous tree that can reach up to 10 meters in length. They posses the ability to walk on their roots and can appear in places beyond just forests. They indiscriminately attack enemies that come within its branches, and they further defend themselves by scattering pollen to create Poison Pollens.</p>",
+      "source": "Wiki: Killer Cedar. BM",
+      "monsterType": "Plant",
+      "intelligence": "None",
+      "perception": "Magic",
+      "disposition": "Hostile",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Forests",
+        "Lakesides",
+        "Caves"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 10
+    },
+    "description": "<p>A huge coniferous tree that can reach up to 10 meters in length. They posses the ability to walk on their roots and can appear in places beyond just forests. They indiscriminately attack enemies that come within its branches, and they further defend themselves by scattering pollen to create Poison Pollens.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "killer-cedar",
+      "data": {
+        "slug": "killer-cedar",
+        "name": "Killer Cedar",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "killer-cedar",
+        "variant": null,
+        "category": "Plants",
+        "sourceFile": "killer-cedar.md",
+        "portrait": "killer-cedar-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186405012,
+    "modifiedTime": 1794186405059,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!Fa5feFoHxwmsLnNn"
+}

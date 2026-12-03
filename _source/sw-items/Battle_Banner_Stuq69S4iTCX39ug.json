@@ -1,0 +1,137 @@
+{
+  "_id": "Stuq69S4iTCX39ug",
+  "name": "Battle Banner",
+  "type": "item",
+  "img": "assets/sw25-content/items/battle-banner.webp",
+  "folder": "CdXk4Ex5A8bFVlgW",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Flag attached to spear acts as Strategist Insignia and can accumulate Edge (See below)</p><p><strong>Price:</strong> Spear + 2,000 + 30 reputation<br><strong>Class:</strong> Tactician<br><strong>Equip:</strong> equip:As spear<br><strong>Appearance:</strong> Large flag attached to a spear<br><strong>Item class:</strong> Adventure Tools/Personal Weapon<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>As spear</td></tr></table><p>The spear with which this item is processed is called a Banner Spear.</p><p>Holding the Banner Spear in one's hand is considered to be wearing Strategist Insignia.</p><p>A Tactician with a Banner Spear is treated as one rank higher in Adventurer rank (see CR II, p. 114) only when calculating their commanding area (see p. 29).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Flag attached to spear acts as Strategist Insignia and can accumulate Edge (See below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools/Personal Weapon",
+      "popularity": "8",
+      "shape": "Large flag attached to a spear",
+      "create": "Magitech Civilization"
+    },
+    "isHonoritem": true,
+    "honor": 30
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "battle-banner",
+      "key": "other/class-specific-items/battle-banner",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "battle-banner",
+        "path": "assets/sw25-content/items/battle-banner.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/battle-banner",
+        "name": "Battle Banner",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:As spear",
+        "classRestriction": "Tactician",
+        "rank": null,
+        "price": {
+          "raw": "Spear + 2,000 + 30 reputation",
+          "value": 2000,
+          "notForSale": false,
+          "reputation": 30
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "As spear"
+        },
+        "notes": "Flag attached to spear acts as Strategist Insignia and can accumulate Edge (See below)",
+        "appearance": "Large flag attached to a spear",
+        "popularity": "8",
+        "itemClass": "Adventure Tools/Personal Weapon",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L624"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "battle-banner"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182297,
+    "modifiedTime": 1793722875392,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Stuq69S4iTCX39ug"
+}

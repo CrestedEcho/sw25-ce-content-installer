@@ -1,0 +1,135 @@
+{
+  "_id": "C74jWRrH6wclw6LW",
+  "name": "Portable Shrine",
+  "type": "item",
+  "img": "assets/sw25-content/items/portable-shrine.webp",
+  "folder": "wea7oqcN2656PFEw",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> 1/Day Specialized Divine Magic spell 0 MP. Removes penalties for casting outside of the sphere of influence. (Details below).</p><p><strong>Price:</strong> 9,120<br><strong>Class:</strong> Priest<br><strong>Equip:</strong> equip:2H, Back<br><strong>Appearance:</strong> An elaborate temple miniature just barely small enough to be carried on one's back<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H, Back</td></tr></table><p>This accessory cannot be stored as baggage (see CR I, p. 150). It must be equipped on the back or held with both hands as an item with \"Stance: 2H\". (It can be carried on a cart or horse, but it cannot be used in that state.)</p><p>This accessory honors a particular deity and can be regarded as a holy symbol for casting Divine Magic. Also, only once per day, the wielder can cast a Specialized Divine Spell granted by their god (limited to what the caster can already use) for 0 MP. The wielder cannot use any [Metamagic/**] combat feats for this 0 MP casting.</p><p>If the deity is a Minor or Major God, there is no MP increase for casting a spell while traveling to different continents or regions (see CR II, p. 93) within a 50-meter radius of this shrine while equipped.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 9120,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "1/Day Specialized Divine Magic spell 0 MP. Removes penalties for casting outside of the sphere of influence. (Details below).",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "0",
+      "shape": "An elaborate temple miniature just barely small enough to be carried on one's back",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "portable-shrine",
+      "key": "other/class-specific-items/portable-shrine",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "portable-shrine",
+        "path": "assets/sw25-content/items/portable-shrine.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/portable-shrine",
+        "name": "Portable Shrine",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:2H, Back",
+        "classRestriction": "Priest",
+        "rank": null,
+        "price": {
+          "raw": "9,120",
+          "value": 9120,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "2H, Back"
+        },
+        "notes": "1/Day Specialized Divine Magic spell 0 MP. Removes penalties for casting outside of the sphere of influence. (Details below).",
+        "appearance": "An elaborate temple miniature just barely small enough to be carried on one's back",
+        "popularity": "0",
+        "itemClass": "Class-Specific Items",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L163"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "portable-shrine"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182290,
+    "modifiedTime": 1793722875387,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!C74jWRrH6wclw6LW"
+}

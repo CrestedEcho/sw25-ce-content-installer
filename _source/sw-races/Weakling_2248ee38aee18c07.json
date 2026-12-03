@@ -1,0 +1,69 @@
+{
+  "_id": "2248ee38aee18c07",
+  "name": "Weakling",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Just as some Humanoids are born with Soulscars, some Barbarous are born with fewer Soulscars than usual. Weaklings look similar to Humans in appearance but have the characteristics of their parents combined with their own. Weaklings can come from any Barbarous race, but here we see the five most (relatively) common: Garuda, Tannoz, Basilisk, Merman, and Minotaur. While they tend to be physically strong and vigorous, they are often low in intellect and spirit. Weaklings are usually abused as children but miraculously manage to survive and escape from Barbarous society to become PCs. As a result, many of them are thoughtful and have a good understanding of Humanoid values. It is difficult for them to integrate into Humanoid society, but some become successful as Vagrants, recognized by the people. Others may become adventurers if they are fortunate enough to meet the right people. Weaklings are generally the same height as Humans, or slightly taller, and reach adulthood at the age of 15. Their lifespan is about 100 years, regardless of their parentage. At creation, all Weaklings start with 2 Soulscars.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 2d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Weaklings can speak, read and write Barbaric and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.b14b3ec9a96cc3b9]{Barbarous Body}</p><p><strong>Variant options:</strong> Basilisk Weakling, Garuda Weakling, Merman Weakling, Minotaur Weakling, Tannoz Weakling. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: OPB, p. 31; Cardia Grace (2.0 supplement), p. 19</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "OPB, p. 31; Cardia Grace (2.0 supplement), p. 19",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Weaklings can speak, read and write Barbaric and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.b14b3ec9a96cc3b9",
+        "name": "Barbarous Body",
+        "level": 1
+      }
+    ],
+    "enhanced": [],
+    "appearance": "<p>Just as some Humanoids are born with Soulscars, some Barbarous are born with fewer Soulscars than usual. Weaklings look similar to Humans in appearance but have the characteristics of their parents combined with their own. Weaklings can come from any Barbarous race, but here we see the five most (relatively) common: Garuda, Tannoz, Basilisk, Merman, and Minotaur. While they tend to be physically strong and vigorous, they are often low in intellect and spirit. Weaklings are usually abused as children but miraculously manage to survive and escape from Barbarous society to become PCs. As a result, many of them are thoughtful and have a good understanding of Humanoid values. It is difficult for them to integrate into Humanoid society, but some become successful as Vagrants, recognized by the people. Others may become adventurers if they are fortunate enough to meet the right people. Weaklings are generally the same height as Humans, or slightly taller, and reach adulthood at the age of 15. Their lifespan is about 100 years, regardless of their parentage. At creation, all Weaklings start with 2 Soulscars.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/weakling-m.webp",
+      "female": "assets/sw25-content/races/weakling-f.webp",
+      "f": "assets/sw25-content/races/weakling-f.webp",
+      "m": "assets/sw25-content/races/weakling-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "weakling",
+      "key": "races-v1/weakling",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "weakling",
+        "kind": "race",
+        "baseRace": "weakling",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886436,
+    "modifiedTime": 1794013781854,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!2248ee38aee18c07"
+}

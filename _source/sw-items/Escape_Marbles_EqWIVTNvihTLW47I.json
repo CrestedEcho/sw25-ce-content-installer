@@ -1,0 +1,142 @@
+{
+  "_id": "EqWIVTNvihTLW47I",
+  "name": "Escape Marbles",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/escape-marbles.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 1600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Escape close enemy contact on impact (Details below)</p><p><strong>Price:</strong> 2,840<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Dull red palm-sized balls<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>User can drop a marble and spend 1MP to cause a large shock to the character, which allows the user under the effect of a unique monster skill which blocks movement or actions, such as [Entanglement] or [Engulf], to forcefully break the effect. User can use this item regardless of the restrictions imposed by these unique skills.</p><p>Marbles can be activated with either a Major Action or Minor Action. If used with Minor Action, all Escape Marbles in the character's possession will be consumed at the same time, to no extra effect.</p><p>When used with a Major Action, it is considered a \"Stance: 1H\" item and can be used with another item in the same hand.</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2840,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Escape close enemy contact on impact (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "8",
+      "shape": "Dull red palm-sized balls",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "escape-marbles",
+      "key": "consumables/adventure-tools-consumable/escape-marbles",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "escape-marbles",
+        "path": "assets/sw25-content/items/escape-marbles.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/escape-marbles",
+        "name": "Escape Marbles",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "2,840",
+          "value": 2840,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Escape close enemy contact on impact (Details below)",
+        "appearance": "Dull red palm-sized balls",
+        "popularity": "8",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L345"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "escape-marbles"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181145,
+    "modifiedTime": 1793722872572,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!EqWIVTNvihTLW47I"
+}

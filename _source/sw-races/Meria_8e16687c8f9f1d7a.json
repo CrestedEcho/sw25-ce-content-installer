@@ -1,0 +1,80 @@
+{
+  "_id": "8e16687c8f9f1d7a",
+  "name": "Meria",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Meria (singular and plural are the same) look exactly like Humans, but have one or more flowers blooming from prominent places such as their heads, shoulders, and wrists. These flowers bloom or wilt depending on their emotional state. While they are sexually dimorphic and quite similar to Humans in external appearance, their internal structure is simple, identical to that of plants, which may be why they tend to be resilient and durable. Meria are a unique species, as they do not need to sleep and they procreate in the form of seeds. While there is no difference in their ability, there are short-lived and long-lived sub-species of Meria. Short-lived species take the form of an infant about a week after the seed has been planted in fertile soil and reach adulthood in about six months. Long-lived species take the form of an infant in about one year and reach maturity at 20. Short-lived species live for about 10 years, while long-lived species live for nearly 300 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 1d, C 1d, D 2d+6, E 1d, F 1d (the player rolls each score)<br><strong>Starting languages:</strong> Meria can speak Sylvan, as well as speak, read and write Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.ce3575fac51a3795]{Thriving Life}, @UUID[Compendium.world.sw-races.Item.5a14d2dd9e7e515b]{Thriving Life (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.ce575c438249f3b7]{Thriving Life (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Carnivorous Meria, Fungi Meria. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR II, pp. 28 &amp; 269; AR, p. 48 &amp; 82</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR II, pp. 28 & 269; AR, p. 48 & 82",
+    "dice": {
+      "dex": "1d",
+      "agi": "1d",
+      "str": "1d",
+      "vit": "2d+6",
+      "int": "1d",
+      "mnd": "1d"
+    },
+    "languages": "Meria can speak Sylvan, as well as speak, read and write Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.ce3575fac51a3795",
+        "name": "Thriving Life",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.5a14d2dd9e7e515b",
+        "name": "Thriving Life (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.ce575c438249f3b7",
+        "name": "Thriving Life (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Meria (singular and plural are the same) look exactly like Humans, but have one or more flowers blooming from prominent places such as their heads, shoulders, and wrists. These flowers bloom or wilt depending on their emotional state. While they are sexually dimorphic and quite similar to Humans in external appearance, their internal structure is simple, identical to that of plants, which may be why they tend to be resilient and durable. Meria are a unique species, as they do not need to sleep and they procreate in the form of seeds. While there is no difference in their ability, there are short-lived and long-lived sub-species of Meria. Short-lived species take the form of an infant about a week after the seed has been planted in fertile soil and reach adulthood in about six months. Long-lived species take the form of an infant in about one year and reach maturity at 20. Short-lived species live for about 10 years, while long-lived species live for nearly 300 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/meria-m.webp",
+      "female": "assets/sw25-content/races/meria-f.webp",
+      "f": "assets/sw25-content/races/meria-f.webp",
+      "m": "assets/sw25-content/races/meria-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "meria",
+      "key": "races-v1/meria",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "meria",
+        "kind": "race",
+        "baseRace": "meria",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781817,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8e16687c8f9f1d7a"
+}

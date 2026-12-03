@@ -1,0 +1,28 @@
+{
+  "_id": "eIBwQdklFaW3Qq73",
+  "name": "Golem Enhancing Item",
+  "type": "Item",
+  "folder": "A0Ycv606KWKQoEWh",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Golem Enhancing Item",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716177049,
+    "modifiedTime": 1793716177049,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!eIBwQdklFaW3Qq73"
+}

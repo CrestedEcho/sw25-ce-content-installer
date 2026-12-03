@@ -1,0 +1,243 @@
+{
+  "_id": "DSsdpI17EgjMimSv",
+  "name": "Plain Centipede",
+  "type": "item",
+  "img": "assets/sw25-content/items/plain-centipede.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Price:</strong> 15,000G/1,500G/500G<br><strong>Purchase / rental:</strong> 15000G / 1500G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 6 - 8<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Physical Damage +2 pts.</td><td>20 (4 Legs)/-</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>6</td><td>Jaws (Head)</td><td>9</td><td>2d+8</td><td>8</td><td>6</td><td>56</td><td>17</td><td>9</td><td>7</td></tr><tr><td></td><td>Legs (Body)</td><td>8</td><td>2d+6</td><td>7</td><td>6</td><td>44</td><td>14</td><td>-</td><td>-</td></tr><tr><td></td><td>Legs (Body)</td><td>8</td><td>2d+6</td><td>7</td><td>6</td><td>44</td><td>14</td><td>-</td><td>-</td></tr><tr><td>7</td><td>Jaws (Head)</td><td>10</td><td>2d+10</td><td>9</td><td>8</td><td>63</td><td>21</td><td>10</td><td>9</td></tr><tr><td></td><td>Legs (Body)</td><td>10</td><td>2d+7</td><td>9</td><td>8</td><td>50</td><td>17</td><td>-</td><td>-</td></tr><tr><td></td><td>Legs (Body)</td><td>10</td><td>2d+7</td><td>9</td><td>8</td><td>50</td><td>17</td><td>-</td><td>-</td></tr><tr><td>8</td><td>Jaws (Head)</td><td>12</td><td>2d+11</td><td>11</td><td>10</td><td>79</td><td>25</td><td>12</td><td>10</td></tr><tr><td></td><td>Legs (Body)</td><td>11</td><td>2d+9</td><td>10</td><td>10</td><td>56</td><td>20</td><td>-</td><td>-</td></tr><tr><td></td><td>Legs (Body)</td><td>11</td><td>2d+9</td><td>10</td><td>10</td><td>56</td><td>20</td><td>-</td><td>-</td></tr></table><p>These wild centipedes interfere with railroad tracks. Some of them are captured, fed, and trained as mounts.</p><p>They are difficult to control and are considered to be difficult to master unless the jockey is familiar with them. There are larger (with more sections) Plain Centipedes in the wild, but presented here are currently used for riding because larger ones are extremely difficult to teach and ride.</p><p>For the monster version of this creature, see Plain Centipede.</p><p><small>Source: SW2.5 wiki mounts/mordondowles - Mordondowles (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 15000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "plain-centipede",
+      "key": "mounts/creature-mount/plain-centipede",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "plain-centipede",
+        "path": "assets/sw25-content/items/plain-centipede.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/plain-centipede",
+        "name": "Plain Centipede",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 6 - 8",
+        "price": {
+          "raw": "15,000G/1,500G/500G",
+          "value": 15000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 15000,
+          "rental": 1500,
+          "other": [
+            "500G"
+          ]
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "20 (4 Legs)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "6",
+            "F Style (section)": "Jaws (Head)",
+            "Accuracy": "9",
+            "Damage": "2d+8",
+            "Evasion": "8",
+            "Defense": "6",
+            "HP": "56",
+            "MP": "17",
+            "Fort": "9",
+            "Will": "7"
+          },
+          {
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "8",
+            "Damage": "2d+6",
+            "Evasion": "7",
+            "Defense": "6",
+            "HP": "44",
+            "MP": "14",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "8",
+            "Damage": "2d+6",
+            "Evasion": "7",
+            "Defense": "6",
+            "HP": "44",
+            "MP": "14",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "7",
+            "F Style (section)": "Jaws (Head)",
+            "Accuracy": "10",
+            "Damage": "2d+10",
+            "Evasion": "9",
+            "Defense": "8",
+            "HP": "63",
+            "MP": "21",
+            "Fort": "10",
+            "Will": "9"
+          },
+          {
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "10",
+            "Damage": "2d+7",
+            "Evasion": "9",
+            "Defense": "8",
+            "HP": "50",
+            "MP": "17",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "10",
+            "Damage": "2d+7",
+            "Evasion": "9",
+            "Defense": "8",
+            "HP": "50",
+            "MP": "17",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "8",
+            "F Style (section)": "Jaws (Head)",
+            "Accuracy": "12",
+            "Damage": "2d+11",
+            "Evasion": "11",
+            "Defense": "10",
+            "HP": "79",
+            "MP": "25",
+            "Fort": "12",
+            "Will": "10"
+          },
+          {
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "11",
+            "Damage": "2d+9",
+            "Evasion": "10",
+            "Defense": "10",
+            "HP": "56",
+            "MP": "20",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "11",
+            "Damage": "2d+9",
+            "Evasion": "10",
+            "Defense": "10",
+            "HP": "56",
+            "MP": "20",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/mordondowles",
+        "sources": [
+          "mounts/mordondowles#L181"
+        ],
+        "tableCaption": "Mordondowles",
+        "iconSlug": "plain-centipede"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188489,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!DSsdpI17EgjMimSv"
+}

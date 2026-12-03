@@ -1,0 +1,136 @@
+{
+  "_id": "4AtrmfMClhJgVFqc",
+  "name": "Broadhead Bolt (12)",
+  "type": "item",
+  "img": "assets/sw25-content/items/quarrel.webp",
+  "folder": "6W3umQLcmOssWbNv",
+  "sort": 1200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Power +10, Critical Threshold +1. 10G for 1 Arrow (Details below)</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Wide and thick bolt<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p>This is a quarrel that can be shot with Crossbow. The arrowhead is a large one with two symmetrical or three triangular blades, which lacks power but deals large damage.</p><p>If the wielder shoots with this bolt, they add +10 to Power. On the other hand, the Critical Threshold will increase by +1 (less likely to crit).</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Power +10, Critical Threshold +1. 10G for 1 Arrow (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Ammunition",
+      "popularity": "0",
+      "shape": "Wide and thick bolt",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "broadhead-bolt-12",
+      "key": "weapons/ammunition/broadhead-bolt-12",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "quarrel",
+        "path": "assets/sw25-content/items/quarrel.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/ammunition/broadhead-bolt-12",
+        "name": "Broadhead Bolt (12)",
+        "category": "weapons",
+        "subcategory": "ammunition",
+        "weaponType": "ammunition",
+        "equipSlot": "ammo",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Weapon": "Crossbow"
+        },
+        "notes": "Power +10, Critical Threshold +1. 10G for 1 Arrow (Details below)",
+        "appearance": "Wide and thick bolt",
+        "popularity": "0",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "weapons/ammunition",
+        "sources": [
+          "weapons/ammunition#L3",
+          "weapons/ammunition#L79"
+        ],
+        "tableCaption": "Ammunition",
+        "iconSlug": "quarrel",
+        "iconVariant": "broadhead bolt"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183113,
+    "modifiedTime": 1793722877478,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4AtrmfMClhJgVFqc"
+}

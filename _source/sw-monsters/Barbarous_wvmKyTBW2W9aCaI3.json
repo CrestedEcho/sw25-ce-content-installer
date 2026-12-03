@@ -1,0 +1,27 @@
+{
+  "_id": "wvmKyTBW2W9aCaI3",
+  "name": "Barbarous",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Barbarous"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793579679251,
+    "modifiedTime": 1793579679251,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!wvmKyTBW2W9aCaI3"
+}

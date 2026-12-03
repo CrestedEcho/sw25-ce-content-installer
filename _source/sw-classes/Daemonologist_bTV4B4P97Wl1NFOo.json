@@ -1,0 +1,568 @@
+{
+  "_id": "bTV4B4P97Wl1NFOo",
+  "name": "Daemonologist",
+  "flags": {
+    "sw25-ce": {
+      "slug": "daemonologist",
+      "data": {
+        "slug": "daemonologist",
+        "name": "Daemonologist",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Daemonologist (Major). ML p. 28; MA p. 55",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting metal armor; -2 non-metal armor Min STR 10+",
+          "shield": "none",
+          "other": "Must vocalize and carry an Imp Seal; Limited Move only when casting. Speaks Daemonic, reads Arcana."
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "summoning"
+            ]
+          },
+          {
+            "check": "banish"
+          }
+        ],
+        "description": "Wields Summoning Arts and summons Daemons (Monster Level <= Adventurer Level) to fight alongside them. Casts any Summoning Arts spell of their Daemonologist level or lower.",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          },
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -2,
+            "level_min": 1,
+            "predicate": [
+              "armor.nonMetal",
+              "armor.minStr>=10"
+            ],
+            "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+          }
+        ],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "blood-branded",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-arm",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "search-daemon",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "avenger",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-dodge",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-potential",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-sense",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "barrier-circle",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "re-command",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "venom-breath",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "anothers-knowledge",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-tail",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "evil-contract",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "astral-burn",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "blood-mist",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "evil-silhouette",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "daemonic-skin",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "mighty-daemon",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-scream",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "dark-soul",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "splinter",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "blood-marker",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-tax",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "unsummon-gate",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "anti-magic-barrier",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-seed",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "venom-espada",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "atrophy",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-flight",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-hand",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-blade",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "deficiency",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "leap-to-gate",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "daemon-swap",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "imitating-shadow",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "shield-circle",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-snap",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-spread",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "burst-gate",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "fake-memory",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "worthless-magic",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "daemons-legion",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "lethal-dimension",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "soul-sacrifice",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Summoning Arts) = Daemonologist level + INT mod and MP += 3 x Daemonologist level (sheet already does both; no rule). Daemon summoning procedure not modelled.",
+        "exptableSource": "Monstrous Lore p12 (PDF): Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Wields Summoning Arts and summons Daemons (Monster Level &lt;= Adventurer Level) to fight alongside them. Casts any Summoning Arts spell of their Daemonologist level or lower.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      },
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -2,
+        "level_min": 1,
+        "predicate": [
+          "armor.nonMetal",
+          "armor.minStr>=10"
+        ],
+        "label": "-2 Spellcasting in non-metal armor with Min STR 10+"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": 0,
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "blood-branded",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-arm",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "search-daemon",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "avenger",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-dodge",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-potential",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-sense",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "barrier-circle",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "re-command",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "venom-breath",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "anothers-knowledge",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-tail",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "evil-contract",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "astral-burn",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "blood-mist",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "evil-silhouette",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "daemonic-skin",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "mighty-daemon",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-scream",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "dark-soul",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "splinter",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "blood-marker",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-tax",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "unsummon-gate",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "anti-magic-barrier",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-seed",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "venom-espada",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "atrophy",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-flight",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-hand",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-blade",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "deficiency",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "leap-to-gate",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "daemon-swap",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "imitating-shadow",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "shield-circle",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-snap",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-spread",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "burst-gate",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "fake-memory",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "worthless-magic",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "daemons-legion",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "lethal-dimension",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "soul-sacrifice",
+        "level": 15
+      }
+    ],
+    "dedicated": false
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.28-release",
+    "createdTime": 1792906150389,
+    "modifiedTime": 1795998347435,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bTV4B4P97Wl1NFOo"
+}

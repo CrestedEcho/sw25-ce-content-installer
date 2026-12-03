@@ -1,0 +1,28 @@
+{
+  "_id": "gD8aXn3JmOjgNq35",
+  "name": "Unranked",
+  "type": "Item",
+  "folder": "kpuHfpXpXKDv4HwX",
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Waist/Scout/Unranked",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716141728,
+    "modifiedTime": 1793716141728,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!gD8aXn3JmOjgNq35"
+}

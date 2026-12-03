@@ -1,0 +1,638 @@
+{
+  "_id": "lzXLgOjUc259Xwjz",
+  "name": "Baba Yaga Witch",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/baba-yaga-witch-portrait.webp",
+  "prototypeToken": {
+    "name": "Baba Yaga Witch",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/baba-yaga-witch-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "MnI582FJEFjJSM6a",
+      "name": "Gray Messy Hair, 120G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (120G, material card Red A).</p><p>Dropped by: Baba Yaga.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "120",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "gray-messy-hair-120g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.VmxaPhAE9BpmR1Z6",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524583,
+        "modifiedTime": 1793674524583,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!lzXLgOjUc259Xwjz.MnI582FJEFjJSM6a"
+    },
+    {
+      "_id": "vgOHNdSMU7FCLo8q",
+      "name": "Silver Messy Hair, 440G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (440G, material card Red A).</p><p>Dropped by: Baba Yaga.</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "440",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "silver-messy-hair-440g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.XvWWegpUnNgDIUGQ",
+            "bundle": "monsters-barbarous-b2"
+          }
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.20",
+        "createdTime": 1793674524583,
+        "modifiedTime": 1793674524583,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!lzXLgOjUc259Xwjz.vgOHNdSMU7FCLo8q"
+    }
+  ],
+  "effects": [],
+  "folder": "gPpeR6wOSuA3j1dH",
+  "sort": 1000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 7,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 7,
+      "reputation": 15,
+      "weakness": 18,
+      "weakPoint": "Physical damage +2",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 15,
+      "movement": {
+        "ground": 14,
+        "groundMode": "",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 9,
+        "fixed": 16
+      },
+      "willpower": {
+        "value": 10,
+        "fixed": 17
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Fist",
+          "count": 1,
+          "accuracy": {
+            "value": 9,
+            "fixed": 16
+          },
+          "damage": "2d+8",
+          "evasion": {
+            "value": 9,
+            "fixed": 16
+          },
+          "defense": 6,
+          "hp": 54,
+          "hpValue": null,
+          "mp": 53,
+          "mpValue": null,
+          "isCore": true
+        }
+      ],
+      "partCount": 1,
+      "coreParts": "Fist",
+      "uniqueSkills": [
+        {
+          "name": "Magic (1 System) Level 7/Magic Power 9 (16)",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Has learned one of the following at level 7: Truespeech Magic, Spiritualism Magic, Divine Magic, or Summoning Arts.</p>",
+          "magic": {
+            "school": null,
+            "level": 7,
+            "power": {
+              "value": 9,
+              "fixed": 16
+            }
+          }
+        },
+        {
+          "name": "Magic Aptitude",
+          "tags": [
+            "declared"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>They can use the Combat Feats [Targeting], [Magic Convergence], [Magic Control], and [Multi-Action].</p>"
+        },
+        {
+          "name": "Enchanted Witch Form / Detect check / 15",
+          "tags": [
+            "minor",
+            "prep"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Releases Baba Yaga's magic power to transform into an ugly old woman. When used, all Magic Power increases by 1 point for 1 hour, and soulscars increase by 2 points. Additionally, the unique skill [⏩Witch's Devilish Flame] becomes available.</p><p>If using this ability causes soulscars to reach 5 points or higher, death occurs immediately.</p><p>Once this ability is used, they cannot return to their original form for 1 hour. Returning to the original form is done with a Major Action.</p><p>Discerning this monster's true nature while in Human form requires a Detect check with Target Number 15.</p>"
+        },
+        {
+          "name": "Witch's Devilish Flame",
+          "tags": [
+            "minor"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>By intensely consuming mana to create a reaction like a will-o'-the-wisp, this temporarily enhances magical effects.</p><p>When using a Major Action to cast a spell with \"Target: 1 Character\" or Target: 1 Area (radius XXm) / YY\" that uses the Power Table, Baba Yaga Witch may choose to spend additional MP equal to that spell's \"level\" on top of the MP cost listed.</p><p>When additional MP is spent, if the 2d roll result on the power table for a \"Target: 1 Character\" spell is between \"3-11\", treat that result as \"+2\" (maximum 12). Similarly, for \"Target: 1 Area (radius XXm) / YY\" spells, if any target's power table roll is \"3-11\", treat it as \"+1\" (maximum 12). In either case, double 1's (2) are used as is.</p><p>If this dice modification causes the result toexceed the Critical Threshold, a critical hit occurs, but the modification will not apply to subsequent rolls against the same target after a critical hit has occurred.</p><p>This effect can only be used for the effect duration of the unique skill [⏩△Enchanted Witch Form].</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-9",
+          "min": 2,
+          "max": 9,
+          "always": false,
+          "item": "Gray Messy Hair x 1d",
+          "price": 120,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.VmxaPhAE9BpmR1Z6"
+        },
+        {
+          "roll": "10+",
+          "min": 10,
+          "max": null,
+          "always": false,
+          "item": "Silver Messy Hair x 1d",
+          "price": 440,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.XvWWegpUnNgDIUGQ"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>These are magic-proficient Baba Yagas. Though few in number, most of them have mastered magic, and when they transform into the appearance of old women to cast their spells, they demonstrate terrifying power.</p><p>They often transform into the appearance of old women during emergencies or combat, and there have been cases where individuals have blended into Humanoid society with their true identity remaining concealed for long periods.</p>",
+      "source": "Wiki: Baba Yaga Witch. Savage Song of Misfits p. 204",
+      "monsterType": "Barbarous",
+      "intelligence": "Average",
+      "perception": "Five senses",
+      "disposition": "Hostile",
+      "soulscars": 2,
+      "languages": [
+        "Trade Common",
+        "Barbaric",
+        "Drakish",
+        "Arcana",
+        "Daemonic"
+      ],
+      "habitat": [
+        "Varies"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 14
+    },
+    "description": "<p>These are magic-proficient Baba Yagas. Though few in number, most of them have mastered magic, and when they transform into the appearance of old women to cast their spells, they demonstrate terrifying power.</p><p>They often transform into the appearance of old women during emergencies or combat, and there have been cases where individuals have blended into Humanoid society with their true identity remaining concealed for long periods.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "baba-yaga-witch",
+      "data": {
+        "slug": "baba-yaga-witch",
+        "name": "Baba Yaga Witch",
+        "type": "monster",
+        "level": 7,
+        "baseSlug": "baba-yaga-witch",
+        "variant": null,
+        "fixes": [],
+        "portrait": "baba-yaga-witch-portrait.webp",
+        "hasPortrait": true
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674524583,
+    "modifiedTime": 1793674524670,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!lzXLgOjUc259Xwjz"
+}

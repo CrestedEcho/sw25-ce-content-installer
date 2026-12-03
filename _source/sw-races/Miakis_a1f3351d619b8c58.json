@@ -1,0 +1,90 @@
+{
+  "_id": "a1f3351d619b8c58",
+  "name": "Miakis",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Miakis (singular and plural are the same) are a race of elusive beings with large, cat-like ears and long, hairy, slender tails. The most unique feature of Miakis is that they can transform into the form of a cat. It isn't easy to recognize Miakis when they are in cat form. Miakis love freedom and nature and live a primitive life in the forests and deep mountains, but some even take the form of cats and live in the cities of the Humanoids. They are as agile as they look, and they excel as Scouts by utilizing their ability to transform at will. When they transform into their cat form, they drop most of their equipment, but they can still fight with their claws and fangs, and also speak and use Divine and Fairy magic, so they are capable of a wide variety of tasks. The Miakisian language closely resembles a cat's meow. When used skillfully, it sounds just like a cat purring. However, it is not suited for conveying long sentences, and when such an attempt is made, the voice sounds unnatural for a cat. Miakis are considered adults at about 10 years old and have a lifespan of about 60 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d, C 1d, D 2d, E 2d+6, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Miakis can speak, read and write Trade Common, as well as speak Miakisian.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.3b1f448cfc283771]{Darkvision}, @UUID[Compendium.world.sw-races.Item.ddeeac2605a2644e]{Cat Transformation}, @UUID[Compendium.world.sw-races.Item.77cd20a083a1f1ec]{Unleash the Beast}, @UUID[Compendium.world.sw-races.Item.0266797c2043e283]{Cat Transformation (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.c7c51c05ba334dc1]{Cat Transformation (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Tales of the Sword&#x27;s Remains Blade (SW 2.5 campaign book), p.</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Tales of the Sword's Remains Blade (SW 2.5 campaign book), p.",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "2d",
+      "int": "2d+6",
+      "mnd": "2d"
+    },
+    "languages": "Miakis can speak, read and write Trade Common, as well as speak Miakisian.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.3b1f448cfc283771",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.ddeeac2605a2644e",
+        "name": "Cat Transformation",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.77cd20a083a1f1ec",
+        "name": "Unleash the Beast",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.0266797c2043e283",
+        "name": "Cat Transformation (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.c7c51c05ba334dc1",
+        "name": "Cat Transformation (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Miakis (singular and plural are the same) are a race of elusive beings with large, cat-like ears and long, hairy, slender tails. The most unique feature of Miakis is that they can transform into the form of a cat. It isn't easy to recognize Miakis when they are in cat form. Miakis love freedom and nature and live a primitive life in the forests and deep mountains, but some even take the form of cats and live in the cities of the Humanoids. They are as agile as they look, and they excel as Scouts by utilizing their ability to transform at will. When they transform into their cat form, they drop most of their equipment, but they can still fight with their claws and fangs, and also speak and use Divine and Fairy magic, so they are capable of a wide variety of tasks. The Miakisian language closely resembles a cat's meow. When used skillfully, it sounds just like a cat purring. However, it is not suited for conveying long sentences, and when such an attempt is made, the voice sounds unnatural for a cat. Miakis are considered adults at about 10 years old and have a lifespan of about 60 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/miakis-m.webp",
+      "female": "assets/sw25-content/races/miakis-f.webp",
+      "f": "assets/sw25-content/races/miakis-f.webp",
+      "m": "assets/sw25-content/races/miakis-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "miakis",
+      "key": "races-v1/miakis",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "miakis",
+        "kind": "race",
+        "baseRace": "miakis",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781817,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!a1f3351d619b8c58"
+}

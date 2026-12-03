@@ -1,0 +1,174 @@
+{
+  "_id": "wjx6O52i5CUG660B",
+  "name": "Pegasus",
+  "type": "item",
+  "img": "assets/sw25-content/items/pegasus.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Price:</strong> 20,000G/2,000G<br><strong>Purchase / rental:</strong> 20000G / 2000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 5 - 7<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Average</td><td>Five Senses</td><td>None</td><td>Accuracy +1</td><td>20 (4 Legs)/40 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>5</td><td>Hoof</td><td>7</td><td>2d+5</td><td>6</td><td>3</td><td>41</td><td>23</td><td>7</td><td>7</td></tr><tr><td>6</td><td>Hoof</td><td>8</td><td>2d+6</td><td>7</td><td>5</td><td>46</td><td>26</td><td>8</td><td>8</td></tr><tr><td>7</td><td>Hoof</td><td>9</td><td>2d+8</td><td>8</td><td>6</td><td>51</td><td>29</td><td>9</td><td>9</td></tr></table><p>A white horse with wings on its back, a Pegasus isn't as capable in combat as other mounts. However, they compensate by allowing a passenger to ride as well.</p><p>For the monster version of this creature, see Pegasus.</p><p>Source: CR III</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 20000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "pegasus",
+      "key": "mounts/creature-mount/pegasus",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "pegasus",
+        "path": "assets/sw25-content/items/pegasus.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/pegasus",
+        "name": "Pegasus",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 5 - 7",
+        "price": {
+          "raw": "20,000G/2,000G",
+          "value": 20000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 20000,
+          "rental": 2000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Average",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Accuracy +1",
+          "Movement Speed": "20 (4 Legs)/40 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "5",
+            "F Style": "Hoof",
+            "Accuracy": "7",
+            "Damage": "2d+5",
+            "Evasion": "6",
+            "Defense": "3",
+            "HP": "41",
+            "MP": "23",
+            "Fort": "7",
+            "Will": "7"
+          },
+          {
+            "Level": "6",
+            "F Style": "Hoof",
+            "Accuracy": "8",
+            "Damage": "2d+6",
+            "Evasion": "7",
+            "Defense": "5",
+            "HP": "46",
+            "MP": "26",
+            "Fort": "8",
+            "Will": "8"
+          },
+          {
+            "Level": "7",
+            "F Style": "Hoof",
+            "Accuracy": "9",
+            "Damage": "2d+8",
+            "Evasion": "8",
+            "Defense": "6",
+            "HP": "51",
+            "MP": "29",
+            "Fort": "9",
+            "Will": "9"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L37"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "pegasus"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188477,
+    "modifiedTime": 1793722886729,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!wjx6O52i5CUG660B"
+}

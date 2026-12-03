@@ -1,0 +1,778 @@
+{
+  "_id": "wiw0EuieZQ4oe8ex",
+  "name": "Marsavra",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/marsavra-portrait.webp",
+  "prototypeToken": {
+    "name": "Marsavra",
+    "disposition": -1,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/marsavra-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "eMpXtTvso4HNknHB",
+      "name": "Crocodile Skin, 200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (200G, material card Red A).</p><p>Dropped by: Coast Lizard, Crocodile, Grand Coast Lizard, Marsavra, Petsuchos</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "crocodile-skin-200g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.W99FzcoCpLdoFluM",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402984,
+        "modifiedTime": 1794186402984,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!wiw0EuieZQ4oe8ex.eMpXtTvso4HNknHB"
+    },
+    {
+      "_id": "iG6Clc0kDXYgBaXf",
+      "name": "Superior Crocodile Skin, 600G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (600G, material card Red A).</p><p>Dropped by: Coast Lizard, Cocollona, Crocodile, Grand Coast Lizard, Marsavra, Petsuchos</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "600",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red A"
+          },
+          "monsterLoot": {
+            "key": "superior-crocodile-skin-600g-red-a",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.BvhbqJ4JUD9ZWjzP",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402984,
+        "modifiedTime": 1794186402984,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!wiw0EuieZQ4oe8ex.iG6Clc0kDXYgBaXf"
+    },
+    {
+      "_id": "8LzFVFnnzSLKnobP",
+      "name": "Perfect Crocodile Skin, 2200G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (2200G, material card Red S).</p><p>Dropped by: Marsavra</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "2200",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Red S"
+          },
+          "monsterLoot": {
+            "key": "perfect-crocodile-skin-2200g-red-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.kz2sRrDTegIIcs12",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186402984,
+        "modifiedTime": 1794186402984,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!wiw0EuieZQ4oe8ex.8LzFVFnnzSLKnobP"
+    }
+  ],
+  "effects": [],
+  "folder": "wpNHV0ZDIgqOEHc6",
+  "sort": 2000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 10,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 10,
+      "reputation": 17,
+      "weakness": 20,
+      "weakPoint": "Water/ice damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 16,
+      "movement": {
+        "ground": 15,
+        "groundMode": "4 Legs",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 14,
+        "fixed": 21
+      },
+      "willpower": {
+        "value": 12,
+        "fixed": 19
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Head (Bite)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+13",
+          "evasion": {
+            "value": 12,
+            "fixed": 19
+          },
+          "defense": 8,
+          "hp": 81,
+          "hpValue": null,
+          "mp": 14,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Body (Arm)",
+          "count": 1,
+          "accuracy": {
+            "value": 13,
+            "fixed": 20
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 11,
+            "fixed": 18
+          },
+          "defense": 10,
+          "hp": 98,
+          "hpValue": null,
+          "mp": 13,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Tail (Tail)",
+          "count": 1,
+          "accuracy": {
+            "value": 14,
+            "fixed": 21
+          },
+          "damage": "2d+11",
+          "evasion": {
+            "value": 11,
+            "fixed": 18
+          },
+          "defense": 8,
+          "hp": 77,
+          "hpValue": null,
+          "mp": 10,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 3,
+      "coreParts": "Head (Bite)",
+      "uniqueSkills": [
+        {
+          "name": "Body Press",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 11,
+            "fixed": 18
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>The Marsavra's body leaps up, carrying all the weight on its belly.</p><p>All characters in the skirmish it resides are dealt 2d+18 physical damage.</p><p>To use this ability, all sections (Head, Body, and Tail) must be able to make a Major Action, and at least one must perform a Major Action. Then, the Major Action of all sections is completed when this ability is used.</p><p>This ability cannot be used on consecutive turns.</p>"
+        },
+        {
+          "name": "Fire Breath",
+          "tags": [
+            "major"
+          ],
+          "part": "Head (Bite)",
+          "check": {
+            "value": 13,
+            "fixed": 20
+          },
+          "resist": "Vitres",
+          "resistResult": "halving",
+          "description": "<p>Spits out a fire mass at \"Range/Area: 2 (20m)/ Shot\", dealing 2d+12 Fire magic damage to \"Target: 1 Character\".</p><p>This ability cannot be used on consecutive turns.</p>"
+        },
+        {
+          "name": "Potbelly Defense (Attack Obstacle = Impossible • +4)",
+          "tags": [
+            "major"
+          ],
+          "part": "Body (Arm)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Extends belly to prevent attacks on the head. For 10 seconds (1 round) after this ability is used, the Head section cannot be the target of melee attacks and gains a +4 bonus on Evasion checks against ranged attacks.</p>"
+        },
+        {
+          "name": "Continuous Attack",
+          "tags": [
+            "passive"
+          ],
+          "part": "Tail (Tail)",
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>If the section successfully hits a target in melee, it may make a second attack against the same target.</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "2-6",
+          "min": 2,
+          "max": 6,
+          "always": false,
+          "item": "Crocodile Skin",
+          "price": 200,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.W99FzcoCpLdoFluM"
+        },
+        {
+          "roll": "7-9",
+          "min": 7,
+          "max": 9,
+          "always": false,
+          "item": "Superior Crocodile Skin",
+          "price": 600,
+          "materialCard": "Red A",
+          "uuid": "Compendium.world.sw-monster-loot.Item.BvhbqJ4JUD9ZWjzP"
+        },
+        {
+          "roll": "10+",
+          "min": 10,
+          "max": null,
+          "always": false,
+          "item": "Perfect Crocodile Skin",
+          "price": 2200,
+          "materialCard": "Red S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.kz2sRrDTegIIcs12"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This large, fat, balloon-like reptile inhabits the south-central part of the Alframe continent. It is about 8 meters long and prefers arid land, but its body surface resembles that of a crocodile and is also covered with hard scales. Some call it crocodile skin, but it is superior to crocodile skin and is used as a material for leather products.</p><p>With a voracious appetite, any animal they see is prey for them, as large as a horse. When they find their prey to be a threat, they will spit out the fire to weaken it, and then, bouncing their whole body, they will try to finish it off.</p>",
+      "source": "Wiki: Marsavra. CR III p. 350",
+      "monsterType": "Animal",
+      "intelligence": "Animal",
+      "perception": "Five senses (Darkvision)",
+      "disposition": "Hungry",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "Wilderness",
+        "Grasslands"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": false,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 15
+    },
+    "description": "<p>This large, fat, balloon-like reptile inhabits the south-central part of the Alframe continent. It is about 8 meters long and prefers arid land, but its body surface resembles that of a crocodile and is also covered with hard scales. Some call it crocodile skin, but it is superior to crocodile skin and is used as a material for leather products.</p><p>With a voracious appetite, any animal they see is prey for them, as large as a horse. When they find their prey to be a threat, they will spit out the fire to weaken it, and then, bouncing their whole body, they will try to finish it off.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "marsavra",
+      "data": {
+        "slug": "marsavra",
+        "name": "Marsavra",
+        "type": "monster",
+        "level": 10,
+        "baseSlug": "marsavra",
+        "variant": null,
+        "category": "Animals",
+        "sourceFile": "marsavra.md",
+        "portrait": "marsavra-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402984,
+    "modifiedTime": 1794186403027,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!wiw0EuieZQ4oe8ex"
+}

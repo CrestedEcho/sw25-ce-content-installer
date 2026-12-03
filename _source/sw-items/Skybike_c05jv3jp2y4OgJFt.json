@@ -1,0 +1,174 @@
+{
+  "_id": "c05jv3jp2y4OgJFt",
+  "name": "Skybike",
+  "type": "item",
+  "img": "assets/sw25-content/items/skybike.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Price:</strong> 60,000G/6,000G<br><strong>Purchase / rental:</strong> 60000G / 6000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 11 - 13<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Magic Damage +2 pts.</td><td>-/50 (Flying)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>11</td><td>Tackle</td><td>14</td><td>2d+14</td><td>14</td><td>14</td><td>120</td><td>-</td><td>14</td><td>14</td></tr><tr><td>12</td><td>Tackle</td><td>16</td><td>2d+16</td><td>16</td><td>14</td><td>120</td><td>-</td><td>14</td><td>14</td></tr><tr><td>13</td><td>Tackle</td><td>17</td><td>2d+18</td><td>17</td><td>14</td><td>120</td><td>-</td><td>14</td><td>14</td></tr></table><p>The Rider's Guild offers this manabike that can fly powered by manatite.</p><p>Source: ET</p><p><small>Source: SW2.5 wiki mounts/superior-manabike - Superior Manabike (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 60000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "skybike",
+      "key": "mounts/magitech-mount/skybike",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "skybike",
+        "path": "assets/sw25-content/items/skybike.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/skybike",
+        "name": "Skybike",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 11 - 13",
+        "price": {
+          "raw": "60,000G/6,000G",
+          "value": 60000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 60000,
+          "rental": 6000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "-/50 (Flying)"
+        },
+        "levelTable": [
+          {
+            "Level": "11",
+            "F Style": "Tackle",
+            "Accuracy": "14",
+            "Damage": "2d+14",
+            "Evasion": "14",
+            "Defense": "14",
+            "HP": "120",
+            "MP": "-",
+            "Fort": "14",
+            "Will": "14"
+          },
+          {
+            "Level": "12",
+            "F Style": "Tackle",
+            "Accuracy": "16",
+            "Damage": "2d+16",
+            "Evasion": "16",
+            "Defense": "14",
+            "HP": "120",
+            "MP": "-",
+            "Fort": "14",
+            "Will": "14"
+          },
+          {
+            "Level": "13",
+            "F Style": "Tackle",
+            "Accuracy": "17",
+            "Damage": "2d+18",
+            "Evasion": "17",
+            "Defense": "14",
+            "HP": "120",
+            "MP": "-",
+            "Fort": "14",
+            "Will": "14"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/superior-manabike",
+        "sources": [
+          "mounts/superior-manabike#L51"
+        ],
+        "tableCaption": "Superior Manabike",
+        "iconSlug": "skybike"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188490,
+    "modifiedTime": 1793722886734,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!c05jv3jp2y4OgJFt"
+}

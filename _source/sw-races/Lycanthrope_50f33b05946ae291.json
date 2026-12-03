@@ -1,0 +1,91 @@
+{
+  "_id": "50f33b05946ae291",
+  "name": "Lycanthrope",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>※After rolling the dice to determine the ability value, add +6 points to any one of A, B, or C. ----------------------------------- ----------------------------------- To be a Lycanthrope is to come face to face with the dual nature of both man and beast in a single body. A Lycanthrope PC has the advantage of being able to take Human form and live in contact with Humanoid society. In their beast form, Lycanthropes are covered with bristly hair all over their entire body and have the face and hands of an animal. Due to their similarity to the Lykant race, both races have a long-standing distaste for the other, often leading to violence. Originally, Lycanthropes were once human, though they were kidnapped by the Barbarous and transformed by dark rituals that implanted a bestial soul within. It is believed that this ritual has extended their lifespan much farther than that of a normal human, with some Lycanthropes having lived over 150 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 2d, D 2d+6, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Lycanthropes can read and write Trade Common, Barbaric, and Lycanthrope.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.4700890f802439bb]{Darkvision}, @UUID[Compendium.world.sw-races.Item.e30d0f65ae4fedb5]{Power of the Beastmen}, @UUID[Compendium.world.sw-races.Item.a9ea9dc3be20434b]{Beastify}, @UUID[Compendium.world.sw-races.Item.b043dbbc9bdf7e0a]{Beastify (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.04bdf22f58a1831d]{Beastify (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: Barbarous Tales (SW2.0 supplement), p. 13</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "Barbarous Tales (SW2.0 supplement), p. 13",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "2d",
+      "vit": "2d+6",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Lycanthropes can read and write Trade Common, Barbaric, and Lycanthrope.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.4700890f802439bb",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.e30d0f65ae4fedb5",
+        "name": "Power of the Beastmen",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.a9ea9dc3be20434b",
+        "name": "Beastify",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.b043dbbc9bdf7e0a",
+        "name": "Beastify (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.04bdf22f58a1831d",
+        "name": "Beastify (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>※After rolling the dice to determine the ability value, add +6 points to any one of A, B, or C. ----------------------------------- ----------------------------------- To be a Lycanthrope is to come face to face with the dual nature of both man and beast in a single body. A Lycanthrope PC has the advantage of being able to take Human form and live in contact with Humanoid society. In their beast form, Lycanthropes are covered with bristly hair all over their entire body and have the face and hands of an animal. Due to their similarity to the Lykant race, both races have a long-standing distaste for the other, often leading to violence. Originally, Lycanthropes were once human, though they were kidnapped by the Barbarous and transformed by dark rituals that implanted a bestial soul within. It is believed that this ritual has extended their lifespan much farther than that of a normal human, with some Lycanthropes having lived over 150 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/lycanthrope-m.webp",
+      "female": "assets/sw25-content/races/lycanthrope-f.webp",
+      "f": "assets/sw25-content/races/lycanthrope-f.webp",
+      "m": "assets/sw25-content/races/lycanthrope-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "lycanthrope",
+      "key": "races-v1/lycanthrope",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "lycanthrope",
+        "kind": "race",
+        "baseRace": "lycanthrope",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886393,
+    "modifiedTime": 1794013810555,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!50f33b05946ae291"
+}

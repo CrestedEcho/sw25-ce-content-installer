@@ -1,0 +1,28 @@
+{
+  "_id": "3hkdw6RuudPaaFTd",
+  "name": "Level 13",
+  "type": "Actor",
+  "folder": "5SnriWFbzu20mciZ",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Constructs/Level 13",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402174,
+    "modifiedTime": 1794186402174,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!3hkdw6RuudPaaFTd"
+}

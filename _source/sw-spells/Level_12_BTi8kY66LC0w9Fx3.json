@@ -1,0 +1,27 @@
+{
+  "_id": "BTi8kY66LC0w9Fx3",
+  "name": "Level 12",
+  "type": "Item",
+  "folder": "Rp1QcyrKGSXWqIuN",
+  "sorting": "m",
+  "sort": 1200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Summoning Magic/Level 12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909078112,
+    "modifiedTime": 1792909078112,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!BTi8kY66LC0w9Fx3"
+}

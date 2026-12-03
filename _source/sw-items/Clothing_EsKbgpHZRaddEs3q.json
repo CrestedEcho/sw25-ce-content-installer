@@ -1,0 +1,28 @@
+{
+  "_id": "EsKbgpHZRaddEs3q",
+  "name": "Clothing",
+  "type": "Item",
+  "folder": "A0Ycv606KWKQoEWh",
+  "sorting": "m",
+  "sort": 900000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Clothing",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716162544,
+    "modifiedTime": 1793716162544,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!EsKbgpHZRaddEs3q"
+}

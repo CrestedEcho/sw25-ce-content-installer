@@ -1,0 +1,164 @@
+{
+  "_id": "AEjpui3acohbIJdS",
+  "name": "Bayonet",
+  "type": "item",
+  "img": "assets/sw25-content/items/bayonet.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Gives the gun the ability to attack at close range (Details below)</p><p><strong>Price:</strong> 1,960<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Spike to be attached to the end of the gun<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><table><tr><th>stats</th><th>altModes</th><th>notes</th><th>line</th></tr><tr><td>{'Stance': '2H', 'Min STR': '※', 'Acc.': '-', 'Power': '15', 'Crit': '⑩', \"Add'l Dmg\": '-', 'powerTable': ['1', '2', '3', '4', '4', '5', '5', '6', '7', '8']}</td><td>[]</td><td></td><td>405</td></tr></table><p>A spike is attached to the end of a \"Stance: 2H\" gun to give it the ability to attack in melee without affecting its gun properties. It can be attached to any \"Stance: 2H\" Gun and detached with a Major Action.</p><p>Melee attacks with Bayonet-equipped guns use the stats below. Bullets are not used with these attacks, and the damage it inflicts is physical damage. Since it is a melee attack, it is possible to attack even if the user has already taken a Normal Move.</p><p>In addition to Fighter and Fencer classes, the Marksman class can be used for Accuracy checks and Extra Damage calculation (the Grappler class cannot be used). [Weapon Proficiency/Gun] increases damage only when shooting with this gun.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1960,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Gives the gun the ability to attack at close range (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "0",
+      "shape": "Spike to be attached to the end of the gun",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "bayonet",
+      "key": "other/adventure-tools/bayonet",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bayonet",
+        "path": "assets/sw25-content/items/bayonet.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/bayonet",
+        "name": "Bayonet",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,960",
+          "value": 1960,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "weaponData": [
+          {
+            "stats": {
+              "Stance": "2H",
+              "Min STR": "※",
+              "Acc": {
+                "": "-"
+              },
+              "Power": "15",
+              "Crit": "⑩",
+              "Add'l Dmg": "-",
+              "powerTable": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "4",
+                "5",
+                "5",
+                "6",
+                "7",
+                "8"
+              ]
+            },
+            "altModes": [],
+            "notes": "",
+            "line": 405
+          }
+        ],
+        "notes": "Gives the gun the ability to attack at close range (Details below)",
+        "appearance": "Spike to be attached to the end of the gun",
+        "popularity": "0",
+        "itemClass": "Adventure Tools",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L373"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "bayonet"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182285,
+    "modifiedTime": 1793722875384,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!AEjpui3acohbIJdS"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "E4ifPXVVgQEqaQ7j",
+  "name": "Ranger",
+  "type": "Item",
+  "folder": "9Ywj4q34k12j8ujN",
+  "sorting": "m",
+  "sort": 1200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Gear/Class-specific Items/Ranger",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716156291,
+    "modifiedTime": 1793716156291,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!E4ifPXVVgQEqaQ7j"
+}

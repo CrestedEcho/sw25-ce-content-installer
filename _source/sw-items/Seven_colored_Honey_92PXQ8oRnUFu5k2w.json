@@ -1,0 +1,142 @@
+{
+  "_id": "92PXQ8oRnUFu5k2w",
+  "name": "Seven-colored Honey",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/seven-colored-honey.webp",
+  "folder": "tvXMTgFxxCY21dTf",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> For 3 hours, +1 to Performance of Spellsongs (Details below)</p><p><strong>Price:</strong> 240<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Honey in a small bottle<br><strong>Item class:</strong> Chemicals<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 6</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This honey is made by mixing mana leaves with nectar collected from the nests of a rare insect called the seven-colored bee. It is good for the throat and is often used by Bards for its ability to help improve the quality of their singing. It is also sometimes used to soothe a sore throat during a cold.</p><p>The person who drinks this honey gains a +1 bonus to Performance checks (see CR II, p. 40) when singing Spellsongs (not Finales) for the next 3 hours.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 240,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "For 3 hours, +1 to Performance of Spellsongs (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Chemicals",
+      "popularity": "6",
+      "shape": "Honey in a small bottle",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "seven-colored-honey",
+      "key": "consumables/chemical/seven-colored-honey",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "seven-colored-honey",
+        "path": "assets/sw25-content/items/seven-colored-honey.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/chemical/seven-colored-honey",
+        "name": "Seven-colored Honey",
+        "category": "consumables",
+        "subcategory": "chemical",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "240",
+          "value": 240,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "For 3 hours, +1 to Performance of Spellsongs (Details below)",
+        "appearance": "Honey in a small bottle",
+        "popularity": "6",
+        "itemClass": "Chemicals",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "consumables/herbs-potions-chemicals-repair-tools",
+        "sources": [
+          "consumables/herbs-potions-chemicals-repair-tools#L41",
+          "consumables/herbs-potions-chemicals-repair-tools#L227"
+        ],
+        "tableCaption": "Chemicals",
+        "iconSlug": "seven-colored-honey"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181153,
+    "modifiedTime": 1793722872575,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!92PXQ8oRnUFu5k2w"
+}

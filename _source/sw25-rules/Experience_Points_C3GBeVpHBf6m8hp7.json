@@ -1,0 +1,70 @@
+{
+  "_id": "C3GBeVpHBf6m8hp7",
+  "name": "Experience Points",
+  "folder": "CB7KT9GQqYSLy5Hq",
+  "sort": 1000,
+  "pages": [
+    {
+      "_id": "mzhaVo8OMKAFxn0m",
+      "name": "Experience Points",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 188</em></p>\n<h2>Earning XP (end of session)</h2>\n<table><thead><tr><th>Source</th><th>XP</th></tr></thead><tbody><tr><td>Session objective achieved</td><td>1,000</td></tr><tr><td>Objective failed</td><td>500</td></tr><tr><td>Each Automatic Failure (double 1s)</td><td>50</td></tr><tr><td>Monsters defeated</td><td>(sum of their levels) × 10, for each PC. Multi-section: level × sections.</td></tr></tbody></table>\n<p>The GM may also give bonus XP for avoiding a fight through negotiation.</p>\n<h2>Spending XP</h2>\n<p>Pay for each level one at a time. You can raise several levels at once, save XP for later, but never get a refund.</p>\n<table><thead><tr><th>Level</th><th>Major class</th><th>Minor class</th></tr></thead><tbody><tr><td>1</td><td>1,000</td><td>500</td></tr><tr><td>2</td><td>1,000 (2,000 total)</td><td>1,000 (1,500)</td></tr><tr><td>3</td><td>1,500 (3,500)</td><td>1,000 (2,500)</td></tr><tr><td>4</td><td>1,500 (5,000)</td><td>1,500 (4,000)</td></tr><tr><td>5</td><td>2,000 (7,000)</td><td>1,500 (5,500)</td></tr><tr><td>6</td><td>2,500 (9,500)</td><td>2,000 (7,500)</td></tr></tbody></table>\n<ul><li><strong>Major:</strong> Fighter, Grappler, Sorcerer, Conjurer, Priest, Artificer.</li><li><strong>Minor:</strong> Fencer, Marksman, Scout, Ranger, Sage.</li></ul>\n<h2>Adventurer level</h2>\n<p>Your Adventurer level equals your highest class level. When it goes up, HP, Fortitude and Willpower go up too. At every <strong>odd</strong> Adventurer level you gain a feat; see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.LirAuHdF5Q72EHl5]{Gaining Combat Feats}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829172,
+        "modifiedTime": 1793203829172,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!C3GBeVpHBf6m8hp7.mzhaVo8OMKAFxn0m"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "experience-points",
+      "chapter": "05-character-growth",
+      "source": "Core Rulebook I",
+      "page": "188"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207897,
+    "modifiedTime": 1793203829171,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!C3GBeVpHBf6m8hp7"
+}

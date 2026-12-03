@@ -1,0 +1,186 @@
+{
+  "_id": "Oat0D1u537kXzgvv",
+  "name": "Bayard",
+  "type": "item",
+  "img": "assets/sw25-content/items/bayard.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 1600,
+  "system": {
+    "description": "<p><strong>Price:</strong> -/- (not for sale)<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 9 - 12<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Low</td><td>Five senses</td><td>None</td><td>Water/Ice Damage +3 pts.</td><td>40 (4 Legs)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>9</td><td>Hoof</td><td>12</td><td>2d+14</td><td>12</td><td>9</td><td>84</td><td>26</td><td>13</td><td>11</td></tr><tr><td>10</td><td>Hoof</td><td>13</td><td>2d+16</td><td>13</td><td>10</td><td>91</td><td>31</td><td>14</td><td>12</td></tr><tr><td>11</td><td>Hoof</td><td>14</td><td>2d+18</td><td>14</td><td>11</td><td>98</td><td>36</td><td>15</td><td>13</td></tr><tr><td>12</td><td>Hoof</td><td>15</td><td>2d+20</td><td>15</td><td>12</td><td>105</td><td>41</td><td>16</td><td>14</td></tr></table><p>The Mythical Beast Bayard becomes a mount only for those it acknowledges as its master after combat. It cannot become a mount through any other means, and cannot be purchased or rented.</p><p>For the monster version of this creature, see Bayard.</p><p>Source: Natural History of Ursyla p. 40</p><p><small>Source: SW2.5 wiki mounts/calmo - Calmo (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": "",
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "bayard",
+      "key": "mounts/creature-mount/bayard",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bayard",
+        "path": "assets/sw25-content/items/bayard.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/bayard",
+        "name": "Bayard",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 9 - 12",
+        "price": {
+          "raw": "-/-",
+          "value": null,
+          "notForSale": true,
+          "reputation": null,
+          "purchase": null,
+          "rental": null
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Low",
+          "Perception": "Five senses",
+          "Language": "None",
+          "Weak Point": "Water/Ice Damage +3 pts.",
+          "Movement Speed": "40 (4 Legs)"
+        },
+        "levelTable": [
+          {
+            "Level": "9",
+            "F Style": "Hoof",
+            "Accuracy": "12",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "9",
+            "HP": "84",
+            "MP": "26",
+            "Fort": "13",
+            "Will": "11"
+          },
+          {
+            "Level": "10",
+            "F Style": "Hoof",
+            "Accuracy": "13",
+            "Damage": "2d+16",
+            "Evasion": "13",
+            "Defense": "10",
+            "HP": "91",
+            "MP": "31",
+            "Fort": "14",
+            "Will": "12"
+          },
+          {
+            "Level": "11",
+            "F Style": "Hoof",
+            "Accuracy": "14",
+            "Damage": "2d+18",
+            "Evasion": "14",
+            "Defense": "11",
+            "HP": "98",
+            "MP": "36",
+            "Fort": "15",
+            "Will": "13"
+          },
+          {
+            "Level": "12",
+            "F Style": "Hoof",
+            "Accuracy": "15",
+            "Damage": "2d+20",
+            "Evasion": "15",
+            "Defense": "12",
+            "HP": "105",
+            "MP": "41",
+            "Fort": "16",
+            "Will": "14"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/calmo",
+        "sources": [
+          "mounts/calmo#L615"
+        ],
+        "tableCaption": "Calmo",
+        "iconSlug": "bayard"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188481,
+    "modifiedTime": 1793722886730,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Oat0D1u537kXzgvv"
+}

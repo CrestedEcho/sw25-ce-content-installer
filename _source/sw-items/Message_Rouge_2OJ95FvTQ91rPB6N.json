@@ -1,0 +1,142 @@
+{
+  "_id": "2OJ95FvTQ91rPB6N",
+  "name": "Message Rouge",
+  "type": "consumable",
+  "img": "assets/sw25-content/items/message-rouge.webp",
+  "folder": "eyO2Urb17SDwapxp",
+  "sort": 1400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Leave a message up to 30 seconds long (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Light-colored lipstick in a small shell<br><strong>Item class:</strong> Adventure Tools (Consumables)<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This lipstick is used by lovers to leave messages for one another. Occasionally, someone may stumble across these messages and find a particularly sordid secret.</p><p>By making a kiss mark with Message Rouge on your lips, a message of up to 30 seconds (3 rounds) long can be stored in the mark.</p><p>This message will remain forever until the kiss mark disappears. The kiss mark itself has the same retention value as that of a normal rouge.</p><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "limitedUses": true,
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "isMako": false,
+    "makoPoints": {
+      "value": 0,
+      "max": 0
+    },
+    "makoDaily": false,
+    "overview": "Leave a message up to 30 seconds long (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools (Consumables)",
+      "popularity": "14",
+      "shape": "Light-colored lipstick in a small shell",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "message-rouge",
+      "key": "consumables/adventure-tools-consumable/message-rouge",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "message-rouge",
+        "path": "assets/sw25-content/items/message-rouge.webp",
+        "fallback": "assets/sw25-content/items/_cat-consumables.webp"
+      },
+      "data": {
+        "id": "consumables/adventure-tools-consumable/message-rouge",
+        "name": "Message Rouge",
+        "category": "consumables",
+        "subcategory": "adventure tools (consumable)",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Leave a message up to 30 seconds long (Details below)",
+        "appearance": "Light-colored lipstick in a small shell",
+        "popularity": "14",
+        "itemClass": "Adventure Tools (Consumables)",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "consumables/adventure-tools-consumable",
+        "sources": [
+          "consumables/adventure-tools-consumable#L3",
+          "consumables/adventure-tools-consumable#L280"
+        ],
+        "tableCaption": "Adventure Tools (Consumable)",
+        "iconSlug": "message-rouge"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181144,
+    "modifiedTime": 1793722872571,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!2OJ95FvTQ91rPB6N"
+}

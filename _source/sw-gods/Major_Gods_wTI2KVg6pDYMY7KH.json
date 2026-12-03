@@ -1,0 +1,27 @@
+{
+  "_id": "wTI2KVg6pDYMY7KH",
+  "name": "Major Gods",
+  "type": "JournalEntry",
+  "folder": null,
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Major Gods"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909163593,
+    "modifiedTime": 1792909163593,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!wTI2KVg6pDYMY7KH"
+}

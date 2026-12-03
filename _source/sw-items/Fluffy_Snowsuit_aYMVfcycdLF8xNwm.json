@@ -1,0 +1,133 @@
+{
+  "_id": "aYMVfcycdLF8xNwm",
+  "name": "Fluffy Snowsuit",
+  "type": "item",
+  "img": "assets/sw25-content/items/snowsuit.webp",
+  "folder": "EsKbgpHZRaddEs3q",
+  "sort": 600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Water/Ice damage -1, Agility -6</p><p><strong>Price:</strong> 80 + 15 reputation<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Clothing (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 80,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Water/Ice damage -1, Agility -6",
+    "isMagicitem": false,
+    "info": {
+      "category": "Clothing",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "isHonoritem": true,
+    "honor": 15
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "fluffy-snowsuit",
+      "key": "other/clothing/fluffy-snowsuit",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "snowsuit",
+        "path": "assets/sw25-content/items/snowsuit.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/clothing/fluffy-snowsuit",
+        "name": "Fluffy Snowsuit",
+        "category": "other",
+        "subcategory": "clothing",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "80 + 15 reputation",
+          "value": 80,
+          "notForSale": false,
+          "reputation": 15
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Water/Ice damage -1, Agility -6",
+        "innate": false,
+        "sourcePage": "other/general-equipment-and-supplies",
+        "sources": [
+          "other/general-equipment-and-supplies#L64"
+        ],
+        "tableCaption": "Clothing",
+        "iconSlug": "snowsuit",
+        "iconVariant": "fluffy"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183102,
+    "modifiedTime": 1793722877473,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!aYMVfcycdLF8xNwm"
+}

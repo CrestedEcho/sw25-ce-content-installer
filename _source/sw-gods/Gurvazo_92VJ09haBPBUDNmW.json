@@ -1,0 +1,123 @@
+{
+  "_id": "92VJ09haBPBUDNmW",
+  "name": "Gurvazo",
+  "flags": {
+    "sw25-ce": {
+      "slug": "gurvazo",
+      "rank": "major",
+      "data": {
+        "slug": "gurvazo",
+        "name": "Gurvazo",
+        "title": "Trap Lord",
+        "rank": "major",
+        "sword": "second",
+        "domain": "Trap Lord",
+        "holySymbol": "an open tiger snare",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Prepare for success, and success will come to you.",
+          "Everything happens for a reason.",
+          "To kill is easy, but to make them control their suffering is supreme."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Technical Trap",
+            "slug": "technical-trap",
+            "description": "Set Trap check +4",
+            "ref": "divine-gurvazo/technical-trap"
+          },
+          {
+            "level": 4,
+            "name": "Completed Trap",
+            "slug": "completed-trap",
+            "description": "Increases difficulty to disarm placed traps",
+            "ref": "divine-gurvazo/completed-trap"
+          },
+          {
+            "level": 7,
+            "name": "Goof Adventurer",
+            "slug": "goof-adventurer",
+            "description": "Search, Disable Device, and Spot Trap checks -2",
+            "ref": "divine-gurvazo/goof-adventurer"
+          },
+          {
+            "level": 10,
+            "name": "Revenge Trigger",
+            "slug": "revenge-trigger",
+            "description": "Deals (Priest Class level) damage to anyone that deals damage to the caster",
+            "ref": "divine-gurvazo/revenge-trigger"
+          },
+          {
+            "level": 13,
+            "name": "Critical Preparation",
+            "slug": "critical-preparation",
+            "description": "Deals Power 80 damage to the one that rolls the most times",
+            "ref": "divine-gurvazo/critical-preparation"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p123 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "bHV1BEFKckbPu2Ck",
+      "name": "Gurvazo",
+      "type": "text",
+      "text": {
+        "content": "<p>Trap Lord. Trap Lord. Holy symbol: an open tiger snare</p><ul><li>Prepare for success, and success will come to you.</li><li>Everything happens for a reason.</li><li>To kill is easy, but to make them control their suffering is supreme.</li></ul><p>Special spells: Lv2 Technical Trap, Lv4 Completed Trap, Lv7 Goof Adventurer, Lv10 Revenge Trigger, Lv13 Critical Preparation</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!92VJ09haBPBUDNmW.bHV1BEFKckbPu2Ck"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172007,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!92VJ09haBPBUDNmW"
+}

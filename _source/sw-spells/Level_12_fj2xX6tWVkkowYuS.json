@@ -1,0 +1,27 @@
+{
+  "_id": "fj2xX6tWVkkowYuS",
+  "name": "Level 12",
+  "type": "Item",
+  "folder": "TjnDZh5tiGSgKi6N",
+  "sorting": "m",
+  "sort": 1200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Abyssal Magic/Level 12"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909099102,
+    "modifiedTime": 1793192657869,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!fj2xX6tWVkkowYuS"
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "GSLHIFYuC1Ugl5KE",
+  "name": "Minor (Table B)",
+  "type": "Item",
+  "folder": "VgoNSTdY4dYI5tPF",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Warrior Classes/Minor (Table B)"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909056389,
+    "modifiedTime": 1792909056389,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!GSLHIFYuC1Ugl5KE"
+}

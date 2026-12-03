@@ -1,0 +1,132 @@
+{
+  "_id": "q36DGJ2vTJIUUNEl",
+  "name": "Silver Bullet",
+  "type": "item",
+  "img": "assets/sw25-content/items/bullet.webp",
+  "folder": "6W3umQLcmOssWbNv",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Silvered</p><p><strong>Price:</strong> 25<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 25,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Silvered",
+    "isMagicitem": false,
+    "info": {
+      "category": "Ammunition",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "silver-bullet",
+      "key": "weapons/ammunition/silver-bullet",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bullet",
+        "path": "assets/sw25-content/items/bullet.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/ammunition/silver-bullet",
+        "name": "Silver Bullet",
+        "category": "weapons",
+        "subcategory": "ammunition",
+        "weaponType": "ammunition",
+        "equipSlot": "ammo",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "25",
+          "value": 25,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Weapon": "Gun"
+        },
+        "notes": "Silvered",
+        "innate": false,
+        "sourcePage": "weapons/ammunition",
+        "sources": [
+          "weapons/ammunition#L3"
+        ],
+        "tableCaption": "Ammunition",
+        "iconSlug": "bullet",
+        "iconVariant": "silver bullet"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183933,
+    "modifiedTime": 1793722881033,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!q36DGJ2vTJIUUNEl"
+}

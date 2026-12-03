@@ -1,0 +1,70 @@
+{
+  "_id": "jWxMG0K0l2t8VjxJ",
+  "name": "Armor and Shields",
+  "folder": "ZpNyrGZEaUCe4HxH",
+  "sort": 5000,
+  "pages": [
+    {
+      "_id": "rxSp0SpK3eLik8Vq",
+      "name": "Armor and Shields",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 153</em></p>\n<h2>Armor</h2>\n<ul><li>Wear one suit at a time (metal or non-metal).</li><li><strong>Putting on or taking off</strong> takes <strong>Defense × 1 round</strong>, minimum 2 rounds. While you're changing, you get no Defense from it but still suffer its penalties.</li><li>Holding unworn armour takes 2 hands.</li><li><strong>Grapplers</strong> may wear only armour marked \"Grappler may equip\" or \"Grappler only\". With \"Grappler only\" armour, you can evade only with Grappler.</li><li>Metal armour gives −4 to Tumble, Hide, Acrobatics and Follow. It also penalises Truespeech and Spiritualism casting; see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Vzg4RWWMkpFO1UD7]{Wizard Class Requirements}.</li></ul>\n<h2>Shields</h2>\n<ul><li>You can equip several, but you <strong>choose one</strong> before each Evasion check.</li><li>A Grappler holding a shield can't evade or attack using Grappler.</li><li>Anyone may use a shield; you don't need a warrior class.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829181,
+        "modifiedTime": 1793203829181,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!jWxMG0K0l2t8VjxJ.rxSp0SpK3eLik8Vq"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "armor-and-shields",
+      "chapter": "06-items-and-money",
+      "source": "Core Rulebook I",
+      "page": "153"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207886,
+    "modifiedTime": 1793203829181,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!jWxMG0K0l2t8VjxJ"
+}

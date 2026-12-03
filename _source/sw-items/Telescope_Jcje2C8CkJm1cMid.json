@@ -1,0 +1,135 @@
+{
+  "_id": "Jcje2C8CkJm1cMid",
+  "name": "Telescope",
+  "type": "item",
+  "img": "assets/sw25-content/items/telescope.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Telescope with 5x magnification (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Compact spyglass<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>Ever since the Magitech Civilization Period, the Telescope has been a favorite of the military and sailors. It has a magnification of about 5x. Some telescopes are decorated with gorgeous ornaments and scrollwork.</p><p>When not in use, it can be folded down to a size that fits in a pouch or other container.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Telescope with 5x magnification (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "8",
+      "shape": "Compact spyglass",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "telescope",
+      "key": "other/adventure-tools/telescope",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "telescope",
+        "path": "assets/sw25-content/items/telescope.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/telescope",
+        "name": "Telescope",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:1H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "Telescope with 5x magnification (Details below)",
+        "appearance": "Compact spyglass",
+        "popularity": "8",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L280"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "telescope"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181156,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Jcje2C8CkJm1cMid"
+}

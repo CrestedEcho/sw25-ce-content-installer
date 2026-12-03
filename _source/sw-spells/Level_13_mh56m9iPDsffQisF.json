@@ -1,0 +1,27 @@
+{
+  "_id": "mh56m9iPDsffQisF",
+  "name": "Level 13",
+  "type": "Item",
+  "folder": "Rp1QcyrKGSXWqIuN",
+  "sorting": "m",
+  "sort": 1300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Summoning Magic/Level 13"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909106578,
+    "modifiedTime": 1792909106578,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!mh56m9iPDsffQisF"
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "c4615c4ac18abf4b",
+  "name": "Kobold",
+  "type": "Item",
+  "folder": "13d496ee0e71f895",
+  "sorting": "m",
+  "sort": 2200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Racial Abilities/Kobold",
+      "bundle": "races-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886154,
+    "modifiedTime": 1794012886154,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!c4615c4ac18abf4b"
+}

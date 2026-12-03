@@ -1,0 +1,70 @@
+{
+  "_id": "qDdOFfmuJPfRjTNy",
+  "name": "Major Actions",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 6000,
+  "pages": [
+    {
+      "_id": "SUqOD8OA3DgPiPrf",
+      "name": "Major Actions",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 126</em></p>\n<p>You normally get one Major Action per turn, and none after a Full Move. Anything that needs a skill check, or that the GM judges to take most of 10 seconds, is a Major Action.</p>\n<h2>Common Major Actions</h2>\n<ul><li><strong>Attack with a weapon</strong> (including fists, claws and fangs). See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.8jjX31OtDREs3VXG]{Weapon Attacks}.</li><li><strong>Cast a spell.</strong> See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.8hx8aR32uhbmFF7a]{Casting Spells}.</li><li><strong>Prepare to Withdraw.</strong> On your next turn you may move out of the Skirmish, backward only. Until then you take −4 to Evasion. If your side outnumbers the enemy in that Skirmish by more than 2 to 1, you can leave with your movement without preparing.</li><li><strong>Use an item</strong>, as each item specifies. There's no check unless the item says so. Items that create magical effects can be used after a Normal Move unless stated otherwise.</li><li><strong>Pick up</strong> one item from the ground in your area.</li><li><strong>Stow</strong> one hand-held item in your pack.</li><li><strong>Hand an item</strong> to someone. They take it with a Minor Action on their own turn, once yours has ended. They must be in that area when they take it (they may arrive later). If the hand-off fails, the item drops to the ground there.</li><li><strong>Swap accessories:</strong> remove one and stow it, then equip another in that slot (or do just one half of that).</li><li><strong>Do a Minor Action as your Major Action.</strong> This is useful when something blocks your Minor Actions.</li></ul>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.mGKUUZtS5bZeRDqd]{Minor Actions}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829182,
+        "modifiedTime": 1793203829182,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!qDdOFfmuJPfRjTNy.SUqOD8OA3DgPiPrf"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "major-actions",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "126"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207904,
+    "modifiedTime": 1793203829182,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!qDdOFfmuJPfRjTNy"
+}

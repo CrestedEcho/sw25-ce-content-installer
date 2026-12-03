@@ -1,0 +1,186 @@
+{
+  "_id": "y1n0uqbMiocMDU3N",
+  "name": "Divine Horse",
+  "type": "item",
+  "img": "assets/sw25-content/items/divine-horse.webp",
+  "folder": "r6LUH4qAaiWQk10b",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Price:</strong> 50,000G/5,000G<br><strong>Purchase / rental:</strong> 50000G / 5000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 10 - 13<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Animal</td><td>Five Senses</td><td>None</td><td>Physical Damage +2 pts.</td><td>30 (4 Legs)/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>10</td><td>Hoof</td><td>14</td><td>2d+16</td><td>13</td><td>12</td><td>88</td><td>40</td><td>15</td><td>15</td></tr><tr><td>11</td><td>Hoof</td><td>15</td><td>2d+17</td><td>14</td><td>14</td><td>95</td><td>44</td><td>16</td><td>16</td></tr><tr><td>12</td><td>Hoof</td><td>16</td><td>2d+19</td><td>15</td><td>15</td><td>102</td><td>48</td><td>17</td><td>17</td></tr><tr><td>13</td><td>Hoof</td><td>17</td><td>2d+21</td><td>16</td><td>16</td><td>109</td><td>52</td><td>18</td><td>18</td></tr></table><p>A horse consecrated by the gods; it is believed that it will return from combat unharmed in order to protect its master. However, it will not allow anyone to ride it unless the rider is also without equal.</p><p><small>Source: SW2.5 wiki mounts/divine-horse - Divine Horse (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 50000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Creature Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "divine-horse",
+      "key": "mounts/creature-mount/divine-horse",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "divine-horse",
+        "path": "assets/sw25-content/items/divine-horse.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/creature-mount/divine-horse",
+        "name": "Divine Horse",
+        "category": "mounts",
+        "subcategory": "creature mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 10 - 13",
+        "price": {
+          "raw": "50,000G/5,000G",
+          "value": 50000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 50000,
+          "rental": 5000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Animal",
+          "Perception": "Five Senses",
+          "Language": "None",
+          "Weak Point": "Physical Damage +2 pts.",
+          "Movement Speed": "30 (4 Legs)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "10",
+            "F Style": "Hoof",
+            "Accuracy": "14",
+            "Damage": "2d+16",
+            "Evasion": "13",
+            "Defense": "12",
+            "HP": "88",
+            "MP": "40",
+            "Fort": "15",
+            "Will": "15"
+          },
+          {
+            "Level": "11",
+            "F Style": "Hoof",
+            "Accuracy": "15",
+            "Damage": "2d+17",
+            "Evasion": "14",
+            "Defense": "14",
+            "HP": "95",
+            "MP": "44",
+            "Fort": "16",
+            "Will": "16"
+          },
+          {
+            "Level": "12",
+            "F Style": "Hoof",
+            "Accuracy": "16",
+            "Damage": "2d+19",
+            "Evasion": "15",
+            "Defense": "15",
+            "HP": "102",
+            "MP": "48",
+            "Fort": "17",
+            "Will": "17"
+          },
+          {
+            "Level": "13",
+            "F Style": "Hoof",
+            "Accuracy": "17",
+            "Damage": "2d+21",
+            "Evasion": "16",
+            "Defense": "16",
+            "HP": "109",
+            "MP": "52",
+            "Fort": "18",
+            "Will": "18"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/divine-horse",
+        "sources": [
+          "mounts/divine-horse#L5"
+        ],
+        "tableCaption": "Divine Horse",
+        "iconSlug": "divine-horse"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188483,
+    "modifiedTime": 1793722886730,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!y1n0uqbMiocMDU3N"
+}

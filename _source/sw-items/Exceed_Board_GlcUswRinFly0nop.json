@@ -1,0 +1,174 @@
+{
+  "_id": "GlcUswRinFly0nop",
+  "name": "Exceed Board",
+  "type": "item",
+  "img": "assets/sw25-content/items/exceed-board.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Price:</strong> 15,000G/1,500G<br><strong>Purchase / rental:</strong> 15000G / 1500G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 7 - 9<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>None</td><td>None</td><td>Lightning damage +3 pts.</td><td>- /20 (Floating)</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>7</td><td>None</td><td>-</td><td>-</td><td>10</td><td>7</td><td>60</td><td>-</td><td>11</td><td>11</td></tr><tr><td>8</td><td>None</td><td>-</td><td>-</td><td>11</td><td>7</td><td>60</td><td>-</td><td>11</td><td>11</td></tr><tr><td>9</td><td>None</td><td>-</td><td>-</td><td>12</td><td>7</td><td>60</td><td>-</td><td>11</td><td>11</td></tr></table><p>This is a high-class floating board with excellent acceleration, deceleration, and the ability to change direction efficiently and quickly.</p><p><small>Source: SW2.5 wiki mounts/exceed-board - Exceed Board (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 15000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Vehicle/Attachment",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "exceed-board",
+      "key": "mounts/vehicle-attachment/exceed-board",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "exceed-board",
+        "path": "assets/sw25-content/items/exceed-board.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/vehicle-attachment/exceed-board",
+        "name": "Exceed Board",
+        "category": "mounts",
+        "subcategory": "vehicle/attachment",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 7 - 9",
+        "price": {
+          "raw": "15,000G/1,500G",
+          "value": 15000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 15000,
+          "rental": 1500
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "None",
+          "Language": "None",
+          "Weak Point": "Lightning damage +3 pts.",
+          "Movement Speed": "- /20 (Floating)"
+        },
+        "levelTable": [
+          {
+            "Level": "7",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "10",
+            "Defense": "7",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "11",
+            "Will": "11"
+          },
+          {
+            "Level": "8",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "11",
+            "Defense": "7",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "11",
+            "Will": "11"
+          },
+          {
+            "Level": "9",
+            "F Style": "None",
+            "Accuracy": "-",
+            "Damage": "-",
+            "Evasion": "12",
+            "Defense": "7",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "11",
+            "Will": "11"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/exceed-board",
+        "sources": [
+          "mounts/exceed-board#L5"
+        ],
+        "tableCaption": "Exceed Board",
+        "iconSlug": "exceed-board"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188484,
+    "modifiedTime": 1793722886731,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GlcUswRinFly0nop"
+}

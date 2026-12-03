@@ -1,0 +1,70 @@
+{
+  "_id": "K8TPRaBXgtpTyjnJ",
+  "name": "Sword Shards and Reputation",
+  "folder": "CB7KT9GQqYSLy5Hq",
+  "sort": 5000,
+  "pages": [
+    {
+      "_id": "G3fKy3osEWbpPiIB",
+      "name": "Sword Shards and Reputation",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 192</em></p>\n<ul><li>Hand <strong>Sword Shards</strong> to the Adventurers' Guild for <strong>1d reputation per shard</strong>. Every PC gets that same amount.</li><li>Alternatively, sell a shard to the Guild for <strong>200G</strong>. You can mix both: settle one kind of exchange before doing the other (p. 361).</li><li>Shards come from bosses empowered by them, treasure, and rewards. Prestigious missions and some items also give reputation.</li><li><strong>100 reputation</strong> makes you a full-fledged adventurer. Spending reputation (ranks, titles, items) is covered in Core Rulebook II.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829173,
+        "modifiedTime": 1793203829173,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!K8TPRaBXgtpTyjnJ.G3fKy3osEWbpPiIB"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "reputation",
+      "chapter": "05-character-growth",
+      "source": "Core Rulebook I",
+      "page": "192"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207918,
+    "modifiedTime": 1793203829173,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!K8TPRaBXgtpTyjnJ"
+}

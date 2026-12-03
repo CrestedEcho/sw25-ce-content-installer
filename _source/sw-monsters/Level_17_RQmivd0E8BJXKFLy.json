@@ -1,0 +1,28 @@
+{
+  "_id": "RQmivd0E8BJXKFLy",
+  "name": "Level 17",
+  "type": "Actor",
+  "folder": "wvmKyTBW2W9aCaI3",
+  "sorting": "m",
+  "sort": 1700000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Barbarous/Level 17",
+      "bundle": "monsters-barbarous-b2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793674521519,
+    "modifiedTime": 1793674521519,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!RQmivd0E8BJXKFLy"
+}

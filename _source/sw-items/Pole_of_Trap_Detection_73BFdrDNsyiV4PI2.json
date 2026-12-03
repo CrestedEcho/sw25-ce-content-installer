@@ -1,0 +1,135 @@
+{
+  "_id": "73BFdrDNsyiV4PI2",
+  "name": "Pole of Trap Detection",
+  "type": "item",
+  "img": "assets/sw25-content/items/pole-of-trap-detection.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Makes it easier to spot traps (Details below)</p><p><strong>Price:</strong> 150<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> 3 meters pole<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>It is a white stick about 3m long. When held in both hands, this rod gives a +1 bonus to Spot Trap checks against traps set on the floor, ground, bushes, walls, ceiling, etc., in front of it. This bonus is cumulative with Protective Sandals.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 150,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Makes it easier to spot traps (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "0",
+      "shape": "3 meters pole",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "pole-of-trap-detection",
+      "key": "other/adventure-tools/pole-of-trap-detection",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "pole-of-trap-detection",
+        "path": "assets/sw25-content/items/pole-of-trap-detection.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/pole-of-trap-detection",
+        "name": "Pole of Trap Detection",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "equip:2H",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "150",
+          "value": 150,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "2H"
+        },
+        "notes": "Makes it easier to spot traps (Details below)",
+        "appearance": "3 meters pole",
+        "popularity": "0",
+        "itemClass": "Adventure Tools",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L77"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "pole-of-trap-detection"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181154,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!73BFdrDNsyiV4PI2"
+}

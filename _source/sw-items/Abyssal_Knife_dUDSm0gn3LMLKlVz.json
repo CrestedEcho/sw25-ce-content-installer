@@ -1,0 +1,135 @@
+{
+  "_id": "dUDSm0gn3LMLKlVz",
+  "name": "Abyssal Knife",
+  "type": "item",
+  "img": "assets/sw25-content/items/abyssal-knife.webp",
+  "folder": "lDcgWxzTVjuvEDl6",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Implement to cast Abyssal Magic (Details below)</p><p><strong>Price:</strong> 100 or weapon price + 100<br><strong>Class:</strong> Abyss Gazer<br><strong>Equip:</strong> equip:1H, 2H, R Hand, L Hand, Other<br><strong>Appearance:</strong> Small knife with glittering black blade<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H, 2H, R Hand, L Hand, Other</td></tr></table><p>To use Abyssal Magic, casters must have a Magical Implement called an Abyssal Knife. This is a small knife with a blade that has been magically processed by infusing it with an Abyss Shard. The Abyssal Knife is treated as a \"Stance: 1H\" Class-Specific Item.</p><p>Because Abyssal Magic requires the user to make a gesture as if cutting through space with the Abyssal Knife, this implement cannot be used in situations where the user is unable to move.</p><p>Bladed weapons with a handle can also be processed into Abyssal Knives and used as such. The caster can use Abyssal Magic by wielding the weapon. Innate Weapons cannot be processed into Abyssal Knives.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Implement to cast Abyssal Magic (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Small knife with glittering black blade",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "abyssal-knife",
+      "key": "other/class-specific-items/abyssal-knife",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "abyssal-knife",
+        "path": "assets/sw25-content/items/abyssal-knife.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/abyssal-knife",
+        "name": "Abyssal Knife",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:1H, 2H, R Hand, L Hand, Other",
+        "classRestriction": "Abyss Gazer",
+        "rank": null,
+        "price": {
+          "raw": "100 or weapon price + 100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H, 2H, R Hand, L Hand, Other"
+        },
+        "notes": "Implement to cast Abyssal Magic (Details below)",
+        "appearance": "Small knife with glittering black blade",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L603"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "abyssal-knife"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182297,
+    "modifiedTime": 1793722875392,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!dUDSm0gn3LMLKlVz"
+}

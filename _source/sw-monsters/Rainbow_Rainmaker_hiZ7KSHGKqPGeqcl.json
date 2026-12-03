@@ -1,0 +1,727 @@
+{
+  "_id": "hiZ7KSHGKqPGeqcl",
+  "name": "Rainbow Rainmaker",
+  "type": "monster",
+  "img": "assets/sw25-content/actors/monsters/rainbow-rainmaker-portrait.webp",
+  "prototypeToken": {
+    "name": "Rainbow Rainmaker",
+    "disposition": 0,
+    "actorLink": false,
+    "texture": {
+      "src": "assets/sw25-content/actors/monsters/rainbow-rainmaker-portrait.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "hp"
+    },
+    "bar2": {
+      "attribute": "mp"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "_id": "wHh8EDLoELYbyBIi",
+      "name": "Rainbow Magic Power, 6000G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (6000G, material card Gold S).</p><p>Dropped by: Rainbow Rainmaker</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "6000",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold S"
+          },
+          "monsterLoot": {
+            "key": "rainbow-magic-power-6000g-gold-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.XrhLlPPvD2pbukEF",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403340,
+        "modifiedTime": 1794186403340,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!hiZ7KSHGKqPGeqcl.wHh8EDLoELYbyBIi"
+    },
+    {
+      "_id": "GJDinI8jwP5mDDjw",
+      "name": "Unmeltable Hail, 1700G",
+      "type": "item",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Monster loot (1700G, material card Gold S).</p><p>Dropped by: Rainbow Rainmaker</p>",
+        "clickitem": "all",
+        "rules": [],
+        "quantity": 1,
+        "qmax": "",
+        "qmin": "",
+        "type": "",
+        "price": "1700",
+        "checkbase": 0,
+        "ckpdbt": true,
+        "ckmdbt": true,
+        "ckcdbt": true,
+        "ckhrbt": true,
+        "ckmrbt": true,
+        "checkskill": "",
+        "checkabi": "",
+        "checkmod": 0,
+        "powerbase": 0,
+        "pwpdbt": true,
+        "pwmdbt": true,
+        "pwcdbt": true,
+        "pwhrbt": true,
+        "pwmrbt": true,
+        "powerskill": "",
+        "powerabi": "",
+        "powermod": 0,
+        "skilllist": "",
+        "usepower": false,
+        "usedice": false,
+        "formula": "2d6",
+        "customdice": false,
+        "customformula": "",
+        "powertable": [],
+        "power": 0,
+        "cvalue": 10,
+        "totalcvalue": null,
+        "showpowmod": false,
+        "halfpow": false,
+        "halfpowmod": "",
+        "lethaltech": "",
+        "criticalray": "",
+        "pharmtool": "",
+        "powup": "",
+        "applycheck": "-",
+        "applycheck1": "-",
+        "applycheck2": "-",
+        "applycheck3": "-",
+        "applypower": "on",
+        "autouseres": false,
+        "resuse": "",
+        "itemlist": "",
+        "resusequantity": 0,
+        "uses": {
+          "value": 0,
+          "max": 0
+        }
+      },
+      "flags": {
+        "sw25-ce": {
+          "data": {
+            "materialCard": "Gold S"
+          },
+          "monsterLoot": {
+            "key": "unmeltable-hail-1700g-gold-s",
+            "managed": true,
+            "sourceUuid": "Compendium.world.sw-monster-loot.Item.7lOQdfe2ah63DoNH",
+            "bundle": "creatures-v1"
+          },
+          "megaBundle": "creatures-v1"
+        }
+      },
+      "sort": 0,
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.26-release",
+        "createdTime": 1794186403340,
+        "modifiedTime": 1794186403340,
+        "lastModifiedBy": "WvqKIaey0omQcbSe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!hiZ7KSHGKqPGeqcl.GJDinI8jwP5mDDjw"
+    }
+  ],
+  "effects": [],
+  "folder": "5AdbJCzLJzDx3DKI",
+  "sort": 4000,
+  "system": {
+    "hp": {
+      "value": "",
+      "max": "",
+      "hpmod": "",
+      "efhpmod": 0
+    },
+    "mp": {
+      "value": "",
+      "min": 0,
+      "max": "",
+      "mpmod": "",
+      "efmpmod": 0
+    },
+    "race": "",
+    "biography": "",
+    "toFellow": false,
+    "fellowmemo": "",
+    "fellowtype": "daemon",
+    "showaction": false,
+    "tabletype": "daemon",
+    "canceldialog": "",
+    "attributes": {
+      "skill": "",
+      "fellowexp": false,
+      "fellowreward": false,
+      "langlist": "",
+      "showaction": false,
+      "hitmod": 0,
+      "efhitmod": 0,
+      "dmod": 0,
+      "efdmod": 0,
+      "dodgemod": 0,
+      "efdodgemod": 0,
+      "ppmod": 0,
+      "efppmod": 0,
+      "mppmod": 0,
+      "efmppmod": 0,
+      "dreduce": 0,
+      "efdreduce": 0,
+      "scpower": 0,
+      "scskill": "",
+      "scmod": 0,
+      "efscmod": 0,
+      "efscckmod": 0,
+      "efscpwmod": 0,
+      "efmpsc": 0,
+      "cnpower": 0,
+      "cnskill": "",
+      "cnmod": 0,
+      "efcnmod": 0,
+      "efcnckmod": 0,
+      "efcnpwmod": 0,
+      "efmpcn": 0,
+      "wzpower": 0,
+      "wzskill": "",
+      "wzmod": 0,
+      "efwzmod": 0,
+      "efwzckmod": 0,
+      "efwzpwmod": 0,
+      "efmpwz": 0,
+      "prpower": 0,
+      "prskill": "",
+      "prmod": 0,
+      "efprmod": 0,
+      "efprckmod": 0,
+      "efprpwmod": 0,
+      "efmppr": 0,
+      "mtpower": 0,
+      "mtskill": "",
+      "mtmod": 0,
+      "efmtmod": 0,
+      "efmtckmod": 0,
+      "efmtpwmod": 0,
+      "efmpmt": 0,
+      "frpower": 0,
+      "frskill": "",
+      "frmod": 0,
+      "effrmod": 0,
+      "effrckmod": 0,
+      "effrpwmod": 0,
+      "efmpfr": 0,
+      "drpower": 0,
+      "drskill": "",
+      "drmod": 0,
+      "efdrmod": 0,
+      "efdrckmod": 0,
+      "efdrpwmod": 0,
+      "efmpdr": 0,
+      "dmpower": 0,
+      "dmskill": "",
+      "dmmod": 0,
+      "efdmmod": 0,
+      "efdmckmod": 0,
+      "efdmpwmod": 0,
+      "efmpdm": 0,
+      "abpower": 0,
+      "abskill": "",
+      "abmod": 0,
+      "efabmod": 0,
+      "efabckmod": 0,
+      "efabpwmod": 0,
+      "efmpab": 0,
+      "bmpower": 0,
+      "bmskill": "",
+      "bmmod": 0,
+      "efbmmod": 0,
+      "efbmckmod": 0,
+      "efbmpwmod": 0,
+      "efmpbm": 0,
+      "efmpall": 0,
+      "efmckall": 0,
+      "efmpwall": 0,
+      "languages": {
+        "conv": [],
+        "read": []
+      }
+    },
+    "monlevel": 9,
+    "exp": 0,
+    "overview": "",
+    "gminfo": "",
+    "hpbase": 0,
+    "mpbase": 0,
+    "ppbase": 0,
+    "mppbase": 0,
+    "pp": 0,
+    "mpp": 0,
+    "type": "",
+    "intelligence": "",
+    "perception": "",
+    "reaction": "",
+    "impurity": 0,
+    "language": "",
+    "habitat": "",
+    "popularity": 0,
+    "weakpoint": 0,
+    "weakness": "",
+    "preemptive": 0,
+    "move": "",
+    "part": "",
+    "corepart": "",
+    "loot": "",
+    "showimp": false,
+    "showpt": false,
+    "usespell": false,
+    "limited": false,
+    "isgm": false,
+    "udname": "",
+    "belt": {
+      "slots": []
+    },
+    "sb": {
+      "level": 9,
+      "reputation": 16,
+      "weakness": 19,
+      "weakPoint": "Energy damage +3 points",
+      "weakPointData": null,
+      "weaknessRevealed": false,
+      "reputationReached": false,
+      "initiative": 15,
+      "movement": {
+        "ground": 20,
+        "groundMode": "Floating",
+        "other": null,
+        "otherMode": ""
+      },
+      "fortitude": {
+        "value": 13,
+        "fixed": 20
+      },
+      "willpower": {
+        "value": 13,
+        "fixed": 20
+      },
+      "useFixed": true,
+      "parts": [
+        {
+          "name": "Core (None)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 11,
+            "fixed": 18
+          },
+          "defense": 0,
+          "hp": 104,
+          "hpValue": null,
+          "mp": 66,
+          "mpValue": null,
+          "isCore": true
+        },
+        {
+          "name": "Cloud (Stone)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 0,
+          "hp": 91,
+          "hpValue": null,
+          "mp": 31,
+          "mpValue": null,
+          "isCore": false
+        },
+        {
+          "name": "Cloud (Stone)",
+          "count": 1,
+          "accuracy": null,
+          "damage": null,
+          "evasion": {
+            "value": 10,
+            "fixed": 17
+          },
+          "defense": 0,
+          "hp": 91,
+          "hpValue": null,
+          "mp": 31,
+          "mpValue": null,
+          "isCore": false
+        }
+      ],
+      "partCount": 3,
+      "coreParts": "Core (None)",
+      "uniqueSkills": [
+        {
+          "name": "Poison Immunity, ◯Disease Immunity, ◯Psychic Type Immunity, ◯Water/Ice",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Immunity, ◯Normal Weapon Immunity</p>"
+        },
+        {
+          "name": "Limited Healing",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Effects which can heal Construct HP are very limited, and mostly come from Spiritualism Magic and some special items.</p><p>Healing effects such as Divine Magic, Fairy Magic, and Nature Magic cannot restore a Construct's HP.</p>"
+        },
+        {
+          "name": "Can Be Detected",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Constructs can be detected with the [Sense Magic] spell and similar effects.</p>"
+        },
+        {
+          "name": "Cloud Body",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>It cannot be critically hit by bladed weapons and treats attacks from blunt weapons as having 5 points of Defense higher.</p>"
+        },
+        {
+          "name": "Delicate Loot",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>When the HP of the Core falls to 0 or less while any of the Clouds has HP above 0, the loot item \"Rainbow Magic Power\" will be lost.</p>"
+        },
+        {
+          "name": "Rainbow Rain",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": "decide",
+          "description": "<p>Causes rainbow-colored rain to fall on itself and the surrounding area. Targets within \"Range: Caster\" and \"All Area (30m radius/All)\" roll 1d to determine the effect received from the rain according to the \"Rainbow Rain Effect Determination Table\" below.</p><p>All effects in the table are treated as Poison type with a Success Value of 20.</p><p>Rainbow Rain Effect Determination Table</p><p>1d   Effect Name       Effect Details 1    Rain of Despair   Immediately take \"1d+1\" points of fixed damage to both HP and MP. 2    Blinding Rain     Treated as blind for 10 seconds (1 round). 3    Chilling Rain     For 10 seconds (1 round), receive an additional +3 points of damage when taking physical or magical damage of the \"Water/Ice\" type. 4    Clinging Rain     For 10 seconds (1 round), receive a -2 penalty to Evasion checks, Fortitude, and Willpower. 5    Delicious Rain    Immediately recover \"2d\" points of HP, but unable to move or take Major Actions. 6    Mana Rain         For 10 seconds (1 round), all Magic Power is increased by +2, but all skill check rolls of 4 or less are treated as automatic failures.</p><p>Cloud</p>"
+        },
+        {
+          "name": "Attack Obstacle = Impossible・Impossible",
+          "tags": [
+            "passive"
+          ],
+          "part": null,
+          "check": null,
+          "resist": null,
+          "resistResult": null,
+          "description": "<p>Overflowing clouds block attacks. The Core section cannot be targeted by Melee or Ranged Attacks. This effect is lost when the HP of one or more Cloud sections becomes 0 or less.</p>"
+        },
+        {
+          "name": "Hail",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 12,
+            "fixed": 19
+          },
+          "resist": "Mndres",
+          "resistResult": "halving",
+          "description": "<p>Attacks by causing hail to fall on the target's head. Deals 2d+10 points of Water/Ice magic damage to targets in \"1 area (4m radius)/10\" within \"Range: 2(30m).\"</p><p>This ability cannot be used in consecutive turns, and if any Cloud section uses it, all other Cloud sections cannot use it.</p>"
+        },
+        {
+          "name": "Ice Spike",
+          "tags": [
+            "major"
+          ],
+          "part": null,
+          "check": {
+            "value": 12,
+            "fixed": 19
+          },
+          "resist": null,
+          "resistResult": "disappear",
+          "description": "<p>Area/Target: Evasion check</p><p>Attacks by thrusting an ice spike from within the cloud. Deals 2d+12 points of Water/Ice physical damage to 1 target character within \"Range: 1(10m).\"</p>"
+        }
+      ],
+      "magic": [],
+      "loot": [
+        {
+          "roll": "Always",
+          "min": null,
+          "max": null,
+          "always": true,
+          "item": "Rainbow Magic Power",
+          "price": 6000,
+          "materialCard": "Gold S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.XrhLlPPvD2pbukEF"
+        },
+        {
+          "roll": "2-9",
+          "min": 2,
+          "max": 9,
+          "always": false,
+          "item": "Nothing",
+          "price": null,
+          "materialCard": "",
+          "uuid": ""
+        },
+        {
+          "roll": "10+",
+          "min": 10,
+          "max": null,
+          "always": false,
+          "item": "Unmeltable Hail",
+          "price": 1700,
+          "materialCard": "Gold S",
+          "uuid": "Compendium.world.sw-monster-loot.Item.7lOQdfe2ah63DoNH"
+        }
+      ],
+      "swordShards": 0,
+      "useDeathCheck": false,
+      "description": "<p>This is a Construct that has been sighted near the Northern Fang Mountain range in the Dorden region. It constantly floats high in the sky and is indistinguishable from clouds from a distance.</p><p>There are reports of incidents where it very rarely appears close to the ground, causing rainbow-colored rain or localized hailstorms.</p><p>It is said to have been created by magicians during the Magic Civilization Period for entertainment purposes, but there are few records in literature, and it's largely unknown why it was created or what its purpose was.</p><p>The \"Rainbow Magic Power\" used in its core is believed to utilize the pinnacle of Magic Civilization Period technology and is sought after by some researchers.</p>",
+      "source": "Wiki: Rainbow Rainmaker. Natural History of Dorden p. 128",
+      "monsterType": "Construct",
+      "intelligence": "None",
+      "perception": "Magic",
+      "disposition": "Neutral",
+      "soulscars": 0,
+      "languages": [],
+      "habitat": [
+        "High altitudes"
+      ],
+      "title": "",
+      "faction": "",
+      "settlement": "",
+      "race": "",
+      "attitude": "",
+      "hostile": false,
+      "neutral": true,
+      "classLevels": [],
+      "relationships": [],
+      "services": [],
+      "notes": "",
+      "secrets": "",
+      "overrides": {},
+      "movementSpeed": 20
+    },
+    "description": "<p>This is a Construct that has been sighted near the Northern Fang Mountain range in the Dorden region. It constantly floats high in the sky and is indistinguishable from clouds from a distance.</p><p>There are reports of incidents where it very rarely appears close to the ground, causing rainbow-colored rain or localized hailstorms.</p><p>It is said to have been created by magicians during the Magic Civilization Period for entertainment purposes, but there are few records in literature, and it's largely unknown why it was created or what its purpose was.</p><p>The \"Rainbow Magic Power\" used in its core is believed to utilize the pinnacle of Magic Civilization Period technology and is sought after by some researchers.</p>"
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "rainbow-rainmaker",
+      "data": {
+        "slug": "rainbow-rainmaker",
+        "name": "Rainbow Rainmaker",
+        "type": "monster",
+        "level": 9,
+        "baseSlug": "rainbow-rainmaker",
+        "variant": null,
+        "category": "Constructs",
+        "sourceFile": "rainbow-rainmaker.md",
+        "portrait": "rainbow-rainmaker-portrait.webp",
+        "portraitExists": false
+      },
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186403340,
+    "modifiedTime": 1794186403386,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!hiZ7KSHGKqPGeqcl"
+}

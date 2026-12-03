@@ -1,0 +1,123 @@
+{
+  "_id": "mdscBau2WA5EATCj",
+  "name": "Meigal",
+  "flags": {
+    "sw25-ce": {
+      "slug": "meigal",
+      "rank": "minor",
+      "data": {
+        "slug": "meigal",
+        "name": "Meigal",
+        "title": "Fraud God",
+        "rank": "minor",
+        "sword": "second",
+        "domain": "Fraud God",
+        "holySymbol": "six rings of different sizes threaded through a large wheel",
+        "alignmentRaceNotes": "Priests are especially hated by priests of Gamel.",
+        "sayings": [
+          "Do not teach them the true value. He who does not know will pay for it with pleasure.",
+          "Don't be a slave to money. Rule it and break the old norms.",
+          "Small deceits lead to big results."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Change Fraud",
+            "slug": "change-fraud",
+            "description": "Target will not notice price over/under by less than 5%",
+            "ref": "divine-meigal/change-fraud"
+          },
+          {
+            "level": 4,
+            "name": "Hide Value",
+            "slug": "hide-value",
+            "description": "Create a false impression of double monetary value",
+            "ref": "divine-meigal/hide-value"
+          },
+          {
+            "level": 7,
+            "name": "Gain Trust",
+            "slug": "gain-trust",
+            "description": "Convince that caster is a trusted trading partner",
+            "ref": "divine-meigal/gain-trust"
+          },
+          {
+            "level": 10,
+            "name": "Money Distraction",
+            "slug": "money-distraction",
+            "description": "Distrustful of monetary transactions",
+            "ref": "divine-meigal/money-distraction"
+          },
+          {
+            "level": 13,
+            "name": "Fake Gamel",
+            "slug": "fake-gamel",
+            "description": "Creates fake gamel coins",
+            "ref": "divine-meigal/fake-gamel"
+          }
+        ],
+        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p124 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "PRcbRRl9aQDfk6i1",
+      "name": "Meigal",
+      "type": "text",
+      "text": {
+        "content": "<p>Fraud God. Fraud God. Holy symbol: six rings of different sizes threaded through a large wheel. Priests are especially hated by priests of Gamel.</p><ul><li>Do not teach them the true value. He who does not know will pay for it with pleasure.</li><li>Don't be a slave to money. Rule it and break the old norms.</li><li>Small deceits lead to big results.</li></ul><p>Special spells: Lv2 Change Fraud, Lv4 Hide Value, Lv7 Gain Trust, Lv10 Money Distraction, Lv13 Fake Gamel</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mdscBau2WA5EATCj.PRcbRRl9aQDfk6i1"
+    }
+  ],
+  "folder": "huHjZZ3R3fWm1gVy",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172011,
+    "modifiedTime": 1793203821908,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!mdscBau2WA5EATCj"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "5fc1c3d3e189e4cb",
+  "name": "Centaur",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Centaurs are Barbarous and look like the upper body of a human sprouting from the neck of a horse. Most live in grasslands and plateaus, have little interaction with other Barbarous, and have built their own culture. Many are proud and do not like cowardly behavior. They are known to fight bravely and squarely. They are particularly concerned with strength and tend to enjoy battles. They are also skilled at group battles, coordinating with their comrades to form impressive formations and sweeping through the battlefield like a gust of wind. In a major battle, they may cooperate with other Barbarous or fall under their command. However, they do not have a strong sense of solidarity with Barbarous, and there are records of them fighting alongside Humanoids against other Barbarous in the past. Centaurs are well over 2m in height and weigh around 500kg. Because of their physique and hoofed feet, they struggle in tight spaces, but they demonstrate unparalleled strength in the plains. They have a high aptitude as warriors, and they can acquire skills (Stunts) equivalent to mounts. Because they have relatively few soulscars, they also have an aptitude for Fairy Magic. Centaurs mature early, and by the age of 10, they are allowed to stand on the battlefield as adults. Their lifespan is about 100 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d+6, B 1d, C 2d, D 2d, E 1d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Centaurs can speak, read, and write Barbaric and Centaurian.<br><strong>Restricted classes:</strong> Grappler</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.7bceeebbbeca1f79]{Half-Horse, Half-Human}, @UUID[Compendium.world.sw-races.Item.54355df6b77c4fa9]{Martial Art Of The Horse People}, @UUID[Compendium.world.sw-races.Item.4e997cd82a6f6b7e]{Martial Art Of The Horse People (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.d6e4ae4f4118db61]{Martial Art Of The Horse People (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 36</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 36",
+    "dice": {
+      "dex": "2d+6",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "1d",
+      "mnd": "2d"
+    },
+    "languages": "Centaurs can speak, read, and write Barbaric and Centaurian.",
+    "restricted": "Grappler",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.7bceeebbbeca1f79",
+        "name": "Half-Horse, Half-Human",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.54355df6b77c4fa9",
+        "name": "Martial Art Of The Horse People",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.4e997cd82a6f6b7e",
+        "name": "Martial Art Of The Horse People (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.d6e4ae4f4118db61",
+        "name": "Martial Art Of The Horse People (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Centaurs are Barbarous and look like the upper body of a human sprouting from the neck of a horse. Most live in grasslands and plateaus, have little interaction with other Barbarous, and have built their own culture. Many are proud and do not like cowardly behavior. They are known to fight bravely and squarely. They are particularly concerned with strength and tend to enjoy battles. They are also skilled at group battles, coordinating with their comrades to form impressive formations and sweeping through the battlefield like a gust of wind. In a major battle, they may cooperate with other Barbarous or fall under their command. However, they do not have a strong sense of solidarity with Barbarous, and there are records of them fighting alongside Humanoids against other Barbarous in the past. Centaurs are well over 2m in height and weigh around 500kg. Because of their physique and hoofed feet, they struggle in tight spaces, but they demonstrate unparalleled strength in the plains. They have a high aptitude as warriors, and they can acquire skills (Stunts) equivalent to mounts. Because they have relatively few soulscars, they also have an aptitude for Fairy Magic. Centaurs mature early, and by the age of 10, they are allowed to stand on the battlefield as adults. Their lifespan is about 100 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/centaur-m.webp",
+      "female": "assets/sw25-content/races/centaur-f.webp",
+      "f": "assets/sw25-content/races/centaur-f.webp",
+      "m": "assets/sw25-content/races/centaur-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "centaur",
+      "key": "races-v1/centaur",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "centaur",
+        "kind": "race",
+        "baseRace": "centaur",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886391,
+    "modifiedTime": 1794013781814,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!5fc1c3d3e189e4cb"
+}

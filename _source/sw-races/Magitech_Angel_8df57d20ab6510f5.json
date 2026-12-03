@@ -1,0 +1,95 @@
+{
+  "_id": "8df57d20ab6510f5",
+  "name": "Magitech Angel",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>A Magitech Angel is an extremely rare mechanical artificial life form created at the beginning of the Magitech Civilization Period. In most cases, they appear as beautiful Human girls, though some take the form of Elves or Dwarves. They have silver-gleaming weapons and armor, with steel wings on their backs. A former living Humanoid's soul is sealed within its \"Angel Sphere\" (see below). It is said that girls' souls have better compatibility with the Angel Sphere, but in the late third generation, possibly due to technical problems being solved, a very small number of Magitech Angels with boys' souls were manufactured. There are also rumors of Magitech Angels with girls' souls but boys' appearances. Magitech Angels do not age from the moment they are created. Their lifespan was once said to be about 20 years, but it has been discovered that this was a limiter installed to protect Magitech Angels from mental degradation. Magitech Angels who \"died\" were reborn with their memories reset. Current Magitech Angels are not affected by this limiter. Their true lifespan is unknown. If you want to use a Magitech Angel as a PC, please make sure to get the GM's permission.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d+6, C 1d+6, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Magitech Angels can speak, read and write Magitech and Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.6993ffc90acef36e]{Darkvision}, @UUID[Compendium.world.sw-races.Item.7de85a8fde0246bd]{Steel Wings}, @UUID[Compendium.world.sw-races.Item.0289047c13f372c9]{New Contract Bond}, @UUID[Compendium.world.sw-races.Item.219cdb9589f8f7b7]{Constructed Strength}, @UUID[Compendium.world.sw-races.Item.c9cae3d464f9dc5f]{Constructed Strength (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.f9e1bf9282e62dfb]{Constructed Strength (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: The Magitech Angel of Karzoral (SW2.0 campaign book), p. 93</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "The Magitech Angel of Karzoral (SW2.0 campaign book), p. 93",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d+6",
+      "str": "1d+6",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Magitech Angels can speak, read and write Magitech and Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.6993ffc90acef36e",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.7de85a8fde0246bd",
+        "name": "Steel Wings",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.0289047c13f372c9",
+        "name": "New Contract Bond",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.219cdb9589f8f7b7",
+        "name": "Constructed Strength",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.c9cae3d464f9dc5f",
+        "name": "Constructed Strength (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f9e1bf9282e62dfb",
+        "name": "Constructed Strength (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>A Magitech Angel is an extremely rare mechanical artificial life form created at the beginning of the Magitech Civilization Period. In most cases, they appear as beautiful Human girls, though some take the form of Elves or Dwarves. They have silver-gleaming weapons and armor, with steel wings on their backs. A former living Humanoid's soul is sealed within its \"Angel Sphere\" (see below). It is said that girls' souls have better compatibility with the Angel Sphere, but in the late third generation, possibly due to technical problems being solved, a very small number of Magitech Angels with boys' souls were manufactured. There are also rumors of Magitech Angels with girls' souls but boys' appearances. Magitech Angels do not age from the moment they are created. Their lifespan was once said to be about 20 years, but it has been discovered that this was a limiter installed to protect Magitech Angels from mental degradation. Magitech Angels who \"died\" were reborn with their memories reset. Current Magitech Angels are not affected by this limiter. Their true lifespan is unknown. If you want to use a Magitech Angel as a PC, please make sure to get the GM's permission.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/magitech-angel-m.webp",
+      "female": "assets/sw25-content/races/magitech-angel-f.webp",
+      "f": "assets/sw25-content/races/magitech-angel-f.webp",
+      "m": "assets/sw25-content/races/magitech-angel-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magitech-angel",
+      "key": "races-v1/magitech-angel",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "magitech-angel",
+        "kind": "race",
+        "baseRace": "magitech-angel",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781817,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8df57d20ab6510f5"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "50q0IZ8MrUooHFGy",
+  "name": "Asteria",
+  "flags": {
+    "sw25-ce": {
+      "slug": "asteria",
+      "rank": "ancient",
+      "data": {
+        "slug": "asteria",
+        "name": "Asteria",
+        "title": "Goddess of Fairies",
+        "rank": "ancient",
+        "sword": "first",
+        "domain": "Goddess of Fairies",
+        "holySymbol": "leaves dancing in the wind, often carved from wood",
+        "alignmentRaceNotes": "Said to have given birth to Elves; also worshipped by Meria and Lykans.",
+        "sayings": [
+          "Live with the wind and with the water. Earth is our mother and father, and fire is our friend.",
+          "Do not allow yourself to be bound or tied up.",
+          "Believe in love, give love, protect love."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Confusion",
+            "slug": "confusion",
+            "description": "Distorts the target's eyesight",
+            "ref": "divine-asteria/confusion"
+          },
+          {
+            "level": 4,
+            "name": "Charm",
+            "slug": "charm",
+            "description": "Entices the target, causing them to be less vigilant",
+            "ref": "divine-asteria/charm"
+          },
+          {
+            "level": 7,
+            "name": "Savage Discord",
+            "slug": "savage-discord",
+            "description": "Confuses the target into attacking allies",
+            "ref": "divine-asteria/savage-discord"
+          },
+          {
+            "level": 10,
+            "name": "Jealousy",
+            "slug": "jealousy",
+            "description": "Makes the target jealous of all those around them",
+            "ref": "divine-asteria/jealousy"
+          },
+          {
+            "level": 13,
+            "name": "Panic",
+            "slug": "panic",
+            "description": "Target cannot select a target in a skirmishes",
+            "ref": "divine-asteria/panic"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p326. Rank/sword and spells: Magus Arts p110 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "HbtRVfGrWQ6i8hTP",
+      "name": "Asteria",
+      "type": "text",
+      "text": {
+        "content": "<p>Goddess of Fairies. Goddess of Fairies. Holy symbol: leaves dancing in the wind, often carved from wood. Said to have given birth to Elves; also worshipped by Meria and Lykans.</p><ul><li>Live with the wind and with the water. Earth is our mother and father, and fire is our friend.</li><li>Do not allow yourself to be bound or tied up.</li><li>Believe in love, give love, protect love.</li></ul><p>Special spells: Lv2 Confusion, Lv4 Charm, Lv7 Savage Discord, Lv10 Jealousy, Lv13 Panic</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!50q0IZ8MrUooHFGy.HbtRVfGrWQ6i8hTP"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172000,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!50q0IZ8MrUooHFGy"
+}

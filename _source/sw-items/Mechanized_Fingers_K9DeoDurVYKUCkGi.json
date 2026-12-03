@@ -1,0 +1,135 @@
+{
+  "_id": "K9DeoDurVYKUCkGi",
+  "name": "Mechanized Fingers",
+  "type": "item",
+  "img": "assets/sw25-content/items/mechanized-fingers.webp",
+  "folder": "GwutVb76bK43aZtv",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> For 2 MP, adds +2 to Disable Device checks. Also works as Scout's Tools (Details below)</p><p><strong>Price:</strong> 7,080<br><strong>Class:</strong> Scout<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Complex machine in the shape of a glove<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This glove-like item is worn on one hand and operates for 10 minutes by using 2 points of MP. The glove moves precisely and helps the user. If a Disable Device check is performed while it is in operation, a +2 bonus can be gained.</p><p>This item can be used as an alternative to Scout's Tools. This item requires 6 rounds (1 minute) to put on and take off.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 7080,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "For 2 MP, adds +2 to Disable Device checks. Also works as Scout's Tools (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "11",
+      "shape": "Complex machine in the shape of a glove",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "mechanized-fingers",
+      "key": "other/class-specific-items/mechanized-fingers",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "mechanized-fingers",
+        "path": "assets/sw25-content/items/mechanized-fingers.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/mechanized-fingers",
+        "name": "Mechanized Fingers",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:1H",
+        "classRestriction": "Scout",
+        "rank": null,
+        "price": {
+          "raw": "7,080",
+          "value": 7080,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "1H"
+        },
+        "notes": "For 2 MP, adds +2 to Disable Device checks. Also works as Scout's Tools (Details below)",
+        "appearance": "Complex machine in the shape of a glove",
+        "popularity": "11",
+        "itemClass": "Class-Specific Items",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L292"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "mechanized-fingers"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182293,
+    "modifiedTime": 1793722875389,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!K9DeoDurVYKUCkGi"
+}

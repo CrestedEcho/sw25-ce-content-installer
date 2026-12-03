@@ -1,0 +1,80 @@
+{
+  "_id": "29841b0abc39160c",
+  "name": "Tiens",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Tiens (singular and plural are the same) is a race found primarily in the northern part of the Alframe continent. They are believed to have been created by magically combining Humans with Astrayed, divine beings from the age of the gods, during the Magic Civilization Period. Their mission is to guard the Wall of the Abyss. They are characterized by their excellent physique, strong body, metallic-colored hair, and jewel-like eyes. They also have jewels on their foreheads, chests, and the backs of their hands, which are crystallized from the mana in their bodies (the location and number of jewels vary from person to person). Tiens come of age at 15. Their lifespan is about 50 years, but they can enter a state of suspended animation at will, during which they do not age. To awaken from suspended animation, another person must pour 20 MP into the jewel.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 1d, D 1d+3, E 2d, F 2d+3 (the player rolls each score)<br><strong>Starting languages:</strong> Tiens can speak Daemonic and speak, read, and write Trade Common.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.73b8cb43713c8acc]{Intercommunication}, @UUID[Compendium.world.sw-races.Item.807c8728bdc33df5]{Intercommunication (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.d39f3c5b81eac393]{Intercommunication (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Daemonic Tiens, Tech Tiens. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR III, p. 66 &amp; 272; AR, p. 50 &amp; 83; AR, p. 51 &amp; 83</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR III, p. 66 & 272; AR, p. 50 & 83; AR, p. 51 & 83",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "1d+3",
+      "int": "2d",
+      "mnd": "2d+3"
+    },
+    "languages": "Tiens can speak Daemonic and speak, read, and write Trade Common.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.73b8cb43713c8acc",
+        "name": "Intercommunication",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.807c8728bdc33df5",
+        "name": "Intercommunication (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.d39f3c5b81eac393",
+        "name": "Intercommunication (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Tiens (singular and plural are the same) is a race found primarily in the northern part of the Alframe continent. They are believed to have been created by magically combining Humans with Astrayed, divine beings from the age of the gods, during the Magic Civilization Period. Their mission is to guard the Wall of the Abyss. They are characterized by their excellent physique, strong body, metallic-colored hair, and jewel-like eyes. They also have jewels on their foreheads, chests, and the backs of their hands, which are crystallized from the mana in their bodies (the location and number of jewels vary from person to person). Tiens come of age at 15. Their lifespan is about 50 years, but they can enter a state of suspended animation at will, during which they do not age. To awaken from suspended animation, another person must pour 20 MP into the jewel.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/tiens-m.webp",
+      "female": "assets/sw25-content/races/tiens-f.webp",
+      "f": "assets/sw25-content/races/tiens-f.webp",
+      "m": "assets/sw25-content/races/tiens-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "tiens",
+      "key": "races-v1/tiens",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "tiens",
+        "kind": "race",
+        "baseRace": "tiens",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886436,
+    "modifiedTime": 1794013781853,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!29841b0abc39160c"
+}

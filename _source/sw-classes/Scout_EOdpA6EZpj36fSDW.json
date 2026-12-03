@@ -1,0 +1,147 @@
+{
+  "_id": "EOdpA6EZpj36fSDW",
+  "name": "Scout",
+  "flags": {
+    "sw25-ce": {
+      "slug": "scout",
+      "data": {
+        "slug": "scout",
+        "name": "Scout",
+        "type": "skill",
+        "category": "minor",
+        "tier": "other",
+        "exptable": "B",
+        "source": "Wiki: Scout (Minor). CR I p. 89; ET p. 36",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 to Tumble, Hide, Acrobatics and Follow when wearing metal armor",
+          "shield": "none",
+          "other": "Some skill package checks -4 without Scout's Tools."
+        },
+        "classSkills": [
+          {
+            "package": "technique",
+            "checks": [
+              "pickpocket",
+              "disguise",
+              "conceal",
+              "disable-device",
+              "set-trap"
+            ]
+          },
+          {
+            "package": "movement",
+            "checks": [
+              "initiative",
+              "tumble",
+              "hide",
+              "acrobatics",
+              "climb",
+              "follow"
+            ]
+          },
+          {
+            "package": "observation",
+            "checks": [
+              "track",
+              "notice",
+              "listen",
+              "danger-sense",
+              "search",
+              "meteorology",
+              "spot-trap",
+              "cartography",
+              "appraise"
+            ]
+          }
+        ],
+        "description": "Reconnaissance and investigation; provides Initiative.",
+        "rules": [
+          {
+            "key": "check.penalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal",
+              "check:tumble|hide|acrobatics|follow"
+            ],
+            "label": "-4 Tumble/Hide/Acrobatics/Follow in metal armor"
+          }
+        ],
+        "autoFeats": [],
+        "exptableSource": "CR I p188: Minor Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor.",
+        "scoutsTools": {
+          "penalty": -4,
+          "checks": [
+            {
+              "check": "disable-device",
+              "when": "Scout check vs mechanical locks/traps/devices",
+              "source": "CR I p102"
+            },
+            {
+              "check": "set-trap",
+              "when": "Scout setting mechanical traps",
+              "source": "CR I p102-103"
+            }
+          ],
+          "alternatives": "Magitech glove item 'can be used as an alternative to Scout's Tools' (CR III p235)",
+          "source": "CR I p102-103 (check descriptions), CR I gear table ('some Scout's checks' -4 without tools)"
+        }
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Reconnaissance and investigation; provides Initiative.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "check.penalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal",
+          "check:tumble|hide|acrobatics|follow"
+        ],
+        "label": "-4 Tumble/Hide/Acrobatics/Follow in metal armor"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "B",
+    "skilltype": "otherskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": []
+  },
+  "effects": [],
+  "folder": "h7r8l8W8oA9ZwhYU",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150396,
+    "modifiedTime": 1793203803750,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!EOdpA6EZpj36fSDW"
+}

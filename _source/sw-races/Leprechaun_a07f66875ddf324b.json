@@ -1,0 +1,90 @@
+{
+  "_id": "a07f66875ddf324b",
+  "name": "Leprechaun",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>A diminutive race of about 130 cm in stature, Leprechauns inhabit various parts of the Alframe continent, mainly in urban areas. They are said to have contributed to the development of the Magitech Civilization Period and show great talent in the use of items and Magitech. They are characterized by large, hairy ears, and the males often have full beards. They live underground or in the ruins of Magitech Civilization, either alone or in family units, and thus are seldom seen. Because they have the ability to turn invisible, they live their lives in such a way that they stay out of the public eye as much as possible. However, they will happily show themselves in front of, and spend time with, people they like. Most Leprechauns live in hiding, avoiding contact with others, but some may help or play tricks on others without being noticed. They reach adulthood at age 15 and are thought to live for about 200 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 1d, C 2d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Leprechauns can speak, read and write Magitech and Trade Common.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.309aa228a8c1ace1]{Darkvision}, @UUID[Compendium.world.sw-races.Item.70e96e89417cdf50]{Invisible Hand}, @UUID[Compendium.world.sw-races.Item.3932d0427a5930cd]{Unseen Artisan}, @UUID[Compendium.world.sw-races.Item.c202d4f0c745fddc]{Invisible Hand (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.fe21f199f96a2ea5]{Invisible Hand (Lv11)} (Lv11)</p><p><strong>Variant options:</strong> Leprechaun Explorers, Leprechaun Nomads. Their ability cards are included in the Racial Abilities folder but are not auto-added, so mutually exclusive traits are not granted together.</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR III, p. 67 &amp; 273; AR, p. 52 &amp; 84; AR, p. 53 &amp; 84</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR III, p. 67 & 273; AR, p. 52 & 84; AR, p. 53 & 84",
+    "dice": {
+      "dex": "2d",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Leprechauns can speak, read and write Magitech and Trade Common.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.309aa228a8c1ace1",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.70e96e89417cdf50",
+        "name": "Invisible Hand",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.3932d0427a5930cd",
+        "name": "Unseen Artisan",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.c202d4f0c745fddc",
+        "name": "Invisible Hand (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.fe21f199f96a2ea5",
+        "name": "Invisible Hand (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>A diminutive race of about 130 cm in stature, Leprechauns inhabit various parts of the Alframe continent, mainly in urban areas. They are said to have contributed to the development of the Magitech Civilization Period and show great talent in the use of items and Magitech. They are characterized by large, hairy ears, and the males often have full beards. They live underground or in the ruins of Magitech Civilization, either alone or in family units, and thus are seldom seen. Because they have the ability to turn invisible, they live their lives in such a way that they stay out of the public eye as much as possible. However, they will happily show themselves in front of, and spend time with, people they like. Most Leprechauns live in hiding, avoiding contact with others, but some may help or play tricks on others without being noticed. They reach adulthood at age 15 and are thought to live for about 200 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/leprechaun-m.webp",
+      "female": "assets/sw25-content/races/leprechaun-f.webp",
+      "f": "assets/sw25-content/races/leprechaun-f.webp",
+      "m": "assets/sw25-content/races/leprechaun-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "leprechaun",
+      "key": "races-v1/leprechaun",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "leprechaun",
+        "kind": "race",
+        "baseRace": "leprechaun",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886393,
+    "modifiedTime": 1794013781816,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!a07f66875ddf324b"
+}

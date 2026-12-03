@@ -1,0 +1,123 @@
+{
+  "_id": "pgpG4k5VUfwYKMEL",
+  "name": "Harula",
+  "flags": {
+    "sw25-ce": {
+      "slug": "harula",
+      "rank": "major",
+      "data": {
+        "slug": "harula",
+        "name": "Harula",
+        "title": "Guiding Star",
+        "rank": "major",
+        "sword": "first",
+        "domain": "Guiding Star",
+        "holySymbol": "a pentagram or star-shaped medallion",
+        "alignmentRaceNotes": "Mainly Humans, then Tiens, with many Elves and Lykans.",
+        "sayings": [
+          "Let us light the way, O ye who are lost.",
+          "Punishment alone does not destroy sin. Forgiveness erases sin.",
+          "The one who leads must be strong."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Star Guide",
+            "slug": "star-guide",
+            "description": "Know the location of the nearest temple by shooting stars",
+            "ref": "divine-harula/star-guide"
+          },
+          {
+            "level": 4,
+            "name": "Disclose Daemons",
+            "slug": "disclose-daemons",
+            "description": "Monster Knowledge check +2 for Daemons",
+            "ref": "divine-harula/disclose-daemons"
+          },
+          {
+            "level": 7,
+            "name": "Trail Guide",
+            "slug": "trail-guide",
+            "description": "Shows the path that leads to a destination",
+            "ref": "divine-harula/trail-guide"
+          },
+          {
+            "level": 10,
+            "name": "Reboot",
+            "slug": "reboot",
+            "description": "Increase the target's Major Actions by one",
+            "ref": "divine-harula/reboot"
+          },
+          {
+            "level": 13,
+            "name": "Rescue from Shallow Abyss",
+            "slug": "rescue-from-shallow-abyss",
+            "description": "Rescue target from Shallow Abyss",
+            "ref": "divine-harula/rescue-from-shallow-abyss"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p328. Rank/sword and spells: Magus Arts p114 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "KDhE2FnnGgrqa2a3",
+      "name": "Harula",
+      "type": "text",
+      "text": {
+        "content": "<p>Guiding Star. Guiding Star. Holy symbol: a pentagram or star-shaped medallion. Mainly Humans, then Tiens, with many Elves and Lykans.</p><ul><li>Let us light the way, O ye who are lost.</li><li>Punishment alone does not destroy sin. Forgiveness erases sin.</li><li>The one who leads must be strong.</li></ul><p>Special spells: Lv2 Star Guide, Lv4 Disclose Daemons, Lv7 Trail Guide, Lv10 Reboot, Lv13 Rescue from Shallow Abyss</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!pgpG4k5VUfwYKMEL.KDhE2FnnGgrqa2a3"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172008,
+    "modifiedTime": 1793203821908,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!pgpG4k5VUfwYKMEL"
+}

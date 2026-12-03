@@ -1,0 +1,28 @@
+{
+  "_id": "5Db1ctlTBGDy2dAH",
+  "name": "Any Class",
+  "type": "Item",
+  "folder": "M10UMAWNZDvP8hek",
+  "sorting": "m",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Accessories: Hand and Arm/Any Class",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716136054,
+    "modifiedTime": 1793716136054,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!5Db1ctlTBGDy2dAH"
+}

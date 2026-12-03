@@ -1,0 +1,173 @@
+{
+  "_id": "lA7jMFUSXGUtXwt9",
+  "name": "Penetrating Drill",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/innate-drill.webp",
+  "folder": "l10tqhRnEGCQ2vIP",
+  "sort": 300,
+  "system": {
+    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> S<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> edged/blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H#</td><td>1</td><td>-</td><td>36</td><td>⑪</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H#</td><td>3</td><td>5</td><td>5</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>11</td><td>12</td></tr></table><p><small>Source: SW2.5 wiki weapons/innate-weapons - S-Rank Wrestling (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "both",
+    "price": "",
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 36,
+    "cvalue": 11,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "grapple",
+    "rank": "S",
+    "reqstr": 1,
+    "usage": "1H#",
+    "hit": 0,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Innate",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 3,
+    "pt4": 5,
+    "pt5": 5,
+    "pt6": 7,
+    "pt7": 8,
+    "pt8": 9,
+    "pt9": 10,
+    "pt10": 11,
+    "pt11": 11,
+    "pt12": 12
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "penetrating-drill",
+      "key": "weapons/innate/penetrating-drill",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "innate-drill",
+        "path": "assets/sw25-content/items/innate-drill.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/innate/penetrating-drill",
+        "name": "Penetrating Drill",
+        "category": "weapons",
+        "subcategory": "innate",
+        "weaponType": "innate",
+        "equipSlot": "innate",
+        "classRestriction": "any",
+        "otherRestrictions": [
+          "Barbarous innate / body attack, not purchasable"
+        ],
+        "rank": "S",
+        "price": {
+          "raw": "-",
+          "value": null,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "edged",
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H#",
+          "Min STR": "1",
+          "Acc": {
+            "": "-"
+          },
+          "Power": "36",
+          "Crit": "⑪",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "3",
+            "5",
+            "5",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "11",
+            "12"
+          ]
+        },
+        "notes": "",
+        "innate": true,
+        "sourcePage": "weapons/innate-weapons",
+        "sources": [
+          "weapons/innate-weapons#L44"
+        ],
+        "tableCaption": "S-Rank Wrestling",
+        "iconSlug": "innate-drill",
+        "iconVariant": "penetrating drill"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716186241,
+    "modifiedTime": 1793722882909,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!lA7jMFUSXGUtXwt9"
+}

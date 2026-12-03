@@ -1,0 +1,70 @@
+{
+  "_id": "B6ArUWRgQKxW0nSd",
+  "name": "Money and Prices",
+  "folder": "ZpNyrGZEaUCe4HxH",
+  "sort": 1000,
+  "pages": [
+    {
+      "_id": "hGMTcZ7x7iUvZ5CJ",
+      "name": "Money and Prices",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 79</em></p>\n<ul><li>The currency is the <strong>gamel (G)</strong>. A new PC starts with <strong>1,200G</strong>. The GM decides whether PCs can lend each other money.</li><li><strong>Selling</strong> an item fetches <strong>half</strong> its base price (p. 300).</li><li>If you buy an item legitimately, you know its data. Otherwise identifying it takes an Appraise check against its Popularity.</li><li>A Sword Shard sells to the Guild for 200G. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.K8TPRaBXgtpTyjnJ]{Sword Shards and Reputation}.</li><li>Resurrection costs 10,000G. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.4BCgCW49nXYg0EAy]{Resurrection and Soulscars}.</li></ul>\n<h2>Class essentials</h2>\n<table><thead><tr><th>Class</th><th>Item</th><th>Price</th></tr></thead><tbody><tr><td>Sorcerer, Conjurer</td><td>Magical implement</td><td>100G (or a weapon +100G)</td></tr><tr><td>Priest</td><td>Holy symbol</td><td>100G</td></tr><tr><td>Artificer</td><td>Magisphere (S / M / L)</td><td>200 / 500 / 1,000G</td></tr><tr><td>Scout</td><td>Scout's tools</td><td>100G</td></tr><tr><td>Ranger (recommended)</td><td>Lifegrass / Magic Herb</td><td>30G / 100G</td></tr><tr><td>Everyone (recommended)</td><td>Adventurer set</td><td>100G</td></tr><tr><td>Non-priests (recommended)</td><td>Awake Potion</td><td>100G</td></tr><tr><td>Any caster</td><td>Mako stone</td><td>100G per MP point (1–5)</td></tr></tbody></table>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Y6JhOjbyLHPR7YXq]{Healing with Herbs and Potions} and @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.opuN0mztHrENyRpT]{Living Expenses and Lodging}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829171,
+        "modifiedTime": 1793203829171,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!B6ArUWRgQKxW0nSd.hGMTcZ7x7iUvZ5CJ"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "money-and-prices",
+      "chapter": "06-items-and-money",
+      "source": "Core Rulebook I",
+      "page": "79"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207906,
+    "modifiedTime": 1793203829171,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!B6ArUWRgQKxW0nSd"
+}

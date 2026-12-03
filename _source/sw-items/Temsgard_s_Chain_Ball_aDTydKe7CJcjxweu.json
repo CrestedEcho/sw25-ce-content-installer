@@ -1,0 +1,199 @@
+{
+  "_id": "aDTydKe7CJcjxweu",
+  "name": "Temsgard's Chain Ball",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/temsgards-chain-ball.webp",
+  "folder": "nOhc7A1CsqJdYauO",
+  "sort": 1500,
+  "system": {
+    "description": "<p><em>A long chain with a small iron ball attached to it, which can be used for attacks. Temsgard is a region that was famous for the production of weapons during the Magitech Civilization Period, and weapons known as \"Temsgard's Chains\" are used in combination with shields known as \"Temsgard's Docks.\"</em></p><p><strong>Summary:</strong> ※Details below</p><p><strong>Price:</strong> 2,400<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (2H*)<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H*</td><td>10</td><td>-1</td><td>40</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H*</td><td>4</td><td>5</td><td>6</td><td>7</td><td>9</td><td>10</td><td>11</td><td>11</td><td>12</td><td>13</td></tr></table><p><strong>Thrown:</strong></p><table><tr><th>stats</th><th>notes</th><th>rankOnThrownList</th></tr><tr><td>{'Stance': '2H*', 'Min STR': '10', 'Acc.': '-1', 'Power': '40', 'Crit': '⑩', 'Range': '1(10m)', \"Add'l Dmg\": '-', 'powerTable': ['4', '5', '6', '7', '9', '10', '11', '11', '12', '13']}</td><td>※Details below</td><td>A</td></tr></table><p><small>Source: SW2.5 wiki weapons/flails - A-Rank Flails (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 2400,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 40,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "flail",
+    "rank": "A",
+    "reqstr": 10,
+    "usage": "2HT",
+    "hit": -1,
+    "dmod": 0,
+    "range": "",
+    "overview": "※Details below",
+    "isMagicitem": false,
+    "info": {
+      "category": "Flail",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 4,
+    "pt4": 5,
+    "pt5": 6,
+    "pt6": 7,
+    "pt7": 9,
+    "pt8": 10,
+    "pt9": 11,
+    "pt10": 11,
+    "pt11": 12,
+    "pt12": 13
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "temsgards-chain-ball",
+      "key": "weapons/flail/temsgards-chain-ball",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "temsgards-chain-ball",
+        "path": "assets/sw25-content/items/temsgards-chain-ball.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/flail/temsgards-chain-ball",
+        "name": "Temsgard's Chain Ball",
+        "category": "weapons",
+        "subcategory": "flail",
+        "weaponType": "flail",
+        "equipSlot": "weapon (2H*)",
+        "classRestriction": "any",
+        "rank": "A",
+        "price": {
+          "raw": "2,400",
+          "value": 2400,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "2H*",
+          "Min STR": "10",
+          "Acc": {
+            "": "-1"
+          },
+          "Power": "40",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "9",
+            "10",
+            "11",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        "thrownMode": {
+          "stats": {
+            "Stance": "2H*",
+            "Min STR": "10",
+            "Acc": {
+              "": "-1"
+            },
+            "Power": "40",
+            "Crit": "⑩",
+            "Range": "1(10m)",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "4",
+              "5",
+              "6",
+              "7",
+              "9",
+              "10",
+              "11",
+              "11",
+              "12",
+              "13"
+            ]
+          },
+          "notes": "※Details below",
+          "rankOnThrownList": "A"
+        },
+        "notes": "※Details below",
+        "shortDescription": "A long chain with a small iron ball attached to it, which can be used for attacks. Temsgard is a region that was famous for the production of weapons during the Magitech Civilization Period, and weapons known as \"Temsgard's Chains\" are used in combination with shields known as \"Temsgard's Docks.\"",
+        "innate": false,
+        "sourcePage": "weapons/flails",
+        "sources": [
+          "weapons/flails#L20",
+          "weapons/thrown-weapons#L51",
+          "weapons/flails#L92",
+          "weapons/thrown-weapons#L170"
+        ],
+        "tableCaption": "A-Rank Flails",
+        "iconSlug": "temsgards-chain-ball"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183966,
+    "modifiedTime": 1793722881040,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!aDTydKe7CJcjxweu"
+}

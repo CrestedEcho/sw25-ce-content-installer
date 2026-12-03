@@ -1,0 +1,135 @@
+{
+  "_id": "E3UAPoTmGQoVgFHz",
+  "name": "Effect Cartridge",
+  "type": "item",
+  "img": "assets/sw25-content/items/effect-cartridge.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 1800,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Decrease the MP of Magitech use by 1 point (Details below)</p><p><strong>Price:</strong> 2,000<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Rectangular cartridge<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This small item can be attached to a Magitech device. Only one of these items can be attached to a Magitech mount or item from the \"Magitech Civilization\" or \"Current\" era which also consumes MP to use or exert its effect. It cannot be used in conjunction with the Mana Cartridge.</p><p>A Magitech device with this attached will have its MP consumption reduced by 1 point when operating it (minimum 1). Attaching and removing an Effect Cartridge to an item or a mount requires 6 rounds (1 minute). A character with 1 or more levels of the Artificer class can perform both of these actions with a single Major Action.</p><p>Note: Cartridges cannot be attached to magispheres or guns, since neither of these devices consume MP.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 2000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Decrease the MP of Magitech use by 1 point (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "Rectangular cartridge",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "effect-cartridge",
+      "key": "other/adventure-tools/effect-cartridge",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "effect-cartridge",
+        "path": "assets/sw25-content/items/effect-cartridge.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/effect-cartridge",
+        "name": "Effect Cartridge",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "2,000",
+          "value": 2000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Decrease the MP of Magitech use by 1 point (Details below)",
+        "appearance": "Rectangular cartridge",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L416"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "effect-cartridge"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182285,
+    "modifiedTime": 1793722875384,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!E3UAPoTmGQoVgFHz"
+}

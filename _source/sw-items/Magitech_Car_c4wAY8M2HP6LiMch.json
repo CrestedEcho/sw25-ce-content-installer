@@ -1,0 +1,207 @@
+{
+  "_id": "c4wAY8M2HP6LiMch",
+  "name": "Magitech Car",
+  "type": "item",
+  "img": "assets/sw25-content/items/magitech-car.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 500,
+  "system": {
+    "description": "<p><strong>Price:</strong> 15,000G/1,500G<br><strong>Purchase / rental:</strong> 15000G / 1500G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 5 - 7<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Lightning Damage +3 pts.</td><td>20</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>5</td><td>Slam (Right)</td><td>8</td><td>2d+7</td><td>7</td><td>8</td><td>75</td><td>-</td><td>8</td><td>8</td></tr><tr><td></td><td>None (Left)</td><td>8</td><td>2d+7</td><td>7</td><td>8</td><td>75</td><td>-</td><td>-</td><td>-</td></tr><tr><td>6</td><td>Slam (Right)</td><td>9</td><td>2d+8</td><td>8</td><td>8</td><td>75</td><td>-</td><td>8</td><td>8</td></tr><tr><td></td><td>None (Left)</td><td>9</td><td>2d+8</td><td>8</td><td>8</td><td>75</td><td>-</td><td>-</td><td>-</td></tr><tr><td>7</td><td>Slam (Right)</td><td>10</td><td>2d+10</td><td>9</td><td>8</td><td>75</td><td>-</td><td>8</td><td>8</td></tr><tr><td></td><td>None (Left)</td><td>10</td><td>2d+10</td><td>9</td><td>8</td><td>75</td><td>-</td><td>-</td><td>-</td></tr></table><p>This is a Magitech mount available at Rider's Guild. It runs on four tires and auxiliary legs. The jockey sits comfortably in the center of the mount and controls it with a control stick and pedals.</p><p>It is also highly capable of taking on enemy attacks on the front lines and can become a protective Magitech shield on four wheels protecting allies.</p><p><small>Source: SW2.5 wiki mounts/magitech-car - Magitech Car (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 15000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "magitech-car",
+      "key": "mounts/magitech-mount/magitech-car",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "magitech-car",
+        "path": "assets/sw25-content/items/magitech-car.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/magitech-car",
+        "name": "Magitech Car",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 5 - 7",
+        "price": {
+          "raw": "15,000G/1,500G",
+          "value": 15000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 15000,
+          "rental": 1500
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Lightning Damage +3 pts.",
+          "Movement Speed": "20"
+        },
+        "levelTable": [
+          {
+            "Level": "5",
+            "F Style": "Slam (Right)",
+            "Accuracy": "8",
+            "Damage": "2d+7",
+            "Evasion": "7",
+            "Defense": "8",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "8",
+            "Will": "8"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "8",
+            "Damage": "2d+7",
+            "Evasion": "7",
+            "Defense": "8",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "6",
+            "F Style": "Slam (Right)",
+            "Accuracy": "9",
+            "Damage": "2d+8",
+            "Evasion": "8",
+            "Defense": "8",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "8",
+            "Will": "8"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "9",
+            "Damage": "2d+8",
+            "Evasion": "8",
+            "Defense": "8",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "7",
+            "F Style": "Slam (Right)",
+            "Accuracy": "10",
+            "Damage": "2d+10",
+            "Evasion": "9",
+            "Defense": "8",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "8",
+            "Will": "8"
+          },
+          {
+            "F Style": "None (Left)",
+            "Accuracy": "10",
+            "Damage": "2d+10",
+            "Evasion": "9",
+            "Defense": "8",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/magitech-car",
+        "sources": [
+          "mounts/magitech-car#L5"
+        ],
+        "tableCaption": "Magitech Car",
+        "iconSlug": "magitech-car"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188486,
+    "modifiedTime": 1793722886732,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!c4wAY8M2HP6LiMch"
+}

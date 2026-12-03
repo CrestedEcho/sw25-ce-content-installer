@@ -1,0 +1,70 @@
+{
+  "_id": "7NlcUvw9F65fwNN2",
+  "name": "Action Checks and Packages",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 8000,
+  "pages": [
+    {
+      "_id": "Go2KDLgSj9S7kMvJ",
+      "name": "Action Checks and Packages",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 114</em></p>\n<ul><li><strong>Action Checks</strong> are every check except Death, Fortitude and Willpower. Effects such as \"+2 to all Action Checks\" refer to this group.</li><li><strong>Packages</strong> group checks that share the same class + ability, so you can work them out once:</li><li>Technique: Scout or Ranger + Dex.</li><li>Movement: Scout or Ranger + Agi.</li><li>Observation: Scout or Ranger + Int.</li><li>Knowledge: Sage + Int.</li></ul>\n<p>They are written as e.g. \"Scout Technique Check\". Every package check is an Action Check.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829169,
+        "modifiedTime": 1793203829169,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!7NlcUvw9F65fwNN2.Go2KDLgSj9S7kMvJ"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "action-checks",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "114"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207883,
+    "modifiedTime": 1793203829169,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!7NlcUvw9F65fwNN2"
+}

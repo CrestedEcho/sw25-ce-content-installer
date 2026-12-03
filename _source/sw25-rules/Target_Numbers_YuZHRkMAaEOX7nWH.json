@@ -1,0 +1,70 @@
+{
+  "_id": "YuZHRkMAaEOX7nWH",
+  "name": "Target Numbers",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 3000,
+  "pages": [
+    {
+      "_id": "CnJQG5ICXGveyHB1",
+      "name": "Target Numbers",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 95</em></p>\n<p>The GM sets the Target Number. Use the value fixed by the rules or the data where there is one (attacks, spells and so on). Otherwise use this guide:</p>\n<table><thead><tr><th>Target Number</th><th>Difficulty</th></tr></thead><tbody><tr><td>5</td><td>Almost anyone succeeds, class or not</td></tr><tr><td>7</td><td>An untrained person can manage it in a few minutes</td></tr><tr><td>9</td><td>Easy with the class, hard without</td></tr><tr><td>11</td><td>A coin flip for an untrained person</td></tr><tr><td>13</td><td>Class knowledge alone needs luck</td></tr><tr><td>15</td><td>Needs real familiarity with the class</td></tr><tr><td>17</td><td>Needs high class level plus a trained ability</td></tr><tr><td>19</td><td>For a hard-trained master of the class</td></tr><tr><td>21</td><td>Ability, the right class and some luck</td></tr></tbody></table>\n<p>If an action fits none of the listed checks, the GM can pick any class + ability combination for it.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829177,
+        "modifiedTime": 1793203829177,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!YuZHRkMAaEOX7nWH.CnJQG5ICXGveyHB1"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "target-numbers",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "95"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207919,
+    "modifiedTime": 1793203829177,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!YuZHRkMAaEOX7nWH"
+}

@@ -1,0 +1,196 @@
+{
+  "_id": "h0LbHsiPUNE2BqMg",
+  "name": "Short Spear",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/short-spear.webp",
+  "folder": "GtBoHEN5R1DmiVU8",
+  "sort": 1900,
+  "system": {
+    "description": "<p><strong>Price:</strong> 110<br><strong>Rank:</strong> B<br><strong>Equip:</strong> weapon (1H*)<br><strong>Damage type:</strong> edged</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H*</td><td>10</td><td>-1</td><td>15</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H*</td><td>1</td><td>2</td><td>3</td><td>4</td><td>4</td><td>5</td><td>5</td><td>6</td><td>7</td><td>8</td></tr></table><p><strong>Thrown:</strong></p><table><tr><th>stats</th><th>notes</th><th>rankOnThrownList</th></tr><tr><td>{'Stance': '1H*', 'Min STR': '10', 'Acc.': '-1', 'Power': '15', 'Crit': '⑩', 'Range': '1(10m)', \"Add'l Dmg\": '-', 'powerTable': ['1', '2', '3', '4', '4', '5', '5', '6', '7', '8']}</td><td></td><td>B</td></tr></table><p><small>Source: SW2.5 wiki weapons/spears - B-Rank Spears (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blade",
+    "price": 110,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 15,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "spear",
+    "rank": "B",
+    "reqstr": 10,
+    "usage": "1HT",
+    "hit": -1,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Spear",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 1,
+    "pt4": 2,
+    "pt5": 3,
+    "pt6": 4,
+    "pt7": 4,
+    "pt8": 5,
+    "pt9": 5,
+    "pt10": 6,
+    "pt11": 7,
+    "pt12": 8
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "short-spear",
+      "key": "weapons/spear/short-spear",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "short-spear",
+        "path": "assets/sw25-content/items/short-spear.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/spear/short-spear",
+        "name": "Short Spear",
+        "category": "weapons",
+        "subcategory": "spear",
+        "weaponType": "spear",
+        "equipSlot": "weapon (1H*)",
+        "classRestriction": "any",
+        "rank": "B",
+        "price": {
+          "raw": "110",
+          "value": 110,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "edged"
+        ],
+        "stats": {
+          "Stance": "1H*",
+          "Min STR": "10",
+          "Acc": {
+            "": "-1"
+          },
+          "Power": "15",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "4",
+            "5",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        "thrownMode": {
+          "stats": {
+            "Stance": "1H*",
+            "Min STR": "10",
+            "Acc": {
+              "": "-1"
+            },
+            "Power": "15",
+            "Crit": "⑩",
+            "Range": "1(10m)",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "4",
+              "5",
+              "5",
+              "6",
+              "7",
+              "8"
+            ]
+          },
+          "notes": "",
+          "rankOnThrownList": "B"
+        },
+        "notes": "",
+        "innate": false,
+        "sourcePage": "weapons/spears",
+        "sources": [
+          "weapons/spears#L5",
+          "weapons/thrown-weapons#L8"
+        ],
+        "tableCaption": "B-Rank Spears",
+        "iconSlug": "short-spear"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716186256,
+    "modifiedTime": 1793722882912,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!h0LbHsiPUNE2BqMg"
+}

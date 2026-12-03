@@ -1,0 +1,240 @@
+{
+  "_id": "nQjiRZYXhN78evo3",
+  "name": "Great Kalkinos",
+  "type": "item",
+  "img": "assets/sw25-content/items/great-kalkinos.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 1200,
+  "system": {
+    "description": "<p><strong>Price:</strong> 30,000G/3,000G<br><strong>Purchase / rental:</strong> 30000G / 3000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 8 - 10<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>Servant</td><td>Mechanical</td><td>None</td><td>Bludgeoning damage +3 pts.</td><td>30 (Wheels)/-</td></tr></table><table><tr><th>Level</th><th>F Style (section)</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>8</td><td>Legs (Body)</td><td>11</td><td>2d+10</td><td>10</td><td>10</td><td>90</td><td>-</td><td>13</td><td>12</td></tr><tr><td></td><td>Scissors (Right Scissors)</td><td>12</td><td>2d+13</td><td>12</td><td>5</td><td>60</td><td>-</td><td>-</td><td>-</td></tr><tr><td></td><td>Scissors (Left Scissors)</td><td>12</td><td>2d+13</td><td>12</td><td>5</td><td>60</td><td>-</td><td>-</td><td>-</td></tr><tr><td>9</td><td>Legs (Body)</td><td>12</td><td>2d+12</td><td>11</td><td>10</td><td>90</td><td>-</td><td>13</td><td>12</td></tr><tr><td></td><td>Scissors (Right Scissors)</td><td>13</td><td>2d+14</td><td>13</td><td>5</td><td>60</td><td>-</td><td>-</td><td>-</td></tr><tr><td></td><td>Scissors (Left Scissors)</td><td>13</td><td>2d+14</td><td>13</td><td>5</td><td>60</td><td>-</td><td>-</td><td>-</td></tr><tr><td>10</td><td>Legs (Body)</td><td>13</td><td>2d+13</td><td>12</td><td>10</td><td>90</td><td>-</td><td>13</td><td>12</td></tr><tr><td></td><td>Scissors (Right Scissors)</td><td>14</td><td>2d+16</td><td>14</td><td>5</td><td>60</td><td>-</td><td>-</td><td>-</td></tr><tr><td></td><td>Scissors (Left Scissors)</td><td>14</td><td>2d+16</td><td>14</td><td>5</td><td>60</td><td>-</td><td>-</td><td>-</td></tr></table><p>This is a large Kalkinos. The left and right scissors can be operated separately, and each can [Continuous Attack] when in Multi-Legged Form.</p><p>It is a powerful mount with high durability, but at the same time, it requires a skilled jockey.</p><p><small>Source: SW2.5 wiki mounts/great-kalkinos - Great Kalkinos (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 30000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "great-kalkinos",
+      "key": "mounts/magitech-mount/great-kalkinos",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "great-kalkinos",
+        "path": "assets/sw25-content/items/great-kalkinos.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/great-kalkinos",
+        "name": "Great Kalkinos",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 8 - 10",
+        "price": {
+          "raw": "30,000G/3,000G",
+          "value": 30000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 30000,
+          "rental": 3000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "Servant",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Bludgeoning damage +3 pts.",
+          "Movement Speed": "30 (Wheels)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "8",
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "11",
+            "Damage": "2d+10",
+            "Evasion": "10",
+            "Defense": "10",
+            "HP": "90",
+            "MP": "-",
+            "Fort": "13",
+            "Will": "12"
+          },
+          {
+            "F Style (section)": "Scissors (Right Scissors)",
+            "Accuracy": "12",
+            "Damage": "2d+13",
+            "Evasion": "12",
+            "Defense": "5",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Scissors (Left Scissors)",
+            "Accuracy": "12",
+            "Damage": "2d+13",
+            "Evasion": "12",
+            "Defense": "5",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "9",
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "12",
+            "Damage": "2d+12",
+            "Evasion": "11",
+            "Defense": "10",
+            "HP": "90",
+            "MP": "-",
+            "Fort": "13",
+            "Will": "12"
+          },
+          {
+            "F Style (section)": "Scissors (Right Scissors)",
+            "Accuracy": "13",
+            "Damage": "2d+14",
+            "Evasion": "13",
+            "Defense": "5",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Scissors (Left Scissors)",
+            "Accuracy": "13",
+            "Damage": "2d+14",
+            "Evasion": "13",
+            "Defense": "5",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "Level": "10",
+            "F Style (section)": "Legs (Body)",
+            "Accuracy": "13",
+            "Damage": "2d+13",
+            "Evasion": "12",
+            "Defense": "10",
+            "HP": "90",
+            "MP": "-",
+            "Fort": "13",
+            "Will": "12"
+          },
+          {
+            "F Style (section)": "Scissors (Right Scissors)",
+            "Accuracy": "14",
+            "Damage": "2d+16",
+            "Evasion": "14",
+            "Defense": "5",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          },
+          {
+            "F Style (section)": "Scissors (Left Scissors)",
+            "Accuracy": "14",
+            "Damage": "2d+16",
+            "Evasion": "14",
+            "Defense": "5",
+            "HP": "60",
+            "MP": "-",
+            "Fort": "-",
+            "Will": "-"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/great-kalkinos",
+        "sources": [
+          "mounts/great-kalkinos#L5"
+        ],
+        "tableCaption": "Great Kalkinos",
+        "iconSlug": "great-kalkinos"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188485,
+    "modifiedTime": 1793722886731,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!nQjiRZYXhN78evo3"
+}

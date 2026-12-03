@@ -1,0 +1,199 @@
+{
+  "_id": "SqnPd5PYbb6UNuYi",
+  "name": "Temsgard's Chain Star",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/temsgards-chain-star.webp",
+  "folder": "PHwb1UfY0RiIcz9W",
+  "sort": 1400,
+  "system": {
+    "description": "<p><em>One of Temsgard's weapons. It is equipped with a spiked ball.</em></p><p><strong>Summary:</strong> ※Details below</p><p><strong>Price:</strong> 13,000<br><strong>Rank:</strong> S<br><strong>Equip:</strong> weapon (2H*)<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H*</td><td>15</td><td>-1</td><td>50</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H*</td><td>4</td><td>6</td><td>8</td><td>10</td><td>10</td><td>12</td><td>12</td><td>13</td><td>15</td><td>15</td></tr></table><p><strong>Thrown:</strong></p><table><tr><th>stats</th><th>notes</th><th>rankOnThrownList</th></tr><tr><td>{'Stance': '2H*', 'Min STR': '15', 'Acc.': '-1', 'Power': '50', 'Crit': '⑩', 'Range': '1(10m)', \"Add'l Dmg\": '-', 'powerTable': ['4', '6', '8', '10', '10', '12', '12', '13', '15', '15']}</td><td>※Details below</td><td>S</td></tr></table><p><small>Source: SW2.5 wiki weapons/flails - S-Rank Flails (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "blow",
+    "price": 13000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 50,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "flail",
+    "rank": "S",
+    "reqstr": 15,
+    "usage": "2HT",
+    "hit": -1,
+    "dmod": 0,
+    "range": "",
+    "overview": "※Details below",
+    "isMagicitem": false,
+    "info": {
+      "category": "Flail",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 4,
+    "pt4": 6,
+    "pt5": 8,
+    "pt6": 10,
+    "pt7": 10,
+    "pt8": 12,
+    "pt9": 12,
+    "pt10": 13,
+    "pt11": 15,
+    "pt12": 15
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "temsgards-chain-star",
+      "key": "weapons/flail/temsgards-chain-star",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "temsgards-chain-star",
+        "path": "assets/sw25-content/items/temsgards-chain-star.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/flail/temsgards-chain-star",
+        "name": "Temsgard's Chain Star",
+        "category": "weapons",
+        "subcategory": "flail",
+        "weaponType": "flail",
+        "equipSlot": "weapon (2H*)",
+        "classRestriction": "any",
+        "rank": "S",
+        "price": {
+          "raw": "13,000",
+          "value": 13000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "2H*",
+          "Min STR": "15",
+          "Acc": {
+            "": "-1"
+          },
+          "Power": "50",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "4",
+            "6",
+            "8",
+            "10",
+            "10",
+            "12",
+            "12",
+            "13",
+            "15",
+            "15"
+          ]
+        },
+        "thrownMode": {
+          "stats": {
+            "Stance": "2H*",
+            "Min STR": "15",
+            "Acc": {
+              "": "-1"
+            },
+            "Power": "50",
+            "Crit": "⑩",
+            "Range": "1(10m)",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "4",
+              "6",
+              "8",
+              "10",
+              "10",
+              "12",
+              "12",
+              "13",
+              "15",
+              "15"
+            ]
+          },
+          "notes": "※Details below",
+          "rankOnThrownList": "S"
+        },
+        "notes": "※Details below",
+        "shortDescription": "One of Temsgard's weapons. It is equipped with a spiked ball.",
+        "innate": false,
+        "sourcePage": "weapons/flails",
+        "sources": [
+          "weapons/flails#L46",
+          "weapons/thrown-weapons#L103",
+          "weapons/flails#L100",
+          "weapons/thrown-weapons#L178"
+        ],
+        "tableCaption": "S-Rank Flails",
+        "iconSlug": "temsgards-chain-star"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183968,
+    "modifiedTime": 1793722881040,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!SqnPd5PYbb6UNuYi"
+}

@@ -1,0 +1,129 @@
+{
+  "_id": "61WKz8eFaCDn3WkC",
+  "name": "Sunstone Brilliance",
+  "type": "item",
+  "img": "assets/sw25-content/items/sunstone-brilliance.webp",
+  "folder": "CLSjTOlb8bY3k73H",
+  "sort": 2500,
+  "system": {
+    "description": "<p><strong>Price:</strong> -/1,200/6,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>►Sunstone Brilliance</p><p>The Golem takes a large stance in preparation for the next attack. The next round's attack always hits and cannot be evaded. Damage will be increased (the increase is different for each Golem).</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": true,
+    "info": {
+      "category": "Golem Enhancing Item",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "sunstone-brilliance",
+      "key": "other/golem-enhancing-item/sunstone-brilliance",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "sunstone-brilliance",
+        "path": "assets/sw25-content/items/sunstone-brilliance.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/golem-enhancing-item/sunstone-brilliance",
+        "name": "Sunstone Brilliance",
+        "category": "other",
+        "subcategory": "golem enhancing item",
+        "equipSlot": "golem",
+        "classRestriction": "Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "-/1,200/6,000",
+          "value": 1200,
+          "notForSale": false,
+          "reputation": null,
+          "tiers": "-/1,200/6,000"
+        },
+        "magic": true,
+        "stats": {},
+        "notes": "",
+        "innate": false,
+        "sourcePage": "other/golem-enhancing-items",
+        "sources": [
+          "other/golem-enhancing-items#L86"
+        ],
+        "tableCaption": "Golem-Enhancing Items",
+        "iconSlug": "sunstone-brilliance"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188492,
+    "modifiedTime": 1793722886734,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!61WKz8eFaCDn3WkC"
+}

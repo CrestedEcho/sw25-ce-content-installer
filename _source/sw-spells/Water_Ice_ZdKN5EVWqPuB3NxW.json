@@ -1,0 +1,27 @@
+{
+  "_id": "ZdKN5EVWqPuB3NxW",
+  "name": "Water/Ice",
+  "type": "Item",
+  "folder": "iObD5mYTplyMR9BM",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Fairy Magic/Water/Ice"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909094737,
+    "modifiedTime": 1792909094737,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!ZdKN5EVWqPuB3NxW"
+}

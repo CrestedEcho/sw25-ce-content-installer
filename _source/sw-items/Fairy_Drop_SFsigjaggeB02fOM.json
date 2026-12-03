@@ -1,0 +1,135 @@
+{
+  "_id": "SFsigjaggeB02fOM",
+  "name": "Fairy Drop",
+  "type": "item",
+  "img": "assets/sw25-content/items/fairy-drop.webp",
+  "folder": "3SuHLnKXvDJG8jsq",
+  "sort": 400,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Substitutes for mako stone for [Summon Fairy] (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Droplet-shaped gemstone<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This gem can be consumed in place of the mako stone (5 pts.) required to summon a fairy by using various [Summon Fairy] spells (see CR II, p. 160+). The Fairy Tamer can use this gem and use either their own MP or a mako stone to power the summoning. If this gem is used along with a mako stone, it is still not possible to summon multiple fairies at the same time.</p><p>Each Fairy Drop has a specific elemental type of fairy (Fire, Water/Ice, etc.) that it can summon. It cannot be used to summon a fairy of a different type or an olden fairy that requires more than one type. Also, this Gem cannot replace the mako stone (10 pts.) consumed by [Fairy Lord] (see CR II, p. 162).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Substitutes for mako stone for [Summon Fairy] (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "12",
+      "shape": "Droplet-shaped gemstone",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "fairy-drop",
+      "key": "other/class-specific-items/fairy-drop",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "fairy-drop",
+        "path": "assets/sw25-content/items/fairy-drop.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/fairy-drop",
+        "name": "Fairy Drop",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Fairy Tamer",
+        "rank": null,
+        "price": {
+          "raw": "1,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Substitutes for mako stone for [Summon Fairy] (Details below)",
+        "appearance": "Droplet-shaped gemstone",
+        "popularity": "12",
+        "itemClass": "Class-Specific Items",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L207"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "fairy-drop"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182291,
+    "modifiedTime": 1793722875388,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!SFsigjaggeB02fOM"
+}

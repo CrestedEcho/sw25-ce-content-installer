@@ -1,0 +1,70 @@
+{
+  "_id": "aXv76FTMMpLOYqp2",
+  "name": "MP and Mako Stones",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 2000,
+  "pages": [
+    {
+      "_id": "ABLbm0P1otRuC1GU",
+      "name": "MP and Mako Stones",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 158</em></p>\n<ul><li>Every spell has an MP cost. You <strong>can't cast</strong> if the cost is more than your current MP.</li><li><strong>Mako stones</strong> store MP:</li><li>A stone can pay all or part of a cost, and the rest comes from you.</li><li>It breaks once it's empty.</li><li>Only <strong>one stone per casting</strong>.</li><li>It can't soak up MP damage.</li><li>It doesn't need to be in your hand, but it must be within reach (e.g. in a pouch, not deep in your pack).</li><li>MP comes back with rest; see @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.Ea5EEixdt3LN5F48]{Food, Sleep and Natural Recovery}.</li><li>Spending MP is a cost, not damage. See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.RQz6kkAyAbwQPu21]{Damage}.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829177,
+        "modifiedTime": 1793203829177,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!aXv76FTMMpLOYqp2.ABLbm0P1otRuC1GU"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "mp-and-mako-stones",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "158"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207906,
+    "modifiedTime": 1793203829177,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!aXv76FTMMpLOYqp2"
+}

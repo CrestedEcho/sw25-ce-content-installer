@@ -1,0 +1,171 @@
+{
+  "_id": "KUgbubc0x93HNwzZ",
+  "name": "Spiked Shield",
+  "type": "armor",
+  "img": "assets/sw25-content/items/spiked-shield.webp",
+  "folder": "b6qht3c6aV8H1nw3",
+  "sort": 700,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Can be used as a weapon, data below (Details)</p><p><strong>Price:</strong> 1,800<br><strong>Rank:</strong> A<br><strong>Equip:</strong> shield<br><strong>Appearance:</strong> A large circular shield with deadly spikes attached<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>13</td><td>+1</td><td>2/0</td></tr></table><table><tr><th>stats</th><th>altModes</th><th>notes</th><th>line</th></tr><tr><td>{'Stance': '1H', 'Min STR': '13', 'Acc.': '-2', 'Power': '13', 'Crit': '⑩', \"Add'l Dmg\": '-', 'powerTable': ['1', '2', '3', '3', '4', '4', '5', '6', '7', '7']}</td><td>[]</td><td></td><td>54</td></tr></table><p>This shield can be wielded as a weapon with stance 1H. Even if the wielder doesn't know the combat feat [Dual Wielding], the wielder can make one attack at a time with the weapon in the other hand. In this case, there is no penalty for Accuracy checks for attacks made with weapons in the other hand. Meanwhile, if the wielder has acquired the combat feat [Dual Technique], the -2 penalty to the Accuracy check will be removed when the wielder uses it as a weapon.</p><p>If used in an attack, the shield's Defense is set to 0 until the beginning of the next turn (though the increased Defense due to [Armor Proficiency/Shields] will not be lost).</p><p><small>Source: SW2.5 wiki shields/shields - A-Rank Shields (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1800,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "shield",
+    "rank": "A",
+    "reqstr": 13,
+    "dodge": 1,
+    "pp": 2,
+    "mpp": 0,
+    "overview": "Can be used as a weapon, data below (Details)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Shield",
+      "popularity": "0",
+      "shape": "A large circular shield with deadly spikes attached",
+      "create": "Current"
+    },
+    "usage": "1H"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "spiked-shield",
+      "key": "shields/shield/spiked-shield",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "spiked-shield",
+        "path": "assets/sw25-content/items/spiked-shield.webp",
+        "fallback": "assets/sw25-content/items/_cat-shields.webp"
+      },
+      "data": {
+        "id": "shields/shield/spiked-shield",
+        "name": "Spiked Shield",
+        "category": "shields",
+        "subcategory": "shield",
+        "equipSlot": "shield",
+        "classRestriction": "any",
+        "rank": "A",
+        "price": {
+          "raw": "1,800",
+          "value": 1800,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H",
+          "Min STR": "13",
+          "Evasion": "+1",
+          "Defense": "2/0"
+        },
+        "weaponData": [
+          {
+            "stats": {
+              "Stance": "1H",
+              "Min STR": "13",
+              "Acc": {
+                "": "-2"
+              },
+              "Power": "13",
+              "Crit": "⑩",
+              "Add'l Dmg": "-",
+              "powerTable": [
+                "1",
+                "2",
+                "3",
+                "3",
+                "4",
+                "4",
+                "5",
+                "6",
+                "7",
+                "7"
+              ]
+            },
+            "altModes": [],
+            "notes": "",
+            "line": 54
+          }
+        ],
+        "notes": "Can be used as a weapon, data below (Details)",
+        "appearance": "A large circular shield with deadly spikes attached",
+        "popularity": "0",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "shields/shields",
+        "sources": [
+          "shields/shields#L40",
+          "shields/shields#L250"
+        ],
+        "tableCaption": "A-Rank Shields",
+        "iconSlug": "spiked-shield"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716183108,
+    "modifiedTime": 1793722877476,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!KUgbubc0x93HNwzZ"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "AVtbQhpzzcJ0hHyB",
+  "name": "Spell Types",
+  "folder": "QVm9Fe6IPJz5KFTm",
+  "sort": 9000,
+  "pages": [
+    {
+      "_id": "jCUGiOadqzXq35GX",
+      "name": "Spell Types",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 173</em></p>\n<p>Types interact with weaknesses, immunities and abilities (e.g. a dwarf's [Body of Flame] ignores Fire).</p>\n<table><thead><tr><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>Earth, Water/Ice, Fire, Wind, Lightning, Energy, Slashing, Bludgeoning</td><td>Mainly damage types</td></tr><tr><td>Poison, Disease</td><td>Undead and constructs are immune. These bypass some protective magic. Lasting ones can be removed by [Cure Poison] / [Cure Disease].</td></tr><tr><td>Psychic</td><td>Affects the mind. Monsters without a mind are immune. Removed by [Sanity] and similar.</td></tr><tr><td>Psychic (Weak)</td><td>Like Psychic, but <strong>ends at once if the target takes HP or MP damage</strong>. An ally can also snap them out of it with a Major Action (Range: Touch, Target: 1 Entire Character). Ordinary sleep counts as this type.</td></tr><tr><td>Curse</td><td>Only [Remove Curse] removes it, not even [Dispel Magic].</td></tr></tbody></table>\n<p>See @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.iO3wMFguKcJk5996]{Common Conditions}.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829170,
+        "modifiedTime": 1793203829170,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!AVtbQhpzzcJ0hHyB.jCUGiOadqzXq35GX"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "spell-types",
+      "chapter": "03-magic",
+      "source": "Core Rulebook I",
+      "page": "173"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207917,
+    "modifiedTime": 1793203829170,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!AVtbQhpzzcJ0hHyB"
+}

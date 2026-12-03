@@ -1,0 +1,28 @@
+{
+  "_id": "YzcpD5vcatkM9uyw",
+  "name": "Level 7",
+  "type": "Actor",
+  "folder": "nZJ4hkUlnoKVIhzO",
+  "sorting": "m",
+  "sort": 700000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Undead/Level 7",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402693,
+    "modifiedTime": 1794186402693,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!YzcpD5vcatkM9uyw"
+}

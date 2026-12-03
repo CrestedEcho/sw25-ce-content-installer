@@ -1,0 +1,129 @@
+{
+  "_id": "SOi2vF7tfqI1uN7w",
+  "name": "Quartz Disruptor",
+  "type": "item",
+  "img": "assets/sw25-content/items/quartz-disruptor.webp",
+  "folder": "CLSjTOlb8bY3k73H",
+  "sort": 2400,
+  "system": {
+    "description": "<p><strong>Price:</strong> -/1,000/5,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>When creating a Golem, the conjurer must determine one specific type of resistance from Earth, Water/Ice, Wind, Fire, Lightning, and Energy. The type that is the Golem's weak point cannot be selected. This item must be used on all sections if a Golem has multiple sections.</p><p>◯Type Resistance</p><p>When the damage of the selected type is received by the Golem, it is automatically halved. In the case of \"Resistance: Half\", if the resistance succeeds, no damage will be dealt.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": true,
+    "info": {
+      "category": "Golem Enhancing Item",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "quartz-disruptor",
+      "key": "other/golem-enhancing-item/quartz-disruptor",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "quartz-disruptor",
+        "path": "assets/sw25-content/items/quartz-disruptor.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/golem-enhancing-item/quartz-disruptor",
+        "name": "Quartz Disruptor",
+        "category": "other",
+        "subcategory": "golem enhancing item",
+        "equipSlot": "golem",
+        "classRestriction": "Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "-/1,000/5,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null,
+          "tiers": "-/1,000/5,000"
+        },
+        "magic": true,
+        "stats": {},
+        "notes": "",
+        "innate": false,
+        "sourcePage": "other/golem-enhancing-items",
+        "sources": [
+          "other/golem-enhancing-items#L275"
+        ],
+        "tableCaption": "Golem-Enhancing Items",
+        "iconSlug": "quartz-disruptor"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188497,
+    "modifiedTime": 1793722886736,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!SOi2vF7tfqI1uN7w"
+}

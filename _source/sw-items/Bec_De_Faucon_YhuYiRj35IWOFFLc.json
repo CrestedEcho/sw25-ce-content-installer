@@ -1,0 +1,193 @@
+{
+  "_id": "YhuYiRj35IWOFFLc",
+  "name": "Bec-De-Faucon",
+  "type": "weapon",
+  "img": "assets/sw25-content/items/bec-de-faucon.webp",
+  "folder": "ttaLwBE7rUheKQmZ",
+  "sort": 800,
+  "system": {
+    "description": "<p><strong>Price:</strong> 10,300<br><strong>Rank:</strong> S<br><strong>Equip:</strong> weapon (1H†, 2H)<br><strong>Damage type:</strong> edged/blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H†</td><td>22</td><td>-1</td><td>37</td><td>⑩</td><td>-</td></tr><tr><td>2H</td><td>22</td><td>-2</td><td>52</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H†</td><td>3</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>12</td></tr><tr><td>2H</td><td>5</td><td>7</td><td>8</td><td>10</td><td>11</td><td>12</td><td>12</td><td>13</td><td>15</td><td>15</td></tr></table><p><small>Source: SW2.5 wiki weapons/warhammers - S-Rank Warhammers (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "both",
+    "price": 10300,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": true,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 37,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "equip": false,
+    "dedicated": false,
+    "category": "warhammer",
+    "rank": "S",
+    "reqstr": 22,
+    "usage": "1HB",
+    "hit": -1,
+    "dmod": 0,
+    "range": "",
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Warhammer",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    },
+    "pt3": 3,
+    "pt4": 5,
+    "pt5": 6,
+    "pt6": 7,
+    "pt7": 8,
+    "pt8": 9,
+    "pt9": 10,
+    "pt10": 11,
+    "pt11": 12,
+    "pt12": 12
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "bec-de-faucon",
+      "key": "weapons/warhammer/bec-de-faucon",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bec-de-faucon",
+        "path": "assets/sw25-content/items/bec-de-faucon.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/warhammer/bec-de-faucon",
+        "name": "Bec-De-Faucon",
+        "category": "weapons",
+        "subcategory": "warhammer",
+        "weaponType": "warhammer",
+        "equipSlot": "weapon (1H†, 2H)",
+        "classRestriction": "any",
+        "rank": "S",
+        "price": {
+          "raw": "10,300",
+          "value": 10300,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "damageType": [
+          "edged",
+          "blunt"
+        ],
+        "stats": {
+          "Stance": "1H†",
+          "Min STR": "22",
+          "Acc": {
+            "": "-1"
+          },
+          "Power": "37",
+          "Crit": "⑩",
+          "Add'l Dmg": "-",
+          "powerTable": [
+            "3",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "12"
+          ]
+        },
+        "altModes": [
+          {
+            "Stance": "2H",
+            "Min STR": "22",
+            "Acc": {
+              "": "-2"
+            },
+            "Power": "52",
+            "Crit": "⑩",
+            "Add'l Dmg": "-",
+            "powerTable": [
+              "5",
+              "7",
+              "8",
+              "10",
+              "11",
+              "12",
+              "12",
+              "13",
+              "15",
+              "15"
+            ]
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "weapons/warhammers",
+        "sources": [
+          "weapons/warhammers#L39"
+        ],
+        "tableCaption": "S-Rank Warhammers",
+        "iconSlug": "bec-de-faucon"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187276,
+    "modifiedTime": 1793722885000,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!YhuYiRj35IWOFFLc"
+}

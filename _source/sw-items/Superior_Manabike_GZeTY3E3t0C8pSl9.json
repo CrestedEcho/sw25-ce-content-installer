@@ -1,0 +1,175 @@
+{
+  "_id": "GZeTY3E3t0C8pSl9",
+  "name": "Superior Manabike",
+  "type": "item",
+  "img": "assets/sw25-content/items/manabike.webp",
+  "folder": "MzvTO8OckrCEeari",
+  "sort": 900,
+  "system": {
+    "description": "<p><strong>Price:</strong> 20,000G/2,000G<br><strong>Purchase / rental:</strong> 20000G / 2000G<br><strong>Class:</strong> Rider<br><strong>Level:</strong> Lv 7 - 9<br><strong>Equip:</strong> mount</p><table><tr><th>Intelligence</th><th>Perception</th><th>Language</th><th>Weak Point</th><th>Movement Speed</th></tr><tr><td>None</td><td>Mechanical</td><td>None</td><td>Magic Damage +2 pts.</td><td>50 (Wheels)/-</td></tr></table><table><tr><th>Level</th><th>F Style</th><th>Accuracy</th><th>Damage</th><th>Evasion</th><th>Defense</th><th>HP</th><th>MP</th><th>Fort</th><th>Will</th></tr><tr><td>7</td><td>Tackle</td><td>9</td><td>2d+10</td><td>9</td><td>9</td><td>75</td><td>-</td><td>10</td><td>10</td></tr><tr><td>8</td><td>Tackle</td><td>11</td><td>2d+12</td><td>11</td><td>9</td><td>75</td><td>-</td><td>10</td><td>10</td></tr><tr><td>9</td><td>Tackle</td><td>12</td><td>2d+14</td><td>12</td><td>9</td><td>75</td><td>-</td><td>10</td><td>10</td></tr></table><p>A high-performance manabike, these machines can be exclusively purchased from the Riders' Guild. Larger than the standard manabike, it also had improved operations and durability. It can withstand the rigors of combat quite well.</p><p>Source: ET</p><p><small>Source: SW2.5 wiki mounts/superior-manabike - Superior Manabike (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 20000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": false,
+    "info": {
+      "category": "Magitech Mount",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "superior-manabike",
+      "key": "mounts/magitech-mount/superior-manabike",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "manabike",
+        "path": "assets/sw25-content/items/manabike.webp",
+        "fallback": "assets/sw25-content/items/_cat-mounts.webp"
+      },
+      "data": {
+        "id": "mounts/magitech-mount/superior-manabike",
+        "name": "Superior Manabike",
+        "category": "mounts",
+        "subcategory": "magitech mount",
+        "equipSlot": "mount",
+        "classRestriction": "Rider",
+        "rank": "Lv 7 - 9",
+        "price": {
+          "raw": "20,000G/2,000G",
+          "value": 20000,
+          "notForSale": false,
+          "reputation": null,
+          "purchase": 20000,
+          "rental": 2000
+        },
+        "magic": false,
+        "stats": {
+          "Intelligence": "None",
+          "Perception": "Mechanical",
+          "Language": "None",
+          "Weak Point": "Magic Damage +2 pts.",
+          "Movement Speed": "50 (Wheels)/-"
+        },
+        "levelTable": [
+          {
+            "Level": "7",
+            "F Style": "Tackle",
+            "Accuracy": "9",
+            "Damage": "2d+10",
+            "Evasion": "9",
+            "Defense": "9",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "10",
+            "Will": "10"
+          },
+          {
+            "Level": "8",
+            "F Style": "Tackle",
+            "Accuracy": "11",
+            "Damage": "2d+12",
+            "Evasion": "11",
+            "Defense": "9",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "10",
+            "Will": "10"
+          },
+          {
+            "Level": "9",
+            "F Style": "Tackle",
+            "Accuracy": "12",
+            "Damage": "2d+14",
+            "Evasion": "12",
+            "Defense": "9",
+            "HP": "75",
+            "MP": "-",
+            "Fort": "10",
+            "Will": "10"
+          }
+        ],
+        "notes": "",
+        "innate": false,
+        "sourcePage": "mounts/superior-manabike",
+        "sources": [
+          "mounts/superior-manabike#L3"
+        ],
+        "tableCaption": "Superior Manabike",
+        "iconSlug": "manabike",
+        "iconVariant": "superior"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188490,
+    "modifiedTime": 1793722886733,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GZeTY3E3t0C8pSl9"
+}

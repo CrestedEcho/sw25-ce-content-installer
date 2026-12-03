@@ -1,0 +1,28 @@
+{
+  "_id": "rNKfB7AQLPvgDnyc",
+  "name": "Arrows & Quarrels",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Arrows & Quarrels",
+      "bundle": "sw25-resources-2026-11-30"
+    }
+  },
+  "description": "",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.30-release",
+    "createdTime": 1796081972158,
+    "modifiedTime": 1796081972158,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!rNKfB7AQLPvgDnyc"
+}

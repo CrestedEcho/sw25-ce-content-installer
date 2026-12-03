@@ -1,0 +1,28 @@
+{
+  "_id": "35KeCE6rr3ed1sL3",
+  "name": "S",
+  "type": "Item",
+  "folder": "9Cx6LFV9fOTXNGCb",
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Armor/Any Class/S",
+      "bundle": "items-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716146144,
+    "modifiedTime": 1793716146144,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!35KeCE6rr3ed1sL3"
+}

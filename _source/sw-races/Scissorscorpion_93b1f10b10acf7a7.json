@@ -1,0 +1,90 @@
+{
+  "_id": "93b1f10b10acf7a7",
+  "name": "Scissorscorpion",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Scissorscorpions are Barbarous, with a human upper body growing from the head of a huge scorpion. They are known by this name due to their two powerful scissor-like forelimbs. Compared to their fellow Androscorpions, Scissorscorpions are considered superior warriors of high rank. Androscorpions are emotionless, prioritize the will of the group, and have the nature to sacrifice individuals to save the many. They are unusually good at orderly behavior for Barbarous, are loyal to their mission, and do not hesitate to sacrifice themselves if necessary. They have similarities to social insects like ants and bees. Scissorscorpions have a rare aptitude for Barbarous for Magitech, and many of them can handle Magitech by mastering magispheres. They do not understand the essence of Magitech, but they know how to make it useful for themselves. Most Androscorpions are born and raised in their own kind's settlements and rarely leave. However, Scissorscorpions, who have more freedom and flexibility of thought, may leave their homes and act alone for scouting, exploration, or training. Scissorscorpions are oviparous and are considered adults at the age of</p><p>• Aging begins at around 120, and when they are judged by the group to</p><p>be unable to work, they are expelled. The lifespan is about 200 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d+6, B 1d, C 2d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Scissorscorpions can speak, read, and write Barbaric, Androscorpion, and Magitech.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.0cb60eea4e827538]{Darkvision}, @UUID[Compendium.world.sw-races.Item.80bed7c9f3db38b3]{Scorpion Body}, @UUID[Compendium.world.sw-races.Item.8a5728a537d01101]{Scorpion Body Art}, @UUID[Compendium.world.sw-races.Item.3f210fbdac1d6134]{Scorpion Body (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.3371cc0875709711]{Scorpion Body Art (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: BR, p. 40</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "BR, p. 40",
+    "dice": {
+      "dex": "1d+6",
+      "agi": "1d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Scissorscorpions can speak, read, and write Barbaric, Androscorpion, and Magitech.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.0cb60eea4e827538",
+        "name": "Darkvision",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.80bed7c9f3db38b3",
+        "name": "Scorpion Body",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.8a5728a537d01101",
+        "name": "Scorpion Body Art",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.3f210fbdac1d6134",
+        "name": "Scorpion Body (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.3371cc0875709711",
+        "name": "Scorpion Body Art (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Scissorscorpions are Barbarous, with a human upper body growing from the head of a huge scorpion. They are known by this name due to their two powerful scissor-like forelimbs. Compared to their fellow Androscorpions, Scissorscorpions are considered superior warriors of high rank. Androscorpions are emotionless, prioritize the will of the group, and have the nature to sacrifice individuals to save the many. They are unusually good at orderly behavior for Barbarous, are loyal to their mission, and do not hesitate to sacrifice themselves if necessary. They have similarities to social insects like ants and bees. Scissorscorpions have a rare aptitude for Barbarous for Magitech, and many of them can handle Magitech by mastering magispheres. They do not understand the essence of Magitech, but they know how to make it useful for themselves. Most Androscorpions are born and raised in their own kind's settlements and rarely leave. However, Scissorscorpions, who have more freedom and flexibility of thought, may leave their homes and act alone for scouting, exploration, or training. Scissorscorpions are oviparous and are considered adults at the age of</p><p>• Aging begins at around 120, and when they are judged by the group to</p><p>be unable to work, they are expelled. The lifespan is about 200 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/scissorscorpion-m.webp",
+      "female": "assets/sw25-content/races/scissorscorpion-f.webp",
+      "f": "assets/sw25-content/races/scissorscorpion-f.webp",
+      "m": "assets/sw25-content/races/scissorscorpion-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "scissorscorpion",
+      "key": "races-v1/scissorscorpion",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "scissorscorpion",
+        "kind": "race",
+        "baseRace": "scissorscorpion",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781818,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!93b1f10b10acf7a7"
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "FSCKrtcc6vnxRjoL",
+  "name": "Level 15",
+  "type": "Item",
+  "folder": "WBPRtjD70Bu5HmFY",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Magitech/Level 15"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909081660,
+    "modifiedTime": 1792909081660,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!FSCKrtcc6vnxRjoL"
+}

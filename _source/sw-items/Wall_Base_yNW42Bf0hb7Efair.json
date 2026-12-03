@@ -1,0 +1,135 @@
+{
+  "_id": "yNW42Bf0hb7Efair",
+  "name": "Wall Base",
+  "type": "item",
+  "img": "assets/sw25-content/items/wall-base.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 900,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Supports Great Wall shields. Defense +2 (Details below).</p><p><strong>Price:</strong> 900<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Support device consisting of thick steel rods<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This support is attached to the bottom of the Great Wall shield. It can mitigate the impact on the shield by deploying it and grounding it.</p><p>This support has two states: retracted and deployed. Storing from the deployed state and unfolding from the stored state are both performed with a Major Action.</p><p>When stored, it has no effect. When deployed, the Great Wall attached to it gains +2 Defense. However, if a user holds or has equipped a Great Wall, they can only make a Limited Move. Also, the character cannot carry it in baggage while the base is deployed.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 900,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Supports Great Wall shields. Defense +2 (Details below).",
+    "isMagicitem": false,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "0",
+      "shape": "Support device consisting of thick steel rods",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "wall-base",
+      "key": "other/adventure-tools/wall-base",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "wall-base",
+        "path": "assets/sw25-content/items/wall-base.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/wall-base",
+        "name": "Wall Base",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "900",
+          "value": 900,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Supports Great Wall shields. Defense +2 (Details below).",
+        "appearance": "Support device consisting of thick steel rods",
+        "popularity": "0",
+        "itemClass": "Adventure Tools",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L226"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "wall-base"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716181156,
+    "modifiedTime": 1793722872576,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!yNW42Bf0hb7Efair"
+}

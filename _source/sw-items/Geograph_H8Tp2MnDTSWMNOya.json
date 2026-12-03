@@ -1,0 +1,135 @@
+{
+  "_id": "H8Tp2MnDTSWMNOya",
+  "name": "Geograph",
+  "type": "item",
+  "img": "assets/sw25-content/items/geograph.webp",
+  "folder": "l1s3ijodgffUKcdr",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Device which allows a Geomancer to collect Qi (Details below)</p><p><strong>Price:</strong> 200 - 10,000<br><strong>Class:</strong> Geomancer<br><strong>Equip:</strong> equip:Any<br><strong>Appearance:</strong> Softball-sized magical device (see below)<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p>A Geograph is a piece of equipment that a Geomancer needs to explore, measure, and collect the \"Qi\" of a place. Most often in the form of a small three-dimensional map, dome, crystal ball, etc., the Geomancer uses the Geograph to expand and use Aspects.</p><p>Geographs are treated as \"Accessory: Any.\" When used by a Geomancer, they will float in the air beside the Geomancer and follow their movements. The Geomancer's hands are not occupied by the Geograph, allowing them to use their hands freely while the Geograph remains active.</p><p>Geograph List</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Device which allows a Geomancer to collect Qi (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Softball-sized magical device (see below)",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "geograph",
+      "key": "other/class-specific-items/geograph",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "geograph",
+        "path": "assets/sw25-content/items/geograph.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/geograph",
+        "name": "Geograph",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:Any",
+        "classRestriction": "Geomancer",
+        "rank": null,
+        "price": {
+          "raw": "200 - 10,000",
+          "value": 200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "Any"
+        },
+        "notes": "Device which allows a Geomancer to collect Qi (Details below)",
+        "appearance": "Softball-sized magical device (see below)",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L472"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "geograph"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182295,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!H8Tp2MnDTSWMNOya"
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "QVm9Fe6IPJz5KFTm",
+  "name": "Magic",
+  "type": "JournalEntry",
+  "folder": null,
+  "sorting": "m",
+  "sort": 3000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "chapter": "03-magic"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910206373,
+    "modifiedTime": 1792910206373,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!QVm9Fe6IPJz5KFTm"
+}

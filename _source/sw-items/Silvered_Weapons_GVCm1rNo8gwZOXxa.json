@@ -1,0 +1,129 @@
+{
+  "_id": "GVCm1rNo8gwZOXxa",
+  "name": "Silvered Weapons",
+  "type": "item",
+  "img": "assets/sw25-content/items/silvered-weapons.webp",
+  "folder": "kAMyFWSWddqv4EgO",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Ignores Normal Weapon Immunity. CR II, p. 242</p><p><strong>Price:</strong> 1,000/2,000/4,000/6,000<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Ignores Normal Weapon Immunity. CR II, p. 242",
+    "isMagicitem": false,
+    "info": {
+      "category": "Weapon Enhancement",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "silvered-weapons",
+      "key": "weapons/weapon-enhancement/silvered-weapons",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "silvered-weapons",
+        "path": "assets/sw25-content/items/silvered-weapons.webp",
+        "fallback": "assets/sw25-content/items/_cat-weapons.webp"
+      },
+      "data": {
+        "id": "weapons/weapon-enhancement/silvered-weapons",
+        "name": "Silvered Weapons",
+        "category": "weapons",
+        "subcategory": "weapon enhancement",
+        "weaponType": "weapon enhancement",
+        "equipSlot": "enhancement (applied to weapon)",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "1,000/2,000/4,000/6,000",
+          "value": 1000,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {},
+        "notes": "Ignores Normal Weapon Immunity. CR II, p. 242",
+        "innate": false,
+        "sourcePage": "weapons/weapon-and-armor-enhancements",
+        "sources": [
+          "weapons/weapon-and-armor-enhancements#L5"
+        ],
+        "tableCaption": "Weapon Enhancement List",
+        "iconSlug": "silvered-weapons"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716187279,
+    "modifiedTime": 1793722885000,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GVCm1rNo8gwZOXxa"
+}

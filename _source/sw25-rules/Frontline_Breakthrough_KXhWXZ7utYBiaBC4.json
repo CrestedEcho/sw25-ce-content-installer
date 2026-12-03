@@ -1,0 +1,70 @@
+{
+  "_id": "KXhWXZ7utYBiaBC4",
+  "name": "Frontline Breakthrough",
+  "folder": "Rf9cuRZAgS1fLnrg",
+  "sort": 16000,
+  "pages": [
+    {
+      "_id": "y8DjeJqxNsyLtw6x",
+      "name": "Frontline Breakthrough",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 145</em></p>\n<ul><li><strong>Breakthrough:</strong> if one faction has no one left on the Frontline, any opposing character who hasn't acted yet may move into that faction's Rearguard. That area becomes a <strong>Rearguard Skirmish Area</strong>: melee and Touch effects work inside it, and shots from outside it can @UUID[Compendium.sw25-ce.sw25-rules.JournalEntry.e4ZiJqWE01UEn2SU]{stray}.</li><li><strong>Cornered:</strong> members of the breached faction can't leave their Rearguard Skirmish. No Prepare to Withdraw, and no movement by magic, item or feat. The only exception is long-distance travel that removes them from the battlefield entirely, if the GM allows it. The attackers can still withdraw normally.</li><li><strong>Re-forming:</strong> once no attackers remain in that Rearguard, it returns to normal, and its occupants may advance to the Frontline again.</li><li><strong>Removing fallen characters:</strong> the GM removes a character only if they're dead or can't possibly come back. Someone who could still be woken (e.g. by [Awaken]) stays on the field. A player may ask to remove their unconscious PC, but it can't come back into the fight.</li></ul>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829174,
+        "modifiedTime": 1793203829174,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!KXhWXZ7utYBiaBC4.y8DjeJqxNsyLtw6x"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "frontline-breakthrough",
+      "chapter": "01-combat",
+      "source": "Core Rulebook I",
+      "page": "145"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207899,
+    "modifiedTime": 1793203829173,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!KXhWXZ7utYBiaBC4"
+}

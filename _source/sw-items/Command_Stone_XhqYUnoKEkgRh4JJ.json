@@ -1,0 +1,135 @@
+{
+  "_id": "XhqYUnoKEkgRh4JJ",
+  "name": "Command Stone",
+  "type": "item",
+  "img": "assets/sw25-content/items/command-stone.webp",
+  "folder": "u2fE0TCVjSMlAzNR",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Changes the given command of a Golem or Undead (Details below)</p><p><strong>Price:</strong> 100<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Lead-colored stone with magical power<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>With a Major Action, the user of this item can change the commands given to a Golem or Undead within \"Range: Touch\" which they have created via the [Create Golem] or [Create Undead] spells.</p><p>It has no effect on monsters made by others. Once used, this stone will crumble to dust.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Changes the given command of a Golem or Undead (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Class-Specific Items",
+      "popularity": "10",
+      "shape": "Lead-colored stone with magical power",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "command-stone",
+      "key": "other/class-specific-items/command-stone",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "command-stone",
+        "path": "assets/sw25-content/items/command-stone.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/command-stone",
+        "name": "Command Stone",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Changes the given command of a Golem or Undead (Details below)",
+        "appearance": "Lead-colored stone with magical power",
+        "popularity": "10",
+        "itemClass": "Class-Specific Items",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L148"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "command-stone"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182290,
+    "modifiedTime": 1793722875387,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!XhqYUnoKEkgRh4JJ"
+}

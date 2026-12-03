@@ -1,0 +1,3107 @@
+{
+  "_id": "NUmC6Voab2SESkIW",
+  "name": "Priest",
+  "flags": {
+    "sw25-ce": {
+      "slug": "priest",
+      "data": {
+        "slug": "priest",
+        "name": "Priest",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Priest (Major). CR I p. 88; CR II p. 93; ET p. 30; MA p. 101",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "none",
+          "shield": "none",
+          "other": "Must be able to vocalize to cast Divine Magic; only a Limited Move in a turn when casting. Runefolk and Tabbits cannot take Priest.",
+          "races_excluded": [
+            "runefolk",
+            "tabbit"
+          ]
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "divine"
+            ]
+          }
+        ],
+        "description": "This caster learns Divine Magic. Through faith, Priests heal and mitigate damage, as well as oppose Barbarous and Undead creatures. When you first become a Priest, you choose a single deity whom you worship, and they grant you specialized, thematic spells. Priests can cast any spell from the Divine list of their Priest level or lower. Out of their god's area of influence, Major-god priests pay +1 MP and Minor-god priests +2 MP per spell (Ancient gods: none), negated by Shrines, Missions, Portable Shrines or Purifying Holy Symbols.",
+        "rules": [
+          {
+            "key": "spell.mpSurcharge.outOfInfluence",
+            "mode": "add",
+            "value": {
+              "ancient": 0,
+              "major": 1,
+              "minor": 2
+            },
+            "level_min": 1,
+            "predicate": [
+              "god.outsideInfluence"
+            ],
+            "label": "Extra MP outside god's area of influence"
+          }
+        ],
+        "autoFeats": [
+          {
+            "choose": "god",
+            "options": [
+              "lyphos",
+              "tidan",
+              "asteria",
+              "grendal",
+              "gamel",
+              "kilhia",
+              "sien",
+              "mirtabar",
+              "eve",
+              "harula",
+              "dalion",
+              "miritsa",
+              "myles",
+              "aurmata",
+              "paro",
+              "adeni",
+              "furusil",
+              "strasford",
+              "sadur",
+              "kaggu",
+              "dreven",
+              "dalkhrem",
+              "eiryak",
+              "zeides",
+              "laris",
+              "nivaceps",
+              "gurvazo",
+              "zoras-valles",
+              "meigal",
+              "dovruk"
+            ],
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "banish",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "fear",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "field-protection",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "sanity",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "awaken",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-wounds",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "detect-faith",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-lyphos/search-barbarous",
+            "level": 2,
+            "when": {
+              "god": "lyphos"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-tidan/sunlight",
+            "level": 2,
+            "when": {
+              "god": "tidan"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-asteria/confusion",
+            "level": 2,
+            "when": {
+              "god": "asteria"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-grendal/signature-torch",
+            "level": 2,
+            "when": {
+              "god": "grendal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gamel/detect-true-coin",
+            "level": 2,
+            "when": {
+              "god": "gamel"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kilhia/penetrate",
+            "level": 2,
+            "when": {
+              "god": "kilhia"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sien/nightwalker",
+            "level": 2,
+            "when": {
+              "god": "sien"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-mirtabar/retry",
+            "level": 2,
+            "when": {
+              "god": "mirtabar"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eve/counter-daemon",
+            "level": 2,
+            "when": {
+              "god": "eve"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-harula/star-guide",
+            "level": 2,
+            "when": {
+              "god": "harula"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalion/forest-path",
+            "level": 2,
+            "when": {
+              "god": "dalion"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-miritsa/redirect-wounds",
+            "level": 2,
+            "when": {
+              "god": "miritsa"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-myles/dexterous-fingers",
+            "level": 2,
+            "when": {
+              "god": "myles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-aurmata/machina-greaves",
+            "level": 2,
+            "when": {
+              "god": "aurmata"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-paro/far-command",
+            "level": 2,
+            "when": {
+              "god": "paro"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-adeni/clean-clothes",
+            "level": 2,
+            "when": {
+              "god": "adeni"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-furusil/wind-circulation",
+            "level": 2,
+            "when": {
+              "god": "furusil"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-strasford/grease",
+            "level": 2,
+            "when": {
+              "god": "strasford"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sadur/long-strider",
+            "level": 2,
+            "when": {
+              "god": "sadur"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kaggu/elemental-fist",
+            "level": 2,
+            "when": {
+              "god": "kaggu"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dreven/abyss-ranger",
+            "level": 2,
+            "when": {
+              "god": "dreven"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalkhrem/war-cry",
+            "level": 2,
+            "when": {
+              "god": "dalkhrem"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eiryak/wave-riding",
+            "level": 2,
+            "when": {
+              "god": "eiryak"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zeides/hide-in-a-shadow",
+            "level": 2,
+            "when": {
+              "god": "zeides"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-laris/mana-sink",
+            "level": 2,
+            "when": {
+              "god": "laris"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-nivaceps/accurate-hits",
+            "level": 2,
+            "when": {
+              "god": "nivaceps"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gurvazo/technical-trap",
+            "level": 2,
+            "when": {
+              "god": "gurvazo"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zoras-valles/weather-forecast",
+            "level": 2,
+            "when": {
+              "god": "zoras-valles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-meigal/change-fraud",
+            "level": 2,
+            "when": {
+              "god": "meigal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dovruk/strong-drink",
+            "level": 2,
+            "when": {
+              "god": "dovruk"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-blindness",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-poison",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "field-resistance",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "force",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "affirmation-of-faith",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "sacred-shield",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "sacred-weapon",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "vice-shield",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "vice-weapon",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-lyphos/mind-sending",
+            "level": 4,
+            "when": {
+              "god": "lyphos"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-tidan/ray",
+            "level": 4,
+            "when": {
+              "god": "tidan"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-asteria/charm",
+            "level": 4,
+            "when": {
+              "god": "asteria"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-grendal/heat-weapon",
+            "level": 4,
+            "when": {
+              "god": "grendal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gamel/fair-price",
+            "level": 4,
+            "when": {
+              "god": "gamel"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kilhia/weak-point",
+            "level": 4,
+            "when": {
+              "god": "kilhia"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sien/blindness",
+            "level": 4,
+            "when": {
+              "god": "sien"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-mirtabar/appraisal",
+            "level": 4,
+            "when": {
+              "god": "mirtabar"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eve/sacred-aura",
+            "level": 4,
+            "when": {
+              "god": "eve"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-harula/disclose-daemons",
+            "level": 4,
+            "when": {
+              "god": "harula"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalion/binding-thorn",
+            "level": 4,
+            "when": {
+              "god": "dalion"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-miritsa/revenge-force",
+            "level": 4,
+            "when": {
+              "god": "miritsa"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-myles/delicious-satisfaction",
+            "level": 4,
+            "when": {
+              "god": "myles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-aurmata/machina-armor",
+            "level": 4,
+            "when": {
+              "god": "aurmata"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-paro/pigeon-form",
+            "level": 4,
+            "when": {
+              "god": "paro"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-adeni/resistant-clothes",
+            "level": 4,
+            "when": {
+              "god": "adeni"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-furusil/cold-rain",
+            "level": 4,
+            "when": {
+              "god": "furusil"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-strasford/drive-away",
+            "level": 4,
+            "when": {
+              "god": "strasford"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sadur/hidden-stranger",
+            "level": 4,
+            "when": {
+              "god": "sadur"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kaggu/wind-foot",
+            "level": 4,
+            "when": {
+              "god": "kaggu"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dreven/abyss-slayer",
+            "level": 4,
+            "when": {
+              "god": "dreven"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalkhrem/frenzy",
+            "level": 4,
+            "when": {
+              "god": "dalkhrem"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eiryak/deep-block",
+            "level": 4,
+            "when": {
+              "god": "eiryak"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zeides/vampiric-weapon",
+            "level": 4,
+            "when": {
+              "god": "zeides"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-laris/deafness",
+            "level": 4,
+            "when": {
+              "god": "laris"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-nivaceps/vampiric-weapon",
+            "level": 4,
+            "when": {
+              "god": "nivaceps"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gurvazo/completed-trap",
+            "level": 4,
+            "when": {
+              "god": "gurvazo"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zoras-valles/fall-lightning",
+            "level": 4,
+            "when": {
+              "god": "zoras-valles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-meigal/hide-value",
+            "level": 4,
+            "when": {
+              "god": "meigal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dovruk/drunk",
+            "level": 4,
+            "when": {
+              "god": "dovruk"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-disease",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-heart",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "holy-light",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "transfer-mana",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "bless",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "holy-cradle",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "remove-curse",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "battle-hymn",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-stone",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "quest",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-lyphos/peace",
+            "level": 7,
+            "when": {
+              "god": "lyphos"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-tidan/fine-weather",
+            "level": 7,
+            "when": {
+              "god": "tidan"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-asteria/savage-discord",
+            "level": 7,
+            "when": {
+              "god": "asteria"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-grendal/burning-soul",
+            "level": 7,
+            "when": {
+              "god": "grendal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gamel/guard-trading",
+            "level": 7,
+            "when": {
+              "god": "gamel"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kilhia/inspiration",
+            "level": 7,
+            "when": {
+              "god": "kilhia"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sien/shatter-symbol",
+            "level": 7,
+            "when": {
+              "god": "sien"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-mirtabar/quick-giving",
+            "level": 7,
+            "when": {
+              "god": "mirtabar"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eve/flash-shield",
+            "level": 7,
+            "when": {
+              "god": "eve"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-harula/trail-guide",
+            "level": 7,
+            "when": {
+              "god": "harula"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalion/hide-in-nature",
+            "level": 7,
+            "when": {
+              "god": "dalion"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-miritsa/distress-reading",
+            "level": 7,
+            "when": {
+              "god": "miritsa"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-myles/enticing-aroma",
+            "level": 7,
+            "when": {
+              "god": "myles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-aurmata/machina-wings",
+            "level": 7,
+            "when": {
+              "god": "aurmata"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-paro/mental-healing",
+            "level": 7,
+            "when": {
+              "god": "paro"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-adeni/mother-cloak",
+            "level": 7,
+            "when": {
+              "god": "adeni"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-furusil/three-storms",
+            "level": 7,
+            "when": {
+              "god": "furusil"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-strasford/blast-the-wall",
+            "level": 7,
+            "when": {
+              "god": "strasford"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sadur/air-walk",
+            "level": 7,
+            "when": {
+              "god": "sadur"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kaggu/rock-impact",
+            "level": 7,
+            "when": {
+              "god": "kaggu"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dreven/respite-from-shallow-abyss",
+            "level": 7,
+            "when": {
+              "god": "dreven"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalkhrem/berserk",
+            "level": 7,
+            "when": {
+              "god": "dalkhrem"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eiryak/water-hammer",
+            "level": 7,
+            "when": {
+              "god": "eiryak"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zeides/sunshade",
+            "level": 7,
+            "when": {
+              "god": "zeides"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-laris/summon-aetherbeast",
+            "level": 7,
+            "when": {
+              "god": "laris"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-nivaceps/discriminate",
+            "level": 7,
+            "when": {
+              "god": "nivaceps"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gurvazo/goof-adventurer",
+            "level": 7,
+            "when": {
+              "god": "gurvazo"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zoras-valles/presage-disaster",
+            "level": 7,
+            "when": {
+              "god": "zoras-valles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-meigal/gain-trust",
+            "level": 7,
+            "when": {
+              "god": "meigal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dovruk/lightweight",
+            "level": 7,
+            "when": {
+              "god": "dovruk"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "exorcism",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "field-protection-ii",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "fist-of-god",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "force-explosion",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "holy-blessing",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "preservation",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-injury",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "refresh",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "revelation",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-lyphos/grace-of-lumiere",
+            "level": 10,
+            "when": {
+              "god": "lyphos"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-tidan/daybreak",
+            "level": 10,
+            "when": {
+              "god": "tidan"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-asteria/jealousy",
+            "level": 10,
+            "when": {
+              "god": "asteria"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-grendal/flame-burst",
+            "level": 10,
+            "when": {
+              "god": "grendal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gamel/lucky-coin",
+            "level": 10,
+            "when": {
+              "god": "gamel"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kilhia/precognition",
+            "level": 10,
+            "when": {
+              "god": "kilhia"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sien/crescent-shine",
+            "level": 10,
+            "when": {
+              "god": "sien"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-mirtabar/divine-hand",
+            "level": 10,
+            "when": {
+              "god": "mirtabar"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eve/sacred-jail",
+            "level": 10,
+            "when": {
+              "god": "eve"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-harula/reboot",
+            "level": 10,
+            "when": {
+              "god": "harula"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalion/harvest-field",
+            "level": 10,
+            "when": {
+              "god": "dalion"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-miritsa/treat-pain",
+            "level": 10,
+            "when": {
+              "god": "miritsa"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-myles/adiposity",
+            "level": 10,
+            "when": {
+              "god": "myles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-aurmata/machina-hammer",
+            "level": 10,
+            "when": {
+              "god": "aurmata"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-paro/contact-portal",
+            "level": 10,
+            "when": {
+              "god": "paro"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-adeni/sacred-bandage",
+            "level": 10,
+            "when": {
+              "god": "adeni"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-furusil/storm-friend",
+            "level": 10,
+            "when": {
+              "god": "furusil"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-strasford/go-the-way",
+            "level": 10,
+            "when": {
+              "god": "strasford"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sadur/detect-enemy",
+            "level": 10,
+            "when": {
+              "god": "sadur"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kaggu/icicle-piercer",
+            "level": 10,
+            "when": {
+              "god": "kaggu"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dreven/escape-from-shallow-abyss",
+            "level": 10,
+            "when": {
+              "god": "dreven"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalkhrem/troops-of-ignis",
+            "level": 10,
+            "when": {
+              "god": "dalkhrem"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eiryak/water-binding",
+            "level": 10,
+            "when": {
+              "god": "eiryak"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zeides/spirit-domination",
+            "level": 10,
+            "when": {
+              "god": "zeides"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-laris/summon-insects",
+            "level": 10,
+            "when": {
+              "god": "laris"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-nivaceps/blood-bath",
+            "level": 10,
+            "when": {
+              "god": "nivaceps"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gurvazo/revenge-trigger",
+            "level": 10,
+            "when": {
+              "god": "gurvazo"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zoras-valles/confusing-fog",
+            "level": 10,
+            "when": {
+              "god": "zoras-valles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-meigal/money-distraction",
+            "level": 10,
+            "when": {
+              "god": "meigal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dovruk/blackout",
+            "level": 10,
+            "when": {
+              "god": "dovruk"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "bless-ii",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "holy-light-ii",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "resignation",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "surrender",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "escape",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "rescue",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "sacred-field",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "vice-field",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "cure-mortality",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "erase-soulscar",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "instant-soulscar",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "oracle",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-lyphos/promise-circle",
+            "level": 13,
+            "when": {
+              "god": "lyphos"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-tidan/evangel",
+            "level": 13,
+            "when": {
+              "god": "tidan"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-asteria/panic",
+            "level": 13,
+            "when": {
+              "god": "asteria"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-grendal/offensive-fire",
+            "level": 13,
+            "when": {
+              "god": "grendal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gamel/life-insurance",
+            "level": 13,
+            "when": {
+              "god": "gamel"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kilhia/completion",
+            "level": 13,
+            "when": {
+              "god": "kilhia"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sien/wishing-star",
+            "level": 13,
+            "when": {
+              "god": "sien"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-mirtabar/hyper-acceleration",
+            "level": 13,
+            "when": {
+              "god": "mirtabar"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eve/daemon-buster",
+            "level": 13,
+            "when": {
+              "god": "eve"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-harula/rescue-from-shallow-abyss",
+            "level": 13,
+            "when": {
+              "god": "harula"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalion/holy-tree",
+            "level": 13,
+            "when": {
+              "god": "dalion"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-miritsa/scapegoat",
+            "level": 13,
+            "when": {
+              "god": "miritsa"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-myles/cornucopia",
+            "level": 13,
+            "when": {
+              "god": "myles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-aurmata/machina-cannon",
+            "level": 13,
+            "when": {
+              "god": "aurmata"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-paro/flexible-command",
+            "level": 13,
+            "when": {
+              "god": "paro"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-adeni/sterile-tent",
+            "level": 13,
+            "when": {
+              "god": "adeni"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-furusil/cyclone",
+            "level": 13,
+            "when": {
+              "god": "furusil"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-strasford/control-train",
+            "level": 13,
+            "when": {
+              "god": "strasford"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-sadur/emergency-arrival",
+            "level": 13,
+            "when": {
+              "god": "sadur"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-kaggu/dancing-flame",
+            "level": 13,
+            "when": {
+              "god": "kaggu"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dreven/judgment-of-the-abyss",
+            "level": 13,
+            "when": {
+              "god": "dreven"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dalkhrem/fatal-explosion",
+            "level": 13,
+            "when": {
+              "god": "dalkhrem"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-eiryak/water-bridge",
+            "level": 13,
+            "when": {
+              "god": "eiryak"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zeides/ultimate-being",
+            "level": 13,
+            "when": {
+              "god": "zeides"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-laris/call-daemon",
+            "level": 13,
+            "when": {
+              "god": "laris"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-nivaceps/dominating-might",
+            "level": 13,
+            "when": {
+              "god": "nivaceps"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-gurvazo/critical-preparation",
+            "level": 13,
+            "when": {
+              "god": "gurvazo"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-zoras-valles/phantom-flood",
+            "level": 13,
+            "when": {
+              "god": "zoras-valles"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-meigal/fake-gamel",
+            "level": 13,
+            "when": {
+              "god": "meigal"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "divine-dovruk/spirit-swamp",
+            "level": 13,
+            "when": {
+              "god": "dovruk"
+            }
+          },
+          {
+            "kind": "spell",
+            "ref": "holy-war",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "purify-soul",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "reincarnation",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "call-god",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "restoration",
+            "level": 15
+          }
+        ],
+        "todo": "Base: Magic Power (Divine) = Priest level + INT mod (sheet already adds level; no rule). MP = 3x level handled by sheet (no rule). Dreven: follower picks Banish+Sacred Weapon/Shield OR Fear+Vice Weapon/Shield permanently (Barbarous Saga p17) — not modelled. Minor gods: +2 MP outside their region (wiki lists) — not modelled. Wiki-only gods Yuliskaroa and Zaargias not in available books; omitted.",
+        "exptableSource": "CR I p188: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor.",
+        "godsSource": "God list: CR I p324-330, Epic Treasury p52-61, Magus Arts p57-62 & p109-124, Barbarous Saga p16-19 (PDF). Special spells at Priest levels 2/4/7/10/13."
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>This caster learns Divine Magic. Through faith, Priests heal and mitigate damage, as well as oppose Barbarous and Undead creatures. When you first become a Priest, you choose a single deity whom you worship, and they grant you specialized, thematic spells. Priests can cast any spell from the Divine list of their Priest level or lower. Out of their god's area of influence, Major-god priests pay +1 MP and Minor-god priests +2 MP per spell (Ancient gods: none), negated by Shrines, Missions, Portable Shrines or Purifying Holy Symbols.</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.mpSurcharge.outOfInfluence",
+        "mode": "add",
+        "value": {
+          "ancient": 0,
+          "major": 1,
+          "minor": 2
+        },
+        "level_min": 1,
+        "predicate": [
+          "god.outsideInfluence"
+        ],
+        "label": "Extra MP outside god's area of influence"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "choose": "god",
+        "options": [
+          "lyphos",
+          "tidan",
+          "asteria",
+          "grendal",
+          "gamel",
+          "kilhia",
+          "sien",
+          "mirtabar",
+          "eve",
+          "harula",
+          "dalion",
+          "miritsa",
+          "myles",
+          "aurmata",
+          "paro",
+          "adeni",
+          "furusil",
+          "strasford",
+          "sadur",
+          "kaggu",
+          "dreven",
+          "dalkhrem",
+          "eiryak",
+          "zeides",
+          "laris",
+          "nivaceps",
+          "gurvazo",
+          "zoras-valles",
+          "meigal",
+          "dovruk"
+        ],
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "banish",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "fear",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "field-protection",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "sanity",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "awaken",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-wounds",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "detect-faith",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-lyphos/search-barbarous",
+        "level": 2,
+        "when": {
+          "god": "lyphos"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-tidan/sunlight",
+        "level": 2,
+        "when": {
+          "god": "tidan"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-asteria/confusion",
+        "level": 2,
+        "when": {
+          "god": "asteria"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-grendal/signature-torch",
+        "level": 2,
+        "when": {
+          "god": "grendal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gamel/detect-true-coin",
+        "level": 2,
+        "when": {
+          "god": "gamel"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kilhia/penetrate",
+        "level": 2,
+        "when": {
+          "god": "kilhia"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sien/nightwalker",
+        "level": 2,
+        "when": {
+          "god": "sien"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-mirtabar/retry",
+        "level": 2,
+        "when": {
+          "god": "mirtabar"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eve/counter-daemon",
+        "level": 2,
+        "when": {
+          "god": "eve"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-harula/star-guide",
+        "level": 2,
+        "when": {
+          "god": "harula"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalion/forest-path",
+        "level": 2,
+        "when": {
+          "god": "dalion"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-miritsa/redirect-wounds",
+        "level": 2,
+        "when": {
+          "god": "miritsa"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-myles/dexterous-fingers",
+        "level": 2,
+        "when": {
+          "god": "myles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-aurmata/machina-greaves",
+        "level": 2,
+        "when": {
+          "god": "aurmata"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-paro/far-command",
+        "level": 2,
+        "when": {
+          "god": "paro"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-adeni/clean-clothes",
+        "level": 2,
+        "when": {
+          "god": "adeni"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-furusil/wind-circulation",
+        "level": 2,
+        "when": {
+          "god": "furusil"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-strasford/grease",
+        "level": 2,
+        "when": {
+          "god": "strasford"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sadur/long-strider",
+        "level": 2,
+        "when": {
+          "god": "sadur"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kaggu/elemental-fist",
+        "level": 2,
+        "when": {
+          "god": "kaggu"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dreven/abyss-ranger",
+        "level": 2,
+        "when": {
+          "god": "dreven"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalkhrem/war-cry",
+        "level": 2,
+        "when": {
+          "god": "dalkhrem"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eiryak/wave-riding",
+        "level": 2,
+        "when": {
+          "god": "eiryak"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zeides/hide-in-a-shadow",
+        "level": 2,
+        "when": {
+          "god": "zeides"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-laris/mana-sink",
+        "level": 2,
+        "when": {
+          "god": "laris"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-nivaceps/accurate-hits",
+        "level": 2,
+        "when": {
+          "god": "nivaceps"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gurvazo/technical-trap",
+        "level": 2,
+        "when": {
+          "god": "gurvazo"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zoras-valles/weather-forecast",
+        "level": 2,
+        "when": {
+          "god": "zoras-valles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-meigal/change-fraud",
+        "level": 2,
+        "when": {
+          "god": "meigal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dovruk/strong-drink",
+        "level": 2,
+        "when": {
+          "god": "dovruk"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-blindness",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-poison",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "field-resistance",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "force",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "affirmation-of-faith",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "sacred-shield",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "sacred-weapon",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "vice-shield",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "vice-weapon",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-lyphos/mind-sending",
+        "level": 4,
+        "when": {
+          "god": "lyphos"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-tidan/ray",
+        "level": 4,
+        "when": {
+          "god": "tidan"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-asteria/charm",
+        "level": 4,
+        "when": {
+          "god": "asteria"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-grendal/heat-weapon",
+        "level": 4,
+        "when": {
+          "god": "grendal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gamel/fair-price",
+        "level": 4,
+        "when": {
+          "god": "gamel"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kilhia/weak-point",
+        "level": 4,
+        "when": {
+          "god": "kilhia"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sien/blindness",
+        "level": 4,
+        "when": {
+          "god": "sien"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-mirtabar/appraisal",
+        "level": 4,
+        "when": {
+          "god": "mirtabar"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eve/sacred-aura",
+        "level": 4,
+        "when": {
+          "god": "eve"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-harula/disclose-daemons",
+        "level": 4,
+        "when": {
+          "god": "harula"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalion/binding-thorn",
+        "level": 4,
+        "when": {
+          "god": "dalion"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-miritsa/revenge-force",
+        "level": 4,
+        "when": {
+          "god": "miritsa"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-myles/delicious-satisfaction",
+        "level": 4,
+        "when": {
+          "god": "myles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-aurmata/machina-armor",
+        "level": 4,
+        "when": {
+          "god": "aurmata"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-paro/pigeon-form",
+        "level": 4,
+        "when": {
+          "god": "paro"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-adeni/resistant-clothes",
+        "level": 4,
+        "when": {
+          "god": "adeni"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-furusil/cold-rain",
+        "level": 4,
+        "when": {
+          "god": "furusil"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-strasford/drive-away",
+        "level": 4,
+        "when": {
+          "god": "strasford"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sadur/hidden-stranger",
+        "level": 4,
+        "when": {
+          "god": "sadur"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kaggu/wind-foot",
+        "level": 4,
+        "when": {
+          "god": "kaggu"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dreven/abyss-slayer",
+        "level": 4,
+        "when": {
+          "god": "dreven"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalkhrem/frenzy",
+        "level": 4,
+        "when": {
+          "god": "dalkhrem"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eiryak/deep-block",
+        "level": 4,
+        "when": {
+          "god": "eiryak"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zeides/vampiric-weapon",
+        "level": 4,
+        "when": {
+          "god": "zeides"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-laris/deafness",
+        "level": 4,
+        "when": {
+          "god": "laris"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-nivaceps/vampiric-weapon",
+        "level": 4,
+        "when": {
+          "god": "nivaceps"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gurvazo/completed-trap",
+        "level": 4,
+        "when": {
+          "god": "gurvazo"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zoras-valles/fall-lightning",
+        "level": 4,
+        "when": {
+          "god": "zoras-valles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-meigal/hide-value",
+        "level": 4,
+        "when": {
+          "god": "meigal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dovruk/drunk",
+        "level": 4,
+        "when": {
+          "god": "dovruk"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-disease",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-heart",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "holy-light",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "transfer-mana",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "bless",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "holy-cradle",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "remove-curse",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "battle-hymn",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-stone",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "quest",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-lyphos/peace",
+        "level": 7,
+        "when": {
+          "god": "lyphos"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-tidan/fine-weather",
+        "level": 7,
+        "when": {
+          "god": "tidan"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-asteria/savage-discord",
+        "level": 7,
+        "when": {
+          "god": "asteria"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-grendal/burning-soul",
+        "level": 7,
+        "when": {
+          "god": "grendal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gamel/guard-trading",
+        "level": 7,
+        "when": {
+          "god": "gamel"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kilhia/inspiration",
+        "level": 7,
+        "when": {
+          "god": "kilhia"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sien/shatter-symbol",
+        "level": 7,
+        "when": {
+          "god": "sien"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-mirtabar/quick-giving",
+        "level": 7,
+        "when": {
+          "god": "mirtabar"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eve/flash-shield",
+        "level": 7,
+        "when": {
+          "god": "eve"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-harula/trail-guide",
+        "level": 7,
+        "when": {
+          "god": "harula"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalion/hide-in-nature",
+        "level": 7,
+        "when": {
+          "god": "dalion"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-miritsa/distress-reading",
+        "level": 7,
+        "when": {
+          "god": "miritsa"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-myles/enticing-aroma",
+        "level": 7,
+        "when": {
+          "god": "myles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-aurmata/machina-wings",
+        "level": 7,
+        "when": {
+          "god": "aurmata"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-paro/mental-healing",
+        "level": 7,
+        "when": {
+          "god": "paro"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-adeni/mother-cloak",
+        "level": 7,
+        "when": {
+          "god": "adeni"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-furusil/three-storms",
+        "level": 7,
+        "when": {
+          "god": "furusil"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-strasford/blast-the-wall",
+        "level": 7,
+        "when": {
+          "god": "strasford"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sadur/air-walk",
+        "level": 7,
+        "when": {
+          "god": "sadur"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kaggu/rock-impact",
+        "level": 7,
+        "when": {
+          "god": "kaggu"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dreven/respite-from-shallow-abyss",
+        "level": 7,
+        "when": {
+          "god": "dreven"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalkhrem/berserk",
+        "level": 7,
+        "when": {
+          "god": "dalkhrem"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eiryak/water-hammer",
+        "level": 7,
+        "when": {
+          "god": "eiryak"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zeides/sunshade",
+        "level": 7,
+        "when": {
+          "god": "zeides"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-laris/summon-aetherbeast",
+        "level": 7,
+        "when": {
+          "god": "laris"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-nivaceps/discriminate",
+        "level": 7,
+        "when": {
+          "god": "nivaceps"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gurvazo/goof-adventurer",
+        "level": 7,
+        "when": {
+          "god": "gurvazo"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zoras-valles/presage-disaster",
+        "level": 7,
+        "when": {
+          "god": "zoras-valles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-meigal/gain-trust",
+        "level": 7,
+        "when": {
+          "god": "meigal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dovruk/lightweight",
+        "level": 7,
+        "when": {
+          "god": "dovruk"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "exorcism",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "field-protection-ii",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "fist-of-god",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "force-explosion",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "holy-blessing",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "preservation",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-injury",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "refresh",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "revelation",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-lyphos/grace-of-lumiere",
+        "level": 10,
+        "when": {
+          "god": "lyphos"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-tidan/daybreak",
+        "level": 10,
+        "when": {
+          "god": "tidan"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-asteria/jealousy",
+        "level": 10,
+        "when": {
+          "god": "asteria"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-grendal/flame-burst",
+        "level": 10,
+        "when": {
+          "god": "grendal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gamel/lucky-coin",
+        "level": 10,
+        "when": {
+          "god": "gamel"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kilhia/precognition",
+        "level": 10,
+        "when": {
+          "god": "kilhia"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sien/crescent-shine",
+        "level": 10,
+        "when": {
+          "god": "sien"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-mirtabar/divine-hand",
+        "level": 10,
+        "when": {
+          "god": "mirtabar"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eve/sacred-jail",
+        "level": 10,
+        "when": {
+          "god": "eve"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-harula/reboot",
+        "level": 10,
+        "when": {
+          "god": "harula"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalion/harvest-field",
+        "level": 10,
+        "when": {
+          "god": "dalion"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-miritsa/treat-pain",
+        "level": 10,
+        "when": {
+          "god": "miritsa"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-myles/adiposity",
+        "level": 10,
+        "when": {
+          "god": "myles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-aurmata/machina-hammer",
+        "level": 10,
+        "when": {
+          "god": "aurmata"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-paro/contact-portal",
+        "level": 10,
+        "when": {
+          "god": "paro"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-adeni/sacred-bandage",
+        "level": 10,
+        "when": {
+          "god": "adeni"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-furusil/storm-friend",
+        "level": 10,
+        "when": {
+          "god": "furusil"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-strasford/go-the-way",
+        "level": 10,
+        "when": {
+          "god": "strasford"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sadur/detect-enemy",
+        "level": 10,
+        "when": {
+          "god": "sadur"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kaggu/icicle-piercer",
+        "level": 10,
+        "when": {
+          "god": "kaggu"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dreven/escape-from-shallow-abyss",
+        "level": 10,
+        "when": {
+          "god": "dreven"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalkhrem/troops-of-ignis",
+        "level": 10,
+        "when": {
+          "god": "dalkhrem"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eiryak/water-binding",
+        "level": 10,
+        "when": {
+          "god": "eiryak"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zeides/spirit-domination",
+        "level": 10,
+        "when": {
+          "god": "zeides"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-laris/summon-insects",
+        "level": 10,
+        "when": {
+          "god": "laris"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-nivaceps/blood-bath",
+        "level": 10,
+        "when": {
+          "god": "nivaceps"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gurvazo/revenge-trigger",
+        "level": 10,
+        "when": {
+          "god": "gurvazo"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zoras-valles/confusing-fog",
+        "level": 10,
+        "when": {
+          "god": "zoras-valles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-meigal/money-distraction",
+        "level": 10,
+        "when": {
+          "god": "meigal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dovruk/blackout",
+        "level": 10,
+        "when": {
+          "god": "dovruk"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "bless-ii",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "holy-light-ii",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "resignation",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "surrender",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "escape",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "rescue",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "sacred-field",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "vice-field",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "cure-mortality",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "erase-soulscar",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "instant-soulscar",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "oracle",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-lyphos/promise-circle",
+        "level": 13,
+        "when": {
+          "god": "lyphos"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-tidan/evangel",
+        "level": 13,
+        "when": {
+          "god": "tidan"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-asteria/panic",
+        "level": 13,
+        "when": {
+          "god": "asteria"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-grendal/offensive-fire",
+        "level": 13,
+        "when": {
+          "god": "grendal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gamel/life-insurance",
+        "level": 13,
+        "when": {
+          "god": "gamel"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kilhia/completion",
+        "level": 13,
+        "when": {
+          "god": "kilhia"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sien/wishing-star",
+        "level": 13,
+        "when": {
+          "god": "sien"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-mirtabar/hyper-acceleration",
+        "level": 13,
+        "when": {
+          "god": "mirtabar"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eve/daemon-buster",
+        "level": 13,
+        "when": {
+          "god": "eve"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-harula/rescue-from-shallow-abyss",
+        "level": 13,
+        "when": {
+          "god": "harula"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalion/holy-tree",
+        "level": 13,
+        "when": {
+          "god": "dalion"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-miritsa/scapegoat",
+        "level": 13,
+        "when": {
+          "god": "miritsa"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-myles/cornucopia",
+        "level": 13,
+        "when": {
+          "god": "myles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-aurmata/machina-cannon",
+        "level": 13,
+        "when": {
+          "god": "aurmata"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-paro/flexible-command",
+        "level": 13,
+        "when": {
+          "god": "paro"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-adeni/sterile-tent",
+        "level": 13,
+        "when": {
+          "god": "adeni"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-furusil/cyclone",
+        "level": 13,
+        "when": {
+          "god": "furusil"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-strasford/control-train",
+        "level": 13,
+        "when": {
+          "god": "strasford"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-sadur/emergency-arrival",
+        "level": 13,
+        "when": {
+          "god": "sadur"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-kaggu/dancing-flame",
+        "level": 13,
+        "when": {
+          "god": "kaggu"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dreven/judgment-of-the-abyss",
+        "level": 13,
+        "when": {
+          "god": "dreven"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dalkhrem/fatal-explosion",
+        "level": 13,
+        "when": {
+          "god": "dalkhrem"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-eiryak/water-bridge",
+        "level": 13,
+        "when": {
+          "god": "eiryak"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zeides/ultimate-being",
+        "level": 13,
+        "when": {
+          "god": "zeides"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-laris/call-daemon",
+        "level": 13,
+        "when": {
+          "god": "laris"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-nivaceps/dominating-might",
+        "level": 13,
+        "when": {
+          "god": "nivaceps"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-gurvazo/critical-preparation",
+        "level": 13,
+        "when": {
+          "god": "gurvazo"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-zoras-valles/phantom-flood",
+        "level": 13,
+        "when": {
+          "god": "zoras-valles"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-meigal/fake-gamel",
+        "level": 13,
+        "when": {
+          "god": "meigal"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "divine-dovruk/spirit-swamp",
+        "level": 13,
+        "when": {
+          "god": "dovruk"
+        }
+      },
+      {
+        "kind": "spell",
+        "ref": "holy-war",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "purify-soul",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "reincarnation",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "call-god",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "restoration",
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150395,
+    "modifiedTime": 1793203803751,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!NUmC6Voab2SESkIW"
+}

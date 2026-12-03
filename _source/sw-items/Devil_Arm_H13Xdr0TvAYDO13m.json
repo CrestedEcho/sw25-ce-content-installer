@@ -1,0 +1,135 @@
+{
+  "_id": "H13Xdr0TvAYDO13m",
+  "name": "Devil Arm",
+  "type": "item",
+  "img": "assets/sw25-content/items/devil-arm.webp",
+  "folder": "OuFxnjkXMFRIhTyF",
+  "sort": 100,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Imp Seal created from a weapon (Details below)</p><p><strong>Price:</strong> Weapon price + 200<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:As weapon<br><strong>Appearance:</strong> Weapon with attached emblem<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>As weapon</td></tr></table><p>A weapon is modified by attaching a decoration equivalent to the Summoner's Emblem to the weapon.</p><p>This is treated as a weapon modification and can be used as long as the weapon is equipped. No bonus or penalty modification is applied.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Imp Seal created from a weapon (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Weapon with attached emblem",
+      "create": "Magitech Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "devil-arm",
+      "key": "other/class-specific-items/devil-arm",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "devil-arm",
+        "path": "assets/sw25-content/items/devil-arm.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/devil-arm",
+        "name": "Devil Arm",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:As weapon",
+        "classRestriction": "Daemonologist",
+        "rank": null,
+        "price": {
+          "raw": "Weapon price + 200",
+          "value": 200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "As weapon"
+        },
+        "notes": "Imp Seal created from a weapon (Details below)",
+        "appearance": "Weapon with attached emblem",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Magitech Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L519"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "devil-arm"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182296,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!H13Xdr0TvAYDO13m"
+}

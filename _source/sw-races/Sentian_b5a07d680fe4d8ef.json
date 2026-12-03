@@ -1,0 +1,28 @@
+{
+  "_id": "b5a07d680fe4d8ef",
+  "name": "Sentian",
+  "type": "Item",
+  "folder": "13d496ee0e71f895",
+  "sorting": "m",
+  "sort": 3600000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Racial Abilities/Sentian",
+      "bundle": "races-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886187,
+    "modifiedTime": 1794012886187,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!b5a07d680fe4d8ef"
+}

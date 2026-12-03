@@ -1,0 +1,28 @@
+{
+  "_id": "PhrOteFFdMB7xwVl",
+  "name": "Level 15",
+  "type": "Actor",
+  "folder": "kpeCOIhFpoQmVXPF",
+  "sorting": "m",
+  "sort": 1500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Animals/Level 15",
+      "megaBundle": "creatures-v1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794186402107,
+    "modifiedTime": 1794186402107,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!PhrOteFFdMB7xwVl"
+}

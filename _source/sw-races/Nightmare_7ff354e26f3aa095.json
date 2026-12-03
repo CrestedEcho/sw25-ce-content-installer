@@ -1,0 +1,85 @@
+{
+  "_id": "7ff354e26f3aa095",
+  "name": "Nightmare",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Nightmares are mutations born of Humans, Elves, Dwarves, and (more rarely) Lildraken, Shadows, and Soleil. They are born with a single Soulscar (see CR I p. 319), which causes them to have a small horn or two on their heads and markings on their bodies. Though their skin is extremely pale, their appearance is not so different from that of a Human, regardless of their parent race. Because of their Soulscars, they tend to be socially ostracized as \"abominations;\" however, they make excellent adventurers and have a high aptitude to be magical warriors. Therefore, they are often welcomed into the adventuring life without discrimination. Nightmares are treated as adults from the age of 15. The maximum lifespan is not known, and there is no record of death due to old age. Many become adventurers before reaching adulthood, and most remain adventurers until death. Nightmares can be born from Lildraken, although very few are. They still gestate within eggs, but when they break out of their shells, they emerge as baby Nightmares.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 1d, D 1d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Nightmare PCs have the same starting languages as the race they are born to.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.d3df48869076792a]{Alternate Form}, @UUID[Compendium.world.sw-races.Item.f07881c6b2ef981f]{Weakness}, @UUID[Compendium.world.sw-races.Item.39da986d9262a208]{Alternate Form (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.1a7ecbde821ea21b]{Alternate Form (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 68; CR II, p. 266</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 68; CR II, p. 266",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "1d",
+      "vit": "1d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Nightmare PCs have the same starting languages as the race they are born to.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.d3df48869076792a",
+        "name": "Alternate Form",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f07881c6b2ef981f",
+        "name": "Weakness",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.39da986d9262a208",
+        "name": "Alternate Form (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.1a7ecbde821ea21b",
+        "name": "Alternate Form (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Nightmares are mutations born of Humans, Elves, Dwarves, and (more rarely) Lildraken, Shadows, and Soleil. They are born with a single Soulscar (see CR I p. 319), which causes them to have a small horn or two on their heads and markings on their bodies. Though their skin is extremely pale, their appearance is not so different from that of a Human, regardless of their parent race. Because of their Soulscars, they tend to be socially ostracized as \"abominations;\" however, they make excellent adventurers and have a high aptitude to be magical warriors. Therefore, they are often welcomed into the adventuring life without discrimination. Nightmares are treated as adults from the age of 15. The maximum lifespan is not known, and there is no record of death due to old age. Many become adventurers before reaching adulthood, and most remain adventurers until death. Nightmares can be born from Lildraken, although very few are. They still gestate within eggs, but when they break out of their shells, they emerge as baby Nightmares.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/nightmare-m.webp",
+      "female": "assets/sw25-content/races/nightmare-f.webp",
+      "f": "assets/sw25-content/races/nightmare-f.webp",
+      "m": "assets/sw25-content/races/nightmare-m.webp"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "nightmare",
+      "key": "races-v1/nightmare",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "nightmare",
+        "kind": "race",
+        "baseRace": "nightmare",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886394,
+    "modifiedTime": 1794013781818,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!7ff354e26f3aa095"
+}

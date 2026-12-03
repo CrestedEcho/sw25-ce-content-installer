@@ -1,0 +1,123 @@
+{
+  "_id": "CYuSFE9ZwG2rWkdL",
+  "name": "Dreven",
+  "flags": {
+    "sw25-ce": {
+      "slug": "dreven",
+      "rank": "minor",
+      "data": {
+        "slug": "dreven",
+        "name": "Dreven",
+        "title": "Magic Hunter King",
+        "rank": "minor",
+        "sword": "first",
+        "domain": "Magic Hunter King",
+        "holySymbol": "a spear piercing a black circle (the Shallow Abyss)",
+        "alignmentRaceNotes": "Dhampir origin; many Barbarous worshippers (Dhampirs, Dark Trolls, Diablos, Drakes). Must choose Banish+Sacred Weapon/Shield or Fear+Vice Weapon/Shield.",
+        "sayings": [
+          "Shallows is a cancer that erodes the world. It must be hunted down immediately.",
+          "Ordinary measures do not work on Shallows. Be prepared. Be creative.",
+          "Do not be deceived by tranquility. Do not sink into the Abyss. Burn with determination and follow through."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Abyss Ranger",
+            "slug": "abyss-ranger",
+            "description": "+1 bonus modifier to various checks in Shallow Abysses",
+            "ref": "divine-dreven/abyss-ranger"
+          },
+          {
+            "level": 4,
+            "name": "Abyss Slayer",
+            "slug": "abyss-slayer",
+            "description": "Enhances [Sacred …] and [Vice …] spells within Shallows",
+            "ref": "divine-dreven/abyss-slayer"
+          },
+          {
+            "level": 7,
+            "name": "Respite from Shallow Abyss",
+            "slug": "respite-from-shallow-abyss",
+            "description": "Creates a barrier for safe rest within a Shallow Abyss",
+            "ref": "divine-dreven/respite-from-shallow-abyss"
+          },
+          {
+            "level": 10,
+            "name": "Escape from Shallow Abyss",
+            "slug": "escape-from-shallow-abyss",
+            "description": "Escape from within a Shallow Abyss",
+            "ref": "divine-dreven/escape-from-shallow-abyss"
+          },
+          {
+            "level": 13,
+            "name": "Judgment of the Abyss",
+            "slug": "judgment-of-the-abyss",
+            "description": "Divine Magic damage +5 when dealing damage within Shallow",
+            "ref": "divine-dreven/judgment-of-the-abyss"
+          }
+        ],
+        "source": "Lore: Barbarous Saga p16-17 (PDF) (Ghauntte region). Rank/sword and spells: Barbarous Saga p18-19 (PDF). Rank wording per header 'Minor God'.",
+        "todo": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "VrE93GehvnG0dfoV",
+      "name": "Dreven",
+      "type": "text",
+      "text": {
+        "content": "<p>Magic Hunter King. Magic Hunter King. Holy symbol: a spear piercing a black circle (the Shallow Abyss). Dhampir origin; many Barbarous worshippers (Dhampirs, Dark Trolls, Diablos, Drakes). Must choose Banish+Sacred Weapon/Shield or Fear+Vice Weapon/Shield.</p><ul><li>Shallows is a cancer that erodes the world. It must be hunted down immediately.</li><li>Ordinary measures do not work on Shallows. Be prepared. Be creative.</li><li>Do not be deceived by tranquility. Do not sink into the Abyss. Burn with determination and follow through.</li></ul><p>Special spells: Lv2 Abyss Ranger, Lv4 Abyss Slayer, Lv7 Respite from Shallow Abyss, Lv10 Escape from Shallow Abyss, Lv13 Judgment of the Abyss</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821903,
+        "modifiedTime": 1793203821903,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!CYuSFE9ZwG2rWkdL.VrE93GehvnG0dfoV"
+    }
+  ],
+  "folder": "huHjZZ3R3fWm1gVy",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172004,
+    "modifiedTime": 1793203821903,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!CYuSFE9ZwG2rWkdL"
+}

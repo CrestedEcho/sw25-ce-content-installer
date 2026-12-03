@@ -1,0 +1,129 @@
+{
+  "_id": "3PwIJeuxdjyt5xJi",
+  "name": "Bright Red Ruby",
+  "type": "item",
+  "img": "assets/sw25-content/items/bright-red-ruby.webp",
+  "folder": "CLSjTOlb8bY3k73H",
+  "sort": 2600,
+  "system": {
+    "description": "<p><strong>Price:</strong> -/1,600/8,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>►Flame Breath</p><p>Fire-type attack. The data is different for each golem.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 1600,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "",
+    "isMagicitem": true,
+    "info": {
+      "category": "Golem Enhancing Item",
+      "popularity": "",
+      "shape": "",
+      "create": ""
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "bright-red-ruby",
+      "key": "other/golem-enhancing-item/bright-red-ruby",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "bright-red-ruby",
+        "path": "assets/sw25-content/items/bright-red-ruby.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/golem-enhancing-item/bright-red-ruby",
+        "name": "Bright Red Ruby",
+        "category": "other",
+        "subcategory": "golem enhancing item",
+        "equipSlot": "golem",
+        "classRestriction": "Conjurer",
+        "rank": null,
+        "price": {
+          "raw": "-/1,600/8,000",
+          "value": 1600,
+          "notForSale": false,
+          "reputation": null,
+          "tiers": "-/1,600/8,000"
+        },
+        "magic": true,
+        "stats": {},
+        "notes": "",
+        "innate": false,
+        "sourcePage": "other/golem-enhancing-items",
+        "sources": [
+          "other/golem-enhancing-items#L141"
+        ],
+        "tableCaption": "Golem-Enhancing Items",
+        "iconSlug": "bright-red-ruby"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716188494,
+    "modifiedTime": 1793722886735,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!3PwIJeuxdjyt5xJi"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "c4mM62urHZjD748u",
+  "name": "Contested Checks",
+  "folder": "QklJNY6Jivc2ERxE",
+  "sort": 5000,
+  "pages": [
+    {
+      "_id": "BxdB7z1aIlI77hcZ",
+      "name": "Contested Checks",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p class=\"sw-rule-source\"><em>Source: Core Rulebook I, p. 98</em></p>\n<h2>Simultaneous contests</h2>\n<p>In a race, for example, everyone rolls and the highest Success Value places first. An Automatic Success beats everything and an Automatic Failure is always last. Equal results are a tie. If a single winner is needed, the tied characters reroll under the same conditions until one wins.</p>\n<h2>Active vs passive</h2>\n<ol><li>The active side (the one acting) rolls first. On an Automatic Failure it simply fails, and the passive side doesn't roll.</li><li>Otherwise the passive side rolls. <strong>A tie goes to the passive side.</strong></li><li>An active Automatic Success wins unless the passive side also rolls an Automatic Success. If both do, the passive side wins.</li></ol>\n<h2>Common contests</h2>\n<table><thead><tr><th>Situation</th><th>Active</th><th>Passive</th></tr></thead><tbody><tr><td>Weapon attack</td><td>Accuracy</td><td>Evasion</td></tr><tr><td>Spell vs resistance</td><td>Spellcasting</td><td>Willpower</td></tr><tr><td>Finding hidden items</td><td>Search</td><td>Conceal</td></tr><tr><td>Finding tracks</td><td>Track</td><td>Conceal</td></tr><tr><td>Noticing hidden things</td><td>Notice**</td><td>Conceal*</td></tr><tr><td>Finding a trap</td><td>Search</td><td>Set Trap</td></tr><tr><td>Spotting a trap at the last moment</td><td>Spot Traps**</td><td>Set Trap*</td></tr><tr><td>Disarming a trap</td><td>Disable Device</td><td>Set Trap</td></tr><tr><td>Seeing through a disguise</td><td>Detect**</td><td>Disguise</td></tr><tr><td>Noticing that a disguise is in use</td><td>Notice**</td><td>Disguise*</td></tr><tr><td>Rooting out someone hiding</td><td>Search*</td><td>Hide</td></tr><tr><td>Sensing someone hiding</td><td>Danger Sense**</td><td>Hide</td></tr><tr><td>Sneaking past</td><td>Hide</td><td>Danger Sense**</td></tr><tr><td>Pickpocketing</td><td>Pickpocket</td><td>Danger Sense**</td></tr><tr><td>Tailing someone</td><td>Follow</td><td>Danger Sense**</td></tr></tbody></table>\n<p>\\<em>That side's Success Value counts as 4 higher. \\</em>\\*The GM calls for this check.</p>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "system": {},
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203829179,
+        "modifiedTime": 1793203829179,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!c4mM62urHZjD748u.BxdB7z1aIlI77hcZ"
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "contested-checks",
+      "chapter": "02-skill-checks",
+      "source": "Core Rulebook I",
+      "page": "98"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792910207892,
+    "modifiedTime": 1793203829177,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!c4mM62urHZjD748u"
+}

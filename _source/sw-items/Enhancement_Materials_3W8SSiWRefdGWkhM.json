@@ -1,0 +1,135 @@
+{
+  "_id": "3W8SSiWRefdGWkhM",
+  "name": "Enhancement Materials",
+  "type": "item",
+  "img": "assets/sw25-content/items/enhancement-materials.webp",
+  "folder": "lDcgWxzTVjuvEDl6",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Materials to enhance Abyssal Magic (Details below)</p><p><strong>Price:</strong> 200 - 3,200<br><strong>Class:</strong> Abyss Gazer<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Varies<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>Enhancement Materials, while mainly gained as Loot from Daemons, can also be purchased from the Adventurer's Guild by users of the Abyss Gazer Class. Prices are as follows.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 200,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Materials to enhance Abyssal Magic (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Varies",
+      "create": "Current"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "enhancement-materials",
+      "key": "other/class-specific-items/enhancement-materials",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "enhancement-materials",
+        "path": "assets/sw25-content/items/enhancement-materials.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/enhancement-materials",
+        "name": "Enhancement Materials",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "carried",
+        "classRestriction": "Abyss Gazer",
+        "rank": null,
+        "price": {
+          "raw": "200 - 3,200",
+          "value": 200,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Materials to enhance Abyssal Magic (Details below)",
+        "appearance": "Varies",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Current",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L582"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "enhancement-materials"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182297,
+    "modifiedTime": 1793722875392,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!3W8SSiWRefdGWkhM"
+}

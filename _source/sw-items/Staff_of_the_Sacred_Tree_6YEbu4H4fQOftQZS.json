@@ -1,0 +1,135 @@
+{
+  "_id": "6YEbu4H4fQOftQZS",
+  "name": "Staff of the Sacred Tree",
+  "type": "item",
+  "img": "assets/sw25-content/items/staff-of-the-sacred-tree.webp",
+  "folder": "Pgcret1y0F9Jb90Q",
+  "sort": 200,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Implement to cast Nature Magic (Details below)</p><p><strong>Price:</strong> 100 or staff price + 100<br><strong>Class:</strong> Druid<br><strong>Equip:</strong> equip:1H or as staff<br><strong>Appearance:</strong> Medium staff (or as weapon)<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H or as staff</td></tr></table><p>When performing Nature Magic, a Druid must use a Staff of the Sacred Tree.</p><p>This is treated as a \"Stance: 1H\" item. The basic price of the item is 100 gamels.</p><p>A weapon of category \"Staff\" can be modified to serve as a Staff of the Sacred Tree, and, when equipped or held, can be used to cast Nature Magic. This process can be performed on any staff. The cost for this process is also 100 gamels.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 100,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Implement to cast Nature Magic (Details below)",
+    "isMagicitem": false,
+    "info": {
+      "category": "Class-Specific Item",
+      "popularity": "0",
+      "shape": "Medium staff (or as weapon)",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "staff-of-the-sacred-tree",
+      "key": "other/class-specific-items/staff-of-the-sacred-tree",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "staff-of-the-sacred-tree",
+        "path": "assets/sw25-content/items/staff-of-the-sacred-tree.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/class-specific-items/staff-of-the-sacred-tree",
+        "name": "Staff of the Sacred Tree",
+        "category": "other",
+        "subcategory": "class-specific items",
+        "equipSlot": "equip:1H or as staff",
+        "classRestriction": "Druid",
+        "rank": null,
+        "price": {
+          "raw": "100 or staff price + 100",
+          "value": 100,
+          "notForSale": false,
+          "reputation": null
+        },
+        "magic": false,
+        "stats": {
+          "Stance": "1H or as staff"
+        },
+        "notes": "Implement to cast Nature Magic (Details below)",
+        "appearance": "Medium staff (or as weapon)",
+        "popularity": "0",
+        "itemClass": "Class-Specific Item",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/class-specific-items",
+        "sources": [
+          "other/class-specific-items#L3",
+          "other/class-specific-items#L563"
+        ],
+        "tableCaption": "Class-Specific Items",
+        "iconSlug": "staff-of-the-sacred-tree"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182296,
+    "modifiedTime": 1793722875391,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!6YEbu4H4fQOftQZS"
+}

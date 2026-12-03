@@ -1,0 +1,27 @@
+{
+  "_id": "JwSON07AFDCwxjEk",
+  "name": "Level 2",
+  "type": "Item",
+  "folder": "WBPRtjD70Bu5HmFY",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Magitech/Level 2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909083503,
+    "modifiedTime": 1792909083503,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!JwSON07AFDCwxjEk"
+}

@@ -1,0 +1,1295 @@
+{
+  "_id": "HwzYCpH4bad5lQm3",
+  "name": "Fairy Tamer",
+  "flags": {
+    "sw25-ce": {
+      "slug": "fairy-tamer",
+      "data": {
+        "slug": "fairy-tamer",
+        "name": "Fairy Tamer",
+        "type": "skill",
+        "category": "major",
+        "tier": "wizard",
+        "exptable": "A",
+        "source": "Wiki: Fairy Tamer (Major). CR II p. 94; CR III p. 114; ET p. 34; MA p. 135",
+        "restrictions": {
+          "weapon": "none",
+          "armor": "-4 Spellcasting for metal armor",
+          "shield": "none",
+          "other": "Must vocalize and carry Fairy Tamer's Gems of correct color/quality; Limited Move only when casting. Learns Sylvan. Lykants cannot cast in [Beast Form].",
+          "races_excluded": [
+            "runefolk"
+          ]
+        },
+        "classSkills": [
+          {
+            "check": "spellcasting",
+            "limit": [
+              "fairy"
+            ]
+          }
+        ],
+        "description": "Contracts with fairies. Casts any Basic spell, or spell matching their daily gem allotment, from the Fairy list of Fairy Tamer level or lower. Can summon Fairies (CR II p. 94).",
+        "rules": [
+          {
+            "key": "spell.armorPenalty",
+            "mode": "add",
+            "value": -4,
+            "level_min": 1,
+            "predicate": [
+              "armor.metal"
+            ],
+            "label": "-4 Spellcasting in metal armor"
+          }
+        ],
+        "autoFeats": [
+          {
+            "kind": "spell",
+            "ref": "calm",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "chaos-shot",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "fairy-wish",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "healing-water",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "purification",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "snare",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "tinder",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "wind-voice",
+            "level": 1
+          },
+          {
+            "kind": "spell",
+            "ref": "chaos-blast",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "distraction",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-bolt",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "stone-guard",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "water-screen",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "whisper-heal",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "wind-guard",
+            "level": 2
+          },
+          {
+            "kind": "spell",
+            "ref": "basic-healing",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "chaos-bomb",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "earth-hammer",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "flare",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "handle-fairy",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "ice-bolt",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "stun",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "windcutter",
+            "level": 3
+          },
+          {
+            "kind": "spell",
+            "ref": "chaos-smash",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "heat-metal",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "hovering",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "panic-run",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "pebble-shot",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "seabed-walk",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy-ii",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "virtual-toughness",
+            "level": 4
+          },
+          {
+            "kind": "spell",
+            "ref": "chaos-explosion",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "entrapment",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "fairy-support",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "flame-arrow",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "hard-water",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "mind-blank",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "nursing",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "silent-move",
+            "level": 5
+          },
+          {
+            "kind": "spell",
+            "ref": "advanced-healing",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "brave-heart",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-blast",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "mist-hide",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "secret-voice",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "stone-blast",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy-iii",
+            "level": 6
+          },
+          {
+            "kind": "spell",
+            "ref": "chill-rain",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "fairy-wish-ii",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "great-snare",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "incineration",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "life-support",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "mind-link",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "shoot-arrow",
+            "level": 7
+          },
+          {
+            "kind": "spell",
+            "ref": "extended-healing",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "flame-coat",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "missile-protection",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "shocking-wave",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "sink",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "stone-wall",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy-iv",
+            "level": 8
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-wall",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "gold-bridge",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "ice-wall",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "insanity",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "mitigate-fairy",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "sound-pocket",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "vital-force",
+            "level": 9
+          },
+          {
+            "kind": "spell",
+            "ref": "air-walking",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "firestorm",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "ice-coffin",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "masking",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "rich-heal",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy-v",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "tunnel",
+            "level": 10
+          },
+          {
+            "kind": "spell",
+            "ref": "avoid-fairy",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "down-burst",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "evil-dream",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-javelin",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "restore-health",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "ring-protection",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "water-edge",
+            "level": 11
+          },
+          {
+            "kind": "spell",
+            "ref": "crack",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "current",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-break",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "invisibility",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy-vi",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "total-sanity",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "windstorm",
+            "level": 12
+          },
+          {
+            "kind": "spell",
+            "ref": "flame-geyser",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "forget",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "giant-kick",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "ice-storm",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "neutralize",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "virtual-toughness-ii",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "whirlwind",
+            "level": 13
+          },
+          {
+            "kind": "spell",
+            "ref": "fire-mauler",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "freeze",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "great-capture",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "mindread",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "regeneration",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "summon-fairy-vii",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "twister",
+            "level": 14
+          },
+          {
+            "kind": "spell",
+            "ref": "earthquake",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "fairy-lord",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "fireport",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "maelstrom",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "mind-crush",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "tornado",
+            "level": 15
+          },
+          {
+            "kind": "spell",
+            "ref": "ultimate-healing",
+            "level": 15
+          }
+        ],
+        "todo": "Magic Power (Fairy) = Fairy Tamer level + INT mod and MP += 3 x Fairy Tamer level (sheet already does both; no rule). Spell list not yet filtered by selected systems / rank chart (data now in fairyContract).",
+        "exptableSource": "CR II p35/p94: Major Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor.",
+        "fairyContract": {
+          "systems": [
+            "earth",
+            "water-ice",
+            "fire",
+            "wind",
+            "light",
+            "dark"
+          ],
+          "selection": "choose one pattern each day at 6:00 a.m.; Basic Fairy Magic always usable up to class level regardless of pattern",
+          "patterns": {
+            "four": {
+              "systems": 4,
+              "minLevel": 1,
+              "typedRankLimit": "class level"
+            },
+            "three": {
+              "systems": 3,
+              "minLevel": 3,
+              "typedRankLimit": {
+                "3": 4,
+                "4": 5,
+                "5": 6,
+                "6": 8,
+                "7": 9,
+                "8": 10,
+                "9": 12,
+                "10": 13,
+                "11": 14,
+                "12": 15,
+                "13": 15,
+                "14": 15
+              },
+              "note": "lv15: no point (four is better)"
+            },
+            "all": {
+              "systems": 6,
+              "minLevel": 3,
+              "typedRankLimit": {
+                "3": 2,
+                "4": 3,
+                "5": 4,
+                "6": 4,
+                "7": 5,
+                "8": 6,
+                "9": 6,
+                "10": 7,
+                "11": 8,
+                "12": 8,
+                "13": 9,
+                "14": 10,
+                "15": 10
+              },
+              "specialRankLimit": {
+                "3": 1,
+                "4": 1,
+                "5": 1,
+                "6": 2,
+                "7": 2,
+                "8": 2,
+                "9": 3,
+                "10": 3,
+                "11": 3,
+                "12": 4,
+                "13": 4,
+                "14": 4,
+                "15": 5
+              },
+              "note": "only pattern that grants Special Fairy Magic"
+            }
+          },
+          "summonFairy": "only fairies of selected systems; olden (multi-type) fairies need all their types selected",
+          "gems": {
+            "rule": "one Fairy Tamer's Gem per selected system, equipped as Accessory: Any; gem must cover spell level; Gem Case holds 4, Ornate Jewelry holds 6; gem is exclusive to its owner",
+            "priceByLevel": {
+              "15": 400,
+              "1-2": 50,
+              "3-4": 100,
+              "5-6": 150,
+              "7-8": 200,
+              "9-10": 250,
+              "11-12": 300,
+              "13-14": 350
+            }
+          },
+          "armor": "metal armor: -4 to Spellcasting check",
+          "vocalization": "must speak (Sylvan)",
+          "freeArmsRequired": false,
+          "source": "CR II p94-96 (4-system rule, gems lv1-10); Magus Arts p135-137 (3/4/all-system patterns, Fairy Magic Rank Chart, gem prices to lv15, favourite gems)"
+        }
+      }
+    }
+  },
+  "type": "skill",
+  "img": "assets/icons/classes/_placeholder.webp",
+  "system": {
+    "description": "<p>Contracts with fairies. Casts any Basic spell, or spell matching their daily gem allotment, from the Fairy list of Fairy Tamer level or lower. Can summon Fairies (CR II p. 94).</p>",
+    "clickitem": "all",
+    "rules": [
+      {
+        "key": "spell.armorPenalty",
+        "mode": "add",
+        "value": -4,
+        "level_min": 1,
+        "predicate": [
+          "armor.metal"
+        ],
+        "label": "-4 Spellcasting in metal armor"
+      }
+    ],
+    "skilllevel": 1,
+    "skillexp": 0,
+    "exptable": "A",
+    "skilltype": "magicuserskill",
+    "skillmod": "0",
+    "skillbase": {
+      "dex": "",
+      "agi": "",
+      "str": "",
+      "vit": "",
+      "int": "",
+      "mnd": ""
+    },
+    "efallskmod": 0,
+    "autoFeats": [
+      {
+        "kind": "spell",
+        "ref": "calm",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "chaos-shot",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "fairy-wish",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "healing-water",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "purification",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "snare",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "tinder",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "wind-voice",
+        "level": 1
+      },
+      {
+        "kind": "spell",
+        "ref": "chaos-blast",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "distraction",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-bolt",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "stone-guard",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "water-screen",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "whisper-heal",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "wind-guard",
+        "level": 2
+      },
+      {
+        "kind": "spell",
+        "ref": "basic-healing",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "chaos-bomb",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "earth-hammer",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "flare",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "handle-fairy",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "ice-bolt",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "stun",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "windcutter",
+        "level": 3
+      },
+      {
+        "kind": "spell",
+        "ref": "chaos-smash",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "heat-metal",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "hovering",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "panic-run",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "pebble-shot",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "seabed-walk",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy-ii",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "virtual-toughness",
+        "level": 4
+      },
+      {
+        "kind": "spell",
+        "ref": "chaos-explosion",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "entrapment",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "fairy-support",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "flame-arrow",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "hard-water",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "mind-blank",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "nursing",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "silent-move",
+        "level": 5
+      },
+      {
+        "kind": "spell",
+        "ref": "advanced-healing",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "brave-heart",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-blast",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "mist-hide",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "secret-voice",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "stone-blast",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy-iii",
+        "level": 6
+      },
+      {
+        "kind": "spell",
+        "ref": "chill-rain",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "fairy-wish-ii",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "great-snare",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "incineration",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "life-support",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "mind-link",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "shoot-arrow",
+        "level": 7
+      },
+      {
+        "kind": "spell",
+        "ref": "extended-healing",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "flame-coat",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "missile-protection",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "shocking-wave",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "sink",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "stone-wall",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy-iv",
+        "level": 8
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-wall",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "gold-bridge",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "ice-wall",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "insanity",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "mitigate-fairy",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "sound-pocket",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "vital-force",
+        "level": 9
+      },
+      {
+        "kind": "spell",
+        "ref": "air-walking",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "firestorm",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "ice-coffin",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "masking",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "rich-heal",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy-v",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "tunnel",
+        "level": 10
+      },
+      {
+        "kind": "spell",
+        "ref": "avoid-fairy",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "down-burst",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "evil-dream",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-javelin",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "restore-health",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "ring-protection",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "water-edge",
+        "level": 11
+      },
+      {
+        "kind": "spell",
+        "ref": "crack",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "current",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-break",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "invisibility",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy-vi",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "total-sanity",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "windstorm",
+        "level": 12
+      },
+      {
+        "kind": "spell",
+        "ref": "flame-geyser",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "forget",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "giant-kick",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "ice-storm",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "neutralize",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "virtual-toughness-ii",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "whirlwind",
+        "level": 13
+      },
+      {
+        "kind": "spell",
+        "ref": "fire-mauler",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "freeze",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "great-capture",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "mindread",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "regeneration",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "summon-fairy-vii",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "twister",
+        "level": 14
+      },
+      {
+        "kind": "spell",
+        "ref": "earthquake",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "fairy-lord",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "fireport",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "maelstrom",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "mind-crush",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "tornado",
+        "level": 15
+      },
+      {
+        "kind": "spell",
+        "ref": "ultimate-healing",
+        "level": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": "b0jtwTNk6JSunOH3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906150393,
+    "modifiedTime": 1793203803750,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!HwzYCpH4bad5lQm3"
+}

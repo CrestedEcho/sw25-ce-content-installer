@@ -1,0 +1,135 @@
+{
+  "_id": "bnwBoB4vmKQ5rYlC",
+  "name": "Honeymoon Carpet: Moving",
+  "type": "item",
+  "img": "assets/sw25-content/items/honeymoon-carpet-moving.webp",
+  "folder": "m5H8QEtfX3ZaoatV",
+  "sort": 3600,
+  "system": {
+    "description": "<p><strong>Summary:</strong> Magic flying carpet that is difficult to control (Details below)</p><p><strong>Price:</strong> 20,000 (Not for Sale)<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A carpet of about 1m x 2m in area<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This is a magic carpet that can fly. When rolled up, it can be carried in baggage, and when spread out, it floats about 1 meter above the ground.</p><p>The carpet flies according to the instructions of the user in the Arcana language. It can fly with Minor Action. The user is considered to be riding (see CR III, p. 87). Getting on the carpet is the Major Action, and getting off is the Minor Action.</p><p>If a user is on this carpet, they must make a Full Move on their turn (this restriction does not apply if they get off the carpet before they move on their turn). The carpet can move only in a straight line in a specific direction with 60 movement speed. Also, it moves up or down in a random altitude range of ±20 meters (but not lower than 1 meter from the ground). If there is a structure in the middle of the carpet's path, it will collide with it. GMs should refer to the rules with \"Area: Breakthrough.\" However, the carpet can move even if its user is in melee.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "quantity": 1,
+    "qmax": "",
+    "qmin": "",
+    "type": "",
+    "price": 20000,
+    "checkbase": 0,
+    "ckpdbt": true,
+    "ckmdbt": true,
+    "ckcdbt": true,
+    "ckhrbt": true,
+    "ckmrbt": true,
+    "checkskill": "",
+    "checkabi": "",
+    "checkmod": 0,
+    "powerbase": 0,
+    "pwpdbt": true,
+    "pwmdbt": true,
+    "pwcdbt": true,
+    "pwhrbt": true,
+    "pwmrbt": true,
+    "powerskill": "",
+    "powerabi": "",
+    "powermod": 0,
+    "skilllist": "",
+    "usepower": false,
+    "usedice": false,
+    "formula": "2d6",
+    "customdice": false,
+    "customformula": "",
+    "powertable": [],
+    "power": 0,
+    "cvalue": 10,
+    "totalcvalue": null,
+    "showpowmod": false,
+    "halfpow": false,
+    "halfpowmod": "",
+    "lethaltech": "",
+    "criticalray": "",
+    "pharmtool": "",
+    "powup": "",
+    "applycheck": "-",
+    "applycheck1": "-",
+    "applycheck2": "-",
+    "applycheck3": "-",
+    "applypower": "on",
+    "autouseres": false,
+    "resuse": "",
+    "itemlist": "",
+    "resusequantity": 0,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "overview": "Magic flying carpet that is difficult to control (Details below)",
+    "isMagicitem": true,
+    "info": {
+      "category": "Adventure Tools",
+      "popularity": "10",
+      "shape": "A carpet of about 1m x 2m in area",
+      "create": "Ancient Magic Civilization"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "honeymoon-carpet-moving",
+      "key": "other/adventure-tools/honeymoon-carpet-moving",
+      "bundle": "items-v1",
+      "icon": {
+        "slug": "honeymoon-carpet-moving",
+        "path": "assets/sw25-content/items/honeymoon-carpet-moving.webp",
+        "fallback": "assets/sw25-content/items/_cat-other.webp"
+      },
+      "data": {
+        "id": "other/adventure-tools/honeymoon-carpet-moving",
+        "name": "Honeymoon Carpet: Moving",
+        "category": "other",
+        "subcategory": "adventure tools",
+        "equipSlot": "carried",
+        "classRestriction": "any",
+        "rank": null,
+        "price": {
+          "raw": "20,000 (Not for Sale)",
+          "value": 20000,
+          "notForSale": true,
+          "reputation": null
+        },
+        "magic": true,
+        "stats": {
+          "Stance": "-"
+        },
+        "notes": "Magic flying carpet that is difficult to control (Details below)",
+        "appearance": "A carpet of about 1m x 2m in area",
+        "popularity": "10",
+        "itemClass": "Adventure Tools",
+        "era": "Ancient Magic Civilization",
+        "innate": false,
+        "sourcePage": "other/adventure-tools",
+        "sources": [
+          "other/adventure-tools#L3",
+          "other/adventure-tools#L795"
+        ],
+        "tableCaption": "Adventure Tools",
+        "iconSlug": "honeymoon-carpet-moving"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.20",
+    "createdTime": 1793716182288,
+    "modifiedTime": 1793722875386,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bnwBoB4vmKQ5rYlC"
+}

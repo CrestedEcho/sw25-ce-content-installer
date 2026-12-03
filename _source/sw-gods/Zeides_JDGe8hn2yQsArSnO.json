@@ -1,0 +1,123 @@
+{
+  "_id": "JDGe8hn2yQsArSnO",
+  "name": "Zeides",
+  "flags": {
+    "sw25-ce": {
+      "slug": "zeides",
+      "rank": "major",
+      "data": {
+        "slug": "zeides",
+        "name": "Zeides",
+        "title": "Immortal Queen",
+        "rank": "major",
+        "sword": "second",
+        "domain": "Immortal Queen",
+        "holySymbol": "the twisted wheel, meaning infinity",
+        "alignmentRaceNotes": null,
+        "sayings": [
+          "Nothing is worth more than beauty.",
+          "Eat the life of the lowly and make it your own. Only then will they be of any value.",
+          "Death is the highest and the final form of beauty."
+        ],
+        "specialSpells": [
+          {
+            "level": 2,
+            "name": "Hide in a Shadow",
+            "slug": "hide-in-a-shadow",
+            "description": "Hide check +2, Evasion check +2 when more than two characters in same coordinates",
+            "ref": "divine-zeides/hide-in-a-shadow"
+          },
+          {
+            "level": 4,
+            "name": "Vampiric Weapon",
+            "slug": "vampiric-weapon",
+            "description": "The weapon deals curse type and regains HP dealt once",
+            "ref": "divine-zeides/vampiric-weapon"
+          },
+          {
+            "level": 7,
+            "name": "Sunshade",
+            "slug": "sunshade",
+            "description": "No longer subject to adverse effects from sunlight",
+            "ref": "divine-zeides/sunshade"
+          },
+          {
+            "level": 10,
+            "name": "Spirit Domination",
+            "slug": "spirit-domination",
+            "description": "Action checks +2 to help the caster, -2 against",
+            "ref": "divine-zeides/spirit-domination"
+          },
+          {
+            "level": 13,
+            "name": "Ultimate Being",
+            "slug": "ultimate-being",
+            "description": "Ignore all disadvantageous effects; Action checks +2",
+            "ref": "divine-zeides/ultimate-being"
+          }
+        ],
+        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p121 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
+        "todo": "Follower/race notes not extracted; see lore source."
+      }
+    }
+  },
+  "pages": [
+    {
+      "_id": "oUqA50tj9anJqElj",
+      "name": "Zeides",
+      "type": "text",
+      "text": {
+        "content": "<p>Immortal Queen. Immortal Queen. Holy symbol: the twisted wheel, meaning infinity</p><ul><li>Nothing is worth more than beauty.</li><li>Eat the life of the lowly and make it your own. Only then will they be of any value.</li><li>Death is the highest and the final form of beauty.</li></ul><p>Special spells: Lv2 Hide in a Shadow, Lv4 Vampiric Weapon, Lv7 Sunshade, Lv10 Spirit Domination, Lv13 Ultimate Being</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!JDGe8hn2yQsArSnO.oUqA50tj9anJqElj"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172016,
+    "modifiedTime": 1793203821904,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!JDGe8hn2yQsArSnO"
+}

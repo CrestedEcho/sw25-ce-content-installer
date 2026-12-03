@@ -1,0 +1,91 @@
+{
+  "_id": "715d1b77ad4197b2",
+  "name": "Soleil",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Soleils are a race mainly inhabiting the western Razeldawn continent, and consequently are very rare on the continent of Alframe. They are known for their large stature, well proportioned bodies, and strong muscles. Soleil individuals are generally positive, optimistic, and easy to get along with. According to their legends, Soleils are descended from the sun god Tidan. They were originally found in less civilized and savage areas, such as dense forests and archipelagic seas. After being swept away on fishing expeditions, they are believed to have spread to other parts of the world. Soleils are characterized by their ability to make their bodies glow and dazzle their enemies. They have a strong resistance to fatigue during the day and can regenerate their HP by basking in the sun. However, they tend to be sluggish and sleep quickly at night. Despite their high muscle strength, their mental and intellectual capacity is often poor. They tend to avoid wearing armor to show off their physique. They also have a cultural tradition of tattooing their bodies with sun designs. Soleilian is an unusual language in that it is primarily communicated through gestures, poses, and hand signs. While it is possible to speak without vocalization, voice is generally used to express subtleties during conversation. On the other hand, it is not possible to communicate in Soleilian when the speaker is unable to move. This means that only a few words can be exchanged if a person is partially restrained. There are no written forms of Soleilian. Soleil individuals reach adulthood at 15 years of age and have a lifespan of about 300 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 1d, B 2d, C 1d+6, D 2d, E 1d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Soleil can speak, read and write Trade Common, and communicate in Soleilian.<br><strong>Restricted classes:</strong> None.</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.1b1c01f96deb7d3e]{Radiant Physique}, @UUID[Compendium.world.sw-races.Item.9ba0348ac06d50a6]{Photosynthesis}, @UUID[Compendium.world.sw-races.Item.0389cd8c997d15c9]{Child of the Sun}, @UUID[Compendium.world.sw-races.Item.d0d0dfdb7e1a2e8f]{Radiant Physique (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.40eb44339a7b5dc3]{Radiant Physique (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: OPB, p. 33; AR p. 30</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "OPB, p. 33; AR p. 30",
+    "dice": {
+      "dex": "1d",
+      "agi": "2d",
+      "str": "1d+6",
+      "vit": "2d",
+      "int": "1d",
+      "mnd": "2d"
+    },
+    "languages": "Soleil can speak, read and write Trade Common, and communicate in Soleilian.",
+    "restricted": "None.",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.1b1c01f96deb7d3e",
+        "name": "Radiant Physique",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.9ba0348ac06d50a6",
+        "name": "Photosynthesis",
+        "level": 1
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.0389cd8c997d15c9",
+        "name": "Child of the Sun",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.d0d0dfdb7e1a2e8f",
+        "name": "Radiant Physique (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.40eb44339a7b5dc3",
+        "name": "Radiant Physique (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Soleils are a race mainly inhabiting the western Razeldawn continent, and consequently are very rare on the continent of Alframe. They are known for their large stature, well proportioned bodies, and strong muscles. Soleil individuals are generally positive, optimistic, and easy to get along with. According to their legends, Soleils are descended from the sun god Tidan. They were originally found in less civilized and savage areas, such as dense forests and archipelagic seas. After being swept away on fishing expeditions, they are believed to have spread to other parts of the world. Soleils are characterized by their ability to make their bodies glow and dazzle their enemies. They have a strong resistance to fatigue during the day and can regenerate their HP by basking in the sun. However, they tend to be sluggish and sleep quickly at night. Despite their high muscle strength, their mental and intellectual capacity is often poor. They tend to avoid wearing armor to show off their physique. They also have a cultural tradition of tattooing their bodies with sun designs. Soleilian is an unusual language in that it is primarily communicated through gestures, poses, and hand signs. While it is possible to speak without vocalization, voice is generally used to express subtleties during conversation. On the other hand, it is not possible to communicate in Soleilian when the speaker is unable to move. This means that only a few words can be exchanged if a person is partially restrained. There are no written forms of Soleilian. Soleil individuals reach adulthood at 15 years of age and have a lifespan of about 300 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/soleil-m.webp",
+      "female": "assets/sw25-content/races/soleil-f.webp",
+      "f": "assets/sw25-content/races/soleil-f.webp",
+      "m": "assets/sw25-content/races/soleil-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "soleil",
+      "key": "races-v1/soleil",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "soleil",
+        "kind": "race",
+        "baseRace": "soleil",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886395,
+    "modifiedTime": 1794806364822,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!715d1b77ad4197b2"
+}

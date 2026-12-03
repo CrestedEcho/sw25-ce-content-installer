@@ -1,0 +1,81 @@
+{
+  "_id": "256ef1373d07fa83",
+  "name": "Human",
+  "type": "race",
+  "img": "icons/svg/mystery-man.svg",
+  "sort": 300,
+  "system": {
+    "description": "<p>Humans are the most abundant Humanoid race on Raxia, with the largest number of adventurers. They look just like Humans in the real world. They are adept at all classes and have the power to shape their own destiny. Humans are considered adults at age 15 and have a lifespan of approximately 100 years.</p><p class=\"sw-facts\"><strong>Creation dice:</strong> A 2d, B 2d, C 2d, D 2d, E 2d, F 2d (the player rolls each score)<br><strong>Starting languages:</strong> Humans can speak, read, and write Trade Common and one Regional Dialect.<br><strong>Restricted classes:</strong> None</p><p><strong>Racial abilities:</strong> @UUID[Compendium.world.sw-races.Item.258c9230db3fda7c]{Sword&#x27;s Grace/Change Fate}, @UUID[Compendium.world.sw-races.Item.c5c21d7e484ace32]{Sword&#x27;s Grace/Change Fate (Lv6)} (Lv6), @UUID[Compendium.world.sw-races.Item.f67a296cbd70b12a]{Sword&#x27;s Grace/Change Fate (Lv11)} (Lv11)</p><p><em>Abilities are added as linked cards. Their effects remain description-only, as in the pilot.</em></p><p><small>Source: CR I, p. 63; CR II, p. 262</small></p>",
+    "clickitem": "all",
+    "rules": [],
+    "source": "CR I, p. 63; CR II, p. 262",
+    "dice": {
+      "dex": "2d",
+      "agi": "2d",
+      "str": "2d",
+      "vit": "2d",
+      "int": "2d",
+      "mnd": "2d"
+    },
+    "languages": "Humans can speak, read, and write Trade Common and one Regional Dialect.",
+    "restricted": "None",
+    "abilities": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.258c9230db3fda7c",
+        "name": "Sword's Grace/Change Fate",
+        "level": 1
+      }
+    ],
+    "enhanced": [
+      {
+        "uuid": "Compendium.world.sw-races.Item.c5c21d7e484ace32",
+        "name": "Sword's Grace/Change Fate (Lv6)",
+        "level": 6
+      },
+      {
+        "uuid": "Compendium.world.sw-races.Item.f67a296cbd70b12a",
+        "name": "Sword's Grace/Change Fate (Lv11)",
+        "level": 11
+      }
+    ],
+    "appearance": "<p>Humans are the most abundant Humanoid race on Raxia, with the largest number of adventurers. They look just like Humans in the real world. They are adept at all classes and have the power to shape their own destiny. Humans are considered adults at age 15 and have a lifespan of approximately 100 years.</p>",
+    "portraits": {
+      "male": "assets/sw25-content/races/human-m.webp",
+      "female": "assets/sw25-content/races/human-f.webp",
+      "f": "assets/sw25-content/races/human-f.webp",
+      "m": "assets/sw25-content/races/human-m.webp"
+    },
+    "isEdit": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "WvqKIaey0omQcbSe": 3
+  },
+  "flags": {
+    "sw25-ce": {
+      "slug": "human",
+      "key": "races-v1/human",
+      "bundle": "races-v1",
+      "data": {
+        "slug": "human",
+        "kind": "race",
+        "baseRace": "human",
+        "variant": ""
+      }
+    }
+  },
+  "folder": "766677aa8f5d7936",
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.26-release",
+    "createdTime": 1794012886392,
+    "modifiedTime": 1794013809376,
+    "lastModifiedBy": "WvqKIaey0omQcbSe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!256ef1373d07fa83"
+}

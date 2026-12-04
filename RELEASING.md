@@ -93,7 +93,16 @@ Or a public listing at `https://foundryvtt.com/packages/sw25-compendium` once su
   nothing until it is enabled in *Manage Modules*.
 - Enabling writes the flag immediately, but the module's code and packs are only read on the
   next **world reload**. "Enabled" ≠ "loaded".
+- After changing the pack set, verify the registry rather than the folder on disk:
+  `game.packs.filter(p => p.metadata.packageName === "sw25-compendium").length` should equal the
+  number of packs in `module.json`, and no registered pack should report an index size of 0.
 - Compendium packs must declare `system` whenever their type is Actor, Item or Adventure.
+- **A module's pack list is read at Setup, not at world load.** Ship a release that adds,
+  removes or renames a pack and a world that is already running keeps advertising the old
+  list: a removed pack opens as an empty sidebar entry, and Foundry quietly creates an empty
+  LevelDB directory for it (5.5 KB of `CURRENT`, `LOCK`, `LOG`). Nothing is corrupt — the
+  registry is simply stale. Returning to Setup and launching again re-reads every
+  `module.json`; only then do the new packs appear and the ghost ones vanish.
 - Module JavaScript only runs in the game view — never on Setup or Join screens.
 
 ## 8. Class technique grants

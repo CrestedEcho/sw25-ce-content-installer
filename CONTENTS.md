@@ -1,9 +1,9 @@
 # Module contents
 
-`sw25-compendium` version **0.1.2** — Sword World 2.5 Compendium
+`sw25-compendium` version **0.1.3** — Sword World 2.5 Compendium
 Foundry 14+, requires system `sw25-ce`.
 
-**17 packs · 4322 entries · 631 in-pack folders**
+**17 packs · 4322 entries · 629 in-pack folders**
 
 | Pack | id | Type | Entries | Contents | Folders |
 |---|---|---|---:|---|---:|
@@ -21,7 +21,7 @@ Foundry 14+, requires system `sw25-ce`.
 | Items & Equipment | `sw-items` | Item | 875 | 274 misc items, 301 weapons, 167 accessories, 74 armour & shields, 54 consumables, 5 resources (Mako stones, charge crystal) | 125 |
 | Monster Loot | `sw-monster-loot` | Item | 799 | 799 misc items | 2 |
 | Resources | `sw-resources` | Item | 61 | 61 resources | 9 |
-| Monsters | `sw-monsters` | Actor | 892 | 892 monsters | 184 |
+| Monsters | `sw-monsters` | Actor | 892 | 892 monsters | 182 |
 | Gods | `sw-gods` | JournalEntry | 30 | 30 journal entries | 3 |
 | Rules Reference | `sw25-rules` | JournalEntry | 54 | 54 journal entries | 6 |
 

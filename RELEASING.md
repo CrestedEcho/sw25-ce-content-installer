@@ -15,6 +15,7 @@ Everything here was verified against Foundry **14.360** and system **sw25-ce 3.0
 ```bash
 npm i -g @foundryvtt/foundryvtt-cli     # provides `fvtt`
 tools/build.sh                          # _source/*.json -> packs/<pack> (LevelDB)
+tools/sort-folders.py --apply            # renumber folder order inside every pack
 tools/install.sh                        # rsync into <Data>/modules/sw25-compendium
 ```
 

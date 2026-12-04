@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces damage from a specific type by 3 points</p><p>Draws a protective circle: those inside take -3 damage from one chosen element (wind, fire, water/ice, lightning, or energy). It cannot be resisted.</p>",
     "clickitem": "all",

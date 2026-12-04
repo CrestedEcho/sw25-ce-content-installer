@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Returns summoned Daemon to Abyss Gate and summons a new one</p><p>Returns the caster's summoned Daemon to their Abyss Gate and immediately summons a new one there without a Banish Tribute. The caster must be at their own Gate. It cannot be resisted.</p>",
     "clickitem": "all",

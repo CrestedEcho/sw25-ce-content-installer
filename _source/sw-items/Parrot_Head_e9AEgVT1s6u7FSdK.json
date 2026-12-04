@@ -2,7 +2,7 @@
   "_id": "e9AEgVT1s6u7FSdK",
   "name": "Parrot Head",
   "type": "weapon",
-  "img": "assets/sw25-content/items/parrot-head.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/parrot-head.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 2600,
   "system": {

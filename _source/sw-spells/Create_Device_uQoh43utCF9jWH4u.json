@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a Magical Implement</p><p>Conjures a permanent Magical Implement in the caster's hand, any shape smaller than a two-handed weapon; it cannot serve as a melee weapon. Needs no implement to cast. Lasts Permanent.</p>",
     "clickitem": "all",

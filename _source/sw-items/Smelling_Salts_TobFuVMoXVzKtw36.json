@@ -2,7 +2,7 @@
   "_id": "TobFuVMoXVzKtw36",
   "name": "Smelling Salts",
   "type": "consumable",
-  "img": "assets/sw25-content/items/smelling-salts.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/smelling-salts.webp",
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 100,
   "system": {

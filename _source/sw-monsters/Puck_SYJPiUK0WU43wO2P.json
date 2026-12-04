@@ -2,13 +2,13 @@
   "_id": "SYJPiUK0WU43wO2P",
   "name": "Puck",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/puck-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/puck-portrait.webp",
   "prototypeToken": {
     "name": "Puck",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/puck-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/puck-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

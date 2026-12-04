@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Chains target to the ground with countless earthen arms</p><p>Countless earthen arms pin the target: movement 0, no Major Actions except trying to escape, and automatic failure on Evasion checks. Lasts 3 minutes (18 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

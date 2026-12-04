@@ -313,7 +313,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Caster of Spiritualism Magic: supportive effects and control of constructs. Casts any Spiritualism spell of Conjurer level or lower; can summon Golems and Undead (CR II p. 87).</p>",
     "clickitem": "all",

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heal target's wounds with Power 10</p><p>Heals Power 10 + Magic Power damage. Does not affect Constructs or Magitech. If the target is Undead, deals Power 10 + Magic Power damage instead.</p>",
     "clickitem": "all",

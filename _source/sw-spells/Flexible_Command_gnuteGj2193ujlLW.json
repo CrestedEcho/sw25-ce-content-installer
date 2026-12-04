@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Maneuver may be used up to 2 times for the duration of the effect</p><p>Provide clear instructions to the Tactician.\n\nIf the target uses a Maneuver of the Tactician class while this spell is in effect, the target may use another Maneuver in the same turn, ignoring any original limitations. The second Maneuver may be the same or different. To use each Maneuver, the target must still consume the required Edge.</p>",
     "clickitem": "all",

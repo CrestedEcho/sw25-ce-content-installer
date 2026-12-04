@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Disguises the caster instantly, appearing to be another person</p><p>The caster takes on the face and build of a known Humanoid or Barbarous individual, indistinguishable at a glance; observers may try to see through it. Lasts 1 hour.</p>",
     "clickitem": "all",

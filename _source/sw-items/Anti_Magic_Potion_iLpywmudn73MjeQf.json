@@ -2,7 +2,7 @@
   "_id": "iLpywmudn73MjeQf",
   "name": "Anti-Magic Potion",
   "type": "consumable",
-  "img": "assets/sw25-content/items/anti-magic-potion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/anti-magic-potion.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 1400,
   "system": {

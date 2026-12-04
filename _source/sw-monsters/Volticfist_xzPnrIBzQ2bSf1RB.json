@@ -2,13 +2,13 @@
   "_id": "xzPnrIBzQ2bSf1RB",
   "name": "Volticfist",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/volticfist-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/volticfist-portrait.webp",
   "prototypeToken": {
     "name": "Volticfist",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/volticfist-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/volticfist-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

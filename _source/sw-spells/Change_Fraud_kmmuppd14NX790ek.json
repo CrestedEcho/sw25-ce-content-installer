@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target will not notice price over/under by less than 5%</p><p>Gain is achieved by distracting the target or temporarily diluting the target's interest in money.\n\nTarget will not notice an error of a fractional amount less than 5% (1/20) of the total amount when conducting money transactions such as trading for the duration of this spell.\n\nExceptionally, this spell does not require vocalization to be cast. Also, if the target fails to resist this spell, it is unaware that this spell has been cast.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Blocks the target's use of mana</p><p>Targets who fail to resist can't spend more than 10 MP per turn by any means. Lasts 1 minute (6 rounds).</p>",
     "clickitem": "all",

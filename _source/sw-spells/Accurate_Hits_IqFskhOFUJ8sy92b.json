@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion check +2 after successful Accuracy check against enemy</p><p>The caster is able to feed on the results of eliminating their enemies.\n\nIf the caster makes an Accuracy check against an enemy character with a Melee Attack or Ranged Attack and succeeds, they can add a +2 bonus to the Success Value of their Evasion check for the duration of the effect.\n\nThis effect can only be used once, but the caster can select which Evasion check to apply it to.</p>",
     "clickitem": "all",

@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/multi-action.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/multi-action.webp",
   "system": {
     "description": "<p>Melee attack and cast a spell in one Major Action</p><p>Once, in a single Major Action, make a melee attack and then cast a spell, or cast then attack. Extra declarations can't stack more Multi-Actions. Casting conditions still apply and you may only make a Limited Move.</p>",
     "clickitem": "all",

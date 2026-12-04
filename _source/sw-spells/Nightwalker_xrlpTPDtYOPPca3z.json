@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Enables the target to see in the dark</p><p>The target gains the Darkvision ability. This allows them to see in darkness as if it was sunlight.</p>",
     "clickitem": "all",

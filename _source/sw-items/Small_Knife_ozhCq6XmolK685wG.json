@@ -2,7 +2,7 @@
   "_id": "ozhCq6XmolK685wG",
   "name": "Small Knife",
   "type": "item",
-  "img": "assets/sw25-content/items/small-knife.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/small-knife.webp",
   "folder": "KzxWqPe2n14fLk22",
   "sort": 700,
   "system": {

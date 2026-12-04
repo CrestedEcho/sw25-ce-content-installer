@@ -2,7 +2,7 @@
   "_id": "q1tyUY9mu9kH0hnL",
   "name": "Tiny Armor",
   "type": "item",
-  "img": "assets/sw25-content/items/tiny-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tiny-armor.webp",
   "folder": "HVQ6zIYh1S6TPfNe",
   "sort": 100,
   "system": {

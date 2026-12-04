@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Erects a stone wall</p><p>Raises a stone wall up to 50cm thick, 3m tall, and 10m long that blocks sight, movement, and Shot/Line spells and skills. Lasts 3 minutes (18 rounds).</p>",
     "clickitem": "all",

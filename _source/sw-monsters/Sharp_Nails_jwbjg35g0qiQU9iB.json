@@ -2,13 +2,13 @@
   "_id": "jwbjg35g0qiQU9iB",
   "name": "Sharp Nails",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/sharp-nails-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sharp-nails-portrait.webp",
   "prototypeToken": {
     "name": "Sharp Nails",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/sharp-nails-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sharp-nails-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

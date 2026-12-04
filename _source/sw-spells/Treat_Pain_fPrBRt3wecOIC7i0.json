@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>-5 Poison-, Disease-, and Curse-type damage</p><p>Reduces pain from unwanted effects.\n\nIf the target is damaged by Poison-, Disease-, or Curse-type damage while this spell is in effect, the damage is reduced by 5 points.</p>",
     "clickitem": "all",

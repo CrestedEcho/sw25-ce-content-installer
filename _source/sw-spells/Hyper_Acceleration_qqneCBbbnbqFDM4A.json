@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Dexterity +12, Agility +12</p><p>The Divine Hand itself descends, accelerating all movement.\n\nAll characters within the area have their Dexterity and Agility increased by 12 points during the spell duration. Movement and other parameters which are based on those attributes or their Modifiers will also change.</p>",
     "clickitem": "all",

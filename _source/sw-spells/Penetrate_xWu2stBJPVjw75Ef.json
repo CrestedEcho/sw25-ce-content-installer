@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Monster Knowledge check +2</p><p>Caster receives a holy premonition to find a monster's weak points.\n\nThis spell can be cast during the Combat Preparation phase before combat begins. The caster gains a +2 bonus to their Monster Knowledge check immediately following the check. If multiple Monster Knowledge checks are required, the caster must select one of them before performing the check and only apply this effect to it.</p>",
     "clickitem": "all",

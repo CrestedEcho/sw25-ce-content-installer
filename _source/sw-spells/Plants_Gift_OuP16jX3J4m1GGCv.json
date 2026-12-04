@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Give the target a magic-related Combat Feat</p><p>Grants the Abyss Tree's Magic Aptitude: the target temporarily gains one feat such as Targeting, Magic Convergence, Magic Control, Hawk Eye, or a Metamagic. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

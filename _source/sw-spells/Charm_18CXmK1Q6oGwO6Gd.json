@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Entices the target, causing them to be less vigilant</p><p>The target becomes less wary of the caster, even if initially hostile. The target will treat the caster as a close friend, trying not to hinder them as much as possible and trusting what the caster says. However, the target will not trust any actions or behaviors actively detrimental to their health.\n\nThis effect immediately ends if the caster is actively hostile toward the target. For the next 6 hours, the target gains a +4 bonus to Willpower against this spell.</p>",
     "clickitem": "all",

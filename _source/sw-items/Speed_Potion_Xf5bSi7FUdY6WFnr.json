@@ -2,7 +2,7 @@
   "_id": "Xf5bSi7FUdY6WFnr",
   "name": "Speed Potion",
   "type": "consumable",
-  "img": "assets/sw25-content/items/speed-potion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/speed-potion.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 1300,
   "system": {

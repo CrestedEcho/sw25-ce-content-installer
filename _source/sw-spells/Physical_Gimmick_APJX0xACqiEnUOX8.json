@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Magically repair missing body parts</p><p>Creates a working replacement organ (eye, ear, etc.); the body takes a week to adjust, with -2 to checks using it meanwhile. Lasts Permanent. The target may choose not to resist.</p>",
     "clickitem": "all",

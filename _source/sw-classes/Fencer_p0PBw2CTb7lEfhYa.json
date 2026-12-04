@@ -60,7 +60,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Although inferior to Fighters and Grapplers in raw offense and defense, the Fencer comes with varied attacks and the potential to unleash incredible one-hit damage. The Fencer's Strength Score is halved (rounding up) to determine which Minimum Strength requirements they meet when equipping weapons, armors, and shields, but Fencers benefit from an increased chance of critical damage with any weapon they wield.</p>",
     "clickitem": "all",

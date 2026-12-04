@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Return the target's mental state to normal</p><p>Removes all Psychic-type effects from the target, with a contested check for each. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

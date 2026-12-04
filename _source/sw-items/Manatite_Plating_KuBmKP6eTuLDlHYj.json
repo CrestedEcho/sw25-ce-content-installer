@@ -2,7 +2,7 @@
   "_id": "KuBmKP6eTuLDlHYj",
   "name": "Manatite Plating",
   "type": "item",
-  "img": "assets/sw25-content/items/manatite-plating.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/manatite-plating.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 2100,
   "system": {

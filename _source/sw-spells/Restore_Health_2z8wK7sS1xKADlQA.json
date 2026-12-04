@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals poison and disease</p><p>Light fairy magic that removes all Poison and Disease effects without contested checks. No effect on Constructs, Magitech, or Undead. The target may choose not to resist.</p>",
     "clickitem": "all",

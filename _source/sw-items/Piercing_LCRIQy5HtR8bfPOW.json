@@ -2,7 +2,7 @@
   "_id": "LCRIQy5HtR8bfPOW",
   "name": "Piercing",
   "type": "accessory",
-  "img": "assets/sw25-content/items/piercing.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/piercing.webp",
   "folder": "UARRUthk1HbYiLxL",
   "sort": 500,
   "system": {

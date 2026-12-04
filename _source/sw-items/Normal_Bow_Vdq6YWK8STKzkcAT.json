@@ -2,7 +2,7 @@
   "_id": "Vdq6YWK8STKzkcAT",
   "name": "Normal Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bow.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 500,
   "system": {

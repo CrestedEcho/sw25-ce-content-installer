@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a barrier to protect from the special effects</p><p>The magisphere becomes a barrier: the next Resistance: Can't spell or skill aimed at the caster has no effect, and the magisphere is destroyed. Lasts 3 minutes (18 rounds).</p>",
     "clickitem": "all",

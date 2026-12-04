@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a Daemon's Seed</p><p>Over one hour, creates a Daemon's Seed that can turn Humanoids or Barbarous into a Daemon Seminarium. Once per day.</p>",
     "clickitem": "all",

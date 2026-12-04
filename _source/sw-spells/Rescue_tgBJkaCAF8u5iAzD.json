@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Know the target's health, and save them from dire situations</p><p>The caster always knows the target's HP and, with consent, can summon the target to their side as a Minor Action. Lasts 1 Day. The target may choose not to resist.</p>",
     "clickitem": "all",

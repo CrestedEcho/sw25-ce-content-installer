@@ -2,13 +2,13 @@
   "_id": "011XqWQRIeA9iKC1",
   "name": "Talos Juggernaut",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/talos-juggernaut-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/talos-juggernaut-portrait.webp",
   "prototypeToken": {
     "name": "Talos Juggernaut",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/talos-juggernaut-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/talos-juggernaut-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

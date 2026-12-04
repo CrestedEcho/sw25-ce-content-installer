@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Captures motion video and plays back 3D holograms</p><p>The magisphere records everything in the caster's sight as a 3D hologram (up to 1 hour stored); recasting on it plays recordings back. Lasts 3 minutes. It cannot be resisted.</p>",
     "clickitem": "all",

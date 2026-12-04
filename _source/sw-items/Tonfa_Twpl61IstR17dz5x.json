@@ -2,7 +2,7 @@
   "_id": "Twpl61IstR17dz5x",
   "name": "Tonfa",
   "type": "weapon",
-  "img": "assets/sw25-content/items/tonfa.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tonfa.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 500,
   "system": {

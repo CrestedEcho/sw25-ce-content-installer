@@ -2,13 +2,13 @@
   "_id": "rOibgWjd2ZwkSpHP",
   "name": "Diablo Captain (Human Form) (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/diablo-captain-human-form-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/diablo-captain-human-form-portrait-f.webp",
   "prototypeToken": {
     "name": "Diablo Captain (Human Form) (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/diablo-captain-human-form-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/diablo-captain-human-form-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a non-lethal bomb that emits an intense flash</p><p>A non-lethal flash forces those relying on normal senses or mechanical perception to pass Willpower or be blinded. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

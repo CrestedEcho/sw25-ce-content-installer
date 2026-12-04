@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Spellcasting and Performance checks -4</p><p>Noisy Rattlesnake's Spirit makes a racket: -4 to Spellcasting and Performance checks in the area for those who can hear. It cannot be resisted.</p>",
     "clickitem": "all",

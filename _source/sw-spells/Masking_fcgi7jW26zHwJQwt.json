@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Hides target</p><p>Hides the target from perception as if everyone else were under Mind Blank toward it; each newly encountered character gets a Willpower check against the original casting. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

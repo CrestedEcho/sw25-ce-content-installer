@@ -2,13 +2,13 @@
   "_id": "HUjl67cbh5sbeE35",
   "name": "Adapsia",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/adapsia-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/adapsia-portrait.webp",
   "prototypeToken": {
     "name": "Adapsia",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/adapsia-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/adapsia-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

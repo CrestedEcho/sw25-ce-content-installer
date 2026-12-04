@@ -2,7 +2,7 @@
   "_id": "KC2yu47z7bIS6aeW",
   "name": "Dream Tail",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-tail.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-tail.webp",
   "folder": "akpJKBprvMGZalRk",
   "sort": 200,
   "system": {

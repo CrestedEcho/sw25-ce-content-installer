@@ -2,7 +2,7 @@
   "_id": "zYt7CgaudeT3fSgS",
   "name": "Underwater Bullet",
   "type": "resource",
-  "img": "assets/sw25-content/items/bullet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bullet.webp",
   "folder": "AX7Zfbq78jLyaIYK",
   "sort": 600000,
   "system": {

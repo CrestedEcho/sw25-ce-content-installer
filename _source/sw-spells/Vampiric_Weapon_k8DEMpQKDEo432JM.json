@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The weapon deals curse type and regains HP dealt once</p><p>When the target makes a melee attack, the weapon used is treated as a curse-type magic weapon that deals physical damage. Additionally, if the target deals physical damage to another character with the weapon during the effect's duration, the target can regain HP equal to the amount of damage dealt.</p>",
     "clickitem": "all",

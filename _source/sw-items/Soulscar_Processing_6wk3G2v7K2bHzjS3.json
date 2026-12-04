@@ -2,7 +2,7 @@
   "_id": "6wk3G2v7K2bHzjS3",
   "name": "Soulscar Processing",
   "type": "item",
-  "img": "assets/sw25-content/items/soulscar-processing.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/soulscar-processing.webp",
   "folder": "kAMyFWSWddqv4EgO",
   "sort": 500,
   "system": {

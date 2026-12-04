@@ -2,7 +2,7 @@
   "_id": "uEBu5j1SsPYlen7W",
   "name": "Rescue Grass",
   "type": "consumable",
-  "img": "assets/sw25-content/items/rescue-grass.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rescue-grass.webp",
   "folder": "bKEhTtm5G1GVi5cN",
   "sort": 300,
   "system": {

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Infuses a bullet with Power 20 and area effect; 2H gun only</p><p>A spread shot from a two-handed gun hitting a 3m-radius area (up to 5) at 10m for Power 20 + Magic Power magic damage. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

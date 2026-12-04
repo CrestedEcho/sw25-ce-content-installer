@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Senses hostility towards the caster</p><p>Reveals whether the target bears the caster ill will, not their thoughts; the target feels a brief dizziness. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

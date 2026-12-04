@@ -2,7 +2,7 @@
   "_id": "50GUOxefsCq5hKH0",
   "name": "Surveyor's Wand",
   "type": "item",
-  "img": "assets/sw25-content/items/surveyors-wand.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/surveyors-wand.webp",
   "folder": "HJ98m9yG2B0O7n4b",
   "sort": 300,
   "system": {

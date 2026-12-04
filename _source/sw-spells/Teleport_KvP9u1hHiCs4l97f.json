@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Instantly moves the target to a location of the caster's choice</p><p>Moves the target (up to 1m radius, 2m tall) to a place the caster has been or a visible spot within 1km. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (18-24 + Magic Power) physical damage</p><p>Huge Marsavra's Spirit crushes everything around the caster; roll 2d on the spell's table for physical damage. A successful Fortitude check avoids it. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

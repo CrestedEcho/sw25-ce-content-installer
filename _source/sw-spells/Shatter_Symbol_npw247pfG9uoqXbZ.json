@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Destroy holy symbol to recover 30 HP</p><p>Destroys the caster's holy symbol to recover HP.\n\nRestores 30 HP to characters in the target area. This spell does not affect Undead, Magitech, or Constructs.\n\nThe holy symbol spent for this spell cannot be repaired, and the caster cannot use Divine Magic for 1d days afterward, even if a new holy symbol is acquired.</p>",
     "clickitem": "all",

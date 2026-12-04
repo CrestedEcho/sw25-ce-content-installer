@@ -2,7 +2,7 @@
   "_id": "afyc3578UApO2Arc",
   "name": "Material Card (Black, B-Rank)",
   "type": "resource",
-  "img": "assets/sw25-content/items/material-card.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/material-card.webp",
   "folder": "xi2AemhDRdzaeMb4",
   "sort": 200000,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Determines the authenticity of a coin</p><p>This spell targets a single bundle of gamel coins containing 1,000 gamels or less.\n\nThe spell correctly identifies the number of legal gamel coins within the target coinage, whether gold or silver. It can also determine the authenticity of the coins, including the mixing ratio of metals, differences in minting techniques and designs, and more.\n\nWhen the caster performs this spell on a certain amount of gamel coins, they will know how many of them are genuine gamel coins. It is also possible to distinguish between real and fake coins.</p>",
     "clickitem": "all",

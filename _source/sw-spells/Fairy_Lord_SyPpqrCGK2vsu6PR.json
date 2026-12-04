@@ -42,7 +42,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Calls and uses a level 17 Fairy Lord</p><p>Works like Summon Fairy but calls a level 17 fairy for just 1 round, using a mako stone holding at least 10 MP. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

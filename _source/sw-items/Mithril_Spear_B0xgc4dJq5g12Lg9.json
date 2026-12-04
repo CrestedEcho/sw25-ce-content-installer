@@ -2,7 +2,7 @@
   "_id": "B0xgc4dJq5g12Lg9",
   "name": "Mithril Spear",
   "type": "weapon",
-  "img": "assets/sw25-content/items/spear.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/spear.webp",
   "folder": "ttaLwBE7rUheKQmZ",
   "sort": 400,
   "system": {

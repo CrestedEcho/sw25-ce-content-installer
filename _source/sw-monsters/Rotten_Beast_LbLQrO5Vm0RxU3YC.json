@@ -2,13 +2,13 @@
   "_id": "LbLQrO5Vm0RxU3YC",
   "name": "Rotten Beast",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/rotten-beast-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rotten-beast-portrait.webp",
   "prototypeToken": {
     "name": "Rotten Beast",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/rotten-beast-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rotten-beast-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,7 +2,7 @@
   "_id": "SFsigjaggeB02fOM",
   "name": "Fairy Drop",
   "type": "item",
-  "img": "assets/sw25-content/items/fairy-drop.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fairy-drop.webp",
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 400,
   "system": {

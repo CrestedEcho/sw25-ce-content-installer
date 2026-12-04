@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Roll for any skill check 8 instead of 2d</p><p>This spell predicts the near future. For the duration of the spell, the caster can choose to use a fixed roll of 4 and 4 (for a total of 8) instead of rolling 2d for any check they perform.</p>",
     "clickitem": "all",

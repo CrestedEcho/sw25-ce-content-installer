@@ -2,7 +2,7 @@
   "_id": "ahg9Z1YP1d6omL7H",
   "name": "Waterskin",
   "type": "item",
-  "img": "assets/sw25-content/items/waterskin.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/waterskin.webp",
   "folder": "DjtWf6TUDM0HQ8Qq",
   "sort": 300,
   "system": {

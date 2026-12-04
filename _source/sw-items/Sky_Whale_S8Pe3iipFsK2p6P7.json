@@ -2,7 +2,7 @@
   "_id": "S8Pe3iipFsK2p6P7",
   "name": "Sky Whale",
   "type": "item",
-  "img": "assets/sw25-content/items/sky-whale.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sky-whale.webp",
   "folder": "r6LUH4qAaiWQk10b",
   "sort": 300,
   "system": {

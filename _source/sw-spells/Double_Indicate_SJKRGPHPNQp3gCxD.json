@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Control two Golems or Undead at the same time</p><p>Lets the caster give the same Obey Command to two Golems or Undead at once, even of different kinds. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

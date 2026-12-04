@@ -2,7 +2,7 @@
   "_id": "iVSzryudDuZbM3yl",
   "name": "Daemon's Crystallized Blood Plate",
   "type": "item",
-  "img": "assets/sw25-content/items/daemons-crystallized-blood-plate.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/daemons-crystallized-blood-plate.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2600,
   "system": {

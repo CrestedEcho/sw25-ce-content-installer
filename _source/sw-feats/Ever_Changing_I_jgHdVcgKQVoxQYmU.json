@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/ever-changing-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/ever-changing-i.webp",
   "system": {
     "description": "<p>Declare 2 active combat feats per round</p><p>You may declare active combat feats twice a round: two different feats on one attack, or one on each of separate attacks (the same feat twice is allowed then). All risks stack, including repeats.</p>",
     "clickitem": "all",

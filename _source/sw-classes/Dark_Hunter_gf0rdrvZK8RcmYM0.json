@@ -967,7 +967,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Harnesses life force via Essence Weaving; excels with thrown weapons and discerning Daemons. Learns one Essence Weaving per Dark Hunter level.</p>",
     "clickitem": "all",

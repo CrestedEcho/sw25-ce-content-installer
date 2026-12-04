@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Regenerates Plants, Meria, and Arbors</p><p>Regrows dead plants in the area that still have roots, restoring growth up to a tenth of their lifespan or 20 years. The target may choose not to resist.</p>",
     "clickitem": "all",

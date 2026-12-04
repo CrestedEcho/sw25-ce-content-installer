@@ -2,13 +2,13 @@
   "_id": "h81t6ySqKHWp9hCk",
   "name": "Phantom Horse",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/phantom-horse-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/phantom-horse-portrait.webp",
   "prototypeToken": {
     "name": "Phantom Horse",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/phantom-horse-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/phantom-horse-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

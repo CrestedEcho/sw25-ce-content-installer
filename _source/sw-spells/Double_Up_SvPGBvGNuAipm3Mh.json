@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Doubles the bonus received for item destruction</p><p>While active, consumable or breakable items that boost an ability or check give double their bonus to the caster. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a swamp of alcohol</p><p>A strong swamp of alcohol will appear within the target area. The swamp is about 1 meter deep, and characters standing on the ground within the area will suffer penalties as if \"wading in waist-deep water\" (see CR I, p. 97).\n\nAdditionally, all characters within the swamp must make a Fortitude check against the Success Value of this magic at the start of their turn. Failure results in a state of intoxication for 10 seconds (1 round), causing a -1 penalty to action checks.\n\nThe effect of intoxication applies to any character starting their turn within the area, regardless of their means of movement or condition, and they will be affected just by being within the area, even if not directly touching the swamp. Even if resistance is successful once, a Fortitude check must be attempted at the start of each turn.\n\nThe effect of being submerged in water has no type, while the effect of intoxication is treated as a Poison type.</p>",
     "clickitem": "all",

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 10 damage; damage increases if 2+ Sections</p><p>The target is captured by the swirling wind and shaken violently.\n\nThe target is dealt Power 10 + Magic Power Wind-type magic damage. If the target has more than one section, the damage to all sections is increased by 2 points for each section over 1 (for example, +6 points for a 4-section monster). This additional damage occurs even if the target succeeds in resisting.</p>",
     "clickitem": "all",

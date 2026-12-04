@@ -36,7 +36,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/taunting-strike-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/taunting-strike-i.webp",
   "system": {
     "description": "<p>Provoke the target; damage -2</p><p>Declare on a melee or ranged attack (applies to all targets of a simultaneous multi-attack). Anyone hit must attack you as far as possible for the next round, by any means. No effect on characters with Intelligence 18+, monsters of High intelligence, targets that can't attack you, or targets in another area. Damage -2, but the taunt works even at 0 damage.</p>",
     "clickitem": "all",

@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Imbues an arrow with magical power and fires it for Power 20</p><p>Launches a held arrow or heavy arrow (consumed) that strikes for Power 20 + Magic Power physical damage. It cannot be resisted.</p>",
     "clickitem": "all",

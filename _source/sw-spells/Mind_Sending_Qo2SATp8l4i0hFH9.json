@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Sends the caster's thoughts to the target</p><p>For the spell's duration, the caster can transfer their thoughts to the target's mind using a Minor Action. The caster is limited to sending what they could say in ten seconds or a general impression of their intentions. If verbal communication is chosen, the target must be able to understand the words. The communication is one-way, from the caster to the target only. The caster cannot determine whether their intention or words were properly conveyed to the target or not.</p>",
     "clickitem": "all",

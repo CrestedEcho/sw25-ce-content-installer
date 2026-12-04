@@ -2,13 +2,13 @@
   "_id": "5YvzBrW2q8hOhb41",
   "name": "Bolg",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/bolg-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bolg-portrait.webp",
   "prototypeToken": {
     "name": "Bolg",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/bolg-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bolg-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

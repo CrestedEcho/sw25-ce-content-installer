@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Take the form of a wraith, separating mind and body</p><p>The caster's consciousness leaves the body as a Wraith, keeping HP, MP, levels, saves, and skills while gaining the Wraith's unique skills. Lasts 1 day. The target may choose not to resist.</p>",
     "clickitem": "all",

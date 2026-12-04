@@ -2,13 +2,13 @@
   "_id": "Z0NOafPIl1DfhEuL",
   "name": "Rock Pestle",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/rock-pestle-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rock-pestle-portrait.webp",
   "prototypeToken": {
     "name": "Rock Pestle",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/rock-pestle-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rock-pestle-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

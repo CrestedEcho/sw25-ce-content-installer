@@ -35,7 +35,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Performs all ranged attacks; shooting attacks are exclusive to Marksmen. Does not add Evasion.</p>",
     "clickitem": "all",

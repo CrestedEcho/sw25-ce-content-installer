@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 10 physical damage. Critical Threshold 12</p><p>A stone hammer bursts from the ground for Power 10 + Magic Power physical damage (critical 12), treated as a magic bludgeoning weapon against unique skills. It cannot be resisted.</p>",
     "clickitem": "all",

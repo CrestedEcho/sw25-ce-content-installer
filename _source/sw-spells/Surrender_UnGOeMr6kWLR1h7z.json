@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Dampens the fighting spirit of Barbarous</p><p>A Barbarous at or below 1/10 of max HP stops fighting and follows the caster as a friend; above that it has no effect. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

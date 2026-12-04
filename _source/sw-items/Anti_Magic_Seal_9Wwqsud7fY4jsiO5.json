@@ -2,7 +2,7 @@
   "_id": "9Wwqsud7fY4jsiO5",
   "name": "Anti-Magic Seal",
   "type": "item",
-  "img": "assets/sw25-content/items/anti-magic-seal.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/anti-magic-seal.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 700,
   "system": {

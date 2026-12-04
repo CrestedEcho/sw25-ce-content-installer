@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Suppresses the 4 classical elemental types in the area</p><p>Within the area, all Fire, Water/Ice, Earth, and Wind effects are suppressed and such spells and skills can't be used, even from outside. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

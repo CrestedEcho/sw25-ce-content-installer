@@ -2,7 +2,7 @@
   "_id": "KL14rpCX2yRNSYBc",
   "name": "Riding Outfit",
   "type": "item",
-  "img": "assets/sw25-content/items/riding-outfit.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/riding-outfit.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 800,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "GvKouG4PvNEhL8YK",
   "name": "Fallen Wizard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/fallen-wizard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fallen-wizard-portrait.webp",
   "prototypeToken": {
     "name": "Fallen Wizard",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/fallen-wizard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fallen-wizard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

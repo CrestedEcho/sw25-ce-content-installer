@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Suppresses the spread of poison and disease</p><p>Slows the target's poisons and diseases, tripling their durations and intervals; no contested check needed. Lasts 1 day. The target may choose not to resist.</p>",
     "clickitem": "all",

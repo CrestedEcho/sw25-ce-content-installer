@@ -2,7 +2,7 @@
   "_id": "MBrtk5A7loKw4b2j",
   "name": "Glass Buckler",
   "type": "armor",
-  "img": "assets/sw25-content/items/glass-buckler.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/glass-buckler.webp",
   "folder": "O8dtbcVcau6h092F",
   "sort": 500,
   "system": {

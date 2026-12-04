@@ -2,7 +2,7 @@
   "_id": "6XZMZXsA4I4yzkfT",
   "name": "Long Spear",
   "type": "weapon",
-  "img": "assets/sw25-content/items/long-spear.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/long-spear.webp",
   "folder": "e6waDOXbnggBwN05",
   "sort": 700,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "ljd5jFE6FeJap9bY",
   "name": "Swimwear",
   "type": "item",
-  "img": "assets/sw25-content/items/swimwear.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/swimwear.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 500,
   "system": {

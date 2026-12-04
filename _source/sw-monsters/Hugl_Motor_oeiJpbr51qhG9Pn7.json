@@ -2,13 +2,13 @@
   "_id": "oeiJpbr51qhG9Pn7",
   "name": "Hugl Motor",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/hugl-motor-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/hugl-motor-portrait.webp",
   "prototypeToken": {
     "name": "Hugl Motor",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/hugl-motor-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/hugl-motor-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

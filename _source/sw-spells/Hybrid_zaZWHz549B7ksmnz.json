@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows using two [… Bomb] spells as one</p><p>Lets the caster cast two different Bomb spells at the same target with one Major Action. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

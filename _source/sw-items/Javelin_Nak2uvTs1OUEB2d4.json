@@ -2,7 +2,7 @@
   "_id": "Nak2uvTs1OUEB2d4",
   "name": "Javelin",
   "type": "weapon",
-  "img": "assets/sw25-content/items/javelin.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/javelin.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 1800,
   "system": {

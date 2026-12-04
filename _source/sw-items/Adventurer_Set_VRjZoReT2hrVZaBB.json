@@ -2,7 +2,7 @@
   "_id": "VRjZoReT2hrVZaBB",
   "name": "Adventurer Set",
   "type": "item",
-  "img": "assets/sw25-content/items/adventurer-set.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/adventurer-set.webp",
   "folder": "7ThQy9A0sMPgZJ1t",
   "sort": 100,
   "system": {

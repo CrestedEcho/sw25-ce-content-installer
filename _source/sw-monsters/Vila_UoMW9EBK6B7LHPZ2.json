@@ -2,13 +2,13 @@
   "_id": "UoMW9EBK6B7LHPZ2",
   "name": "Vila",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/vila-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/vila-portrait.webp",
   "prototypeToken": {
     "name": "Vila",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/vila-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/vila-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

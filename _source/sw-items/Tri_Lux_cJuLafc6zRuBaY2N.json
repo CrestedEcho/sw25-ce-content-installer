@@ -2,7 +2,7 @@
   "_id": "cJuLafc6zRuBaY2N",
   "name": "Tri-Lux",
   "type": "weapon",
-  "img": "assets/sw25-content/items/tri-lux.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tri-lux.webp",
   "folder": "AETh9FImqDLqGNPa",
   "sort": 300,
   "system": {

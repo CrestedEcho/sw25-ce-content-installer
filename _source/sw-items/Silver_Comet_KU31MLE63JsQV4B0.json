@@ -2,7 +2,7 @@
   "_id": "KU31MLE63JsQV4B0",
   "name": "Silver Comet",
   "type": "weapon",
-  "img": "assets/sw25-content/items/silver-comet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/silver-comet.webp",
   "folder": "AETh9FImqDLqGNPa",
   "sort": 100,
   "system": {

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target's Evasion check -1 (until next failure)</p><p>The Giant Gadfly's Spirit harasses the target for -1 Evasion until it fails an Evasion check. Lasts 10 seconds (1 round). It cannot be resisted.</p>",
     "clickitem": "all",

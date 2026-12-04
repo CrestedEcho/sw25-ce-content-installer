@@ -2,7 +2,7 @@
   "_id": "6wwkMR18lGZt4NOW",
   "name": "Musical Instrument",
   "type": "item",
-  "img": "assets/sw25-content/items/musical-instrument.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/musical-instrument.webp",
   "folder": "t5n6G62r0JbOGmrz",
   "sort": 100,
   "system": {

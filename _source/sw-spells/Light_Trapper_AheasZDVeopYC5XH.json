@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates eerie light which lures targets</p><p>Green Cemetery's Spirit emits a luring glow; affected characters must use a Normal Move toward its source on their turn. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

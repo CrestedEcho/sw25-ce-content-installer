@@ -37,7 +37,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/decoy-attack-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/decoy-attack-i.webp",
   "system": {
     "description": "<p>Accuracy -2, damage +2; enemy Evasion -1 if it dodges</p><p>A showy swing meant to set up allies, declared on one melee attack (not on attacks hitting several targets at once). Accuracy -2, damage +2 on a hit. If the target dodges it, the target takes -1 to Evasion for one round, stacking to -4; the penalty ends as soon as the target fails an Evasion check.</p>",
     "clickitem": "all",

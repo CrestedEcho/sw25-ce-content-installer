@@ -2,13 +2,13 @@
   "_id": "k3LS7uan8lyfgYdn",
   "name": "Areigo Akid",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/areigo-akid-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/areigo-akid-portrait.webp",
   "prototypeToken": {
     "name": "Areigo Akid",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/areigo-akid-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/areigo-akid-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

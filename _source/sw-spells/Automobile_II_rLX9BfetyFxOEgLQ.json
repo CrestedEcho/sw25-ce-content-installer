@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a Superior Manabike</p><p>Turns the magisphere into a Superior Manabike that can be ridden immediately. The magisphere cannot cast Magitech while transformed. Lasts 1 hour.</p>",
     "clickitem": "all",

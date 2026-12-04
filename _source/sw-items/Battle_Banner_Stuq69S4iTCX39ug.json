@@ -2,7 +2,7 @@
   "_id": "Stuq69S4iTCX39ug",
   "name": "Battle Banner",
   "type": "item",
-  "img": "assets/sw25-content/items/battle-banner.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/battle-banner.webp",
   "folder": "CdXk4Ex5A8bFVlgW",
   "sort": 300,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Generates a gentle breeze that keeps the temperature to an appropriate level</p><p>Generates a gentle breeze of suitable temperature within the area of effect for the duration of the spell. Within the area of effect, any penalty due to temperature or wind, including hot and cold, is reduced by 1 point. Within the area, characters can be comfortable indoors or outdoors without need of special clothing.\n\nIn addition, the rate of plant growth is doubled in the range.</p>",
     "clickitem": "all",

@@ -2,13 +2,13 @@
   "_id": "iUSjhbd47t5pSjTy",
   "name": "Basilisk (Human Form)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/basilisk-human-form-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/basilisk-human-form-portrait.webp",
   "prototypeToken": {
     "name": "Basilisk (Human Form)",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/basilisk-human-form-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/basilisk-human-form-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

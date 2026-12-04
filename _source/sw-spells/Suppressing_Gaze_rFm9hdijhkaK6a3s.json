@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Action checks -2, cumulative with each 4 MP spent</p><p>Daemonwood's Spirit imposes -2 on all action checks; on a failed resistance the caster may spend 4 MP to target again. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

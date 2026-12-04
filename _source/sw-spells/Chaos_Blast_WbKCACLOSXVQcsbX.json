@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20 damage</p><p>Releases a burst of condensed fairy energy dealing Power 20 + Magic Power magic damage to everyone in the area. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

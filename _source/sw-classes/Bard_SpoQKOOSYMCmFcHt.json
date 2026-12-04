@@ -1329,7 +1329,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Plays music for support/hindrance effects; Spellsongs build Rhythm (Uplifting, Calming, Enchanting) spent on Finales. Learns one Spellsong or Finale per Bard level (+[Additional Songs]); speaks one new language per level. Range = Bard level x 10 m.</p>",
     "clickitem": "all",

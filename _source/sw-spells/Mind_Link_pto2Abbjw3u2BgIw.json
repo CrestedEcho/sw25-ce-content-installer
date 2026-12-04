@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Share senses and awareness with the target</p><p>Cast by touch, the caster and target share senses and thoughts at any distance for the duration. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

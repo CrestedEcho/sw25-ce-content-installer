@@ -2,7 +2,7 @@
   "_id": "TmnwoAGNqls1HEMw",
   "name": "Horn of Magic Detection",
   "type": "item",
-  "img": "assets/sw25-content/items/horn-of-magic-detection.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/horn-of-magic-detection.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2700,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "6XCCesTGWuBR0J2n",
   "name": "Sport Magitech Car",
   "type": "item",
-  "img": "assets/sw25-content/items/magitech-car.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magitech-car.webp",
   "folder": "MzvTO8OckrCEeari",
   "sort": 1400,
   "system": {

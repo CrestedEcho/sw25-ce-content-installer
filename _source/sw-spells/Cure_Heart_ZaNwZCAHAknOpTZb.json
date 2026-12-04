@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heal target's wounds with Power 30</p><p>Heals Power 30 + Magic Power HP. Useless on Constructs and Magitech; against Undead it deals that much damage instead, which they may resist.</p>",
     "clickitem": "all",

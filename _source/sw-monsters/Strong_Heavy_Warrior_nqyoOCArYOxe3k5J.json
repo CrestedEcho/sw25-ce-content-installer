@@ -2,13 +2,13 @@
   "_id": "nqyoOCArYOxe3k5J",
   "name": "Strong Heavy Warrior",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/strong-heavy-warrior-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/strong-heavy-warrior-portrait.webp",
   "prototypeToken": {
     "name": "Strong Heavy Warrior",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/strong-heavy-warrior-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/strong-heavy-warrior-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

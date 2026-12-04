@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20 damage</p><p>Rock columns burst up and pummel the target for Power 20 + Magic Power magic damage. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

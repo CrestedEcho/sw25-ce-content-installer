@@ -2,7 +2,7 @@
   "_id": "ALFmqh2MAaMuuZCD",
   "name": "Faca",
   "type": "weapon",
-  "img": "assets/sw25-content/items/faca.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/faca.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3500,
   "system": {

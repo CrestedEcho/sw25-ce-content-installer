@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Scares the target and makes them flee the battle</p><p>A target in a skirmish must withdraw on its turn; otherwise it must prepare to leave melee. Lasts 10 seconds (1 round). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

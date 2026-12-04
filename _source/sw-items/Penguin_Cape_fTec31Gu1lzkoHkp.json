@@ -2,7 +2,7 @@
   "_id": "fTec31Gu1lzkoHkp",
   "name": "Penguin Cape",
   "type": "accessory",
-  "img": "assets/sw25-content/items/penguin-cape.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/penguin-cape.webp",
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 1000,
   "system": {

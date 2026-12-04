@@ -2,7 +2,7 @@
   "_id": "dQDL5HispwvAhxBB",
   "name": "Hitmaker",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hitmaker.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hitmaker.webp",
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 400,
   "system": {

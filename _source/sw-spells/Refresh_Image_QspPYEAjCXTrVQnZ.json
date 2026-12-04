@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals the target with Power 20</p><p>Heals Power 20 + Magic Power HP and attempts to dispel one ongoing Psychic or Curse effect whose success value is lower. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

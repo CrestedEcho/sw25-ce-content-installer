@@ -2,7 +2,7 @@
   "_id": "trHBxn2pQ60ofEq1",
   "name": "Hard Pincers",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-pincers.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-pincers.webp",
   "folder": "28fFcCdD6txQ28zm",
   "sort": 100,
   "system": {

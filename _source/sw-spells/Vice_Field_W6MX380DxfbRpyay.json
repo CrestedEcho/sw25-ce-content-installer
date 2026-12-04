@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a barrier blocking Humanoids and Undead</p><p>A barrier around the area that Humanoids and Undead, and their spells and abilities, can't cross; it won't form if such beings are already inside.</p>",
     "clickitem": "all",

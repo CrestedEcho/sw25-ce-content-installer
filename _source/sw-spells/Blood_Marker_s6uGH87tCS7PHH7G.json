@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Determine target's location and target it</p><p>Brands the target's spirit with the caster's blood: the caster always knows its exact location and can target it with Summoning Arts even unseen, though range and obstacles still apply to Shot spells. Lasts Permanent. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

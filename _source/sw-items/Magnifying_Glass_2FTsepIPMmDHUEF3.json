@@ -2,7 +2,7 @@
   "_id": "2FTsepIPMmDHUEF3",
   "name": "Magnifying Glass",
   "type": "item",
-  "img": "assets/sw25-content/items/magnifying-glass.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magnifying-glass.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1700,
   "system": {

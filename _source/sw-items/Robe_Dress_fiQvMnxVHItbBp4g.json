@@ -2,7 +2,7 @@
   "_id": "fiQvMnxVHItbBp4g",
   "name": "Robe/Dress",
   "type": "item",
-  "img": "assets/sw25-content/items/robe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/robe.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 900,
   "system": {

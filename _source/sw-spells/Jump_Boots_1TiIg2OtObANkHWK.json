@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Increases the ability to jump</p><p>The magisphere becomes jump boots worn over existing footwear, multiplying jump distance and height based on magisphere size. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

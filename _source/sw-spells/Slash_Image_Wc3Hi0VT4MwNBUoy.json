@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 40 damage</p><p>Deals Power 40 + Magic Power magic damage to the target. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

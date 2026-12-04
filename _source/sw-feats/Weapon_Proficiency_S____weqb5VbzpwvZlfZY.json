@@ -47,7 +47,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/weapon-proficiency-s.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/weapon-proficiency-s.webp",
   "system": {
     "description": "<p>+2 damage (+3 total) with the category; may wield S-rank</p><p>Pick a category you already have Proficiency A in. Weapons of that category deal +2 more damage (+3 with the A feat) and you may wield S-rank weapons of it.</p>",
     "clickitem": "all",

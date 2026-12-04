@@ -2,7 +2,7 @@
   "_id": "BN3OXX8CXyn7y21l",
   "name": "Mirror Shield",
   "type": "armor",
-  "img": "assets/sw25-content/items/mirror-shield.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mirror-shield.webp",
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 200,
   "system": {

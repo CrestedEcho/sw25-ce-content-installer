@@ -2,7 +2,7 @@
   "_id": "BY6ecv7dnoiig7ug",
   "name": "Light Mace",
   "type": "weapon",
-  "img": "assets/sw25-content/items/mace.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mace.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 1500,
   "system": {

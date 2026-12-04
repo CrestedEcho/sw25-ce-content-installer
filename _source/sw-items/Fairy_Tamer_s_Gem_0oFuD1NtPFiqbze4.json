@@ -2,7 +2,7 @@
   "_id": "0oFuD1NtPFiqbze4",
   "name": "Fairy Tamer's Gem",
   "type": "item",
-  "img": "assets/sw25-content/items/fairy-tamers-gem.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fairy-tamers-gem.webp",
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 100,
   "system": {

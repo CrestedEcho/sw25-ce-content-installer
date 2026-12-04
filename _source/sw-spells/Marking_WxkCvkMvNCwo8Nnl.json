@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Places an arcane mark upon an object</p><p>Lets the caster sense direction and distance to a marked object; ends if it's destroyed or moved. Only one mark at a time. Lasts 3 days.</p>",
     "clickitem": "all",

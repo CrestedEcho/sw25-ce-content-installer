@@ -2,13 +2,13 @@
   "_id": "l8aGe634dXyOD0VV",
   "name": "Skilled Assassin (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/skilled-assassin-f-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/skilled-assassin-f-portrait-f.webp",
   "prototypeToken": {
     "name": "Skilled Assassin (F)",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/skilled-assassin-f-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/skilled-assassin-f-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

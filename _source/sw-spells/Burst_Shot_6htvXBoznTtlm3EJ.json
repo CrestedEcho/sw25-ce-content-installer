@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gives Accuracy +2 and Power 30 by firing three bullets in a row</p><p>Loads a three-round burst fired as one shot: on a hit it deals Power 30 + Magic Power magic damage with +2 Accuracy. Fails if fewer than three bullets are loaded. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

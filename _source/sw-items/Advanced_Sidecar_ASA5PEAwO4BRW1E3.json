@@ -2,7 +2,7 @@
   "_id": "ASA5PEAwO4BRW1E3",
   "name": "Advanced Sidecar",
   "type": "item",
-  "img": "assets/sw25-content/items/sidecar.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sidecar.webp",
   "folder": "MzvTO8OckrCEeari",
   "sort": 200,
   "system": {

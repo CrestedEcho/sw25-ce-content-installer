@@ -1169,7 +1169,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Uses body and mana for nonmagical Techniques. Learns one Technique per Enhancer level.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Removes negative effects of the curse of the target</p><p>Dispels one Curse-type effect; a curse from an item is suspended for 1 minute so the item can be removed. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

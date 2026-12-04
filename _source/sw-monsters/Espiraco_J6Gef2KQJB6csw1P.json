@@ -2,13 +2,13 @@
   "_id": "J6Gef2KQJB6csw1P",
   "name": "Espiraco",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/espiraco-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/espiraco-portrait.webp",
   "prototypeToken": {
     "name": "Espiraco",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/espiraco-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/espiraco-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

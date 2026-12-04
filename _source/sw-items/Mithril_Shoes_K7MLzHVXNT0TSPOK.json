@@ -2,7 +2,7 @@
   "_id": "K7MLzHVXNT0TSPOK",
   "name": "Mithril Shoes",
   "type": "weapon",
-  "img": "assets/sw25-content/items/mithril-shoes.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mithril-shoes.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 900,
   "system": {

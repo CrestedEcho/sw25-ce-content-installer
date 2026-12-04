@@ -33,7 +33,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/evasive-maneuvers-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/evasive-maneuvers-i.webp",
   "system": {
     "description": "<p>Evasion +1</p><p>You always get +1 on Evasion checks.</p>",
     "clickitem": "all",

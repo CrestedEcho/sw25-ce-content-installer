@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (12 + Magic Power) physical damage, targets fall prone</p><p>Roc's Spirit whips up a windstorm dealing 12 + Magic Power physical damage and knocking the target prone. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

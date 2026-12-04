@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create the illusion of a Daemon</p><p>Creates a stationary illusion of a Daemon that the caster can speak through by touching it; viewers must pass a Detect check to see through it. Lasts 1 Hour.</p>",
     "clickitem": "all",

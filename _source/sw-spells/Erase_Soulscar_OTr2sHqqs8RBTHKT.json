@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals a soulscar from the target</p><p>A day-long casting that removes one soulscar (not innate ones of Nightmares, Alves, or Barbarous). Repeat castings on the same target automatically fail; useless on Undead. The target may choose not to resist.</p>",
     "clickitem": "all",

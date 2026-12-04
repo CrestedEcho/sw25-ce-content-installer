@@ -2,7 +2,7 @@
   "_id": "OmVLymtAAb8Q0ZCI",
   "name": "Plate Barding",
   "type": "item",
-  "img": "assets/sw25-content/items/plate-barding.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/plate-barding.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 1400,
   "system": {

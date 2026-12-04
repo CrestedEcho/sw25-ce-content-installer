@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 30 damage</p><p>Creates a large conflagration, dealing Power 30 + Magic Power magic damage.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "VZLSr6KVCttIP2sJ",
   "name": "Magic Expansion Badge II",
   "type": "item",
-  "img": "assets/sw25-content/items/magic-expansion-badge.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-expansion-badge.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 900,
   "system": {

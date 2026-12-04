@@ -2,7 +2,7 @@
   "_id": "K6kXmjWa0lvkZY6O",
   "name": "Splint Armor",
   "type": "armor",
-  "img": "assets/sw25-content/items/splint-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/splint-armor.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 500,
   "system": {

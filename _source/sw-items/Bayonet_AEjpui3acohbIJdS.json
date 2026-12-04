@@ -2,7 +2,7 @@
   "_id": "AEjpui3acohbIJdS",
   "name": "Bayonet",
   "type": "item",
-  "img": "assets/sw25-content/items/bayonet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bayonet.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 1700,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "xfsl1Lz4WeyfUbxT",
   "name": "Crown of Riches",
   "type": "accessory",
-  "img": "assets/sw25-content/items/crown-of-riches.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/crown-of-riches.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 2300,
   "system": {

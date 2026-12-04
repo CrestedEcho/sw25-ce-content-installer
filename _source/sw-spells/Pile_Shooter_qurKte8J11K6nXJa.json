@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a high-speed shooting weapon (Power 50)</p><p>Turns the magisphere into a Pile Shooter melee weapon firing point-blank spikes; requires a free arm. The target may choose not to resist.</p>",
     "clickitem": "all",

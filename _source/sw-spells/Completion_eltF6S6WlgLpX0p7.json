@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Temporarily learn magic by seeing through Kilhia's eyes</p><p>The caster temporarily gains the ability to cast up to 10th-level spells of one of Truespeech, Spiritualism, or Fairy Magic. The Magic Power for any of those spells becomes the caster's Priest Class level + Intelligence Modifier.\n\nTemporarily learned spells do not require any movement, vocalization, magical implement, or Fairy Tamer's Gem to be cast. However, if an individual spell requires a special cost (such as a mako stone for [Summon Fairy]), it must be provided. All combat feats that the caster has mastered are valid. [MP Save/**] is applied if it matches the chosen magic system.\n\nSpells that take more than 10 seconds to cast cannot be cast.\n\nOnce the chosen spell is cast, the effect of this spell ends.</p>",
     "clickitem": "all",

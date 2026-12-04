@@ -2,13 +2,13 @@
   "_id": "SHT7f7XckLkaB4oa",
   "name": "Stepping Leaf",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/stepping-leaf-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/stepping-leaf-portrait.webp",
   "prototypeToken": {
     "name": "Stepping Leaf",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/stepping-leaf-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/stepping-leaf-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

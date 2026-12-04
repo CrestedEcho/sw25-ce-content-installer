@@ -2,7 +2,7 @@
   "_id": "AysWofH9DvVQ3hzZ",
   "name": "Thieves' Boots",
   "type": "accessory",
-  "img": "assets/sw25-content/items/thieves-boots.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/thieves-boots.webp",
   "folder": "l68sfq74d2SQQ9Pw",
   "sort": 1500,
   "system": {

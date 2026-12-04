@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Protects objects from decomposition</p><p>Stops an object from rotting or decaying; on a corpse it freezes the days-since-death count for soulscar checks. Lasts Permanent.</p>",
     "clickitem": "all",

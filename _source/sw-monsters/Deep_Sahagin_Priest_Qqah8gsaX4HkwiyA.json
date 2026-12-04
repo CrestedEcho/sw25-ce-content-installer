@@ -2,13 +2,13 @@
   "_id": "Qqah8gsaX4HkwiyA",
   "name": "Deep Sahagin Priest",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/deep-sahagin-priest-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/deep-sahagin-priest-portrait.webp",
   "prototypeToken": {
     "name": "Deep Sahagin Priest",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/deep-sahagin-priest-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/deep-sahagin-priest-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

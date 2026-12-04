@@ -37,7 +37,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/infight-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/infight-i.webp",
   "system": {
     "description": "<p>Lock onto one target: Accuracy +2</p><p>Declare it on one character; not allowed on a turn you've made melee or ranged attacks on anyone else. For one round your Grappler melee attacks on that character get +2 Accuracy, but you can't attack any other character until your next turn (other sections of the same target are fine). Risk: -2 to all Evasion checks.</p>",
     "clickitem": "all",

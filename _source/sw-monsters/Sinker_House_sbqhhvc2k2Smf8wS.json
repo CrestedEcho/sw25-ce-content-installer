@@ -2,13 +2,13 @@
   "_id": "sbqhhvc2k2Smf8wS",
   "name": "Sinker House",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/sinker-house-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sinker-house-portrait.webp",
   "prototypeToken": {
     "name": "Sinker House",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/sinker-house-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sinker-house-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes a bond to a doll that enables the caster to see what it</p><p>Links the caster's vision to a doll, letting them use special senses through it and switch views as a Minor Action (one at a time). Lasts 1 hour.</p>",
     "clickitem": "all",

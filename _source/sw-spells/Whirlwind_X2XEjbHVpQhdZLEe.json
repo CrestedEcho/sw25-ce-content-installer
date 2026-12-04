@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Wind transports the target</p><p>Winds carry the target to a known or visible location at up to 50 km/h and 100m altitude. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

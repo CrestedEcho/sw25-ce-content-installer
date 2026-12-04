@@ -42,7 +42,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/weapon-proficiency-a.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/weapon-proficiency-a.webp",
   "system": {
     "description": "<p>Damage +1 for weapons in a selected category, can equip A-Rank weapons in that category</p><p>Choose a weapon category (e.g. Swords, Axes) on acquiring. With weapons of that category, +1 damage and may wield A-rank weapons. Can be learned multiple times for different categories. Prerequisite of Weapon Proficiency S/**.</p>",
     "clickitem": "all",

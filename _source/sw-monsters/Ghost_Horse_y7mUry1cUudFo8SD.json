@@ -2,13 +2,13 @@
   "_id": "y7mUry1cUudFo8SD",
   "name": "Ghost Horse",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/ghost-horse-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/ghost-horse-portrait.webp",
   "prototypeToken": {
     "name": "Ghost Horse",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/ghost-horse-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/ghost-horse-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

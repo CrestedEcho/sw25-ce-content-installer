@@ -41,7 +41,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/chain-attack.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/chain-attack.webp",
   "system": {
     "description": "<p>After a 1H wrestling melee attack, make one more 1H wrestling attack on the same target</p><p>After a melee attack with a 1H-stance wrestling weapon, you may attack the same target again with a 1H-stance wrestling weapon (it can be a different one). The extra attack has no -2 Accuracy penalty. With Dual Wielding you still get only one extra attack, after either attack (three attacks total).</p>",
     "clickitem": "all",

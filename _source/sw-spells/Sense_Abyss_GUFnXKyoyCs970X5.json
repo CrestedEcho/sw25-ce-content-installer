@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Observation and Knowledge Package checks +4 in the Shallow</p><p>Sharpens the caster's senses in the Abyss for +4 to Observation and Knowledge checks in the area. Lasts 6 Hours. It cannot be resisted.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The target instantly understands how to use its weapon and</p><p>The target gains one listed combat feat such as Dodge, Targeting, Dual Wielding, or Power Strike I. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

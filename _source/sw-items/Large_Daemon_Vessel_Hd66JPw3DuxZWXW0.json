@@ -2,7 +2,7 @@
   "_id": "Hd66JPw3DuxZWXW0",
   "name": "Large Daemon Vessel",
   "type": "item",
-  "img": "assets/sw25-content/items/large-daemon-vessel.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/large-daemon-vessel.webp",
   "folder": "OuFxnjkXMFRIhTyF",
   "sort": 400,
   "system": {

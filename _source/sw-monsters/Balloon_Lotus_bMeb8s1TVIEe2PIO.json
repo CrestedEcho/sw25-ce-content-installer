@@ -2,13 +2,13 @@
   "_id": "bMeb8s1TVIEe2PIO",
   "name": "Balloon Lotus",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/balloon-lotus-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/balloon-lotus-portrait.webp",
   "prototypeToken": {
     "name": "Balloon Lotus",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/balloon-lotus-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/balloon-lotus-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

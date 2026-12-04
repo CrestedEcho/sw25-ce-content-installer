@@ -2,7 +2,7 @@
   "_id": "aEiY3Su2VKyzcMAy",
   "name": "Big Horn",
   "type": "item",
-  "img": "assets/sw25-content/items/big-horn.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/big-horn.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 200,
   "system": {

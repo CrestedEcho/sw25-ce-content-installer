@@ -2,7 +2,7 @@
   "_id": "92PXQ8oRnUFu5k2w",
   "name": "Seven-colored Honey",
   "type": "consumable",
-  "img": "assets/sw25-content/items/seven-colored-honey.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/seven-colored-honey.webp",
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 400,
   "system": {

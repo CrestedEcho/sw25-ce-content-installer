@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Fly with 20 movement. Melee Accuracy and Evasion +1</p><p>The caster flies at Movement 20 and gains +1 Accuracy on melee attacks while flying (does not stack with Flight-type bonuses). Lasts 1 Hour. The target may choose not to resist.</p>",
     "clickitem": "all",

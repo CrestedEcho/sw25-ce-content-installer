@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Store tools and equipment in magispheres</p><p>Stores one inanimate object (up to 1m radius, 2m tall) inside a magisphere without adding weight; no living things or corpses, one item per sphere. Lasts Permanent.</p>",
     "clickitem": "all",

@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates an environment similar to a Shallow Abyss for a short</p><p>Floods a space with miasma so it counts as a Shallow Abyss-like, unnatural, sunless environment for 1 round. It does not block movement or create an Abyss Core; an enhancement allows casting as a Minor Action or in Combat Preparation. Lasts 10 seconds (1 round). It cannot be resisted.</p>",
     "clickitem": "all",

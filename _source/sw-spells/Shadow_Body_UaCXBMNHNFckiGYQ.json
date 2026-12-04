@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion +1</p><p>A shadow cloaks the caster for +1 Evasion. Lasts 1 minute (6 rounds).</p>",
     "clickitem": "all",

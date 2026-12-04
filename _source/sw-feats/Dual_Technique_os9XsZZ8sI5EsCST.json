@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/dual-technique.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/dual-technique.webp",
   "system": {
     "description": "<p>No Accuracy penalty for Dual Wielding</p><p>The -2 Accuracy penalty on both Dual Wielding attacks goes away.</p>",
     "clickitem": "all",

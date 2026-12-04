@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Strengthens a Familiar, Golem, or Undead created by the caster.</p><p>A doll, Golem, Undead, or Familiar the caster made or commands gains +2 Accuracy and Evasion and deals extra damage. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

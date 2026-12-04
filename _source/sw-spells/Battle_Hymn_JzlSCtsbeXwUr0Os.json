@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy +2, damage +2 for any character</p><p>A battle song to the gods: characters in the area gain +2 Accuracy on melee and ranged attacks and +2 to all damage dealt. The caster decides at the start of each affected character's turn whether they receive it. Lasts Special. The target may choose not to resist.</p>",
     "clickitem": "all",

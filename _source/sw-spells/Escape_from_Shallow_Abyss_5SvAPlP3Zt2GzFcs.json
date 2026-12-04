@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Escape from within a Shallow Abyss</p><p>Targets escape from within the Shallow or an environment deemed equivalent by the GM.\n\nThe caster selects any characters within the area of effect to escape at the time of casting. Then, the caster and all selected characters are transported to the location just before they enter that environment (if in the Shallow, to its outer edge, etc.).\n\nThe selected targets' life status or other conditions (such as petrification) do not matter. All characters, including the caster, who escape the Shallow with this magic will have their current HP set to 1 regardless of the prior situation.</p>",
     "clickitem": "all",

@@ -942,7 +942,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Processes and synthesizes items from Prima Materia Material Cards (ranks B, A, S, SS) to create Evocations. Learns one Evocation per Alchemist level.</p>",
     "clickitem": "all",

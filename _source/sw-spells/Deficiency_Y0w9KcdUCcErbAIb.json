@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target gains a weak point</p><p>Gives the target an automatic weak point: +3 Poison, Disease, and Curse damage taken. Once per round. Lasts 10 seconds (1 round). It cannot be resisted.</p>",
     "clickitem": "all",

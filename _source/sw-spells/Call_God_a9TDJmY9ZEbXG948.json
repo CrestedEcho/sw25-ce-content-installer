@@ -39,7 +39,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Call down the god the caster believes in</p><p>After a special ritual, the caster pleads with their deity for direct aid in dire need; MP cost and casting time depend on the god's rank. In battle the god's power can wipe out enemies in sight below a set level, among other miracles. See the source for the full table. Lasts 1 minute (6 rounds).</p>",
     "clickitem": "all",

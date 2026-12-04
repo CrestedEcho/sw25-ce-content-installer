@@ -2,7 +2,7 @@
   "_id": "aDDK3IAYLMNNWUic",
   "name": "Gurangatch",
   "type": "item",
-  "img": "assets/sw25-content/items/gurangatch.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/gurangatch.webp",
   "folder": "r6LUH4qAaiWQk10b",
   "sort": 500,
   "system": {

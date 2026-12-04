@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Earth fairies grab the enemy's legs and pull them to the ground</p><p>Earth fairies yank the target's legs and knock it prone. Doesn't work on multi-section creatures or anything that doesn't walk on two legs. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

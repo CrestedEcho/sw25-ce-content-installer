@@ -2,7 +2,7 @@
   "_id": "wsl0jKiH2PH8AA8a",
   "name": "Uroboros",
   "type": "weapon",
-  "img": "assets/sw25-content/items/uroboros.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/uroboros.webp",
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 2000,
   "system": {

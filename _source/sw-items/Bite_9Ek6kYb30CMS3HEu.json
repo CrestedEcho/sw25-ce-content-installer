@@ -2,7 +2,7 @@
   "_id": "9Ek6kYb30CMS3HEu",
   "name": "Bite",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-bite.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-bite.webp",
   "folder": "5qRtMVC4DXJwJ4Mg",
   "sort": 100,
   "system": {

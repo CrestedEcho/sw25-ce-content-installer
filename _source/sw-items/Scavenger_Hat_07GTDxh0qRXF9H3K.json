@@ -2,7 +2,7 @@
   "_id": "07GTDxh0qRXF9H3K",
   "name": "Scavenger Hat",
   "type": "accessory",
-  "img": "assets/sw25-content/items/scavenger-hat.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/scavenger-hat.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 2000,
   "system": {

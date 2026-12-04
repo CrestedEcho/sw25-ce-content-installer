@@ -2,7 +2,7 @@
   "_id": "GBmph04IOIGY1jmd",
   "name": "Wing",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-wing.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-wing.webp",
   "folder": "5qRtMVC4DXJwJ4Mg",
   "sort": 1300,
   "system": {

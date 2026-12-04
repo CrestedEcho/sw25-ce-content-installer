@@ -2,13 +2,13 @@
   "_id": "YM5LuGA8MUSlJ7Zv",
   "name": "Sorcerer",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/sorcerer-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sorcerer-portrait.webp",
   "prototypeToken": {
     "name": "Sorcerer",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/sorcerer-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sorcerer-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

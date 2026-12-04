@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a Mini Manabike or Manabike</p><p>Turns the magisphere into a Mini Manabike or Manabike that can be ridden right away. The magisphere cannot cast Magitech until the spell ends. Lasts 1 hour.</p>",
     "clickitem": "all",

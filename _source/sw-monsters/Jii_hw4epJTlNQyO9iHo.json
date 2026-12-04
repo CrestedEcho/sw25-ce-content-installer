@@ -2,13 +2,13 @@
   "_id": "hw4epJTlNQyO9iHo",
   "name": "Jii",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/jii-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/jii-portrait.webp",
   "prototypeToken": {
     "name": "Jii",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/jii-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/jii-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,13 +2,13 @@
   "_id": "c9zeCqZDUpfZhfwT",
   "name": "Redish Dedarium",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/redish-dedarium-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/redish-dedarium-portrait.webp",
   "prototypeToken": {
     "name": "Redish Dedarium",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/redish-dedarium-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/redish-dedarium-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

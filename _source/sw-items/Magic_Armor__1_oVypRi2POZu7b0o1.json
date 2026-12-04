@@ -2,7 +2,7 @@
   "_id": "oVypRi2POZu7b0o1",
   "name": "Magic Armor +1",
   "type": "item",
-  "img": "assets/sw25-content/items/magic-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-armor.webp",
   "folder": "galbYonq1U2W3ecy",
   "sort": 500,
   "system": {

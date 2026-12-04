@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Wraps the caster in an aura that reacts to spells</p><p>The next time the caster is targeted by a spell, they learn its name, effect, and the caster's location; the spell then ends. Lasts 1 day. The target may choose not to resist.</p>",
     "clickitem": "all",

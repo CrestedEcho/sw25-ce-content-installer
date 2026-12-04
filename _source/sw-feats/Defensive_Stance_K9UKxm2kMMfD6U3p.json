@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/defensive-stance.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/defensive-stance.webp",
   "system": {
     "description": "<p>+4 to Evasion, Fortitude or Willpower</p><p>Declare before any skill check on your turn (or just before a check from an ongoing effect at the start of your turn). Pick Evasion, Fortitude or Willpower: +4 to it until your next turn; you can pick differently each time. Risk: -4 to every other check except the two unpicked ones and Death checks; if declared in Combat Preparation, that phase's Initiative and Monster Knowledge checks are spared. Only with Normal or Limited Move, not Full Move.</p>",
     "clickitem": "all",

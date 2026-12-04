@@ -2,13 +2,13 @@
   "_id": "gXEJu3kOuhzU5LvC",
   "name": "Kekkubak",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/kekkubak-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/kekkubak-portrait.webp",
   "prototypeToken": {
     "name": "Kekkubak",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/kekkubak-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/kekkubak-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Regrows body parts lost to mishaps</p><p>Light fairy magic that regrows lost body parts on a living target. The casting is instant but regrowth takes time: about a week for a finger, two weeks for a hand, up to a month for a whole limb; each area needs its own casting. No effect on the dead, Constructs, Magitech, or Undead. The target may choose not to resist.</p>",
     "clickitem": "all",

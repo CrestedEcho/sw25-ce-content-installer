@@ -2,7 +2,7 @@
   "_id": "76AUkalQ7qD9YvP4",
   "name": "Heavy Mallet",
   "type": "weapon",
-  "img": "assets/sw25-content/items/mallet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mallet.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 1600,
   "system": {

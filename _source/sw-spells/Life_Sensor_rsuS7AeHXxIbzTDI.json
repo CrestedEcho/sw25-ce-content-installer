@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Magisphere detects living creatures</p><p>Senses living creatures in range, including their size and sections; doesn't detect Undead, Magitech, Constructs, or microscopic life. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

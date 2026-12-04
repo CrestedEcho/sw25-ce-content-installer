@@ -2,13 +2,13 @@
   "_id": "GulTt7dW3un5Dk72",
   "name": "Culvert Slime",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/culvert-slime-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/culvert-slime-portrait.webp",
   "prototypeToken": {
     "name": "Culvert Slime",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/culvert-slime-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/culvert-slime-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

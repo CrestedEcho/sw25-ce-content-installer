@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The target becomes favorable towards the caster and loses the memory of this for one year</p><p>The target will be made drunk, causing them to lose memory for a certain period. The target will become favorable towards the caster for the next three hours. For the effect duration, the target will become cheerful as if they are drunk, will not be bothered by small things, and will be optimistic. During the effect period, if the caster attempts any requests or negotiations with the target, they will receive a +4 bonus to the Success Value on skill checks.\n\nHowever, if the caster attempts any action to harm the target or takes any hostile actions or words during the effect duration, all effects will immediately be lost.\n\nMoreover, for one year starting from the day after being affected by this spell, the target will lose the memory of the 3 hours during which the spell was cast. They will also forget the fact that the spell was cast on them. Even if others point out their actions or behavior during the lost memory period, they cannot recall it by themselves for one year.\n\nThe effect of making the target favorable for 3 hours is treated as Psychic type, and the effect of losing memory for one year is treated as a Poison type.\n\nIf it is known that the target has lost their memory due to this spell, it is possible to attempt to remove the amnesiac effect within the 1-year period through effects like [Cure Poison] by comparing Success Values.</p>",
     "clickitem": "all",

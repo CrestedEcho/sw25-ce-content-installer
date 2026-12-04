@@ -2,7 +2,7 @@
   "_id": "H3KtgXtMvfLdUu21",
   "name": "Magic Arrow/Quarrel",
   "type": "resource",
-  "img": "assets/sw25-content/items/arrow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/arrow.webp",
   "folder": "rNKfB7AQLPvgDnyc",
   "sort": 400000,
   "system": {

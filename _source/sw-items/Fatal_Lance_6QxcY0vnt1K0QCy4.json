@@ -2,7 +2,7 @@
   "_id": "6QxcY0vnt1K0QCy4",
   "name": "Fatal Lance",
   "type": "weapon",
-  "img": "assets/sw25-content/items/fatal-lance.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fatal-lance.webp",
   "folder": "SnKOsk3lB0IF2qgi",
   "sort": 1000,
   "system": {

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>A doll acts as caster commands</p><p>Animates a doll or stuffed toy to carry out one simple, non-branching order, including standing or repeating tasks. It reverts once the task is done, becomes impossible, or a day passes. Lasts One day or until order is completed.</p>",
     "clickitem": "all",

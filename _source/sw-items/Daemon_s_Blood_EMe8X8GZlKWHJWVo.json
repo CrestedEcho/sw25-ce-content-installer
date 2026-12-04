@@ -2,7 +2,7 @@
   "_id": "EMe8X8GZlKWHJWVo",
   "name": "Daemon's Blood",
   "type": "item",
-  "img": "assets/sw25-content/items/daemons-blood.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/daemons-blood.webp",
   "folder": "5umiXoF8vxYShACs",
   "sort": 100,
   "system": {

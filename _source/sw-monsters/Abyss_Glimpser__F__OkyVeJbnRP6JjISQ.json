@@ -2,13 +2,13 @@
   "_id": "OkyVeJbnRP6JjISQ",
   "name": "Abyss Glimpser (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/abyss-glimpser-f-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/abyss-glimpser-f-portrait-f.webp",
   "prototypeToken": {
     "name": "Abyss Glimpser (F)",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/abyss-glimpser-f-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/abyss-glimpser-f-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

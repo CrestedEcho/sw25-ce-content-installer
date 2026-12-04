@@ -2,7 +2,7 @@
   "_id": "q7JrbpUKbIPMFoUz",
   "name": "Light Crossbow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/crossbow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/crossbow.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 900,
   "system": {

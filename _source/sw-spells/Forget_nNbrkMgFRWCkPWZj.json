@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Robs the target of memories</p><p>The target forgets the past week, including the loss itself; memories return when the spell ends. Levels and feats aren't lost. Lasts 7 days. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

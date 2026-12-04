@@ -2,7 +2,7 @@
   "_id": "apB7jguIhH0lMYvC",
   "name": "Light Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bow.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 600,
   "system": {

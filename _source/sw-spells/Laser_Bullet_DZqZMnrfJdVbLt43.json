@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates bullet with a Power 30 and Critical Threshold -1</p><p>Creates a bullet of light dealing Power 30 + Magic Power magic damage with critical value lowered by 1 (minimum 8). Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

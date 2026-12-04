@@ -2,13 +2,13 @@
   "_id": "Qp9fMDuGsBxrXvJb",
   "name": "Snake Familiar",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/familiar-snake-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/familiar-snake-portrait.webp",
   "prototypeToken": {
     "name": "Snake Familiar",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/familiar-snake-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/familiar-snake-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

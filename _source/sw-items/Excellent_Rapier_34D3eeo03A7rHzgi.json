@@ -2,7 +2,7 @@
   "_id": "34D3eeo03A7rHzgi",
   "name": "Excellent Rapier",
   "type": "weapon",
-  "img": "assets/sw25-content/items/rapier.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rapier.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 1700,
   "system": {

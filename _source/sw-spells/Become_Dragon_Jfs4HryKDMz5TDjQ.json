@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Transform into a Draconet</p><p>Transforms the caster into a Draconet and uses its data, losing their own classes, feats, and racial abilities while transformed. Damage carries between the caster's HP and the Draconet's body section on transforming and reverting. Lasts 1 day. The target may choose not to resist.</p>",
     "clickitem": "all",

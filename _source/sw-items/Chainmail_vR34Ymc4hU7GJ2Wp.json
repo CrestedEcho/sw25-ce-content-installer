@@ -2,7 +2,7 @@
   "_id": "vR34Ymc4hU7GJ2Wp",
   "name": "Chainmail",
   "type": "armor",
-  "img": "assets/sw25-content/items/chainmail.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/chainmail.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 600,
   "system": {

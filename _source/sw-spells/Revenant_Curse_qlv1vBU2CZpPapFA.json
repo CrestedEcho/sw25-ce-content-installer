@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows the living to rise as a Revenant upon death</p><p>If the target dies while cursed, it rises as a Revenant with 5 temporary soulscars and fully obeys the caster; when the spell ends it is destroyed for good. Lasts 1 day. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

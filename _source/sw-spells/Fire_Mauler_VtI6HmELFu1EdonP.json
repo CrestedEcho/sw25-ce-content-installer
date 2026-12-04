@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 60 damage</p><p>Rolls a fireball in a straight line from the caster, dealing Power 60 + Magic Power magic damage to all in its path. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

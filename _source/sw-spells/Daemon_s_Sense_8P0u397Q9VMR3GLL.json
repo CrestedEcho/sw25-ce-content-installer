@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gains [Darkvision], Listen and Danger Checks +2</p><p>Gives the caster daemonic eyes and ears: Darkvision plus +2 to Listen and Danger Sense checks. Lasts 1 Hour. The target may choose not to resist.</p>",
     "clickitem": "all",

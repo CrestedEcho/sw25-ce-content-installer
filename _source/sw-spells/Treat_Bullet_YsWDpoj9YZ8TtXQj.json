@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes a healing bullet that heals with Power 30</p><p>A healing bullet restores Power 30 + Magic Power HP; it hits unless the roll is an automatic failure, and it can't crit. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

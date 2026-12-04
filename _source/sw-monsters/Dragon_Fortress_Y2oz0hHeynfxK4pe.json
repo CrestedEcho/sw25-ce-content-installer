@@ -2,13 +2,13 @@
   "_id": "Y2oz0hHeynfxK4pe",
   "name": "Dragon Fortress",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/dragon-fortress-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dragon-fortress-portrait.webp",
   "prototypeToken": {
     "name": "Dragon Fortress",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/dragon-fortress-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dragon-fortress-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

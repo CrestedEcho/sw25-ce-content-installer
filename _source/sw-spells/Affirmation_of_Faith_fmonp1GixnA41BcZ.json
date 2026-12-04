@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster affirms their faith and rebukes the magic of other gods</p><p>Blesses a field in the name of the caster's god, blocking other gods' influence: affected targets cannot cast Specialized Divine Magic of any other deity while it lasts. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

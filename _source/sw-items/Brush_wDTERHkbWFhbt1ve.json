@@ -2,7 +2,7 @@
   "_id": "wDTERHkbWFhbt1ve",
   "name": "Brush",
   "type": "item",
-  "img": "assets/sw25-content/items/brush.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/brush.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 400,
   "system": {

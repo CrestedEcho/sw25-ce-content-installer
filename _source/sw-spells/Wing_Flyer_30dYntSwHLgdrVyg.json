@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows target to fly</p><p>The target flies at ground speed and gets +1 to melee Accuracy and to Evasion against melee. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

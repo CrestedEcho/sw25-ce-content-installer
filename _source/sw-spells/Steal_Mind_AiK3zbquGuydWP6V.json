@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Steals MP from target</p><p>Deals Power 10 + Magic Power damage to the target's MP; the caster regains that much MP, capped at 1/10 of the target's max MP (rounded up). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

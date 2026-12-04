@@ -2,7 +2,7 @@
   "_id": "zuuZ2CKW1TBNSAfR",
   "name": "War Pick",
   "type": "weapon",
-  "img": "assets/sw25-content/items/war-pick.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/war-pick.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3900,
   "system": {

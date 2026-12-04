@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Instantly change equipment</p><p>A curtain of Abyss instantly changes the target's equipment and held items to any configuration the caster chooses from items the target owns. The target may choose not to resist.</p>",
     "clickitem": "all",

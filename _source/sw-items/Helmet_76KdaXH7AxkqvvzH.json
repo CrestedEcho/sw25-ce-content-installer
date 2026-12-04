@@ -2,7 +2,7 @@
   "_id": "76KdaXH7AxkqvvzH",
   "name": "Helmet",
   "type": "accessory",
-  "img": "assets/sw25-content/items/helmet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/helmet.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 500,
   "system": {

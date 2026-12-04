@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Changes appearance of the target</p><p>Makes the target (including the caster's golems or undead) look like a familiar Humanoid or Barbarous individual. Only appearance changes; suspicious observers may make a Detect check. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

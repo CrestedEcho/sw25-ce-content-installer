@@ -2,13 +2,13 @@
   "_id": "8epZTghqJhp6Lxl5",
   "name": "Fairy Swordsman Expert (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/fairy-swordsman-expert-f-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fairy-swordsman-expert-f-portrait-f.webp",
   "prototypeToken": {
     "name": "Fairy Swordsman Expert (F)",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/fairy-swordsman-expert-f-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fairy-swordsman-expert-f-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

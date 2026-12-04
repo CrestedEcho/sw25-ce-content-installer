@@ -2,7 +2,7 @@
   "_id": "igaLJciNh5xAY5oD",
   "name": "Monocle",
   "type": "accessory",
-  "img": "assets/sw25-content/items/monocle.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/monocle.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 600,
   "system": {

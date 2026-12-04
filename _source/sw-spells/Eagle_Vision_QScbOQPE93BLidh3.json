@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster gains a bird's eye view of a 1km radius</p><p>Eagle's Spirit rises 100m above the caster, letting them survey a 1km radius from above and make Search checks there. Lasts 10 minutes (60 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

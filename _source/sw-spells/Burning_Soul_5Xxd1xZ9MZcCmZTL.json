@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Covers the caster in a fiery shield</p><p>The caster's body is covered with fire (which is harmless to the caster).\n\nWhenever the caster receives one or more points of physical or magical damage from a melee attack, the attacker immediately takes 5 Fire magic damage.</p>",
     "clickitem": "all",

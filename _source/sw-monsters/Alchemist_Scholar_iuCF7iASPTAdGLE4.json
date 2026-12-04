@@ -2,13 +2,13 @@
   "_id": "iuCF7iASPTAdGLE4",
   "name": "Alchemist Scholar",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/alchemist-scholar-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/alchemist-scholar-portrait.webp",
   "prototypeToken": {
     "name": "Alchemist Scholar",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/alchemist-scholar-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/alchemist-scholar-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

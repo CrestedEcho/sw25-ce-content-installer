@@ -2,7 +2,7 @@
   "_id": "OtzcIY8dGX15waHm",
   "name": "Manatite Frame",
   "type": "armor",
-  "img": "assets/sw25-content/items/manatite-frame.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/manatite-frame.webp",
   "folder": "W5qO3cl56h7uf2wF",
   "sort": 600,
   "system": {

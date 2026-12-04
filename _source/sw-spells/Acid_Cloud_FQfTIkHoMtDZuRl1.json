@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20 damage</p><p>Turns the air in an area into corrosive fumes, dealing Power 20 + Magic Power poison magic damage to everyone inside. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "WKrOUBOciS6gAm1N",
   "name": "Watchful Doll",
   "type": "accessory",
-  "img": "assets/sw25-content/items/watchful-doll.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/watchful-doll.webp",
   "folder": "7w3z14X48M8J1sED",
   "sort": 1000,
   "system": {

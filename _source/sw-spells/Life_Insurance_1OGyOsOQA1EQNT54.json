@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Spend gamel to get a bonus to Death Check</p><p>When the caster is in a life-threatening situation, gamel will restore their life.\n\nFor the duration of the effect, if the caster performs a Death Check, they can gain a bonus to the check by spending gamel before the check.\n\nThe bonus is +1 for every 100 gamels spent, and there is no upper limit to the bonus obtained by this effect. However, the consumed gamel is lost regardless of the success or failure of the check.\n\nThis consumed gamel increases by 100 for every time this spell has been invoked by the caster in the past. For example, the second time the caster gains a +1 bonus costs 200 gamel, and the tenth time costs 1,000 gamel.\n\nThis increase in gamel is permanently cumulative until the caster fails a Death Check. It is thus important to keep track of the number of times the effect is used.</p>",
     "clickitem": "all",

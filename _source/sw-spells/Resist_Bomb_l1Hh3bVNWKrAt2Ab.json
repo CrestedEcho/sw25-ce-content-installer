@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces damage from a specific type by -4</p><p>Choose fire, water/ice, earth, wind, or lightning: creatures in the area take 4 less damage of that type and ignore its non-damage effects. It cannot be resisted.</p>",
     "clickitem": "all",

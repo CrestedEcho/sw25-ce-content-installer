@@ -2,13 +2,13 @@
   "_id": "w8T2VHQUUfE6W8Zn",
   "name": "Dragon Infant",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/dragon-infant-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dragon-infant-portrait.webp",
   "prototypeToken": {
     "name": "Dragon Infant",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/dragon-infant-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dragon-infant-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

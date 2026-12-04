@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deal 1 point of damage</p><p>Deals 1 magic damage to a target, once per round per target and not multipliable by Metamagic/Targets. An enhancement changes its cost and effect. It cannot be resisted.</p>",
     "clickitem": "all",

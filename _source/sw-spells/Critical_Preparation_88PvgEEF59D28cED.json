@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 80 damage to the one that rolls the most times</p><p>Create a magic trap around the caster that inflicts damage on the character who acts the most violently.\n\nDuring the spell's duration, all characters within the area of effect must keep a running tally of the number of times they roll 2d for skill checks, damage rolls (including critical hits), and determine damage for fixed-value characters. At the beginning of the caster's next turn, the character who has recorded the highest number of rolls is dealt Power 80 + Magic Power magic damage. If there are multiple characters with the highest number, all of them are dealt damage.\n\nA character with multiple sections should keep a separate tally for each section. Note that the duration of this spell cannot be extended using [Metamagic/Time].</p>",
     "clickitem": "all",

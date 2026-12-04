@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Know the location of the nearest temple by shooting stars</p><p>A shooting star in the sky indicates the exact distance and direction to the nearest temple of Harula from the caster's current location.\n\nThis effect is only useful at night and when the starry sky is visible.</p>",
     "clickitem": "all",

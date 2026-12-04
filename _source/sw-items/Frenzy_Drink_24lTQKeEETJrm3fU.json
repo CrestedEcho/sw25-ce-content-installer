@@ -2,7 +2,7 @@
   "_id": "24lTQKeEETJrm3fU",
   "name": "Frenzy Drink",
   "type": "consumable",
-  "img": "assets/sw25-content/items/frenzy-drink.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/frenzy-drink.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 800,
   "system": {

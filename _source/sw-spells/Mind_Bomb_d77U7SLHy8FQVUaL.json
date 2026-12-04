@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Spellcasting and Performance checks -4</p><p>Gives the target -4 to Spellcasting checks and Performance success values. Targets who can't hear it are unaffected. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

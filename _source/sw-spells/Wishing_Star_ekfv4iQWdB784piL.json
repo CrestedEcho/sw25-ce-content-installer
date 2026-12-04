@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Automatic successes on Fortitude or Willpower</p><p>The target is surrounded by small stars made of mana. When the target makes a Fortitude or Willpower check, they automatically succeed.</p>",
     "clickitem": "all",

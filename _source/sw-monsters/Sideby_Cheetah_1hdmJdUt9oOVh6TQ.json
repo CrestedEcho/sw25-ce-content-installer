@@ -2,13 +2,13 @@
   "_id": "1hdmJdUt9oOVh6TQ",
   "name": "Sideby Cheetah",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/sideby-cheetah-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sideby-cheetah-portrait.webp",
   "prototypeToken": {
     "name": "Sideby Cheetah",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/sideby-cheetah-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sideby-cheetah-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

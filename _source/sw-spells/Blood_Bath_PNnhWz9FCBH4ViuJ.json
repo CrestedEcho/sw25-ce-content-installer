@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Enemy characters take 3 damage per turn; caster's HP restored by damage dealt</p><p>This spell creates a force field around the caster that siphons life force from nearby enemies.\n\nOnce every 10 seconds (1 round), the caster deals 3 points of fixed damage to all enemy characters within the area of effect. At the same time, the caster's HP is restored by an amount equal to the total damage dealt. If an affected character has [Poison Immunity] or similar effect, it still takes the fixed damage, but it does not count towards the caster's HP recovery.\n\nIf used in combat, this effect occurs at the end of the caster's turn.</p>",
     "clickitem": "all",

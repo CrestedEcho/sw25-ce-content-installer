@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target temporarily learns advanced magical feats</p><p>The target temporarily learns one caster-chosen feat (Targeting, Magic Convergence, Magic Control, Hawk Eye, Violentcast I, or MP Save), if it meets the prerequisites. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

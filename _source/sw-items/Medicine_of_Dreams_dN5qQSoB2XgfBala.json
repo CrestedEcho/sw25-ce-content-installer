@@ -2,7 +2,7 @@
   "_id": "dN5qQSoB2XgfBala",
   "name": "Medicine of Dreams",
   "type": "consumable",
-  "img": "assets/sw25-content/items/medicine-of-dreams.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/medicine-of-dreams.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 1500,
   "system": {

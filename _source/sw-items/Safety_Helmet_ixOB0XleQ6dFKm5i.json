@@ -2,7 +2,7 @@
   "_id": "ixOB0XleQ6dFKm5i",
   "name": "Safety Helmet",
   "type": "accessory",
-  "img": "assets/sw25-content/items/safety-helmet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/safety-helmet.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 1200,
   "system": {

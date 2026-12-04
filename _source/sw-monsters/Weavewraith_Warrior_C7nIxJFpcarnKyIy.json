@@ -2,13 +2,13 @@
   "_id": "C7nIxJFpcarnKyIy",
   "name": "Weavewraith Warrior",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/weavewraith-warrior-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/weavewraith-warrior-portrait.webp",
   "prototypeToken": {
     "name": "Weavewraith Warrior",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/weavewraith-warrior-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/weavewraith-warrior-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

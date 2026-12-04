@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Converts (18 + Magic Power) points of physical damage to HP</p><p>Swamp Worm's Spirit bites; a target failing Fortitude takes 18 + Magic Power physical damage and the caster heals the same amount. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

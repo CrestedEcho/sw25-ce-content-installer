@@ -2,13 +2,13 @@
   "_id": "bu5qHKyWFUNlo7vv",
   "name": "Quepala'marga'ula (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/quepalamargaula-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/quepalamargaula-portrait-f.webp",
   "prototypeToken": {
     "name": "Quepala'marga'ula (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/quepalamargaula-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/quepalamargaula-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

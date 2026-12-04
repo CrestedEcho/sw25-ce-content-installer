@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Dexterity-related Skill Checks are automatic successes on 11-12</p><p>Temporarily, this spell allows for expert movements reminiscent of Mirtabar's hand itself.\n\nFor the duration, any skill check that uses the Dexterity modifier becomes an automatic success on an 11 or 12 on a 2d roll.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "M7GGSy78xa3YG9DT",
   "name": "Composite Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/composite-bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/composite-bow.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 500,
   "system": {

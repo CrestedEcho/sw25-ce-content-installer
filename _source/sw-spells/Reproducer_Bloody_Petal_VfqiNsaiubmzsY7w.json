@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target gains ability to heal 5 HP each round</p><p>Grants Bloody Petal's Regeneration: the target regains 5 HP at the end of each turn, ending if its HP drops to 0 or below. Lasts 1 minute (6 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 50 damage</p><p>Calls a storm of abyssal phenomena dealing Power 50 + Magic Power magic damage. After the casting check, roll 1d for its type: lightning, energy, bludgeoning, slashing, poison, or curse. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

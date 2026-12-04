@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Remove disadvantageous effects of Poison, Disease, and Curse types</p><p>A holy bandage appears and wraps around the target's wound, instantly healing it.\n\nThis bandage can remove any one effect of the Poison, Disease or Curse type that the target is experiencing without requiring a Success Value comparison.</p>",
     "clickitem": "all",

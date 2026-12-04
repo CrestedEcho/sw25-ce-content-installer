@@ -2,7 +2,7 @@
   "_id": "Hmt1tMsXhEo2ZDSi",
   "name": "Abyss Shard",
   "type": "item",
-  "img": "assets/sw25-content/items/abyss-shard.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/abyss-shard.webp",
   "folder": "5umiXoF8vxYShACs",
   "sort": 400,
   "system": {

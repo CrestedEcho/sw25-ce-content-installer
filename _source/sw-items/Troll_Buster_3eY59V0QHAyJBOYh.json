@@ -2,7 +2,7 @@
   "_id": "3eY59V0QHAyJBOYh",
   "name": "Troll Buster",
   "type": "weapon",
-  "img": "assets/sw25-content/items/troll-buster.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/troll-buster.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 1800,
   "system": {

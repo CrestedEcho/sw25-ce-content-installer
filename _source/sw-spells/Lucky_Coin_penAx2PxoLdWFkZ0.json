@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Can slightly avert a deadly situation</p><p>This spell imbues an ordinary coin with exceptional luck which can save the caster from unexpected danger. It might only be a coin which brings good fortune, or a coin that the caster has in their pocket that deflects a fatal blow.\n\nIf the caster performs a Notice check, Danger Sense check, Spot Trap check, or Death Check within the spell's duration, they gain a +4 bonus modifier.\n\nIf the caster does not have any money, this spell will not work. If the spell's effect is invoked, the caster's money is reduced by 1 gamel.\n\nThis effect occurs automatically when the opportunity to perform one of the above checks arises, and the spell ends once the effect occurs.</p>",
     "clickitem": "all",

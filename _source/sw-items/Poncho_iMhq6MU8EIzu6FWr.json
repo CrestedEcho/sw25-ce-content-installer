@@ -2,7 +2,7 @@
   "_id": "iMhq6MU8EIzu6FWr",
   "name": "Poncho",
   "type": "accessory",
-  "img": "assets/sw25-content/items/poncho.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/poncho.webp",
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 300,
   "system": {

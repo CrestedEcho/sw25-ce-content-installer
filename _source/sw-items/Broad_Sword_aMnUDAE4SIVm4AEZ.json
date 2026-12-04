@@ -2,7 +2,7 @@
   "_id": "aMnUDAE4SIVm4AEZ",
   "name": "Broad Sword",
   "type": "weapon",
-  "img": "assets/sw25-content/items/broad-sword.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/broad-sword.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2900,
   "system": {

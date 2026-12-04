@@ -2,7 +2,7 @@
   "_id": "wP5w8pP6RWhmvTkM",
   "name": "Hourglass",
   "type": "item",
-  "img": "assets/sw25-content/items/hourglass.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hourglass.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1800,
   "system": {

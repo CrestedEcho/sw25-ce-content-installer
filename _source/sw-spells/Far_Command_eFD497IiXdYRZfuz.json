@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Extend the range of Stratagems used by the caster</p><p>The caster's Stratagems will reach farther and more accurately.\n\nFor the duration of the spell, if the caster uses a Strategem of the Tactician class, the Adventurer Rank is assumed to be one level higher for the range determination. This effect does not change the caster's actual Adventurer Rank.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "FXhaQN5HUzzow1hh",
   "name": "Material Card (White, S-Rank)",
   "type": "resource",
-  "img": "assets/sw25-content/items/material-card.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/material-card.webp",
   "folder": "xi2AemhDRdzaeMb4",
   "sort": 1900000,
   "system": {

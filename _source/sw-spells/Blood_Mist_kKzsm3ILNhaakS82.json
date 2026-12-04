@@ -40,7 +40,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy and Evasion Checks -2</p><p>The caster wounds themselves to spray poisonous blood; characters in the area take -2 to Accuracy and Evasion. Metamagic multiplication also multiplies the HP cost. Lasts 10 seconds (1 round). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

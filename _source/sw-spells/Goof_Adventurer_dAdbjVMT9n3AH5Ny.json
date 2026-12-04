@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Search, Disable Device, and Spot Trap checks -2</p><p>The spell creates intermittent noise and flickering light in the area, which can be distracting.\n\nCharacters in the area receive a -2 penalty to their Success Value when performing a Search check, Disable Device check, or Spot Trap check.\n\nAnyone entering the area will notice that this spell has been cast.</p>",
     "clickitem": "all",

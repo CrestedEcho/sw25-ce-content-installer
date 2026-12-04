@@ -2,7 +2,7 @@
   "_id": "caIrtJmaNbw0q2QE",
   "name": "Toradar",
   "type": "weapon",
-  "img": "assets/sw25-content/items/toradar.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/toradar.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 1400,
   "system": {

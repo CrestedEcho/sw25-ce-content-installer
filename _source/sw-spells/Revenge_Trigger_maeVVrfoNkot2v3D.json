@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (Priest Class level) damage to anyone that deals damage to the caster</p><p>The caster creates a simple trap on their body.\n\nIf the caster receives physical or magical damage during the spell's duration and their HP is reduced by more than 10 points, the target that dealt damage receives fixed damage equal to the caster's Priest class level with \"Resistance: Can't.\" The target must be visible to the caster, but distance is not a factor.\n\nOnce this effect is used, it is lost.</p>",
     "clickitem": "all",

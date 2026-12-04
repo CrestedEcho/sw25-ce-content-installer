@@ -2,7 +2,7 @@
   "_id": "FT0cXlg9IS0LhkW4",
   "name": "Power Wrist",
   "type": "weapon",
-  "img": "assets/sw25-content/items/power-wrist.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/power-wrist.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 600,
   "system": {

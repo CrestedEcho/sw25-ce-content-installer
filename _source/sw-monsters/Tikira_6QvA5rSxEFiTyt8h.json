@@ -2,13 +2,13 @@
   "_id": "6QvA5rSxEFiTyt8h",
   "name": "Tikira",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/tikira-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tikira-portrait.webp",
   "prototypeToken": {
     "name": "Tikira",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/tikira-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tikira-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Rolls the target in a tornado and throws it out</p><p>A tornado lifts the target and hurls it to a spot in sight within 30m (the rearguard in Simplified Combat). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

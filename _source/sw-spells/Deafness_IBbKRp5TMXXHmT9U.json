@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Make the target lose hearing</p><p>The target loses hearing and is unable to hear any sound. Follow the rules for deafness (see CR II, p. 71).</p>",
     "clickitem": "all",

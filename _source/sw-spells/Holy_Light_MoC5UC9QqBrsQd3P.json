@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20 damage to Undead</p><p>A burst of divine radiance deals Power 20 + Magic Power magic damage to Undead in the area. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

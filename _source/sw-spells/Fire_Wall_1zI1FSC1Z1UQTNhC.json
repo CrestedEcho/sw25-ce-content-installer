@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Put up a wall of fire</p><p>Raises a wall of fire (50cm thick, 3m high, 10m long) from the ground that blocks sight but not creatures, objects, or spells. Lasts 3 minutes (18 rounds).</p>",
     "clickitem": "all",

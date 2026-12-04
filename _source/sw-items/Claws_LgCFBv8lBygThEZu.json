@@ -2,7 +2,7 @@
   "_id": "LgCFBv8lBygThEZu",
   "name": "Claws",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-claws.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-claws.webp",
   "folder": "5qRtMVC4DXJwJ4Mg",
   "sort": 400,
   "system": {

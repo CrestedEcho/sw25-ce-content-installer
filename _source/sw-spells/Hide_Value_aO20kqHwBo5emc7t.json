@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a false impression of double monetary value</p><p>This spell magically decorates the target item to make it appear of high value.\n\nIt makes the base price of the item appear to be twice its original price, effectively doubling the price at the time of sale (note that the original base price remains the same.)\n\nTo detect this spell, compare the Success Value of the spell with the Success Value of the character's Appraise check. If the character suspects that this spell was cast, they may substitute an Appraise check for a Detect check.</p>",
     "clickitem": "all",

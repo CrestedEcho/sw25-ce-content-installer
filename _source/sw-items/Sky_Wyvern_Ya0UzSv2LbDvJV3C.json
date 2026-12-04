@@ -2,7 +2,7 @@
   "_id": "Ya0UzSv2LbDvJV3C",
   "name": "Sky Wyvern",
   "type": "item",
-  "img": "assets/sw25-content/items/sky-wyvern.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sky-wyvern.webp",
   "folder": "MzvTO8OckrCEeari",
   "sort": 1100,
   "system": {

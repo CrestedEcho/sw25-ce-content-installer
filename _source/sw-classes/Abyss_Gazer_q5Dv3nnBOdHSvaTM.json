@@ -222,7 +222,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Uses mana to draw out supernatural phenomena of the Shallow Abyss. Casts any Abyssal Magic spell of their Abyss Gazer level or lower, and may enhance spells with Enhancement Materials.</p>",
     "clickitem": "all",

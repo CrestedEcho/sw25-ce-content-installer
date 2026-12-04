@@ -2,13 +2,13 @@
   "_id": "Ha0OU8OduKa2VfzF",
   "name": "Bolg Highlander (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/bolg-highlander-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bolg-highlander-portrait-f.webp",
   "prototypeToken": {
     "name": "Bolg Highlander (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/bolg-highlander-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bolg-highlander-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

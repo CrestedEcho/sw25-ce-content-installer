@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a Shallow Abyss</p><p>Creates a Shallow Abyss designed by the caster: a ~10m-radius sphere that grows 1m per day, with an Abyss Core forming at its center. Lasts Permanent.</p>",
     "clickitem": "all",

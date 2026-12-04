@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 10 over area</p><p>Poisonous Spillbug's Spirit sprays venom for Power 10 + Magic Power magic damage. A successful Fortitude check halves the damage. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

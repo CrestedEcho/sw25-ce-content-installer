@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Induce deep sleep and enhance the restorative effects of sleep</p><p>Puts targets into a healing sleep worth 6 hours of normal rest; waking early grants nothing. At most twice per day per target. Lasts 3 Hours. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "LdrL4wp0rtNuoA2C",
   "name": "Pointed Wing",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-wing.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-wing.webp",
   "folder": "28fFcCdD6txQ28zm",
   "sort": 300,
   "system": {

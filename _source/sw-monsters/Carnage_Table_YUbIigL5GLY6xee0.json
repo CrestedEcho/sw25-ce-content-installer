@@ -2,13 +2,13 @@
   "_id": "YUbIigL5GLY6xee0",
   "name": "Carnage Table",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/carnage-table-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/carnage-table-portrait.webp",
   "prototypeToken": {
     "name": "Carnage Table",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/carnage-table-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/carnage-table-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

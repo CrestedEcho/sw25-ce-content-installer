@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Converts (11 + Magic Power) physical damage to HP</p><p>Crimson Maggot's Spirit bites the target; on a failed Fortitude check it takes 11 + Magic Power physical damage and the caster heals that much (no healing against Poison Immunity). Cannot be multiplied by Metamagic/Targets. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

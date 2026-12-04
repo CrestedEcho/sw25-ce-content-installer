@@ -2,7 +2,7 @@
   "_id": "vgnNeZ8pR2nGA22Q",
   "name": "Dolphin",
   "type": "item",
-  "img": "assets/sw25-content/items/dolphin.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/dolphin.webp",
   "folder": "GK9EzqmKhuM2nPYD",
   "sort": 1100,
   "system": {

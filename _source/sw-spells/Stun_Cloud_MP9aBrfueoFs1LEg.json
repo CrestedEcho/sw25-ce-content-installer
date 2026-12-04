@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Forbids active combat feats and minor actions</p><p>A paralyzing poison cloud stops those in the area from declaring active combat feats or taking Minor Actions. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

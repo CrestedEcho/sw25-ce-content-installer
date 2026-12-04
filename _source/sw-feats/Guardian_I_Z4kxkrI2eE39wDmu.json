@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/guardian-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/guardian-i.webp",
   "system": {
     "description": "<p>Cover can protect up to 3 characters</p><p>When you declare Cover you may name up to three characters instead of one. Each is protected from melee, ranged or similar evadable attacks as long as they're positioned properly, so you might intercept several times in one round.</p>",
     "clickitem": "all",

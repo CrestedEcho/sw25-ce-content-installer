@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Summon and command Aetherbeast</p><p>Summons an Aetherbeast.\n\nImmediately after being summoned, the monster acts according to \"Obey Command\" (see Magus Arts, p. 87). However, it acts on its own will and judgment if no instructions are given.</p>",
     "clickitem": "all",

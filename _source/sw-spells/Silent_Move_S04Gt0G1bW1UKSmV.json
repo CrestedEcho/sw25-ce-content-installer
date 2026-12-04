@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target moves without making a sound</p><p>Makes the target's movement completely silent, though it doesn't silence other noises it causes. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

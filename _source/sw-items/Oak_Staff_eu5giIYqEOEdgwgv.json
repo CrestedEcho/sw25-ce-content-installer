@@ -2,7 +2,7 @@
   "_id": "eu5giIYqEOEdgwgv",
   "name": "Oak Staff",
   "type": "weapon",
-  "img": "assets/sw25-content/items/oak-staff.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/oak-staff.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2000,
   "system": {

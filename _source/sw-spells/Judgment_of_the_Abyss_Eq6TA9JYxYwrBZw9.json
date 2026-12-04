@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Divine Magic damage +5 when dealing damage within Shallow</p><p>In the space within a Shallow, the caster declares judgment on those who oppose them. For the effect duration, if the caster deals magic damage to another character using Divine Magic, the additional damage is increased by 5 points.\n\nThis effect is also valid when using [Cure Wounds] on targets such as Undead, which take damage from healing effects. Additionally, if multiple targets are damaged, the damage increase applies to all of them.\n\nThis effect only activates in a Shallow or in environments deemed equivalent by the GM.</p>",
     "clickitem": "all",

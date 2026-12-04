@@ -2,13 +2,13 @@
   "_id": "k0yXtdRjQPcyi8X0",
   "name": "Myrmecoleon",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/myrmecoleon-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/myrmecoleon-portrait.webp",
   "prototypeToken": {
     "name": "Myrmecoleon",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/myrmecoleon-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/myrmecoleon-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

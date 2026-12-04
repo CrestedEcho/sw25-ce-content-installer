@@ -26,7 +26,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/tenacity.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/tenacity.webp",
   "system": {
     "description": "<p>Max HP +15</p><p>Your maximum HP goes up by 15.</p>",
     "clickitem": "all",

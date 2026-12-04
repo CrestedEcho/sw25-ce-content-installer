@@ -2,7 +2,7 @@
   "_id": "DdCZE6eDYmBN5Z5M",
   "name": "Change of Clothes",
   "type": "item",
-  "img": "assets/sw25-content/items/change-of-clothes.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/change-of-clothes.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 300,
   "system": {

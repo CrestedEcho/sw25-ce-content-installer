@@ -2,7 +2,7 @@
   "_id": "WO9TBHZyWb0AD9ST",
   "name": "Gem Case",
   "type": "item",
-  "img": "assets/sw25-content/items/gem-case.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/gem-case.webp",
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 200,
   "system": {

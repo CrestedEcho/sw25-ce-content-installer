@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Spellcasting checks -4 to target</p><p>Disrupts concentration so the target takes -4 to Spellcasting checks. Lasts 30 seconds (3 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

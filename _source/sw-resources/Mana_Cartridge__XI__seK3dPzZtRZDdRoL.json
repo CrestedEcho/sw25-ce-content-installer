@@ -2,7 +2,7 @@
   "_id": "seK3dPzZtRZDdRoL",
   "name": "Mana Cartridge (XI)",
   "type": "resource",
-  "img": "assets/sw25-content/items/mana-cartridge.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mana-cartridge.webp",
   "folder": "tX0O8mguBE7B6GlZ",
   "sort": 200000,
   "system": {

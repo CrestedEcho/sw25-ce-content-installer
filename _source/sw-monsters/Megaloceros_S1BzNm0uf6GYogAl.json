@@ -2,13 +2,13 @@
   "_id": "S1BzNm0uf6GYogAl",
   "name": "Megaloceros",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/megaloceros-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/megaloceros-portrait.webp",
   "prototypeToken": {
     "name": "Megaloceros",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/megaloceros-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/megaloceros-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

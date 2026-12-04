@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Restores the target to his normal state of mind</p><p>Dispels all Psychic-type spells and abilities on the target. The success value must be compared for each effect to be canceled.</p>",
     "clickitem": "all",

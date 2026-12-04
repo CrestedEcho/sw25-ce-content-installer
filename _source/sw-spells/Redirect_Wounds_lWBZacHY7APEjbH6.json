@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster takes up to 5 points of damage that the target would otherwise take</p><p>Redirects damage from the target to the caster. If the target suffers HP damage, 5 points of the applied damage is allocated as fixed damage to the caster's HP. If the originally applied damage is 5 or fewer points, all of it is given to the caster as fixed damage, and the target does not suffer any damage. This effect is automatically triggered for each hit in which the target suffers more than 1 point of applied damage, and the spell ends after that one hit.\n\nThis spell cannot be applied simultaneously to more than one target from the same caster. When a new target is targeted, the previous target will automatically cancel. It is also impossible to increase the number of targets using [Metamagic/Targets].</p>",
     "clickitem": "all",

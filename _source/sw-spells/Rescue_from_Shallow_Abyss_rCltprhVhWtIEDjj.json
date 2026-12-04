@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Rescue target from Shallow Abyss</p><p>Guides the target by the stars and leads it out of a Shallow Abyss. If the target is inside a Shallow Abyss, it teleports near the caster.\n\nIt does not matter if the target is alive, dead, or in any other state (e.g., petrified). If the target is dead, it will be teleported and can still be resurrected afterward. Target can make Willpower check in any state if the effect of this spell is not desired (by the player or GM who controls it).\n\nThe caster must cast this spell near the Shallow Abyss where the target is being held captive. Also, the caster must know the target (individual) well. The target does not need to be visible.\n\nThis spell requires one hour to cast.</p>",
     "clickitem": "all",

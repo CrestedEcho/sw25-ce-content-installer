@@ -39,7 +39,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Animate and command an Undead</p><p>Over one hour, the caster raises an undead creature and gives it an order; see the Golems and Undead rules. Lasts 1 day.</p>",
     "clickitem": "all",

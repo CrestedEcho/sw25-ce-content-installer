@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gives +2 bonus to Evasion, Willpower, and Fortitude checks</p><p>The caster anticipates fairy behaviour, gaining +2 to Evasion, Willpower, and Fortitude against fairy monster attacks and skills. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

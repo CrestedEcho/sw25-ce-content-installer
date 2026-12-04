@@ -2,13 +2,13 @@
   "_id": "lzXLgOjUc259Xwjz",
   "name": "Baba Yaga Witch",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/baba-yaga-witch-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/baba-yaga-witch-portrait.webp",
   "prototypeToken": {
     "name": "Baba Yaga Witch",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/baba-yaga-witch-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/baba-yaga-witch-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

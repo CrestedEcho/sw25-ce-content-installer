@@ -2,7 +2,7 @@
   "_id": "NF6TBFF4DJ1u3y7r",
   "name": "Cloth",
   "type": "item",
-  "img": "assets/sw25-content/items/cloth.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/cloth.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 300,
   "system": {

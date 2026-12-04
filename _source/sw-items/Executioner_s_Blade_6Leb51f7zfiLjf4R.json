@@ -2,7 +2,7 @@
   "_id": "6Leb51f7zfiLjf4R",
   "name": "Executioner's Blade",
   "type": "weapon",
-  "img": "assets/sw25-content/items/executioners-blade.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/executioners-blade.webp",
   "folder": "ttaLwBE7rUheKQmZ",
   "sort": 700,
   "system": {

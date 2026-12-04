@@ -2,7 +2,7 @@
   "_id": "kVXDME47zXOT8571",
   "name": "Floating Board",
   "type": "item",
-  "img": "assets/sw25-content/items/floating-board.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/floating-board.webp",
   "folder": "GK9EzqmKhuM2nPYD",
   "sort": 100,
   "system": {

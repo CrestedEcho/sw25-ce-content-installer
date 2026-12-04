@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/magic-control.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/magic-control.webp",
   "system": {
     "description": "<p>Leave chosen characters out of a spell</p><p>For your next spell this turn with Area: Line or 'Target: 1 area (XX radius)/Y', you may exclude any characters in its area from its effect beforehand.</p>",
     "clickitem": "all",

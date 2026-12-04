@@ -2,7 +2,7 @@
   "_id": "Q5JrK5U0PI2CTe4y",
   "name": "Joint Lubricant",
   "type": "consumable",
-  "img": "assets/sw25-content/items/joint-lubricant.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/joint-lubricant.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 600,
   "system": {

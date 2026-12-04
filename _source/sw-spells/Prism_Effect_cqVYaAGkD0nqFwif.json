@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes caster invisible to characters with Mechanical perception</p><p>Refracts light so the caster is invisible to all mechanical perception, from monsters or devices. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

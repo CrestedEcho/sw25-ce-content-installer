@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Increases or reduces Water/Ice and Wind-Type damage</p><p>Creates a place blessed by Furusil.\n\nPhysical and magic damage of Water/Ice or Wind types caused by the target increases by 2 points. Further, if the target receives physical or magical damage of these types, that damage is reduced by 2 points.</p>",
     "clickitem": "all",

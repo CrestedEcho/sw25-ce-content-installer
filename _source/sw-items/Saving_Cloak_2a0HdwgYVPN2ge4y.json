@@ -2,7 +2,7 @@
   "_id": "2a0HdwgYVPN2ge4y",
   "name": "Saving Cloak",
   "type": "accessory",
-  "img": "assets/sw25-content/items/saving-cloak.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/saving-cloak.webp",
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 1100,
   "system": {

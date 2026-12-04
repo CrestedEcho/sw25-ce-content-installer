@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates Power 20 bullet with elemental type</p><p>Creates a bullet dealing Power 20 + Magic Power magic damage on a hit, of a chosen element (fire, water/ice, wind, earth, lightning). Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

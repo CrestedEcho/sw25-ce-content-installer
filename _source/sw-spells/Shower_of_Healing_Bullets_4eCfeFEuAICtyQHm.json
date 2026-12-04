@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a healing bullet with Power 30 that rains down over a</p><p>A two-handed-gun shell bursts overhead, healing Power 30 + Magic Power HP (no crits) to up to 20 in a 6m radius. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

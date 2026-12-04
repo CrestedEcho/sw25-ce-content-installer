@@ -2,13 +2,13 @@
   "_id": "JBUcsUM5y3xT5fB4",
   "name": "Lake Giant (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/lake-giant-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/lake-giant-portrait-f.webp",
   "prototypeToken": {
     "name": "Lake Giant (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/lake-giant-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/lake-giant-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

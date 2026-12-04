@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Two spells are forbidden to use</p><p>The target can't cast two spells the caster names; it can be stacked with different spells. Lasts 3 minutes (18 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "NjgW0tUdUZ36YBL6",
   "name": "Enchanted …",
   "type": "item",
-  "img": "assets/sw25-content/items/enchanted.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/enchanted.webp",
   "folder": "u2fE0TCVjSMlAzNR",
   "sort": 100,
   "system": {

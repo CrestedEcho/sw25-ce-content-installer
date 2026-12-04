@@ -2,7 +2,7 @@
   "_id": "ICUfpFNShWNLGBp3",
   "name": "Unpiercing Pick",
   "type": "weapon",
-  "img": "assets/sw25-content/items/unpiercing-pick.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/unpiercing-pick.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 4000,
   "system": {

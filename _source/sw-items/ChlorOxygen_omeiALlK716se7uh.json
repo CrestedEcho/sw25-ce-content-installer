@@ -2,7 +2,7 @@
   "_id": "omeiALlK716se7uh",
   "name": "ChlorOxygen",
   "type": "consumable",
-  "img": "assets/sw25-content/items/chloroxygen.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/chloroxygen.webp",
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 200,
   "system": {

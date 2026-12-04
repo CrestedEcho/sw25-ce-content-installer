@@ -2,13 +2,13 @@
   "_id": "BUY28WClqHtRcWZh",
   "name": "Bloody Petal",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/bloody-petal-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bloody-petal-portrait.webp",
   "prototypeToken": {
     "name": "Bloody Petal",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/bloody-petal-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bloody-petal-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Analyzes a monster's body or a machine's structure</p><p>The magisphere scans a Magitech-era item to reveal its functions and uses, or gives the data of a Magitech monster (but not its weak point). Once per item or monster; for monsters it must precede the Monster Knowledge check. Castable in Combat Preparation. It cannot be resisted.</p>",
     "clickitem": "all",

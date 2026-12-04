@@ -2,7 +2,7 @@
   "_id": "AGTEdBgcbfX7gx5H",
   "name": "Everchanging Clothing",
   "type": "item",
-  "img": "assets/sw25-content/items/everchanging-clothing.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/everchanging-clothing.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 1100,
   "system": {

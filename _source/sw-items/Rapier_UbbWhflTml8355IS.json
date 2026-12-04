@@ -2,7 +2,7 @@
   "_id": "UbbWhflTml8355IS",
   "name": "Rapier",
   "type": "weapon",
-  "img": "assets/sw25-content/items/rapier.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rapier.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2700,
   "system": {

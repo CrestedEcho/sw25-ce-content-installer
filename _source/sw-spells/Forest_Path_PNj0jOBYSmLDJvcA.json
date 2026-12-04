@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Maximum HP +3 in the natural environment</p><p>Spell temporarily gives the caster the vitality of the great earth.\n\nAs long as the caster is in a natural environment (see CR I, p. 101) during the duration of the effect, their maximum HP value is increased by 3 points. The current HP value is also increased (recovered) by 3 points.\n\nIf the caster leaves a natural environment during the duration of the effect, the spell is immediately canceled. Once the spell ends, if the caster's current HP value is greater than their normal maximum, the current HP value is reduced to the maximum HP value.</p>",
     "clickitem": "all",

@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 30 damage</p><p>Makes the target's metal gear glow red-hot for Power 30 + Magic Power magic damage. If the item is held, a Willpower check lets the target drop it and take no damage. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

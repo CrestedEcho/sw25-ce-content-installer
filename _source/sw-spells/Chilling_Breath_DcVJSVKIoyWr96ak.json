@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20, Accuracy and Evasion -2</p><p>Sky Whale's Spirit breathes a freezing mist for Power 20 + Magic Power magic damage. Targets who fail Fortitude are also frozen, taking -2 to Accuracy and Evasion for the next round; success halves the damage and avoids freezing. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "61WJI3P2HWgBtiO8",
   "name": "Sky Car",
   "type": "item",
-  "img": "assets/sw25-content/items/sky-car.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sky-car.webp",
   "folder": "r6LUH4qAaiWQk10b",
   "sort": 700,
   "system": {

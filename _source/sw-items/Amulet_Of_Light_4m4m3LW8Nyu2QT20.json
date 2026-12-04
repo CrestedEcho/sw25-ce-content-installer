@@ -2,7 +2,7 @@
   "_id": "4m4m3LW8Nyu2QT20",
   "name": "Amulet Of Light",
   "type": "accessory",
-  "img": "assets/sw25-content/items/amulet-of-light.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/amulet-of-light.webp",
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 1000,
   "system": {

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 40 damage, Crit Threshold 9</p><p>Concentrated dazzling light deals Power 40 + Magic Power magic damage with a critical value of 9. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

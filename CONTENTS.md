@@ -1,6 +1,6 @@
 # Module contents
 
-`sw25-compendium` version **0.3.0** — Sword World 2.5 Compendium
+`sw25-compendium` version **0.3.1** — Sword World 2.5 Compendium
 Foundry 14+, requires system `sw25-ce`.
 
 **11 packs · 4097 entries · 586 in-pack folders**
@@ -54,6 +54,7 @@ Soul Absorption); they now carry a `-art` slug so either can be referenced unamb
 |---|---|
 | `module.json` | manifest: id, version, compatibility, 11 packs, 3 packFolders, system dependency |
 | `packs/` | 11 built LevelDB packs |
+| `assets/` | 1,719 images the documents reference, resampled to 512 px webp q80 (43.6 MB) |
 | `_source/` | 4,683 JSON files, one per document (source of truth) |
 | `tools/build.sh` | `_source` → `packs` |
 | `tools/install.sh` | sync into `<Data>/modules/sw25-compendium` |

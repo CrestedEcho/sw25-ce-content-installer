@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces the target's received damage by -1</p><p>Creates a circle of protection. Targets take -1 physical and magical damage. Does not affect Poison-, Disease-, or Curse-types.</p>",
     "clickitem": "all",

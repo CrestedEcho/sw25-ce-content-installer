@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes the spell lose its effect</p><p>Ends one non-Curse magic effect if this spell's Spellcasting success value exceeds the original's. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

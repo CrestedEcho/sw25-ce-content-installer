@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy and Evasion -1</p><p>A mana-woven thorn vine extends from the earth and tangles around the target to weaken it.\n\nThe target takes a -1 penalty on Accuracy checks and Evasion checks for the duration of the effect.\n\nAt casting, if the success value of the spell exceeds the target's Willpower value by 5 or more, the duration is extended to 3 minutes (18 rounds). If the target makes an automatic success while resisting this spell, the effect lasts for 10 seconds (1 round), and the spell is considered Resistance: Temporary.</p>",
     "clickitem": "all",

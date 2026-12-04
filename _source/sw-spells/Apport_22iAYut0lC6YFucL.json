@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Teleports marked item to the caster</p><p>Teleports a pre-marked object (no larger than 3m, at least a week old) to the caster. The caster may keep marks equal to Sorcerer level, each taking an hour to draw; marks are permanent until erased or the object is destroyed.</p>",
     "clickitem": "all",

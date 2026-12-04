@@ -2,7 +2,7 @@
   "_id": "2OdM2b8BDu043yVb",
   "name": "Sleeping Incense",
   "type": "consumable",
-  "img": "assets/sw25-content/items/sleeping-incense.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sleeping-incense.webp",
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 300,
   "system": {

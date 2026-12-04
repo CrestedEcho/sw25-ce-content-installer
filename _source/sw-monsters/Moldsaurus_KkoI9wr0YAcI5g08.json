@@ -2,13 +2,13 @@
   "_id": "KkoI9wr0YAcI5g08",
   "name": "Moldsaurus",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/moldsaurus-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/moldsaurus-portrait.webp",
   "prototypeToken": {
     "name": "Moldsaurus",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/moldsaurus-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/moldsaurus-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

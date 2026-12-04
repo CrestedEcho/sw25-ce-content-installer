@@ -2,13 +2,13 @@
   "_id": "pWo6a4OZ5cPOo6tI",
   "name": "Sevaseva",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/sevaseva-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sevaseva-portrait.webp",
   "prototypeToken": {
     "name": "Sevaseva",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/sevaseva-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sevaseva-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

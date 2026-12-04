@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Leap to a specified location within the Shallow Abyss</p><p>Teleports the caster to a chosen point, but only within a Shallow Abyss or similar environment, once per round. Afterward the caster takes -2 to Accuracy and Evasion for 1 round. Enhancements can remove that penalty or let it be cast as a Minor Action. It cannot be resisted.</p>",
     "clickitem": "all",

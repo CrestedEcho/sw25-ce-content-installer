@@ -2,7 +2,7 @@
   "_id": "6eTf7fiS8xFrcB33",
   "name": "Golden Earplugs",
   "type": "accessory",
-  "img": "assets/sw25-content/items/earplugs.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/earplugs.webp",
   "folder": "7w3z14X48M8J1sED",
   "sort": 800,
   "system": {

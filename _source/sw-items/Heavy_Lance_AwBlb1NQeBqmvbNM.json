@@ -2,7 +2,7 @@
   "_id": "AwBlb1NQeBqmvbNM",
   "name": "Heavy Lance",
   "type": "weapon",
-  "img": "assets/sw25-content/items/lance.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/lance.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 1500,
   "system": {

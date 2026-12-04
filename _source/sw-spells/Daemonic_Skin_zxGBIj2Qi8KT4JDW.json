@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces own Defense and the target's Defense by half</p><p>The caster lowers their own Defense by any amount (not below 0) to reduce a touched target's Defense by half that amount, rounded down. Lasts 3 minutes (18 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

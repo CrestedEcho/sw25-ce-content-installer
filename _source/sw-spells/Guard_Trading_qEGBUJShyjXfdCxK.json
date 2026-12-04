@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Protecting caster's trading</p><p>This spell ensures that trading involving the caster is conducted fairly. If the caster performs a monetary transaction while the spell is in effect, they will immediately detect if the other party is attempting a fraudulent transaction, regardless of whether the target is aware of it or not.\n\nAdditionally, any attempt to steal or take something from the caster will be immediately exposed.\n\nFor the duration of the spell, the caster's own attempts to make an illegal transaction (whether they are aware of it or not) will also be exposed to the other party if the caster is visible to them.</p>",
     "clickitem": "all",

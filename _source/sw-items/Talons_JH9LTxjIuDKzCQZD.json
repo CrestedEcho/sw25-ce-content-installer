@@ -2,7 +2,7 @@
   "_id": "JH9LTxjIuDKzCQZD",
   "name": "Talons",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-claws.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-claws.webp",
   "folder": "28fFcCdD6txQ28zm",
   "sort": 500,
   "system": {

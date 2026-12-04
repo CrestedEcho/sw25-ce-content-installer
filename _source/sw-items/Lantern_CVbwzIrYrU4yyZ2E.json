@@ -2,7 +2,7 @@
   "_id": "CVbwzIrYrU4yyZ2E",
   "name": "Lantern",
   "type": "item",
-  "img": "assets/sw25-content/items/lantern.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/lantern.webp",
   "folder": "X2JiRiOUjWPbdgcO",
   "sort": 500,
   "system": {

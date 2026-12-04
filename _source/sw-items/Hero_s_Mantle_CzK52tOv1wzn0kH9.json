@@ -2,7 +2,7 @@
   "_id": "CzK52tOv1wzn0kH9",
   "name": "Hero's Mantle",
   "type": "accessory",
-  "img": "assets/sw25-content/items/heros-mantle.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/heros-mantle.webp",
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 1300,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "1r2vyzpc2Va5S7Wy",
   "name": "Grudge Wight",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/grudge-wight-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/grudge-wight-portrait.webp",
   "prototypeToken": {
     "name": "Grudge Wight",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/grudge-wight-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/grudge-wight-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

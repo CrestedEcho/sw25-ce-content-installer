@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Poison and Disease effects do not work within the range</p><p>A large tent of mana erects around the caster to prevent the outbreak of poison and disease.\n\nWithin the tent, no effects of Poison- or Disease-type can occur. Any Poison- or Disease-type effects on characters within or entering the tent are immediately canceled without the need for a Success Value comparison.\n\nThis spell also prevents any new effects from affecting targets within the tent.\n\nCasting this spell takes one hour.</p>",
     "clickitem": "all",

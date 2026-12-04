@@ -2,13 +2,13 @@
   "_id": "rr8D3sv079WBnNZ3",
   "name": "Amphisbaena",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/amphisbaena-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/amphisbaena-portrait.webp",
   "prototypeToken": {
     "name": "Amphisbaena",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/amphisbaena-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/amphisbaena-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

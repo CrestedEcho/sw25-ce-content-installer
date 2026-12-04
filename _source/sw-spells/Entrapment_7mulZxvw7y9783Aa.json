@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Extend earthen arms from the ground to catch the target</p><p>Earthen arms grab the target, reducing its movement to 0 and imposing -2 Evasion. No effect on multi-section or airborne characters. Lasts 3 minutes (18 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

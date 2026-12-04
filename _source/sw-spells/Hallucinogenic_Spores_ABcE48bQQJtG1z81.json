@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Action checks -4</p><p>Fungal Parasite's Spirit sprays spores causing -4 to all action checks for 1 round. Once per day; Metamagic doesn't apply. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

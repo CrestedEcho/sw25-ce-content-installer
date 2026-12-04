@@ -2,7 +2,7 @@
   "_id": "OItE0fFKCO6q9Vnc",
   "name": "Metal Horn",
   "type": "item",
-  "img": "assets/sw25-content/items/metal-horn.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/metal-horn.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 1700,
   "system": {

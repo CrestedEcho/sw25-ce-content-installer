@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Stirs the target's mind with chaotic thoughts</p><p>Floods the target's mind with chaos, breaking concentration; it cannot cast spells this round but may otherwise act. Lasts 10 seconds (1 round). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

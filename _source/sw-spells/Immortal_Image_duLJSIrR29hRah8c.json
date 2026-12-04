@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals Power 40 + Magic Power, +4 to Resistance checks</p><p>Heals Power 40 + Magic Power HP and grants +4 to Fortitude, Willpower, and Death checks for the next round.</p>",
     "clickitem": "all",

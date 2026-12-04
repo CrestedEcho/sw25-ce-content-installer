@@ -2,7 +2,7 @@
   "_id": "Nfz3x0gZG7KfOQIU",
   "name": "Geister",
   "type": "weapon",
-  "img": "assets/sw25-content/items/geister.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/geister.webp",
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 2100,
   "system": {

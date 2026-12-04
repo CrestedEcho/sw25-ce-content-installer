@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Agility -12 to target</p><p>A paralyzing energy sphere reduces the target's Agility by 12 (not below 0), lowering movement, Evasion, and Initiative. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

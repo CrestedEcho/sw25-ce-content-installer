@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Manipulate objects that move on wheels</p><p>The caster gains the ability to control trains and other vehicles at will.\n\nDuring the spell's effect, the caster can move any structure with wheels simply by touching it and moving it with their mind. The caster can move the structure up to twice as fast as its natural speed.\n\nThis spell cannot be cast on a character or a mount.</p>",
     "clickitem": "all",

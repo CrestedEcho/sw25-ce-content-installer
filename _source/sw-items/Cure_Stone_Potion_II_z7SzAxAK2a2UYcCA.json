@@ -2,7 +2,7 @@
   "_id": "z7SzAxAK2a2UYcCA",
   "name": "Cure Stone Potion II",
   "type": "consumable",
-  "img": "assets/sw25-content/items/cure-stone-potion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/cure-stone-potion.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 1100,
   "system": {

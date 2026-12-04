@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Can cast \"Range: Touch\" Summoning Arts spells up to 10 meters</p><p>A daemonic hand lets the caster deliver Touch-range Summoning Arts to any target within 10m. Range and target count cannot be increased by Metamagic. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -2,13 +2,13 @@
   "_id": "Y0AXhb29wpqyJTgn",
   "name": "Jinn",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/jinn-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/jinn-portrait.webp",
   "prototypeToken": {
     "name": "Jinn",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/jinn-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/jinn-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

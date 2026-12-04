@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Purges water of impurities and solutes, making it pure and</p><p>Purifies up to 100 liters of touched water; other poisonous liquids or drugs require a contested check. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

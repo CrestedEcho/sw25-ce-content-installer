@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Infuses a bullet with Power 20</p><p>Loads a destructive bullet dealing Power 20 + Magic Power magic damage on a hit. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

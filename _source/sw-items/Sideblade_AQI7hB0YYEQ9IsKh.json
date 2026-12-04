@@ -2,7 +2,7 @@
   "_id": "AQI7hB0YYEQ9IsKh",
   "name": "Sideblade",
   "type": "item",
-  "img": "assets/sw25-content/items/sideblade.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sideblade.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 500,
   "system": {

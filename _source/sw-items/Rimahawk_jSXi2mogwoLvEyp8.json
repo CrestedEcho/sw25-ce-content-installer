@@ -2,7 +2,7 @@
   "_id": "jSXi2mogwoLvEyp8",
   "name": "Rimahawk",
   "type": "weapon",
-  "img": "assets/sw25-content/items/rimahawk.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rimahawk.webp",
   "folder": "SnKOsk3lB0IF2qgi",
   "sort": 100,
   "system": {

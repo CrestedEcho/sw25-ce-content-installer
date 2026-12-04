@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 70 damage to a Daemon and -5 to the damage it deals</p><p>A pillar of divine light bursts down on the target's head.\n\nIf the target is a Daemon, the spell deals Power 70 + Magic Power magic damage. In addition, for the next 10 seconds (1 round), any physical damage and magic damage caused by the target is reduced by 5 points.</p>",
     "clickitem": "all",

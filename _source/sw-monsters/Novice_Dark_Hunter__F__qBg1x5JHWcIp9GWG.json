@@ -2,13 +2,13 @@
   "_id": "qBg1x5JHWcIp9GWG",
   "name": "Novice Dark Hunter (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/novice-dark-hunter-f-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/novice-dark-hunter-f-portrait-f.webp",
   "prototypeToken": {
     "name": "Novice Dark Hunter (F)",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/novice-dark-hunter-f-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/novice-dark-hunter-f-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

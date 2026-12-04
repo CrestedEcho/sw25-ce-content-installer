@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Pass items target needs</p><p>Items are handed over so quickly that no one notices.\n\nOne item of the caster's choosing which the caster is holding or carrying as baggage is immediately passed to the target. The item passed is processed as follows.\n\nIf the item cannot be held or equipped, or does not need to be equipped immediately: The item will be received as baggage.\n\nWeapons, shields, and items defined as \"Stance: 1H/2H\": If the target has sufficient free hands, it can be held and equipped immediately.\n\nAccessories: If this spell is cast with a Major Action, the target can immediately equip the accessory in its appropriate section, if available.\n\nClothing and armor: The caster cannot pass on clothing or armor that are currently equipped or worn with this spell.</p>",
     "clickitem": "all",

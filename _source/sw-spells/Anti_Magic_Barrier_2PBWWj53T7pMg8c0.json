@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Damage from ranged attacks and Area: Shot spells -5</p><p>Hardens the caster's skin like a Daemon's hide: the next magic damage from a ranged attack or Area: Shot spell is reduced by 5, after which the spell ends. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

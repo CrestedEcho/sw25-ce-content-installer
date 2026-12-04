@@ -2,7 +2,7 @@
   "_id": "5hpRA1KdQAoKdB9f",
   "name": "Plate Armor",
   "type": "armor",
-  "img": "assets/sw25-content/items/plate-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/plate-armor.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 700,
   "system": {

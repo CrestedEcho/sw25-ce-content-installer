@@ -2,7 +2,7 @@
   "_id": "v0BpEKU5BjA9Gd8I",
   "name": "Katzbalger",
   "type": "weapon",
-  "img": "assets/sw25-content/items/katzbalger.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/katzbalger.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2600,
   "system": {

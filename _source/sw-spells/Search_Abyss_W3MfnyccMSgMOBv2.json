@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Detect the location of Shallow Abysses within range</p><p>Reveals the exact location of any Shallow Abysses in range, but not their size or danger. It cannot be resisted.</p>",
     "clickitem": "all",

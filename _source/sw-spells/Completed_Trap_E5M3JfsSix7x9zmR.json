@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Increases difficulty to disarm placed traps</p><p>The spell makes it more difficult to disarm a trap that the caster has placed.\n\nThis spell targets traps that are already in place. The target on which this spell is used cannot be disarmed by a normal Disable Device check. However, if this spell is canceled by some effect (Success Value must be compared), the trap can be disarmed normally.</p>",
     "clickitem": "all",

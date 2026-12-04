@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gain control of Undead or Golem</p><p>Takes control of a Construct, Golem, or Undead of None/Animal/Low intellect as if giving it an Obey Command; orders can begin the turn after casting. If it has a known controller, the caster must beat that controller's Spellcasting; otherwise the monster's Willpower. Lasts 1 minute (6 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

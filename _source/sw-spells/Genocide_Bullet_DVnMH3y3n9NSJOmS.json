@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a bursting bullet with a Power 70 for 2H Gun only</p><p>Creates a shell for a two-handed gun that hits a 6m-radius area (up to 20 targets) at 20m for Power 70 + Magic Power magic damage; the caster can exclude themselves. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

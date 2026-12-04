@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a gate to a distant destination</p><p>Opens a 3m gate at the caster's feet leading to any place the caster knows, at any distance. Cannot be made indoors, and the exit needs safe space. Lasts 30 seconds (3 rounds).</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>A wall of wind deflects some projectiles</p><p>Circling wind deflects missiles: before Evasion against a ranged attack, roll 1d; on 1-3 evade normally, on 4-6 the attack is deflected. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

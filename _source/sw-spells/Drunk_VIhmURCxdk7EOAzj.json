@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Intoxicates and puts the target to sleep</p><p>Generate an alcohol mist around the target, making them inhale it, thus intoxicating and then putting them to sleep.\n\nThis sleep is treated as Psychic (Weak) type. However, even after waking up, if the target was affected by this, they remain intoxicated for the duration of the effect and receive a -1 penalty to all skill checks.\n\nThis magic has no effect on characters who do not sleep.</p>",
     "clickitem": "all",

@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 40 damage and makes fall prone</p><p>Splits the ground for Power 40 + Magic Power earth magic damage and knocks targets prone. Has no effect on targets not touching the ground. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

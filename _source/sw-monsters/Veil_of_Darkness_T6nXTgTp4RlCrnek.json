@@ -2,13 +2,13 @@
   "_id": "T6nXTgTp4RlCrnek",
   "name": "Veil of Darkness",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/veil-of-darkness-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/veil-of-darkness-portrait.webp",
   "prototypeToken": {
     "name": "Veil of Darkness",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/veil-of-darkness-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/veil-of-darkness-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

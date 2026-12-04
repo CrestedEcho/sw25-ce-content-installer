@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (0-6 + Magic Power) physical damage</p><p>Wolf's Spirit bites the target; roll 2d on the spell's table for physical damage. It cannot be resisted.</p>",
     "clickitem": "all",

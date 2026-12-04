@@ -2,7 +2,7 @@
   "_id": "upeinRhgLmiE613K",
   "name": "Crystallized Great Daemon's Blood",
   "type": "item",
-  "img": "assets/sw25-content/items/crystallized-great-daemons-blood.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/crystallized-great-daemons-blood.webp",
   "folder": "5umiXoF8vxYShACs",
   "sort": 300,
   "system": {

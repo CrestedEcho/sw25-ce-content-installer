@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Call on the divine to get the target out of trouble</p><p>Instantly teleports the target to the nearest temple of the caster's god, ignoring walls and barriers. The target may choose not to resist.</p>",
     "clickitem": "all",

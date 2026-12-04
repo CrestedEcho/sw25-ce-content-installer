@@ -2,7 +2,7 @@
   "_id": "jM6BBiir2syvnqfU",
   "name": "Mana Coat",
   "type": "armor",
-  "img": "assets/sw25-content/items/mana-coat.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mana-coat.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 1300,
   "system": {

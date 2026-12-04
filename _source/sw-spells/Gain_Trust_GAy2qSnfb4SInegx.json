@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Convince that caster is a trusted trading partner</p><p>This spell attempts to convince the target that the caster is a trustworthy counterparty.\n\nThe target will treat the caster as if they were a long-time, trusted business partner. They will never question the caster's offers of deals, profits, or business. Additionally, the target may reveal secrets of other business partners, share movements of goods, and make promises that a businessman would only make to a trusted partner. They will not question the drafting of contracts.\n\nNote that this spell only affects commercial transactions and has no effect on treaties and agreements in other areas.</p>",
     "clickitem": "all",

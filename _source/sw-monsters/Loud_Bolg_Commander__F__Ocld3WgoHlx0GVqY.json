@@ -2,13 +2,13 @@
   "_id": "Ocld3WgoHlx0GVqY",
   "name": "Loud Bolg Commander (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/loud-bolg-commander-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/loud-bolg-commander-portrait-f.webp",
   "prototypeToken": {
     "name": "Loud Bolg Commander (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/loud-bolg-commander-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/loud-bolg-commander-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

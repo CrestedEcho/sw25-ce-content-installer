@@ -2,7 +2,7 @@
   "_id": "f7EXjkdhbAb893yq",
   "name": "White-Flame Ball",
   "type": "consumable",
-  "img": "assets/sw25-content/items/white-flame-ball.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/white-flame-ball.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 700,
   "system": {

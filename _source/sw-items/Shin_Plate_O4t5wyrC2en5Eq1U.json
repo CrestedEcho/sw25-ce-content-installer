@@ -2,7 +2,7 @@
   "_id": "O4t5wyrC2en5Eq1U",
   "name": "Shin Plate",
   "type": "weapon",
-  "img": "assets/sw25-content/items/shin-plate.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/shin-plate.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 1200,
   "system": {

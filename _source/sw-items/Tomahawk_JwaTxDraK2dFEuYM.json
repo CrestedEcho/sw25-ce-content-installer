@@ -2,7 +2,7 @@
   "_id": "JwaTxDraK2dFEuYM",
   "name": "Tomahawk",
   "type": "weapon",
-  "img": "assets/sw25-content/items/tomahawk.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tomahawk.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 100,
   "system": {

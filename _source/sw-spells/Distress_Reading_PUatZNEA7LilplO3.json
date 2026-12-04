@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Know the target's problems and suffering</p><p>The caster learns all of the problems, sufferings, or difficulties the target is currently facing, along with the circumstances that created the challenges.\n\nIf the target is not directly aware of any difficulty it is facing, this spell will not reveal its contents.</p>",
     "clickitem": "all",

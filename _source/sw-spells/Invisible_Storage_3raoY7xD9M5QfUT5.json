@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Store objects in a personal Shallow Abyss</p><p>Stores an object in a pocket Shallow Abyss where time stops; recasting retrieves it wherever the caster is.</p>",
     "clickitem": "all",

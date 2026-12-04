@@ -2,13 +2,13 @@
   "_id": "XlwBJoD1Yfk9QTFY",
   "name": "Mummy",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/mummy-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/mummy-portrait.webp",
   "prototypeToken": {
     "name": "Mummy",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/mummy-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/mummy-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

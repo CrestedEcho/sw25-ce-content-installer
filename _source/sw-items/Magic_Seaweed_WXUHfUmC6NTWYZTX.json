@@ -2,7 +2,7 @@
   "_id": "WXUHfUmC6NTWYZTX",
   "name": "Magic Seaweed",
   "type": "consumable",
-  "img": "assets/sw25-content/items/magic-seaweed.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-seaweed.webp",
   "folder": "bKEhTtm5G1GVi5cN",
   "sort": 400,
   "system": {

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Calls upon the divine to heal the target of all ailments</p><p>Removes all Poison and Disease effects from the target without contested checks, though damage already taken stays. The target may choose not to resist.</p>",
     "clickitem": "all",

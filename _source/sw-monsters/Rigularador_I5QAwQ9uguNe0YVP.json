@@ -2,13 +2,13 @@
   "_id": "I5QAwQ9uguNe0YVP",
   "name": "Rigularador",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/rigularador-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rigularador-portrait.webp",
   "prototypeToken": {
     "name": "Rigularador",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/rigularador-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rigularador-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Summons a Daemon</p><p>Summons a Daemon of Level 12 or lower. The summoned Daemon will act on their own starting on the next round.</p>",
     "clickitem": "all",

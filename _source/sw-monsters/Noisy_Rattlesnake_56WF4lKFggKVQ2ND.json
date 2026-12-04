@@ -2,13 +2,13 @@
   "_id": "56WF4lKFggKVQ2ND",
   "name": "Noisy Rattlesnake",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/noisy-rattlesnake-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/noisy-rattlesnake-portrait.webp",
   "prototypeToken": {
     "name": "Noisy Rattlesnake",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/noisy-rattlesnake-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/noisy-rattlesnake-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

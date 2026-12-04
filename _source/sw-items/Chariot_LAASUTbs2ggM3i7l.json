@@ -2,7 +2,7 @@
   "_id": "LAASUTbs2ggM3i7l",
   "name": "Chariot",
   "type": "item",
-  "img": "assets/sw25-content/items/chariot.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/chariot.webp",
   "folder": "GK9EzqmKhuM2nPYD",
   "sort": 600,
   "system": {

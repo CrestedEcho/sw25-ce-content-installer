@@ -2,13 +2,13 @@
   "_id": "Vi93Qt9qFndjvksb",
   "name": "Thoughtful Forest Master (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/thoughtful-forest-master-f-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/thoughtful-forest-master-f-portrait-f.webp",
   "prototypeToken": {
     "name": "Thoughtful Forest Master (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/thoughtful-forest-master-f-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/thoughtful-forest-master-f-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

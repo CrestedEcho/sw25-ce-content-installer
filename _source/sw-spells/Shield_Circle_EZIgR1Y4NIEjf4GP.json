@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Seals the target in a magic circle</p><p>A magic circle knocks the target unconscious at 0 HP and suspends time for it, protecting it within a 3m radius. Lasts Permanent. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

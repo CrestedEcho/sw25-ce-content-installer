@@ -2,7 +2,7 @@
   "_id": "OsIAXu3eXkV5gpQx",
   "name": "Balzer's Magic Armor",
   "type": "armor",
-  "img": "assets/sw25-content/items/balzers-magic-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/balzers-magic-armor.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 1000,
   "system": {

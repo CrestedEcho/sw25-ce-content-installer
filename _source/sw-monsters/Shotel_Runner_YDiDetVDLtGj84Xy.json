@@ -2,13 +2,13 @@
   "_id": "YDiDetVDLtGj84Xy",
   "name": "Shotel Runner",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/shotel-runner-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/shotel-runner-portrait.webp",
   "prototypeToken": {
     "name": "Shotel Runner",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/shotel-runner-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/shotel-runner-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

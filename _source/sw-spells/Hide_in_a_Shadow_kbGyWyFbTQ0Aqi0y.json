@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Hide check +2, Evasion check +2 when more than two characters in same coordinates</p><p>Casters can intuitively understand and place themselves in shadows and blind spots. The caster gains a +2 bonus to Hide checks.\n\nAlso, when the caster makes an Evasion check during combat, they gain a +2 bonus to the Evasion check if there is a third character present (other than the caster and the character attempting the Accuracy check).</p>",
     "clickitem": "all",

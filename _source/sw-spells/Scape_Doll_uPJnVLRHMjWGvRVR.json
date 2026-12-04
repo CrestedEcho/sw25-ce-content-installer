@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Transfers damage to specially marked dolls</p><p>Brands one doll; whenever the caster takes damage to HP, they may shift it to the doll at any distance. Lasts 1 day.</p>",
     "clickitem": "all",

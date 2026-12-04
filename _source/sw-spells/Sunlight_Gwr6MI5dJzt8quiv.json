@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Illuminate a 20-meter radius with light</p><p>Creates a golden sphere of light which removes penalties due to darkness within all areas (20m radius). This spell can be placed on an object which can be carried and moved.</p>",
     "clickitem": "all",

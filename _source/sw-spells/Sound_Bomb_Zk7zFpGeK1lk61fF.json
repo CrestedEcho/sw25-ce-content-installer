@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes a small noise</p><p>A thrown magical bomb makes a short sound of the caster's choice, such as a bang, whistle, or animal cry, where it lands. It deals no harm.</p>",
     "clickitem": "all",

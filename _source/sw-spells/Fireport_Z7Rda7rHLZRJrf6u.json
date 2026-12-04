@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Wraps the target in fire and teleports it</p><p>Wraps the target in harmless fire and teleports it to a point chosen by the caster within 1km, provided there's room. The target may choose not to resist.</p>",
     "clickitem": "all",

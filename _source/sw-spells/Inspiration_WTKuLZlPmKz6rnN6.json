@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Automatically succeed on any Observation or Knowledge check</p><p>When the caster performs a skill check included in the Observation or Knowledge check packages (see CR I, p. 114), the result of the check can be an automatic success (assuming double 6s are rolled) without rolling any dice.\n\nThis effect disappears after one use. This spell can only be cast once per day.</p>",
     "clickitem": "all",

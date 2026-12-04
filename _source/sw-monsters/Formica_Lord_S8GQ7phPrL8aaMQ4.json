@@ -2,13 +2,13 @@
   "_id": "S8GQ7phPrL8aaMQ4",
   "name": "Formica Lord",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/formica-lord-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/formica-lord-portrait.webp",
   "prototypeToken": {
     "name": "Formica Lord",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/formica-lord-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/formica-lord-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

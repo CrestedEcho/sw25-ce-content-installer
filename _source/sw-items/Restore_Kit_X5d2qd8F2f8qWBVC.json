@@ -2,7 +2,7 @@
   "_id": "X5d2qd8F2f8qWBVC",
   "name": "Restore Kit",
   "type": "item",
-  "img": "assets/sw25-content/items/restore-kit.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/restore-kit.webp",
   "folder": "nV0HWUAarGG6tTuO",
   "sort": 100,
   "system": {

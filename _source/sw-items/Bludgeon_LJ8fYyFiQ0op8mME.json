@@ -2,7 +2,7 @@
   "_id": "LJ8fYyFiQ0op8mME",
   "name": "Bludgeon",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bludgeon.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bludgeon.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 1200,
   "system": {

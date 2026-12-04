@@ -27,7 +27,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/keen-eyes.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/keen-eyes.webp",
   "system": {
     "description": "<p>Loot roll +1</p><p>+1 to loot rolls; stacks with other loot bonuses.</p>",
     "clickitem": "all",

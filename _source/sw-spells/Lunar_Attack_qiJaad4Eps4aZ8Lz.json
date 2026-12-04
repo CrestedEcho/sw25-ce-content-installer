@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (18-36 + Magic Power) physical damage</p><p>Lunoicos's Spirit attacks; roll 2d on the spell's table for physical damage. It cannot be resisted.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "ifcVfSUr0abUECZZ",
   "name": "Guardian Stone",
   "type": "consumable",
-  "img": "assets/sw25-content/items/guardian-stone.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/guardian-stone.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 200,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "RTer6gx0RFl4m1Z7",
   "name": "Throw",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-throw.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-throw.webp",
   "folder": "5qRtMVC4DXJwJ4Mg",
   "sort": 1200,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Blocks movement on and in water</p><p>Spell stalls the flow of water and blocks movement in and on the water.\n\nThe target cannot move at all as long as it is on, in, or under water.\n\nThis spell can be cast on objects of any size, but cannot affect characters.</p>",
     "clickitem": "all",

@@ -2,13 +2,13 @@
   "_id": "G1TNOsdtNw9GgPFJ",
   "name": "Undine",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/undine-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/undine-portrait.webp",
   "prototypeToken": {
     "name": "Undine",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/undine-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/undine-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,13 +2,13 @@
   "_id": "4B3kjba2b5tvxxP9",
   "name": "Areigo Daved (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/areigo-daved-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/areigo-daved-portrait-f.webp",
   "prototypeToken": {
     "name": "Areigo Daved (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/areigo-daved-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/areigo-daved-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

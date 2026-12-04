@@ -2,13 +2,13 @@
   "_id": "fHc2HdeIRGoAe31Y",
   "name": "Scarlet Stamp",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/scarlet-stamp-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/scarlet-stamp-portrait.webp",
   "prototypeToken": {
     "name": "Scarlet Stamp",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/scarlet-stamp-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/scarlet-stamp-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

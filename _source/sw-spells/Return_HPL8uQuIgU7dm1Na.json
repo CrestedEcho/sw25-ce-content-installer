@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a place to return to at any time</p><p>Sets the magisphere floating as a fixed return point; the caster always knows its relative position and can return to it. Lasts 1 year.</p>",
     "clickitem": "all",

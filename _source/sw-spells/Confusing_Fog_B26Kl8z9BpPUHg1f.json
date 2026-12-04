@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes it impossible to distinguish friend from foe</p><p>The caster creates a thick fog around themselves that obstructs recognition, making it difficult to distinguish between friend and foe.\n\nIf the target targets a character other than themselves, the target must be chosen at random from among all possible characters that could be the target of the action (e.g., all characters in the skirmish if it is a melee attack).\n\nAfter one random target selection, the spell for this target becomes \"Resistance: Negates.\"</p>",
     "clickitem": "all",

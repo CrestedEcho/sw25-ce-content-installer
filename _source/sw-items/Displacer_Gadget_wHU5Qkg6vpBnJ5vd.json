@@ -2,7 +2,7 @@
   "_id": "wHU5Qkg6vpBnJ5vd",
   "name": "Displacer Gadget",
   "type": "accessory",
-  "img": "assets/sw25-content/items/displacer-gadget.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/displacer-gadget.webp",
   "folder": "UARRUthk1HbYiLxL",
   "sort": 900,
   "system": {

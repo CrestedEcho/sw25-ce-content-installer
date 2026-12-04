@@ -2,13 +2,13 @@
   "_id": "mpLGMhyu88sm9cOm",
   "name": "Imp",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/imp-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/imp-portrait.webp",
   "prototypeToken": {
     "name": "Imp",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/imp-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/imp-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

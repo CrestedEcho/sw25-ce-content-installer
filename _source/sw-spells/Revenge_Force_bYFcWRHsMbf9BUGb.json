@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy Spellcasting +2 when damaged</p><p>While the spell is in effect, if the caster makes an Accuracy or Spellcasting check against a character who inflicted 1 or more points of applied damage to the caster's HP or MP, the caster gains a +2 bonus. When making attacks or casting spells which affect multiple targets, this effect will not activate unless all of the targets caused damage to the caster while this spell was active.\n\nAfter the caster completes one Accuracy or Spellcasting check, regardless of the outcome, this spell automatically ends.</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Shares MP</p><p>When a target uses an effect that would cost MP during their turn, they have the option to use MP from another character affected by this spell instead. In this case, the target and other characters can share MP in any ratio. Only the target's own MP can be used (for example, mako stones possessed by the target cannot be used). [MP Save/**] and similar combat feats can only affect their owner and will not affect the person using the owner's mana.\n\nUpon casting, caster can exclude characters within the affected area of this spell without needing the [Magic Control] combat feat.</p>",
     "clickitem": "all",

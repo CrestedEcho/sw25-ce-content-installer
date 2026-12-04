@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Locks an object with magic</p><p>Magically locks any lockable object permanently; its key and Disable Device can't open it, and it can't be forced by mundane means. Lasts Permanent.</p>",
     "clickitem": "all",

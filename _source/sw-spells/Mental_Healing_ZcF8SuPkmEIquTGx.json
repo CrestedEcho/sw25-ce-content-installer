@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Remove one disadvantageous Psychic effect</p><p>This spell sends words of encouragement to the target and removes any negative effects. It can remove any one effect of the Psychic type that the target is experiencing without requiring a Success Value comparison.</p>",
     "clickitem": "all",

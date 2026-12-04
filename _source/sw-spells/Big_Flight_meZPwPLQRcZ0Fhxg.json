@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Carried away by air</p><p>Roc's Spirit carries the caster and other targets through the sky, with the caster steering direction and speed. The caster must be one of the targets and is chosen first if there are too many. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

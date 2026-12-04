@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 40 damage</p><p>A whirlpool deals Power 40 + Magic Power magic damage, +5 if the target is underwater (even if it resists).</p>",
     "clickitem": "all",

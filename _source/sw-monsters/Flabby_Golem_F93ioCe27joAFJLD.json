@@ -2,13 +2,13 @@
   "_id": "F93ioCe27joAFJLD",
   "name": "Flabby Golem",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/flabby-golem-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/flabby-golem-portrait.webp",
   "prototypeToken": {
     "name": "Flabby Golem",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/flabby-golem-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/flabby-golem-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

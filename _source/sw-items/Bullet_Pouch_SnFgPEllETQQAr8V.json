@@ -2,7 +2,7 @@
   "_id": "SnFgPEllETQQAr8V",
   "name": "Bullet Pouch",
   "type": "item",
-  "img": "assets/sw25-content/items/bullet-pouch.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bullet-pouch.webp",
   "folder": "oqo5bF8Xyocmj1Ia",
   "sort": 400,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "wyQyIRRoBubRYKIQ",
   "name": "Donkey",
   "type": "item",
-  "img": "assets/sw25-content/items/donkey.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/donkey.webp",
   "folder": "2D80gI63MZBdTFKo",
   "sort": 100,
   "system": {

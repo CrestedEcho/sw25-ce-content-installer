@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals Power 0</p><p>Heals Power 0 + Magic Power HP, working even on Undead, Constructs, and Magitech. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

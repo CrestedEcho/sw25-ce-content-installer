@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 30 damage to both HP and MP</p><p>A mana chunk deals Power 30 + Magic Power physical damage to both the target's HP and MP. It cannot be resisted.</p>",
     "clickitem": "all",

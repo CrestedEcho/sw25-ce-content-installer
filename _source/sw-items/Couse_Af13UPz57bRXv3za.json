@@ -2,7 +2,7 @@
   "_id": "Af13UPz57bRXv3za",
   "name": "Couse",
   "type": "weapon",
-  "img": "assets/sw25-content/items/couse.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/couse.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 100,
   "system": {

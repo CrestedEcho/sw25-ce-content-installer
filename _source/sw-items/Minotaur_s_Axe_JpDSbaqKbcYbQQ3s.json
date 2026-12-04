@@ -2,7 +2,7 @@
   "_id": "JpDSbaqKbcYbQQ3s",
   "name": "Minotaur's Axe",
   "type": "weapon",
-  "img": "assets/sw25-content/items/minotaurs-axe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/minotaurs-axe.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 300,
   "system": {

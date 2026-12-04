@@ -2,7 +2,7 @@
   "_id": "acXkeiNJDxWN4Hi6",
   "name": "Snake Arrow",
   "type": "resource",
-  "img": "assets/sw25-content/items/arrow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/arrow.webp",
   "folder": "bxRSjw1vb8zens7G",
   "sort": 500000,
   "system": {

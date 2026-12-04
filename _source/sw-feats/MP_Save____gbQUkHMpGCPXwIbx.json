@@ -26,7 +26,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/mp-save.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/mp-save.webp",
   "system": {
     "description": "<p>-1 MP cost for one magic system</p><p>Choose a wizard-type class (e.g. Sorcerer, Priest). Spells of that class cost 1 MP less (minimum 1). With metamagic, subtract first, then multiply. Can be taken again for other classes.</p>",
     "clickitem": "all",

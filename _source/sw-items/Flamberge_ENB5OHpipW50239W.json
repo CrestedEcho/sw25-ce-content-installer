@@ -2,7 +2,7 @@
   "_id": "ENB5OHpipW50239W",
   "name": "Flamberge",
   "type": "weapon",
-  "img": "assets/sw25-content/items/flamberge.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/flamberge.webp",
   "folder": "2PqWwi11ZHxnfvxX",
   "sort": 600,
   "system": {

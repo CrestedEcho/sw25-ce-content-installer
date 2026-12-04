@@ -2,13 +2,13 @@
   "_id": "7fQa1ulNo0rSzswh",
   "name": "Tannoz",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/tannoz-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tannoz-portrait.webp",
   "prototypeToken": {
     "name": "Tannoz",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/tannoz-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tannoz-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

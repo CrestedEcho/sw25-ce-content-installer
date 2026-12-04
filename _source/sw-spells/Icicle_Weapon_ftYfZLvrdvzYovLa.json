@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Attacks deal Water/Ice damage with +3 bonus</p><p>The target's weapon becomes a Water/Ice magic weapon dealing +3 physical damage. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Adds a weak point</p><p>Gives the target a random weak point from the spell's table, regardless of Monster Knowledge and not doubled by Weakness Exploit. Lasts 3 minutes (18 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

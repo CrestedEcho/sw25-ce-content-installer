@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 80 damage</p><p>Call upon Dalkhrem's power to create a massive attack. Deals Power 80 + Magic Power magical damage.</p>",
     "clickitem": "all",

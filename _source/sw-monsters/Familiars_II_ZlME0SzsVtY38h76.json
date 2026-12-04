@@ -2,13 +2,13 @@
   "_id": "ZlME0SzsVtY38h76",
   "name": "Familiars II",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/familiars-ii-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/familiars-ii-portrait.webp",
   "prototypeToken": {
     "name": "Familiars II",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/familiars-ii-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/familiars-ii-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

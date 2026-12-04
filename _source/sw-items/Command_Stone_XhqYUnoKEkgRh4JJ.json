@@ -2,7 +2,7 @@
   "_id": "XhqYUnoKEkgRh4JJ",
   "name": "Command Stone",
   "type": "item",
-  "img": "assets/sw25-content/items/command-stone.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/command-stone.webp",
   "folder": "u2fE0TCVjSMlAzNR",
   "sort": 200,
   "system": {

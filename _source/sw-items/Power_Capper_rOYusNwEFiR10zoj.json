@@ -2,7 +2,7 @@
   "_id": "rOYusNwEFiR10zoj",
   "name": "Power Capper",
   "type": "weapon",
-  "img": "assets/sw25-content/items/power-capper.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/power-capper.webp",
   "folder": "ttaLwBE7rUheKQmZ",
   "sort": 300,
   "system": {

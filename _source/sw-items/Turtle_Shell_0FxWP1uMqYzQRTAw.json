@@ -2,7 +2,7 @@
   "_id": "0FxWP1uMqYzQRTAw",
   "name": "Turtle Shell",
   "type": "armor",
-  "img": "assets/sw25-content/items/turtle-shell.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/turtle-shell.webp",
   "folder": "4w8k9DSnrSt2wdcJ",
   "sort": 500,
   "system": {

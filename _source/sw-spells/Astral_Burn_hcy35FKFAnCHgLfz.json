@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 10 + Magic Power damage, increasing by distance</p><p>Hurls a mass of daemonic thought at the target for Power 10 + Magic Power magic damage, gaining +1 damage per full 5m of distance (up to +6). A successful resistance check halves the damage.</p>",
     "clickitem": "all",

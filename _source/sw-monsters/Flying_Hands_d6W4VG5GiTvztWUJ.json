@@ -2,13 +2,13 @@
   "_id": "d6W4VG5GiTvztWUJ",
   "name": "Flying Hands",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/flying-hands-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/flying-hands-portrait.webp",
   "prototypeToken": {
     "name": "Flying Hands",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/flying-hands-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/flying-hands-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

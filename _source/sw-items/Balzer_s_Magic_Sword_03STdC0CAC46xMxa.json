@@ -2,7 +2,7 @@
   "_id": "03STdC0CAC46xMxa",
   "name": "Balzer's Magic Sword",
   "type": "weapon",
-  "img": "assets/sw25-content/items/balzers-magic-sword.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/balzers-magic-sword.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 2600,
   "system": {

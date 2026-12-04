@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>One-time physical damage to target -5</p><p>A floating pebble lets the target reduce physical damage by up to 5, chosen after being hit. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

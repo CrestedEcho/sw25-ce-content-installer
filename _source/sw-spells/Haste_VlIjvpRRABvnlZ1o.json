@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accelerate the movement of the target</p><p>Adds 12m to the target's Normal Move and 36m to Full Move, with matching Simplified Combat benefits. Lasts 1 minute (6 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

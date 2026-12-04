@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster requests strong Fairies, and they guide their decisions</p><p>As Fairy Wish, but the fairy's aid grants +2 and it stays for 6 hours. Lasts 6 hours. The target may choose not to resist.</p>",
     "clickitem": "all",

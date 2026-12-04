@@ -37,7 +37,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/lethal-strike-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/lethal-strike-i.webp",
   "system": {
     "description": "<p>Melee power-table roll +1</p><p>Declare on a melee attack. On a hit, power-table rolls of 3-11 count 1 higher (snake eyes and double sixes unchanged), including rerolls from crits. Risk: Evasion -2. Against several targets, one random hit target (chosen before damage) gets the bonus.</p>",
     "clickitem": "all",

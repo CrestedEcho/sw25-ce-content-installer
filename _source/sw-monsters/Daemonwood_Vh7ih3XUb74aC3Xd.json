@@ -2,13 +2,13 @@
   "_id": "Vh7ih3XUb74aC3Xd",
   "name": "Daemonwood",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/daemonwood-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/daemonwood-portrait.webp",
   "prototypeToken": {
     "name": "Daemonwood",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/daemonwood-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/daemonwood-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

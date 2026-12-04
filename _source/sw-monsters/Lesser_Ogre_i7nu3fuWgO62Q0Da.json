@@ -2,13 +2,13 @@
   "_id": "i7nu3fuWgO62Q0Da",
   "name": "Lesser Ogre",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/lesser-ogre-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/lesser-ogre-portrait.webp",
   "prototypeToken": {
     "name": "Lesser Ogre",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/lesser-ogre-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/lesser-ogre-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

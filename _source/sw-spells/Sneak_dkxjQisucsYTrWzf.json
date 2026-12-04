@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Shrouds target in mist, hiding it from magical and mechanical</p><p>Mystic mist hides the target from magical and mechanical perception and from magic-sight traps; ordinary Five Senses can still see it. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "I6FfTGw9O7hviFma",
   "name": "Parchment",
   "type": "item",
-  "img": "assets/sw25-content/items/parchment.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/parchment.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 600,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "L5Ab2Xq0FnRlb8QQ",
   "name": "Maris Barba",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/maris-barba-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/maris-barba-portrait.webp",
   "prototypeToken": {
     "name": "Maris Barba",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/maris-barba-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/maris-barba-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

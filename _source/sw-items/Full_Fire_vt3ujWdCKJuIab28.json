@@ -2,7 +2,7 @@
   "_id": "vt3ujWdCKJuIab28",
   "name": "Full Fire",
   "type": "weapon",
-  "img": "assets/sw25-content/items/full-fire.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/full-fire.webp",
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 1500,
   "system": {

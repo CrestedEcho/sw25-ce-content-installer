@@ -2,7 +2,7 @@
   "_id": "dzHW3qV43T2GDFd5",
   "name": "Lesser Dragon",
   "type": "item",
-  "img": "assets/sw25-content/items/lesser-dragon.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/lesser-dragon.webp",
   "folder": "r6LUH4qAaiWQk10b",
   "sort": 1100,
   "system": {

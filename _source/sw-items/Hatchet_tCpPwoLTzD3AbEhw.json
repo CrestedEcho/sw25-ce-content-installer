@@ -2,7 +2,7 @@
   "_id": "tCpPwoLTzD3AbEhw",
   "name": "Hatchet",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hatchet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hatchet.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 100,
   "system": {

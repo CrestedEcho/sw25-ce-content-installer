@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Sucks up the surrounding mana</p><p>The magisphere siphons mana: at the end of the caster's turn, on 2d of 4+, all others in the area lose 2 MP, which is stored in the magisphere. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

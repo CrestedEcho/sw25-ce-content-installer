@@ -2,7 +2,7 @@
   "_id": "YeKjuT1x1wBjUcWS",
   "name": "Magical Bones",
   "type": "item",
-  "img": "assets/sw25-content/items/magical-bones.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magical-bones.webp",
   "folder": "u2fE0TCVjSMlAzNR",
   "sort": 500,
   "system": {

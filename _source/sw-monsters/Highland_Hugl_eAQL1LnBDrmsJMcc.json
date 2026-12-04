@@ -2,13 +2,13 @@
   "_id": "eAQL1LnBDrmsJMcc",
   "name": "Highland Hugl",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/highland-hugl-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/highland-hugl-portrait.webp",
   "prototypeToken": {
     "name": "Highland Hugl",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/highland-hugl-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/highland-hugl-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

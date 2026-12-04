@@ -2,7 +2,7 @@
   "_id": "L1fNFPhhbPYTrGZv",
   "name": "Estoc",
   "type": "weapon",
-  "img": "assets/sw25-content/items/estoc.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/estoc.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2400,
   "system": {

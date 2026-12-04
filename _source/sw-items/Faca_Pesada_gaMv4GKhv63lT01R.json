@@ -2,7 +2,7 @@
   "_id": "gaMv4GKhv63lT01R",
   "name": "Faca Pesada",
   "type": "weapon",
-  "img": "assets/sw25-content/items/faca-pesada.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/faca-pesada.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3800,
   "system": {

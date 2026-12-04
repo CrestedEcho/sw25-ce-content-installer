@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Grants the target a fraction of Lumiere's grace</p><p>Grants the target a fraction of Lumiere's grace.\n\nChoose one of the following: [Sword's Grace/Change Fate], [Sword's Grace/Gentle Water], [Sword's Grace/Body Of Flame], or [Sword's Grace/Wings Of The Wind]. The caster cannot choose an ability the target already has. The effect of [Sword's Grace] given to the target is equivalent to first level, regardless of the level of the target.</p>",
     "clickitem": "all",

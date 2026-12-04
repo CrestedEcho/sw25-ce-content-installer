@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Seals off access to a Shallow Abyss</p><p>Seals a Shallow Abyss: no one can enter or leave it and it can't change significantly. Lasts 1 Day.</p>",
     "clickitem": "all",

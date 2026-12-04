@@ -2,7 +2,7 @@
   "_id": "ylV80d1KSJD76Gp0",
   "name": "Morningstar",
   "type": "weapon",
-  "img": "assets/sw25-content/items/morningstar.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/morningstar.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 500,
   "system": {

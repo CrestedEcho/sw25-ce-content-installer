@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a barrier blocking Barbarous and Undead</p><p>Raises a barrier that Barbarous and Undead, and their spells and abilities, cannot cross. It fails to form if such beings are already inside.</p>",
     "clickitem": "all",

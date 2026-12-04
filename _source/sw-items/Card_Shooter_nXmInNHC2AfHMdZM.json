@@ -2,7 +2,7 @@
   "_id": "nXmInNHC2AfHMdZM",
   "name": "Card Shooter",
   "type": "item",
-  "img": "assets/sw25-content/items/card-shooter.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/card-shooter.webp",
   "folder": "txMZhq0qm9aMIKbK",
   "sort": 300,
   "system": {

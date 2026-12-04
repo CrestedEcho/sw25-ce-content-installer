@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Learns the name of the god the target believes in</p><p>Reveals the target's Priest level and patron god, plus that god's domain, symbol, and special spells if unknown to the caster; otherwise shows they are not a Priest. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

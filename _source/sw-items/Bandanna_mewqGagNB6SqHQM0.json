@@ -2,7 +2,7 @@
   "_id": "mewqGagNB6SqHQM0",
   "name": "Bandanna",
   "type": "accessory",
-  "img": "assets/sw25-content/items/bandanna.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bandanna.webp",
   "folder": "UARRUthk1HbYiLxL",
   "sort": 300,
   "system": {

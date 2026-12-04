@@ -2,7 +2,7 @@
   "_id": "UnjmFiShrxSwgiZC",
   "name": "Carriage",
   "type": "item",
-  "img": "assets/sw25-content/items/carriage.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/carriage.webp",
   "folder": "GK9EzqmKhuM2nPYD",
   "sort": 500,
   "system": {

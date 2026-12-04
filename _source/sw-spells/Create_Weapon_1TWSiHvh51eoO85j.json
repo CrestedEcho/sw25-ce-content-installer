@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Transforms magisphere into magical melee weapon</p><p>Turns the magisphere into any A-rank-or-lower non-magical weapon (or kick-enhancing gear) that counts as magic but deals physical damage; it can be handed to others. The magisphere can't cast Magitech meanwhile. Lasts 1 minute (6 rounds).</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "FQNf2QJPWV3B0suS",
   "name": "Chain Barding",
   "type": "item",
-  "img": "assets/sw25-content/items/chain-barding.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/chain-barding.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 600,
   "system": {

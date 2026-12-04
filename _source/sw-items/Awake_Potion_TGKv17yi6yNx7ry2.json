@@ -2,7 +2,7 @@
   "_id": "TGKv17yi6yNx7ry2",
   "name": "Awake Potion",
   "type": "consumable",
-  "img": "assets/sw25-content/items/awake-potion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/awake-potion.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 100,
   "system": {

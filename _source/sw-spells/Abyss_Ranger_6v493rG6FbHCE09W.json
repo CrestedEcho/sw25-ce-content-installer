@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>+1 bonus modifier to various checks in Shallow Abysses</p><p>Based on Dreven's knowledge and experience, he sharpens the caster's senses within the Shallows.\n\nFor the effect's duration, the caster gains a +1 bonus when attempting a check from the \"Movement check package\" or \"Observation check package\" in a Shallow Abyss or an equivalent environment as determined by the GM. The type of check receiving the bonus is chosen when the magic is cast.\n\nThis spell can be stacked if different check packages are specified.</p>",
     "clickitem": "all",

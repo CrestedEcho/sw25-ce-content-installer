@@ -2,13 +2,13 @@
   "_id": "5pjjAGKIk3yWXJ6W",
   "name": "Phosphor Sphere",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/phosphor-sphere-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/phosphor-sphere-portrait.webp",
   "prototypeToken": {
     "name": "Phosphor Sphere",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/phosphor-sphere-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/phosphor-sphere-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

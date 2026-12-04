@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Breaks down walls</p><p>This spell destroys walls up to 50cm thick, regardless of material. The height and width destroyed are 3m and 10m, respectively.\n\nMagically erected walls (see Magus Arts, p. 76) are also removed without comparing Success Values.\n\nThis spell cannot destroy characters or inflict damage on them.</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a barrier for safe rest within a Shallow Abyss</p><p>Creates a barrier with a radius of about 10 meters where one can stay safely. Only characters approved by the caster at the time of spellcasting can enter or exit the affected area during the effect.\n\nThe created space cannot move and does not obstruct vision. It also does not block sounds or smells.\n\nCharacters not approved by the caster cannot interfere with the created space by any means. One must attempt a Success Value comparison using [Dispel Magic] or a similar effect to dispel the space itself. This spell only takes effect within a Shallows or an environment deemed equivalent by the GM. Additionally, if any character not approved by the caster is present within the range, the spell does not take effect.</p>",
     "clickitem": "all",

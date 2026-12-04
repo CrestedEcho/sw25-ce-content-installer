@@ -2,7 +2,7 @@
   "_id": "e6Se01GimWUBGLWC",
   "name": "Berserker's Sword",
   "type": "weapon",
-  "img": "assets/sw25-content/items/berserkers-sword.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/berserkers-sword.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2900,
   "system": {

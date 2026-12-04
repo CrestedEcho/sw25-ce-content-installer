@@ -2,7 +2,7 @@
   "_id": "Z1JD2AsLpxyZ4K67",
   "name": "Protective Holy Water",
   "type": "consumable",
-  "img": "assets/sw25-content/items/protective-holy-water.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/protective-holy-water.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 1100,
   "system": {

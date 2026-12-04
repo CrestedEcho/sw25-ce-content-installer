@@ -2,7 +2,7 @@
   "_id": "JAwxq0mNd8gheB7E",
   "name": "Normal Lance",
   "type": "weapon",
-  "img": "assets/sw25-content/items/lance.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/lance.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1700,
   "system": {

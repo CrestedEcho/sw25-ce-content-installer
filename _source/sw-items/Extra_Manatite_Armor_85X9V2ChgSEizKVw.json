@@ -2,7 +2,7 @@
   "_id": "85X9V2ChgSEizKVw",
   "name": "Extra Manatite Armor",
   "type": "item",
-  "img": "assets/sw25-content/items/extra-manatite-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/extra-manatite-armor.webp",
   "folder": "galbYonq1U2W3ecy",
   "sort": 400,
   "system": {

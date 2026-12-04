@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Manipulate an unconscious target</p><p>Puppets an unconscious or sleeping body: the caster moves it freely, its HP is raised to 1 if below 0, and it acts immediately after casting. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

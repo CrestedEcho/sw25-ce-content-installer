@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a light ball and illuminates surroundings in a 30-meter radius</p><p>This spell produces a fist-sized ball of light. All areas (30m radius) are treated as if they were under natural sunlight.\n\nThe ball of light floats around the caster and follows them automatically. It can be controlled to some extent by the caster's will, without the need for speech or action (either Major Action or Minor Action), but it never leaves the caster's location beyond 1 meter.\n\nThe caster can use a Major Action to throw the light ball, which will explode at the target location, dealing Power 20 + Magic Power energy magic damage to the target. If the target is Undead, the damage will be Power 40 + Magic Power instead. Even if multiple light balls are prepared, only one light ball can be thrown per Major Action.\n\nThrowing a light ball is handled in the same way as casting spells. The caster should make a new Spellcasting check to determine the success value and compares that value with the target's Willpower. Once a light ball explodes, the spell that created it ends.\n\nThrown Light Ball\n\nTarget: 1 area (5m Radius)/15, Range/Area: 1 (10m) / Shot, Duration: Instant, Resistance: Half, Type: Energy</p>",
     "clickitem": "all",

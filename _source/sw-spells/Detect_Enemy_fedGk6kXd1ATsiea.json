@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Know the direction of any hostile characters</p><p>The caster becomes aware of any hostility in their surroundings. They are able to discern the direction of any hostile characters within range, as well as the direction of any characters with a \"Disposition: Hostile\" label. If there are multiple characters, the caster is able to detect them all.\n\nHowever, the caster does not know the exact distance to these characters, nor do they know the specific number of characters in the same direction.\n\nIt is important to note that characters who are detected by this spell are unaware of it unless they possess special magic-sensing abilities or items, see the caster, or hear the caster's voice when the spell is cast.</p>",
     "clickitem": "all",

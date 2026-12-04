@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Block sound from the target</p><p>Sounds the target makes become inaudible to others, and it hears nothing but itself, so it counts as deaf. Lasts 30 seconds (3 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

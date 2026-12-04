@@ -2,7 +2,7 @@
   "_id": "DhJiTuuJC5czrGt3",
   "name": "Spiked Boots",
   "type": "weapon",
-  "img": "assets/sw25-content/items/spiked-boots.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/spiked-boots.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 800,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "nJFtbw1YZOAb0qfo",
   "name": "Cotton Crown",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/cotton-crown-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/cotton-crown-portrait.webp",
   "prototypeToken": {
     "name": "Cotton Crown",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/cotton-crown-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/cotton-crown-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

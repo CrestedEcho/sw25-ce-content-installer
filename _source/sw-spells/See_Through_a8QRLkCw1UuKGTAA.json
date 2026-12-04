@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows caster to see through the target area</p><p>Makes an area transparent to the caster, who can see through it; creatures and gear there only vanish from the caster's view. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

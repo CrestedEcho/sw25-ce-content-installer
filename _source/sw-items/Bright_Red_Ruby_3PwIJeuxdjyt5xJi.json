@@ -2,7 +2,7 @@
   "_id": "3PwIJeuxdjyt5xJi",
   "name": "Bright Red Ruby",
   "type": "item",
-  "img": "assets/sw25-content/items/bright-red-ruby.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bright-red-ruby.webp",
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 2600,
   "system": {

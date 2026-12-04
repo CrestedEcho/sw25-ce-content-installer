@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Uses mana to close a lock tight</p><p>Locks any lockable object as if with its normal lock.</p>",
     "clickitem": "all",

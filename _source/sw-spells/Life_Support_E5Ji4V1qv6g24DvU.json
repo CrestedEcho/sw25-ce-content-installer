@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces the risk of fatal injuries</p><p>For a target at 0 HP or less, halves (rounded up) further damage to its HP. Light magic: no effect on Constructs, Magitech, or Undead. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

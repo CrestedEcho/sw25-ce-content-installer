@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Clears the weather in the area</p><p>Instantly clears any bad weather, resulting in a clear sky no matter how bad the weather conditions were previously. There will be no rain, snow, or strong winds for the spell's duration. Clouds above the area of effect will disappear. Blue or starry skies can be seen, and the sun and moon may also appear depending on the time of day.</p>",
     "clickitem": "all",

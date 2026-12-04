@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target acquires [Aimed Attack I]</p><p>Grants the Pack Leader's Aimed Attack: the target gains the Aimed Attack I feat. Lasts 10 seconds (1 round). It cannot be resisted.</p>",
     "clickitem": "all",

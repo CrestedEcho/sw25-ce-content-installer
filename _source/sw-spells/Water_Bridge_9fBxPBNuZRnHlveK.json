@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Build a water bridge</p><p>For the duration of the effect, the caster can create a bridge made of water in space. The bridge must be between 1 and 10 meters in width and depth, with a slight upward arch in the middle, between 10 and 100 meters in length. The caster determines the width, depth, and length, but the shape is limited to a straight line, and the arch is limited to a reasonable design.\n\nThe caster can build bridges as many times as they want within the spell's duration, taking a Major Action each time. Once a bridge is built, it remains for the duration of the spell and cannot be erased or destroyed, even if the caster wills it.\n\nWater bridges, including previously built bridges, cannot be built over existing structures or characters (although they can be crossed by arches). Water bridges have a flow toward either side of the straight line. The flow speed can be freely determined by the caster for each bridge, ranging from a rushing current to a turbulent one.\n\nWater bridges can be navigated on the water using boats or other means, and swimming through them is possible.</p>",
     "clickitem": "all",

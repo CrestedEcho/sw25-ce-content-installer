@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reroll technique checks that take more than 1 minute to Mirtabar leads the hands of the caster to prevent mistakes.</p><p>When performing a check belonging to the Technique check package (see CR I, p. 114) with a Time Required of 1 minute (6 rounds) or more, the 2d roll made during the check can be rerolled once.\n\nThis spell can only be cast once per day and automatically ends when the reroll takes effect.</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows Barbarous to cast Dalkhrem's Specialized Divine Spells</p><p>If the target is Barbarous, that character can use Dalkhrem's Specialized Divine Spells up to the 7th level for the duration of this spell.</p>",
     "clickitem": "all",

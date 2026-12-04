@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Move instantly to target in case of danger</p><p>This spell instantly teleports the caster to the location of a Humanoid target when they call for help.\n\nThe target must have an Adventurer Level (or monster level, if fixed) that is at least three levels lower than the caster's Adventurer Level. For example, if the caster is level 13, the target must be level 10 or lower.\n\nIf the target requests help from the caster within a day of the spell being cast, the caster will sense it immediately, regardless of distance. If willing, the caster can teleport instantly to the target.\n\n10 seconds (1 round) following the teleportation, the caster may act.\n\nThe spell ends after the target requests help once, regardless of whether the caster teleports or not.</p>",
     "clickitem": "all",

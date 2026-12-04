@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy +2, Evasion -2</p><p>Fires up the target's aggression: +2 Accuracy but -2 Evasion. Lasts 3 minutes (18 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

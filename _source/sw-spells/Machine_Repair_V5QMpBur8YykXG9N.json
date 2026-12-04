@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Repairs tools and equipment</p><p>Repairs Magitech-era or later items and structures with at least 70% of their parts; magisphere count scales with object size. Lasts Permanent.</p>",
     "clickitem": "all",

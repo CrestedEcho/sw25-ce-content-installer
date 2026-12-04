@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a corridor that connects Shallow Abysses</p><p>Opens a passage inside a Shallow Abyss leading to another Shallow the caster has confirmed exists. Anyone in the caster's Shallow can walk through it regardless of size, though the caster must be in a Shallow-like environment to cast it. Lasts 10 minutes (60 rounds).</p>",
     "clickitem": "all",

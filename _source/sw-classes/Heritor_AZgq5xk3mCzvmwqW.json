@@ -813,7 +813,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Lets multi-section characters use this class as Standard Value for checks outside the Main Section (otherwise straight roll), raises each section's base values per Heritor level, and learns one Infusion per level.</p>",
     "clickitem": "all",

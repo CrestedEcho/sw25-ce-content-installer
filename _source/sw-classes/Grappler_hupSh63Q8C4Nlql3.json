@@ -76,7 +76,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Fights with their body. Automatically acquires the Passive Combat Feat [Chain Attack] and the exclusive Wrestling technique Throw.</p>",
     "clickitem": "all",

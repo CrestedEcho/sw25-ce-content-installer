@@ -2,7 +2,7 @@
   "_id": "BCCvFVUQu6IT5IC9",
   "name": "Corset",
   "type": "accessory",
-  "img": "assets/sw25-content/items/corset.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/corset.webp",
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 300,
   "system": {

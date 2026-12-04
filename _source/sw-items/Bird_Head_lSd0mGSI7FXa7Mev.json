@@ -2,7 +2,7 @@
   "_id": "lSd0mGSI7FXa7Mev",
   "name": "Bird Head",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bird-head.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bird-head.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3500,
   "system": {

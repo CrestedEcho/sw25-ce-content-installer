@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Recovers 100 points of target's HP</p><p>Light fairy magic healing up to 100 HP. No effect on Constructs, Magitech, or Undead. The target may choose not to resist.</p>",
     "clickitem": "all",

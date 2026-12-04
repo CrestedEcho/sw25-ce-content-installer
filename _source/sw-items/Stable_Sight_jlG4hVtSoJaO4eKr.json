@@ -2,7 +2,7 @@
   "_id": "jlG4hVtSoJaO4eKr",
   "name": "Stable Sight",
   "type": "item",
-  "img": "assets/sw25-content/items/stable-sight.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/stable-sight.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2200,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "O0otMThz7S2kRgIc",
   "name": "Antidote Potion",
   "type": "consumable",
-  "img": "assets/sw25-content/items/antidote-potion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/antidote-potion.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 400,
   "system": {

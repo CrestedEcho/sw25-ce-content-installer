@@ -2,13 +2,13 @@
   "_id": "0wYCmdeA1aH87L5K",
   "name": "Ghast Knight",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/ghast-knight-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/ghast-knight-portrait.webp",
   "prototypeToken": {
     "name": "Ghast Knight",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/ghast-knight-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/ghast-knight-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

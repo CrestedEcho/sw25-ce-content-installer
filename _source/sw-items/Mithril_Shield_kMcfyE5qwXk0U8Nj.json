@@ -2,7 +2,7 @@
   "_id": "kMcfyE5qwXk0U8Nj",
   "name": "Mithril Shield",
   "type": "armor",
-  "img": "assets/sw25-content/items/mithril-shield.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mithril-shield.webp",
   "folder": "4w8k9DSnrSt2wdcJ",
   "sort": 200,
   "system": {

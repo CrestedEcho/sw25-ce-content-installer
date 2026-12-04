@@ -2,7 +2,7 @@
   "_id": "SeRgO1pmK1FEO1Sq",
   "name": "Hoplite Shield",
   "type": "armor",
-  "img": "assets/sw25-content/items/hoplite-shield.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hoplite-shield.webp",
   "folder": "4w8k9DSnrSt2wdcJ",
   "sort": 100,
   "system": {

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 10 damage per round</p><p>Conjures poisonous and stinging insects around the target.\n\nThe target is dealt Power 10 + Magic Power damage at the end of the caster's turn. This damage cannot be critical.\n\nIf the target is subject to Water/Ice, Wind, Earth, Bludgeoning, or Energy type spells, the insects will be driven away, and this spell's effect will end.</p>",
     "clickitem": "all",

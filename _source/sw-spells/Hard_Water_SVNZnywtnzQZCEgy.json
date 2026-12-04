@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The target can walk on water</p><p>The target can stand and move on water as on ground; rough water may require a check. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

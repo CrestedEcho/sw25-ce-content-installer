@@ -2,13 +2,13 @@
   "_id": "c3vFIRSkipWyaCBR",
   "name": "Sky Wyvern",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/sky-wyvern-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sky-wyvern-portrait.webp",
   "prototypeToken": {
     "name": "Sky Wyvern",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/sky-wyvern-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/sky-wyvern-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

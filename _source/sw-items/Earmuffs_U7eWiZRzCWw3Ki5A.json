@@ -2,7 +2,7 @@
   "_id": "U7eWiZRzCWw3Ki5A",
   "name": "Earmuffs",
   "type": "accessory",
-  "img": "assets/sw25-content/items/earmuffs.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/earmuffs.webp",
   "folder": "7w3z14X48M8J1sED",
   "sort": 300,
   "system": {

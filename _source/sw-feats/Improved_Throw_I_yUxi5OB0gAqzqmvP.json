@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/improved-throw-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/improved-throw-i.webp",
   "system": {
     "description": "<p>Throw +10 power; works on targets of up to 2 sections</p><p>Your Throw gains +10 power and no longer needs a two-legged target: any character with up to two sections can be thrown. One Accuracy check covers both sections; the target picks which section evades, and on a failed Evasion both sections are thrown and each takes damage. If neither section can be reached in melee (e.g. Attack Obstacle), the Throw does nothing.</p>",
     "clickitem": "all",

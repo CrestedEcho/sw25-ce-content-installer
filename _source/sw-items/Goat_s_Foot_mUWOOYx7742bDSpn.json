@@ -2,7 +2,7 @@
   "_id": "mUWOOYx7742bDSpn",
   "name": "Goat's Foot",
   "type": "weapon",
-  "img": "assets/sw25-content/items/goats-foot.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/goats-foot.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 800,
   "system": {

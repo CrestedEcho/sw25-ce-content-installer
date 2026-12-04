@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Predicts the effect of random target selection</p><p>This spell predicts which targets will be affected by a random selection of targets.\n\nWhen cast, one character is randomly determined from all the characters (sections) within range, including the caster, who cannot exclude themselves.\n\nOnce if an effect that randomly determines a target occurs, this spell makes the person affected by the spell as the target, regardless of the dice roll.\n\nThe caster may cancel the [Presage Disaster] spell (MP is still consumed) if the target of this magical effect is undesirable.\n\nThis spell can only be used once per round, and its effect is lost once it is exerted.\n\nEffects that randomly determine the target include the [Fall Lightning] spell, Aspects of the Geomancer class, and shots fired into a skirmish by someone without [Targeting].</p>",
     "clickitem": "all",

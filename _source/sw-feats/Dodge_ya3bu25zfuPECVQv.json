@@ -47,7 +47,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/dodge.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/dodge.webp",
   "system": {
     "description": "<p>Each successful Evasion check with a shield in melee lowers the Critical Threshold of the next attack by -1</p><p>Count successful Evasion checks against enemy melee attacks during a round while a shield is equipped. On your first melee attack of your turn, Critical Threshold is reduced by that number (minimum 8); one target only if multiple are damaged; no effect on second or later melee attacks. Shield need not be equipped when attacking.</p>",
     "clickitem": "all",

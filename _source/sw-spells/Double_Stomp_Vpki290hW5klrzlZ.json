@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (24-30 + Magic Power) physical damage</p><p>Requires two targets in the same location: Blazing Mammoth's Spirit stomps both, rolling 2d for each on the spell's table for physical damage. It cannot be resisted.</p>",
     "clickitem": "all",

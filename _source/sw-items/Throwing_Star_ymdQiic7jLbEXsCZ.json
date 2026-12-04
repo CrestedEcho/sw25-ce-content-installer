@@ -2,7 +2,7 @@
   "_id": "ymdQiic7jLbEXsCZ",
   "name": "Throwing Star",
   "type": "weapon",
-  "img": "assets/sw25-content/items/throwing-star.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/throwing-star.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3600,
   "system": {

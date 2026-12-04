@@ -2,13 +2,13 @@
   "_id": "afGsd9XurjY6ntLx",
   "name": "Plain Centipede",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/plain-centipede-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/plain-centipede-portrait.webp",
   "prototypeToken": {
     "name": "Plain Centipede",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/plain-centipede-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/plain-centipede-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -29,7 +29,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/targeting.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/targeting.webp",
   "system": {
     "description": "<p>Prevents stray shots</p><p>Your shots do not risk straying when making a ranged attack or an 'Area: Shot' spell or effect into a skirmish. Prerequisite of Hawk Eye and (with Magic Convergence) Magic Control.</p>",
     "clickitem": "all",

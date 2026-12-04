@@ -38,7 +38,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/cleave-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/cleave-i.webp",
   "system": {
     "description": "<p>Hit up to 3 targets, damage -3</p><p>Declare on a melee attack with a non-wrestling Stance: 2H weapon. Attack up to three characters in reach with a single Accuracy check; damage is rolled separately for each hit target, each at -3.</p>",
     "clickitem": "all",

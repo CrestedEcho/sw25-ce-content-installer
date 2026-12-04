@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Senses the presence of Barbarous</p><p>Caster is aware of the presence of Barbarous in the area of the spell. They know only presence or absence, but not their location or number.\n\nThe targets are aware that this spell has been used on them, but do not know the specific location of the caster.</p>",
     "clickitem": "all",

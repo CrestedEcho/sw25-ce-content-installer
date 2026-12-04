@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Dampens the fighting spirit of Humanoids</p><p>Only affects Humanoids at or below 1/10 of max HP: attacking, casting, or similar hostile acts become impossible or penalized as they lose the will to fight. Lasts 1 minute (6 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

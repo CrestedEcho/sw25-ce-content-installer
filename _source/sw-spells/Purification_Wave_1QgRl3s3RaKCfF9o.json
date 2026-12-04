@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Remove all effects for Poison and Disease types</p><p>Megalomor's Spirit sends a cleansing wave: all effects with lower success values than this casting are cancelled, and Poison/Disease effects are removed regardless. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

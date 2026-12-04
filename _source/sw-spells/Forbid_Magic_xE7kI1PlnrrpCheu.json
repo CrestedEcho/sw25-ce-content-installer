@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Prohibits spells level 3 or below from a selected magic system</p><p>Prevents the target from casting rank 3 or lower spells of one chosen magic system (one system per casting). Lasts 30 seconds (3 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

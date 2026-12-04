@@ -2,7 +2,7 @@
   "_id": "caqmch38PSbdL4I0",
   "name": "Wind Coat",
   "type": "item",
-  "img": "assets/sw25-content/items/wind-coat.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/wind-coat.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 1500,
   "system": {

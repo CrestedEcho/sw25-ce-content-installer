@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Infuses bullet with Power 10 and mild paralysis</p><p>A Power 10 + Magic Power bullet; on a hit, the target makes a Willpower save against the caster's Spellcasting check or is stunned. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

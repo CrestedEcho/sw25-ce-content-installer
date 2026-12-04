@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Produces a shell with a Power 40 for 2H Gun only</p><p>Creates an explosive shell that, fired from a two-handed gun, hits a 4m-radius area (up to 10 targets) at range 20m for Power 40 + Magic Power magic damage. The caster may exclude themselves, or others with Magic Control. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

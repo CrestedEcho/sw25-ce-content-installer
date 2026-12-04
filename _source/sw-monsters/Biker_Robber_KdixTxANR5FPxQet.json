@@ -2,13 +2,13 @@
   "_id": "KdixTxANR5FPxQet",
   "name": "Biker Robber",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/biker-robber-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/biker-robber-portrait.webp",
   "prototypeToken": {
     "name": "Biker Robber",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/biker-robber-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/biker-robber-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

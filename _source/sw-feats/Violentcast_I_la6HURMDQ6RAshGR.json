@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/violentcast-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/violentcast-i.webp",
   "system": {
     "description": "<p>Spellcasting +2 for pure damage spells</p><p>Declare when casting; for that cast, if the spell does nothing but deal damage, +2 to the Spellcasting check's success value. Useless on spells with any non-damage effect.</p>",
     "clickitem": "all",

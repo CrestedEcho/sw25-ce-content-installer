@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>For ally, maximum HP value +5 and heal 5 points; for enemy, 5 magic damage</p><p>Only the worthy will be blessed. Others will die.\n\nIf the target is an allied character, their maximum value of HP is increased by 5 points during the duration of the effect, and 5 points are recovered at the same time.\n\nIf the target is an enemy character, they are dealt 5 points of magic damage.\n\nIf an allied character under the effect of this spell changes into an enemy character at any point within the duration of the spell, the effect of the maximum HP increase is immediately lost, and the character immediately suffers 5 points of fixed damage afterwards.</p>",
     "clickitem": "all",

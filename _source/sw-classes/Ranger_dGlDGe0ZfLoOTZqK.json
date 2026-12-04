@@ -74,7 +74,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Reconnaissance in natural environments (* = natural only) and expert with herbs and potions: adds Ranger level + DEX mod to herb use and Ranger level + INT mod to potion use.</p>",
     "clickitem": "all",

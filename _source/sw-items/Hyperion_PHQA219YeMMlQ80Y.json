@@ -2,7 +2,7 @@
   "_id": "PHQA219YeMMlQ80Y",
   "name": "Hyperion",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hyperion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hyperion.webp",
   "folder": "AETh9FImqDLqGNPa",
   "sort": 400,
   "system": {

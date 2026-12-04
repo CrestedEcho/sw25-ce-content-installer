@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/dual-wielding.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/dual-wielding.webp",
   "system": {
     "description": "<p>Fight with a one-handed weapon in each hand</p><p>You can hold a Stance: 1H weapon (not 1H#) with minimum Strength 20 or less in each hand and attack once with each in a single Major Action, each at -2 Accuracy. Either hand may go first, and each attack may use a different warrior-type class. Both attacks must target the same character, but you may skip the second after seeing the first.</p>",
     "clickitem": "all",

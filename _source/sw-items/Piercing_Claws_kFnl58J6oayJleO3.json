@@ -2,7 +2,7 @@
   "_id": "kFnl58J6oayJleO3",
   "name": "Piercing Claws",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-claws.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-claws.webp",
   "folder": "l10tqhRnEGCQ2vIP",
   "sort": 400,
   "system": {

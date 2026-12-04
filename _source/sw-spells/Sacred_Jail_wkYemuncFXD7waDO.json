@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Block a Daemon's movement and use of spells</p><p>This spell has no effect unless the target is a Daemon.\n\nA chain of pure mana entangles the target. The target will be unable to move by any special means, spells, abilities, or effects.\n\nThis spell's duration cannot be extended by [Metamagic/Time] (even with [Universal Metamagic]). A character which resists this spell will be immune to this spell for the next day cast by the same caster.\n\nThis spell can be cast as “Resistance: Can't” by consuming 6 MP, though only once per day per target.</p>",
     "clickitem": "all",

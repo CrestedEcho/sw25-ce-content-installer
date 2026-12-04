@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Turns victims into stone</p><p>Targets who fail to resist turn permanently to stone after 1 minute, unless the caster drops to 0 HP or a spell like Remove Curse is cast first.</p>",
     "clickitem": "all",

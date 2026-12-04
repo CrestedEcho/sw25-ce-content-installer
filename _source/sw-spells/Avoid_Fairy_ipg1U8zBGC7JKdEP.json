@@ -41,7 +41,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Drives a Fairy away</p><p>Banishes a fairy of level 15 or lower back to the fairy realm until summoned again. The MP cost equals the target's level (summed for multiple targets). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

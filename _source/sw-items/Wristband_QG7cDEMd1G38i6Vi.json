@@ -2,7 +2,7 @@
   "_id": "QG7cDEMd1G38i6Vi",
   "name": "Wristband",
   "type": "accessory",
-  "img": "assets/sw25-content/items/wristband.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/wristband.webp",
   "folder": "aA6GHY0vU3O48VsT",
   "sort": 200,
   "system": {

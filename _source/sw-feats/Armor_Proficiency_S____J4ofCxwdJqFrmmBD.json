@@ -37,7 +37,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/armor-proficiency-s.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/armor-proficiency-s.webp",
   "system": {
     "description": "<p>+2 Defense (+3 total) with the category; may wear S-rank</p><p>Pick a category you already have Armor Proficiency A in. While wearing it you gain +2 more Defense (+3 total) and may wear S-rank items of it.</p>",
     "clickitem": "all",

@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/twin-strike.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/twin-strike.webp",
   "system": {
     "description": "<p>Dual Wielding's second attack may switch targets</p><p>After seeing how your first Dual Wielding attack turned out, you may aim the second at the same target or a different one.</p>",
     "clickitem": "all",

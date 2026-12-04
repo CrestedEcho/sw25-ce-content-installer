@@ -2,7 +2,7 @@
   "_id": "C74jWRrH6wclw6LW",
   "name": "Portable Shrine",
   "type": "item",
-  "img": "assets/sw25-content/items/portable-shrine.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/portable-shrine.webp",
   "folder": "wea7oqcN2656PFEw",
   "sort": 200,
   "system": {

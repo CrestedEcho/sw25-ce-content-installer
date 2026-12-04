@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Teleport to the Abyss Gate</p><p>Teleports the caster to an Abyss Gate they opened, ignoring obstacles, but only if it's within 10m. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Make the target unable to see the caster</p><p>The target stops perceiving the caster, acting as if they weren't there and unable to attack or target them directly. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

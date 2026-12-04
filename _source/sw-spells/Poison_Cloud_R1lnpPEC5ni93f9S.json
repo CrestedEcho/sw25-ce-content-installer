@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>3 damage at the end of the target's turn.</p><p>A poison cloud deals 3 magic damage at the end of each turn to anyone remaining inside for 1 minute; Cure Poison or Dispel Magic ends it. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

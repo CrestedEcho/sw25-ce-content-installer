@@ -2,13 +2,13 @@
   "_id": "8m2nXw4R8HCvocW7",
   "name": "Gershuls",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/gershuls-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/gershuls-portrait.webp",
   "prototypeToken": {
     "name": "Gershuls",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/gershuls-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/gershuls-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

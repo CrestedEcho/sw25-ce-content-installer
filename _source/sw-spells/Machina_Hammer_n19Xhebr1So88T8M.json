@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20, target falls prone</p><p>The target is attacked by Aurmata's Hammer.\n\nThe target is dealt Power 20 + Magic Power magic damage. If the target is a character with multiple sections, the damage is calculated for each section separately.\n\nIf the target fails to resist this spell, it falls prone in addition to damage.</p>",
     "clickitem": "all",

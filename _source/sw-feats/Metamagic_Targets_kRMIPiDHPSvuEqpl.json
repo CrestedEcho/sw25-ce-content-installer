@@ -45,7 +45,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/metamagic-targets.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/metamagic-targets.webp",
   "system": {
     "description": "<p>Declared; spells that target a single character, object or spell can take extra targets for multiplied MP</p><p>In the turn you declare it, you can choose for each spell you cast whether to apply it. Spells with Target: 1 Character (including 1 Entire Character and 1 Character X), Target: One Object, or Target: 1 Spell may take more targets; spells with Range: Caster or Range: Touch can't. MP cost is multiplied by the number of targets (x2 for 2, x3 for 3, and so on). Make one Spellcasting check for all targets.</p>",
     "clickitem": "all",

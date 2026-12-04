@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Distracts by the aroma of the meal, action checks -2</p><p>Targets are distracted by the aroma of a sumptuous meal.\n\nThe targets receive a -2 penalty to all skill checks.</p>",
     "clickitem": "all",

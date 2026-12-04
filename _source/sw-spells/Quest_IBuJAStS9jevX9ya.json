@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Hand down a divine quest</p><p>Binds the target to a clearly defined mission; deliberately delaying or sabotaging it brings penalties. Lasts Special. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Record and playback audio</p><p>Turns the magisphere into a voice recorder and player; capacity depends on the sphere's size. Lasts Special. It cannot be resisted.</p>",
     "clickitem": "all",

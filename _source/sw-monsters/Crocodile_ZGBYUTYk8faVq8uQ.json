@@ -2,13 +2,13 @@
   "_id": "ZGBYUTYk8faVq8uQ",
   "name": "Crocodile",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/crocodile-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/crocodile-portrait.webp",
   "prototypeToken": {
     "name": "Crocodile",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/crocodile-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/crocodile-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

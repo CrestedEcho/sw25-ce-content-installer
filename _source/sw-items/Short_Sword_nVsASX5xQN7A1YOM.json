@@ -2,7 +2,7 @@
   "_id": "nVsASX5xQN7A1YOM",
   "name": "Short Sword",
   "type": "weapon",
-  "img": "assets/sw25-content/items/short-sword.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/short-sword.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2400,
   "system": {

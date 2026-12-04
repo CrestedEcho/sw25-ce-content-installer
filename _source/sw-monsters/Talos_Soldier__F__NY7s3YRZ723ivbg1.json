@@ -2,13 +2,13 @@
   "_id": "NY7s3YRZ723ivbg1",
   "name": "Talos Soldier (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/talos-soldier-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/talos-soldier-portrait-f.webp",
   "prototypeToken": {
     "name": "Talos Soldier (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/talos-soldier-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/talos-soldier-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

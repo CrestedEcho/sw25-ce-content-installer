@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 0 damage</p><p>Small lightning bolts fill the area, dealing Power 0 + Magic Power magic damage. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

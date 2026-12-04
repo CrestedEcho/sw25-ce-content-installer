@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Negatively affects Undead and Barbarous</p><p>Impacts the soul of any soulscarred creature. For each Undead or Barbarous in the area that fails to resist, roll 2d6 on the Banish/Fear Table. Psychic type if the target is Barbarous.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "Nvcnq7YbUo7GLIBy",
   "name": "Steel Blow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/steel-blow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/steel-blow.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1300,
   "system": {

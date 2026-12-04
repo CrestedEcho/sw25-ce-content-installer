@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Bring peace to the souls of the dead</p><p>Redeems an Undead of level 13 or lower, which dies instantly as its soul goes to the caster's god. Higher-level Undead resist differently.</p>",
     "clickitem": "all",

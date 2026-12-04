@@ -2,7 +2,7 @@
   "_id": "TMSeLThMdloegm8d",
   "name": "Summoner's Emblem",
   "type": "item",
-  "img": "assets/sw25-content/items/summoners-emblem.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/summoners-emblem.webp",
   "folder": "OuFxnjkXMFRIhTyF",
   "sort": 200,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Powers up Barbarous, physical damage +2</p><p>Raise a savage cry, uplifting allies and frightening foes.\n\nAll Barbarous within the area of effect deal an extra +2 physical damage with melee and ranged attacks.\n\nThis spell only works if the target can hear the caster's shout.</p>",
     "clickitem": "all",

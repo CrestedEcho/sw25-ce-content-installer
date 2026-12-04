@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion checks +1 underwater</p><p>Redirects water currents received throughout the body and speeds up reflexes while underwater.\n\nThe target gains a +1 bonus to Evasion checks when underwater.</p>",
     "clickitem": "all",

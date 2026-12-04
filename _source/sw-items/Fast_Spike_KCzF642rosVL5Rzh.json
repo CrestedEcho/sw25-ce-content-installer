@@ -2,7 +2,7 @@
   "_id": "KCzF642rosVL5Rzh",
   "name": "Fast Spike",
   "type": "weapon",
-  "img": "assets/sw25-content/items/fast-spike.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fast-spike.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 2000,
   "system": {

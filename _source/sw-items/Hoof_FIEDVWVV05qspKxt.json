@@ -2,7 +2,7 @@
   "_id": "FIEDVWVV05qspKxt",
   "name": "Hoof",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-hoof.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-hoof.webp",
   "folder": "5qRtMVC4DXJwJ4Mg",
   "sort": 600,
   "system": {

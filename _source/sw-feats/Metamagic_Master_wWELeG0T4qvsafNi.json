@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/metamagic-master.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/metamagic-master.webp",
   "system": {
     "description": "<p>Mix metamagics per target to save MP</p><p>When Universal Metamagic combines Metamagic/Targets with other metamagics, you choose per target which metamagics apply, and MP is totalled target by target. Example: Energy Bolt (5 MP) on two targets, one plain and one with Power Assurance and Distance x3: 5 + 5x2x3 = 35 MP.</p>",
     "clickitem": "all",

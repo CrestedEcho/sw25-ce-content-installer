@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 50 damage, causes targets to fall prone</p><p>Water, collected by magic, is unleashed as a muddy stream.\n\nThis spell randomly targets two characters (sections) within the area and deals Power 50 + Magic Power magic damage to them, knocking them prone. The effect will not double up on a single target; this spell always selects two separate characters or sections.\n\nIf a character has multiple sections, they will not fall prone by this effect unless all of their sections become targets.\n\nAfter the first round (which is immediate), for as long as this spell is active, choose two new targets after the caster completes their turn. These new targets are affected by this spell as soon as they are selected.\n\nPlease note that the effect of this spell extends to the caster as well, and the caster cannot remove themselves from selection.</p>",
     "clickitem": "all",

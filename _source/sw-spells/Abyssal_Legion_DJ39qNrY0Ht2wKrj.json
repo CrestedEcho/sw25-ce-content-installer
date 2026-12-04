@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>+2 Accuracy and +2 damage in a Shallow Abyss</p><p>While the target is in a Shallow Abyss or similar place, it gains +2 Accuracy and +2 to physical and magic damage dealt. Enhancements add +2 Fortitude/Willpower and -2 damage taken, or widen the target. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

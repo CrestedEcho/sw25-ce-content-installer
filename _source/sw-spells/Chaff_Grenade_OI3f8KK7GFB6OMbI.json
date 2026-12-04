@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Inhibits targeting within the area of effect</p><p>Bursts a cloud of reflective fragments; characters in the area cannot be targeted by Area: Target spells or effects, though area-based or line effects still work and those inside can target freely. It cannot be resisted.</p>",
     "clickitem": "all",

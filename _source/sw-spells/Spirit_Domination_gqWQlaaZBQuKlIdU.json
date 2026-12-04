@@ -42,7 +42,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Action checks +2 to help the caster, -2 against</p><p>The target of this spell simultaneously experiences pleasure when obeying the caster and fear when disobeying.\n\nIf the target attempts a skill check as directed by the caster during the spell's duration, they gain a +2 bonus to the check. However, if the target attempts a skill check to harm or interfere with the caster, the check receives a -2 penalty.\n\nWide-range effects that include the caster are also subject to bonus and penalty modifications.\n\nWhen this spell is cast, 1 HP is consumed simultaneously as MP. If the spell is cast on characters in multiple sections or with [Metamagic/**], the HP consumption is doubled.</p>",
     "clickitem": "all",

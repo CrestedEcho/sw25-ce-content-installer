@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Defense +1 for nonmetallic armor, magic damage with type -1</p><p>This spell increases the durability and cutting resistance of clothing and light armor to better protect the wearer.\n\nIf the target is equipped with nonmetallic armor, their Defense is increased by +1. Additionally, when the target is damaged by a spell that isn't of the Poison, Disease, Curse, or Psychic type, the damage is reduced by 1 point.\n\nFurthermore, the target's nonmetallic armor becomes immune to any effects that could reduce its Defense, such as corrosion, for the duration of the spell. The GM has the final say on which effects are affected by this spell.</p>",
     "clickitem": "all",

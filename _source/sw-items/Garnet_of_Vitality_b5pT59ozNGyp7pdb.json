@@ -2,7 +2,7 @@
   "_id": "b5pT59ozNGyp7pdb",
   "name": "Garnet of Vitality",
   "type": "item",
-  "img": "assets/sw25-content/items/garnet-of-vitality.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/garnet-of-vitality.webp",
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 1100,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "dlO3RYMbwg80skZn",
   "name": "Skilled Dark Hunter",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/skilled-dark-hunter-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/skilled-dark-hunter-portrait.webp",
   "prototypeToken": {
     "name": "Skilled Dark Hunter",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/skilled-dark-hunter-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/skilled-dark-hunter-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

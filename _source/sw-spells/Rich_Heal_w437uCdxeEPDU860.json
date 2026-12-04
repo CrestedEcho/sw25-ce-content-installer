@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Restore the target's HP by (Magic Power + 16) points</p><p>Light fairy magic restoring Magic Power + 16 HP to everyone in the area. No effect on Constructs, Magitech, or Undead.</p>",
     "clickitem": "all",

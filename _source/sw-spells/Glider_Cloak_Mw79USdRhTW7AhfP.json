@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Fly in the sky with a magical cloak</p><p>Turns the magisphere into a glider so the caster flies at 20m per round; spending 3 extra MP allows launching from standing. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

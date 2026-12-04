@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Marks the target with a flame, Evasion -2</p><p>A bright flame emerges near the target, illuminating them and a 5m radius around them. In Simplified Combat, only the area where the target is located will be illuminated. This bright light eliminates the penalty for poor visibility and gives the target a -2 penalty to their Evasion.</p>",
     "clickitem": "all",

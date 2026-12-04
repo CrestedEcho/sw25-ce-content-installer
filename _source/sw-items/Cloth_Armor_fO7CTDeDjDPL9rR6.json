@@ -2,7 +2,7 @@
   "_id": "fO7CTDeDjDPL9rR6",
   "name": "Cloth Armor",
   "type": "armor",
-  "img": "assets/sw25-content/items/cloth-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/cloth-armor.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 100,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "fIeBNLpLIiTcVy3r",
   "name": "Undead General",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/undead-general-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/undead-general-portrait.webp",
   "prototypeToken": {
     "name": "Undead General",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/undead-general-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/undead-general-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

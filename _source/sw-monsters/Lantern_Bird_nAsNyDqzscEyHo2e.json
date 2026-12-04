@@ -2,13 +2,13 @@
   "_id": "nAsNyDqzscEyHo2e",
   "name": "Lantern Bird",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/lantern-bird-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/lantern-bird-portrait.webp",
   "prototypeToken": {
     "name": "Lantern Bird",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/lantern-bird-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/lantern-bird-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,7 +2,7 @@
   "_id": "Ul2mH4XbM1WoKfbv",
   "name": "Scorpion Tail",
   "type": "weapon",
-  "img": "assets/sw25-content/items/scorpion-tail.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/scorpion-tail.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 1600,
   "system": {

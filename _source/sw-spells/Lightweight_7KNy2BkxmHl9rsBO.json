@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes the target more susceptible to poison</p><p>The target becomes weaker against the effects of poison. During the effect duration, the target receives a -4 penalty to Fortitude against Poison-type effects.\n\nHowever, when removing the effects of Poison type received during the duration of this spell, the Success Value of the poison used for comparison is treated as -4 lower than usual (minimum 0).</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a comfortable house to rest in</p><p>Summons a furnished three-bedroom house for 5 people that wards off soulscarred creatures like a Sword Barrier. Lasts 1 day.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "vCb6nj5kw7itNc31",
   "name": "Mattock",
   "type": "weapon",
-  "img": "assets/sw25-content/items/mattock.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mattock.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 3000,
   "system": {

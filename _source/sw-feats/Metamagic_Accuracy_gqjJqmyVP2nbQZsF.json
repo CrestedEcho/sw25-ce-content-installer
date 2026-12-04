@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/metamagic-accuracy.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/metamagic-accuracy.webp",
   "system": {
     "description": "<p>Roll Spellcasting twice, keep either</p><p>In the turn you declare it, you choose for each spell cast whether to apply it. Costs double MP. Roll the Spellcasting check twice and use whichever you like.</p>",
     "clickitem": "all",

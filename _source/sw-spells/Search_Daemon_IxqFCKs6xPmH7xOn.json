@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Can sense the presence of Daemons</p><p>Reveals whether Daemons, Gate Imps, Imp Seals, or Abyss Gates are in the area, but not where or how many; the caster's own don't count. It cannot be resisted.</p>",
     "clickitem": "all",

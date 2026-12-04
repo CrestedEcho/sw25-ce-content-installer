@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Restore the target's HP by (Magic Power + 8) points</p><p>Light fairy magic that restores HP equal to Magic Power + 8. It does nothing to Constructs, Magitech, or Undead. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a high-speed shooting weapon (Power 100)</p><p>Like Pile Shooter, but creates a Power 100 Omega Shooter. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 10 damage, Evasion -1</p><p>The skies dump a torrent of cold rain within the spell's range, dealing Power 10 + Magic Power magic damage. If the target fails its Willpower check against this spell, it suffers a -1 penalty to Evasion checks for 10 seconds (1 round).</p>",
     "clickitem": "all",

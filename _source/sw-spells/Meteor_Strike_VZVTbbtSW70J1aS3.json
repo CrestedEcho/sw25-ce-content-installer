@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 100 damage. Can be used to damage large areas</p><p>Calls down a meteor for Power 100 + Magic Power magic damage; caster and target must be under open sky. An hour-long casting extends range to 1km and widens the area. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

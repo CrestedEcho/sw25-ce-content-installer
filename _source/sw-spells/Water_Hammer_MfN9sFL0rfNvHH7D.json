@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 30</p><p>The caster hits the target with a mass of water, dealing Power 30 + Magic Power magic damage.\n\nIf the caster is underwater, the caster gains a +2 bonus to the success value of Spellcasting checks when casting this spell.</p>",
     "clickitem": "all",

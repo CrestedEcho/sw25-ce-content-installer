@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Initiative check +2</p><p>By weaving a wind that accelerates the caster's movements, they gain the upper hand. This spell must be cast during Combat Preparation, before the target attempts an Initiative check. The target receives a +2 bonus to their Initiative check.</p>",
     "clickitem": "all",

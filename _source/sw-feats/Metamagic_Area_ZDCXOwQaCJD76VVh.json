@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/metamagic-area.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/metamagic-area.webp",
   "system": {
     "description": "<p>Widen a spell's radius</p><p>In the turn you declare it, you choose for each spell cast whether to apply it. Spells targeting '1 area (XX radius)/...' with a 2-5 m radius can be widened: +1 m doubles MP, +2 m triples it, up to a 6 m maximum. If the spell has a target cap (/Y), the cap rises by 5 per extra metre. In Simplified Combat only the target cap can be raised.</p>",
     "clickitem": "all",

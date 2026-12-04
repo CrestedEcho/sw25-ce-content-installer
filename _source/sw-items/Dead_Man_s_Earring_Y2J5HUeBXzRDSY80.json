@@ -2,7 +2,7 @@
   "_id": "Y2J5HUeBXzRDSY80",
   "name": "Dead Man's Earring",
   "type": "accessory",
-  "img": "assets/sw25-content/items/dead-mans-earring.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/dead-mans-earring.webp",
   "folder": "7w3z14X48M8J1sED",
   "sort": 1600,
   "system": {

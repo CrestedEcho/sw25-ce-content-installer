@@ -2,13 +2,13 @@
   "_id": "LbaRRln1IpEw2cL3",
   "name": "Medusa Head",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/medusa-head-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/medusa-head-portrait.webp",
   "prototypeToken": {
     "name": "Medusa Head",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/medusa-head-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/medusa-head-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Acts as a holy tree</p><p>Caster transforms themself into a sacred giant tree. The caster can, in principle, keep all their abilities as a character. Weapons and items can be used (using moving branches). Speech is not restricted. With this in mind, the following changes will be made to the caster's abilities and actions.\n\nCaster's perception becomes magical.\n\nThe caster's feet (roots) are fixed to the ground, and movement is set to 0. The caster can no longer use a Kick or any weapon that enhances it, and Evasion checks will be made with a -4 penalty.\n\nThe caster cannot change position (area, coordinate) by any effect, including the [Teleport] spell, and cannot be forced to do so. They cannot fly, mount, or be mounted. They are always on the ground, cannot be knocked prone, and cannot be a target of Throw.\n\nThe caster can make melee attacks or use effects within Range: Touch with Range/Area: 1 (10m) / Target ([Metamagic/Targets] and [Metamagic/Distance] are not effective). When the caster declares [Cover], the target must be within the same range of 1 (10m) (of course, the caster does not move in the place, but the target will be protected by the branches).</p>",
     "clickitem": "all",

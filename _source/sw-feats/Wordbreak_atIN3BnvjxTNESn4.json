@@ -26,7 +26,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/wordbreak.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/wordbreak.webp",
   "system": {
     "description": "<p>Dispel one spell or effect</p><p>Range: Touch, Target: 1 spell. Ends one ongoing spell or unique-skill effect lasting more than one round. Can't end Permanent or Instant effects, prone from a Throw, or continuing states like being grabbed; 'Instant/X time' effects can be ended. Roll a check with your Magic Power as base; if your success value exceeds the effect's, it ends (forced removal rules, p. 166).</p>",
     "clickitem": "all",

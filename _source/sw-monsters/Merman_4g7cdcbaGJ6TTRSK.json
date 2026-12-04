@@ -2,13 +2,13 @@
   "_id": "4g7cdcbaGJ6TTRSK",
   "name": "Merman",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/merman-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/merman-portrait.webp",
   "prototypeToken": {
     "name": "Merman",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/merman-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/merman-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

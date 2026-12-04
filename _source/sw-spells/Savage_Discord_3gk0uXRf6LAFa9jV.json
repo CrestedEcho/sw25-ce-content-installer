@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Confuses the target into attacking allies</p><p>The target assumes that a character specified by the caster is an enemy and viciously attacks them. Only one character can be specified. The target will use its own turn to attack the specified character with whatever weapon (e.g., Claws or Bite for a monster) it is currently equipped with. In general, this attack should be picked by GM as the most efficient attack without penalties to the target, with unique skills to increase its effectiveness if applicable. However, if the equipped weapon is a ranged weapon, the target must be willing to spend ammunition. [Solid Bullet] will be used if the weapon is a gun.\n\nThis spell has no effect if the targeted character cannot attack.</p>",
     "clickitem": "all",

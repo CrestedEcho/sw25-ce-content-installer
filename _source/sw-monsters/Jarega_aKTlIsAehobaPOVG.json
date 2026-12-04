@@ -2,13 +2,13 @@
   "_id": "aKTlIsAehobaPOVG",
   "name": "Jarega",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/jarega-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/jarega-portrait.webp",
   "prototypeToken": {
     "name": "Jarega",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/jarega-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/jarega-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

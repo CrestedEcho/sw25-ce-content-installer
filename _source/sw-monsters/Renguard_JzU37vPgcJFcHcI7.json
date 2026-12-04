@@ -2,13 +2,13 @@
   "_id": "JzU37vPgcJFcHcI7",
   "name": "Renguard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/renguard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/renguard-portrait.webp",
   "prototypeToken": {
     "name": "Renguard",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/renguard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/renguard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

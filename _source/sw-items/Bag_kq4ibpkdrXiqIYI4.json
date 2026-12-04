@@ -2,7 +2,7 @@
   "_id": "kq4ibpkdrXiqIYI4",
   "name": "Bag",
   "type": "item",
-  "img": "assets/sw25-content/items/bag.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bag.webp",
   "folder": "DjtWf6TUDM0HQ8Qq",
   "sort": 100,
   "system": {

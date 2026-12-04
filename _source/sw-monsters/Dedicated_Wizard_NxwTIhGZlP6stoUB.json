@@ -2,13 +2,13 @@
   "_id": "NxwTIhGZlP6stoUB",
   "name": "Dedicated Wizard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/dedicated-wizard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dedicated-wizard-portrait.webp",
   "prototypeToken": {
     "name": "Dedicated Wizard",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/dedicated-wizard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dedicated-wizard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,7 +2,7 @@
   "_id": "TXgeyaICtP8dRxfZ",
   "name": "Unicorn Horn",
   "type": "consumable",
-  "img": "assets/sw25-content/items/unicorn-horn.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/unicorn-horn.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 1700,
   "system": {

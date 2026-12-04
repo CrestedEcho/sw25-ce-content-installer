@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Ejects another person out of the Shallow Abyss</p><p>Displaces a target from a Shallow Abyss to a point outside it or its area of influence. The target may choose not to resist.</p>",
     "clickitem": "all",

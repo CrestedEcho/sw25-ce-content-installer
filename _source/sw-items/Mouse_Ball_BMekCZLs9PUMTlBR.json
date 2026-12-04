@@ -2,7 +2,7 @@
   "_id": "BMekCZLs9PUMTlBR",
   "name": "Mouse Ball",
   "type": "consumable",
-  "img": "assets/sw25-content/items/mouse-ball.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mouse-ball.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 400,
   "system": {

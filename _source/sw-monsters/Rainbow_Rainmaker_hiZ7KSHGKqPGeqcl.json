@@ -2,13 +2,13 @@
   "_id": "hiZ7KSHGKqPGeqcl",
   "name": "Rainbow Rainmaker",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/rainbow-rainmaker-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rainbow-rainmaker-portrait.webp",
   "prototypeToken": {
     "name": "Rainbow Rainmaker",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/rainbow-rainmaker-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rainbow-rainmaker-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

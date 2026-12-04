@@ -2,7 +2,7 @@
   "_id": "ve7vHoNF9fS51ojN",
   "name": "Disguise",
   "type": "accessory",
-  "img": "assets/sw25-content/items/disguise.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/disguise.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 300,
   "system": {

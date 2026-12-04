@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a bomb for blowing up locks</p><p>Plants a tiny bomb that loudly blows a lock apart at the start of the caster's next turn; the lock can't be repaired. Magic locks may resist.</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Lifts caster slightly above the ground</p><p>A wind column floats the caster 10cm up so they can cross ground or water without touching it, but their Agility is halved (rounded up). Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

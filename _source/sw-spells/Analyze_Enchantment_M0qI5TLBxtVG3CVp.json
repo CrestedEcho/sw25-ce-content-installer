@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>See details of magic on target</p><p>Reveals the name, remaining duration, and Magic Power of every spell on the target. Cast on a magic item, it reveals the item's magic and how to use it. It cannot be resisted.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "kV5bNO58jDYB4P0J",
   "name": "Chain Stick",
   "type": "weapon",
-  "img": "assets/sw25-content/items/chain-stick.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/chain-stick.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 800,
   "system": {

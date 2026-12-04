@@ -2,7 +2,7 @@
   "_id": "14BTQL01KnTLRXkJ",
   "name": "Weakness Revealer",
   "type": "weapon",
-  "img": "assets/sw25-content/items/weakness-revealer.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/weakness-revealer.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3000,
   "system": {

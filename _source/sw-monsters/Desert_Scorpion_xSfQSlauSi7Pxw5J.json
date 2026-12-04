@@ -2,13 +2,13 @@
   "_id": "xSfQSlauSi7Pxw5J",
   "name": "Desert Scorpion",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/desert-scorpion-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/desert-scorpion-portrait.webp",
   "prototypeToken": {
     "name": "Desert Scorpion",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/desert-scorpion-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/desert-scorpion-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

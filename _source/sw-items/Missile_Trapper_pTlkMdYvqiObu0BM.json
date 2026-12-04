@@ -2,7 +2,7 @@
   "_id": "pTlkMdYvqiObu0BM",
   "name": "Missile Trapper",
   "type": "accessory",
-  "img": "assets/sw25-content/items/missile-trapper.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/missile-trapper.webp",
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 700,
   "system": {

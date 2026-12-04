@@ -2,7 +2,7 @@
   "_id": "EqWIVTNvihTLW47I",
   "name": "Escape Marbles",
   "type": "consumable",
-  "img": "assets/sw25-content/items/escape-marbles.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/escape-marbles.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 1600,
   "system": {

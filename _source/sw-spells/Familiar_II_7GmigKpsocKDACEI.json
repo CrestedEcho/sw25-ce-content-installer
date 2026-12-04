@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create an intelligent familiar</p><p>An hour-long casting that creates a Construct to serve as an Advanced Familiar (see Familiars II data). Lasts Permanent.</p>",
     "clickitem": "all",

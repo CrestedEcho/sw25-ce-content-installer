@@ -2,7 +2,7 @@
   "_id": "06KXFi0Z1ELFjsFd",
   "name": "Piercing Drill",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-drill.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-drill.webp",
   "folder": "28fFcCdD6txQ28zm",
   "sort": 200,
   "system": {

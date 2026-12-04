@@ -2,7 +2,7 @@
   "_id": "5N5J0xkiOy5Kfr9m",
   "name": "Blanket",
   "type": "item",
-  "img": "assets/sw25-content/items/blanket.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/blanket.webp",
   "folder": "0w6RwfMLFsI8bfXW",
   "sort": 200,
   "system": {

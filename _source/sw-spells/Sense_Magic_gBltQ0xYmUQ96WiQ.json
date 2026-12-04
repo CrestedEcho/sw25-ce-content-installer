@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Find out if any spells were cast</p><p>Tells whether an object holds magic, but nothing more.</p>",
     "clickitem": "all",

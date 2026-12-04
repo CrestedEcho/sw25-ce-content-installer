@@ -2,13 +2,13 @@
   "_id": "KkP5w5SebwcSo0jK",
   "name": "Living Tree",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/living-tree-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/living-tree-portrait.webp",
   "prototypeToken": {
     "name": "Living Tree",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/living-tree-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/living-tree-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

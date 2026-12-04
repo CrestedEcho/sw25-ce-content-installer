@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gain Daemonic Knowledge</p><p>Lets the caster make one knowledge check about the Otherworld or Daemons using Summoning Arts Magic Power, handled like a Sage Insight check; it can also serve as a Monster Knowledge check for daemons. Each subject can be checked once per day this way. Lasts Special. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Become a Doppelganger</p><p>The caster permanently becomes a Doppelganger while keeping their abilities, choosing at casting whether to use its stats or their own. It can't be undone. Lasts Permanent. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -39,7 +39,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gives the caster's MP to the target</p><p>Gives the target MP equal to the extra MP spent beyond the base cost (e.g. spending 10 MP grants 9). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

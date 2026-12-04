@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Absorbs 2 HP from the target</p><p>A daemonic scratch deals 2 magic damage to the target and heals the caster by the damage dealt. Works even if either party is Undead, a Construct, or Magitech. It cannot be resisted.</p>",
     "clickitem": "all",

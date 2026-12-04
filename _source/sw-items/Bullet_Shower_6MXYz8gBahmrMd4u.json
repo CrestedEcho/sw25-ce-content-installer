@@ -2,7 +2,7 @@
   "_id": "6MXYz8gBahmrMd4u",
   "name": "Bullet Shower",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bullet-shower.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bullet-shower.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 1100,
   "system": {

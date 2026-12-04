@@ -2,13 +2,13 @@
   "_id": "GMD48O0IeUsVHmcK",
   "name": "Diablo Captain (Daemon Form)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/diablo-captain-daemon-form-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/diablo-captain-daemon-form-portrait.webp",
   "prototypeToken": {
     "name": "Diablo Captain (Daemon Form)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/diablo-captain-daemon-form-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/diablo-captain-daemon-form-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

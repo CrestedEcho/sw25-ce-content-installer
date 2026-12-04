@@ -2,7 +2,7 @@
   "_id": "mYKdqyU2V5Hy45hf",
   "name": "Scout's Tools",
   "type": "item",
-  "img": "assets/sw25-content/items/scouts-tools.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/scouts-tools.webp",
   "folder": "GwutVb76bK43aZtv",
   "sort": 200,
   "system": {

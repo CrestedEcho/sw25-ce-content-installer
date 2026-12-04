@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows target to walk on air</p><p>Target will be able to move through the air without moving their feet.\n\nThe target's Normal Move will be either their original speed or 10, whichever is lower. It will not be possible to move except by the effect of this spell (e.g., using one's legs or other similar modes of movement).\n\nThere are no restrictions on aerial movement.\n\nThis spell's effect does not apply in Simplified Combat.</p>",
     "clickitem": "all",

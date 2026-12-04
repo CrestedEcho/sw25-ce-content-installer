@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Halves damage received (rounded up), HP is restored immediately</p><p>This spell gives the target the power of Aurmata's armored shield. While the spell is active, if the target takes physical or magical damage that reduces their HP, they immediately regain half of the reduced HP (rounded up). The target can choose whether to use this effect after being attacked and determining the applied damage. Once the effect is applied, the spell is canceled.\n\nThis effect even works if the target's HP falls to 0 or below due to damage, but the Death Check must still be performed before the target recovers from this effect. If the check succeeds, the target will be healed but will remain unconscious.\n\nThis effect cannot be applied to fixed damage.</p>",
     "clickitem": "all",

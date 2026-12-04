@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a machine to record video</p><p>The magisphere records video of everything in sight; capacity depends on magisphere size (small 50 min, medium 200 min, large more). It cannot be resisted.</p>",
     "clickitem": "all",

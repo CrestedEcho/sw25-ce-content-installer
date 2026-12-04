@@ -2,13 +2,13 @@
   "_id": "KhifTiGImICO3PER",
   "name": "Maeve",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/maeve-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/maeve-portrait.webp",
   "prototypeToken": {
     "name": "Maeve",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/maeve-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/maeve-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

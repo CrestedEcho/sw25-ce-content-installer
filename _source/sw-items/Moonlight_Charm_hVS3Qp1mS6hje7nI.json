@@ -2,7 +2,7 @@
   "_id": "hVS3Qp1mS6hje7nI",
   "name": "Moonlight Charm",
   "type": "consumable",
-  "img": "assets/sw25-content/items/moonlight-charm.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/moonlight-charm.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 900,
   "system": {

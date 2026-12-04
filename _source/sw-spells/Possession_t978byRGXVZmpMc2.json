@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Bring dead souls into the caster's body</p><p>Draws a dead Humanoid or Barbarous soul into the caster's body so it can speak and act; the caster can't control it. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

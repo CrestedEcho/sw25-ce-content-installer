@@ -2,7 +2,7 @@
   "_id": "Fn2IOTZyVmYqbO0r",
   "name": "Stomper",
   "type": "weapon",
-  "img": "assets/sw25-content/items/stomper.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/stomper.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 700,
   "system": {

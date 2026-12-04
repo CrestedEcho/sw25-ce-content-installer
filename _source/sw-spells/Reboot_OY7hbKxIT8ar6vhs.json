@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Increase the target's Major Actions by one</p><p>The caster entrusts the target with its thoughts.\n\nThe target will have its number of Major Actions increased by one on the first turn within the spell's duration after this spell is cast. This effect is automatically lost once the action is taken.</p>",
     "clickitem": "all",

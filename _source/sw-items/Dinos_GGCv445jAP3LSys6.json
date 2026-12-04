@@ -2,7 +2,7 @@
   "_id": "GGCv445jAP3LSys6",
   "name": "Dinos",
   "type": "item",
-  "img": "assets/sw25-content/items/dinos.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/dinos.webp",
   "folder": "GK9EzqmKhuM2nPYD",
   "sort": 1300,
   "system": {

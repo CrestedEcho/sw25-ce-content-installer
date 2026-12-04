@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Removes all negative effects and restores HP by (Magic Power</p><p>The target may end any non-permanent effects on it with no contest and recovers HP equal to Magic Power x5. The target may choose not to resist.</p>",
     "clickitem": "all",

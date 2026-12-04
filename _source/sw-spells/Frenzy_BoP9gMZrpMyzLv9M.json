@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Focuses target on fighting and increases its damage</p><p>Extinguishes fear and drives all affected into a blind fury.\n\nAll those affected by this spell will fight to the death as long as they detect any hostile characters.\n\nWhile affected by [Frenzy], a character cannot be affected by any Psychic-type effects, and they increase all damage dealt (physical or magical) by 2 points.</p>",
     "clickitem": "all",

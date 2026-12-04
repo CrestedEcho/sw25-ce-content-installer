@@ -2,7 +2,7 @@
   "_id": "c4wAY8M2HP6LiMch",
   "name": "Magitech Car",
   "type": "item",
-  "img": "assets/sw25-content/items/magitech-car.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magitech-car.webp",
   "folder": "MzvTO8OckrCEeari",
   "sort": 500,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "HVJDcUQySfQgVhU8",
   "name": "Keen Glasses",
   "type": "accessory",
-  "img": "assets/sw25-content/items/keen-glasses.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/keen-glasses.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 1500,
   "system": {

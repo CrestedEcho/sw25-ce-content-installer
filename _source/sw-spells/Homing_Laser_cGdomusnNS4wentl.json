@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy checks +2 for [Laser Bullet]</p><p>Lets a Laser Bullet curve at will, granting +2 Accuracy when firing it. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

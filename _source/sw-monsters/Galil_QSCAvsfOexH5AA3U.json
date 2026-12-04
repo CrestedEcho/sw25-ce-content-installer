@@ -2,13 +2,13 @@
   "_id": "QSCAvsfOexH5AA3U",
   "name": "Galil",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/galil-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/galil-portrait.webp",
   "prototypeToken": {
     "name": "Galil",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/galil-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/galil-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,13 +2,13 @@
   "_id": "CeRMtk9TfHqQSWVJ",
   "name": "Yeti",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/yeti-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/yeti-portrait.webp",
   "prototypeToken": {
     "name": "Yeti",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/yeti-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/yeti-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

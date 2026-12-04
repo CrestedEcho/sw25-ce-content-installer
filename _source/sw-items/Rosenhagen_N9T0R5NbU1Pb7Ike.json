@@ -2,7 +2,7 @@
   "_id": "N9T0R5NbU1Pb7Ike",
   "name": "Rosenhagen",
   "type": "weapon",
-  "img": "assets/sw25-content/items/rosenhagen.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rosenhagen.webp",
   "folder": "AETh9FImqDLqGNPa",
   "sort": 500,
   "system": {

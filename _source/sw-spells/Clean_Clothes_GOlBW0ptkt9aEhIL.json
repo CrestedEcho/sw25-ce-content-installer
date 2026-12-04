@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Removes dirt from cloth, +1 against Poison or Disease when worn</p><p>This spell removes stains from clothes and provides resistance to new stains while the clothes are worn on the body.\n\nThe target can be a piece of cloth or a garment. A single piece of fabric can be up to 5 square meters in size (e.g., a bed sheet for one adult), and a piece of clothing is sufficient to be worn by one character without difficulty.\n\nThe target is cleaned of dirt, and any tears are repaired to make it perfect. Additionally, for one day, wearing this enchanted cloth or clothing or having it directly touch the skin provides a +1 bonus to Fortitude and Willpower checks against Poison and Disease effects.</p>",
     "clickitem": "all",

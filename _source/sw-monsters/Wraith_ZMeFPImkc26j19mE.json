@@ -2,13 +2,13 @@
   "_id": "ZMeFPImkc26j19mE",
   "name": "Wraith",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/wraith-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/wraith-portrait.webp",
   "prototypeToken": {
     "name": "Wraith",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/wraith-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/wraith-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

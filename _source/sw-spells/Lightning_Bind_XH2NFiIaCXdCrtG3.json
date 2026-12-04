@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Restrain and attack the target with Power 20</p><p>Binds the target in lightning: -2 to all action checks and Power 20 + Magic Power magic damage (no crits) at the end of each of its turns. Lasts 1 minute (6 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

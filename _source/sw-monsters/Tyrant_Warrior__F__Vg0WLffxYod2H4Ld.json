@@ -2,13 +2,13 @@
   "_id": "Vg0WLffxYod2H4Ld",
   "name": "Tyrant Warrior (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/tyrant-warrior-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tyrant-warrior-portrait-f.webp",
   "prototypeToken": {
     "name": "Tyrant Warrior (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/tyrant-warrior-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tyrant-warrior-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

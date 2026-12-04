@@ -2,7 +2,7 @@
   "_id": "H4FsCsCfFRAspAbr",
   "name": "Slasher",
   "type": "weapon",
-  "img": "assets/sw25-content/items/slasher.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/slasher.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 1800,
   "system": {

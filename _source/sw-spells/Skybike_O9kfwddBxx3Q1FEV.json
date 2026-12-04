@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a Skybike</p><p>Turns the magisphere into a Skybike mount usable immediately; it can't cast Magitech meanwhile. Lasts 1 hour.</p>",
     "clickitem": "all",

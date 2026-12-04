@@ -2,7 +2,7 @@
   "_id": "eOsKmN7lIX9zO9We",
   "name": "Magic Weapon +2",
   "type": "item",
-  "img": "assets/sw25-content/items/magic-weapon.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-weapon.webp",
   "folder": "kAMyFWSWddqv4EgO",
   "sort": 800,
   "system": {

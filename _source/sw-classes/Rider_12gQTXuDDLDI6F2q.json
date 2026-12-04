@@ -1097,7 +1097,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Controls Mounts and makes them perform Stunts. Learns one Stunt per Rider level. Benefits (one-hand control, minor-action mount/dismount, Riding checks, raise mount to Adventurer Level, Stunts) require Rider level >= Mount's Appropriate Minimum Level.</p>",
     "clickitem": "all",

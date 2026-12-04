@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster throws a bomb that releases burning fumes</p><p>A thrown bomb fills the area with burning fumes that blind Five Senses perception, even Darkvision; magical or mechanical senses are less affected. It cannot be resisted.</p>",
     "clickitem": "all",

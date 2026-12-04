@@ -2,7 +2,7 @@
   "_id": "Mi4ZRv0luuOXj6Fq",
   "name": "Thunder Arrow/Quarrel",
   "type": "resource",
-  "img": "assets/sw25-content/items/arrow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/arrow.webp",
   "folder": "rNKfB7AQLPvgDnyc",
   "sort": 700000,
   "system": {

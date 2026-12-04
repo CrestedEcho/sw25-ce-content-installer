@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>A magical dictionary aids in translation</p><p>The magisphere translates text or speech into a chosen language, voicing it if possible; it can't break codes. Lasts 10 minutes (60 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

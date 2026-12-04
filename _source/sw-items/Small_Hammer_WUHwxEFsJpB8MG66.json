@@ -2,7 +2,7 @@
   "_id": "WUHwxEFsJpB8MG66",
   "name": "Small Hammer",
   "type": "item",
-  "img": "assets/sw25-content/items/small-hammer.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/small-hammer.webp",
   "folder": "KzxWqPe2n14fLk22",
   "sort": 400,
   "system": {

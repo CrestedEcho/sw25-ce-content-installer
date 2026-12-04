@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Damage to target -5</p><p>A force field of light surrounds and protects the target, reducing physical and magical damage against the target by 5 points per attack.</p>",
     "clickitem": "all",

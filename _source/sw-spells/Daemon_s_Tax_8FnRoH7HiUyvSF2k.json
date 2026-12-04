@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Returns a portion of the damage taken by caster</p><p>The next time a melee or ranged attack damages the caster, the attacker takes damage equal to the caster's Daemonologist level; then the spell ends. Lasts 30 seconds (3 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

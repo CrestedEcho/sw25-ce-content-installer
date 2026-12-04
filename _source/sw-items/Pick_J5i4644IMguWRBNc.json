@@ -2,7 +2,7 @@
   "_id": "J5i4644IMguWRBNc",
   "name": "Pick",
   "type": "weapon",
-  "img": "assets/sw25-content/items/pick.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/pick.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 4100,
   "system": {

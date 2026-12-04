@@ -2,13 +2,13 @@
   "_id": "mtaMeZnM2hh3j7fM",
   "name": "Quepa",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/quepa-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/quepa-portrait.webp",
   "prototypeToken": {
     "name": "Quepa",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/quepa-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/quepa-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

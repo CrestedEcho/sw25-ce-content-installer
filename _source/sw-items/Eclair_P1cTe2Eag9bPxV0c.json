@@ -2,7 +2,7 @@
   "_id": "P1cTe2Eag9bPxV0c",
   "name": "Eclair",
   "type": "weapon",
-  "img": "assets/sw25-content/items/eclair.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/eclair.webp",
   "folder": "SnKOsk3lB0IF2qgi",
   "sort": 900,
   "system": {

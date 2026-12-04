@@ -2,7 +2,7 @@
   "_id": "Z7DEHKL8gmQ8RJcL",
   "name": "Stiletto",
   "type": "weapon",
-  "img": "assets/sw25-content/items/stiletto.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/stiletto.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2100,
   "system": {

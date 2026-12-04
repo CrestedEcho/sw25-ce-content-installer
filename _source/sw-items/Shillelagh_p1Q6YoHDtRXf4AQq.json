@@ -2,7 +2,7 @@
   "_id": "p1Q6YoHDtRXf4AQq",
   "name": "Shillelagh",
   "type": "weapon",
-  "img": "assets/sw25-content/items/shillelagh.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/shillelagh.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3700,
   "system": {

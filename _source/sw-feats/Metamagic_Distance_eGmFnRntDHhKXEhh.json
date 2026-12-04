@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/metamagic-distance.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/metamagic-distance.webp",
   "system": {
     "description": "<p>Extend a spell's range</p><p>In the turn you declare it, you choose for each spell cast whether to apply it. Range is multiplied by a whole number (x2, x3...) and MP by the same factor. Range: Caster and Range: Touch spells can't be extended. In Simplified Combat, double MP turns Range 1 into Range 2.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "jIe96aXNSvSa9lfD",
   "name": "Shellbreaker",
   "type": "weapon",
-  "img": "assets/sw25-content/items/shellbreaker.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/shellbreaker.webp",
   "folder": "2PqWwi11ZHxnfvxX",
   "sort": 300,
   "system": {

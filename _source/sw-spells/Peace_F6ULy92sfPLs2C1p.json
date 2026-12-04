@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Calms emotions and suppresses instincts</p><p>Subjects who fail to resist become non-hostile and will no longer actively participate in combat. If possible, they will also attempt to stop others on their side from engaging in combat, and will avoid starting new hostilities for the duration of the spell.\n\nThis effect ends if another character is overly hostile toward the target, or the target is attacked.</p>",
     "clickitem": "all",

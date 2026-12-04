@@ -2,7 +2,7 @@
   "_id": "b5mjaNoantO2zNsk",
   "name": "Destructive Drill",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-drill.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-drill.webp",
   "folder": "akpJKBprvMGZalRk",
   "sort": 100,
   "system": {

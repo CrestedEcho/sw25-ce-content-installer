@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Bring an army of Daemons</p><p>From their own Abyss Gate, the caster calls a semi-tangible daemon army and gains 100 Daemon Might points to spend over the duration (see source for options). Lasts 1 Day. The target may choose not to resist.</p>",
     "clickitem": "all",

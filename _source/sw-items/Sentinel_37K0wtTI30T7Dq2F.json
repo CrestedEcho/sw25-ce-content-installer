@@ -2,7 +2,7 @@
   "_id": "37K0wtTI30T7Dq2F",
   "name": "Sentinel",
   "type": "weapon",
-  "img": "assets/sw25-content/items/sentinel.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sentinel.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 2200,
   "system": {

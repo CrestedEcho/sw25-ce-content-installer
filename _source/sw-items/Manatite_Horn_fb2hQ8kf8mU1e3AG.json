@@ -2,7 +2,7 @@
   "_id": "fb2hQ8kf8mU1e3AG",
   "name": "Manatite Horn",
   "type": "item",
-  "img": "assets/sw25-content/items/manatite-horn.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/manatite-horn.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 2000,
   "system": {

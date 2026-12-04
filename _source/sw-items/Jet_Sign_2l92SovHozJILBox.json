@@ -2,7 +2,7 @@
   "_id": "2l92SovHozJILBox",
   "name": "Jet Sign",
   "type": "item",
-  "img": "assets/sw25-content/items/jet-sign.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/jet-sign.webp",
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 300,
   "system": {

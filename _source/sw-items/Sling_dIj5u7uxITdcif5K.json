@@ -2,7 +2,7 @@
   "_id": "dIj5u7uxITdcif5K",
   "name": "Sling",
   "type": "weapon",
-  "img": "assets/sw25-content/items/sling.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sling.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3000,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a track of light while walking through the air</p><p>During the spell's effect, the caster will be able to move in midair. The caster's path becomes a 1-meter wide track that emits light and can be used by others to move. Once the caster has created a track, it will not be lost even if the caster backtracks, and a new branch will occur if the caster steps out in a different direction.\n\nWhile moving on the line, the caster's movement is limited to Normal Move, and the caster cannot perform Major Actions. In combat, using this light path does not allow the caster to avoid movement blocking or break away from a skirmish. However, the caster can move over a magic wall (see Magus Arts, p. 76) as if the wall wasn't there.\n\nAfter the spell duration expires, the line of light disappears.</p>",
     "clickitem": "all",

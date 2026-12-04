@@ -2,7 +2,7 @@
   "_id": "LWDeeluztOy1klMw",
   "name": "Tent",
   "type": "item",
-  "img": "assets/sw25-content/items/tent.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tent.webp",
   "folder": "0w6RwfMLFsI8bfXW",
   "sort": 500,
   "system": {

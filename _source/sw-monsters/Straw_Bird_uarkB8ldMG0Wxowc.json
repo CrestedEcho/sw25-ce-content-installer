@@ -2,13 +2,13 @@
   "_id": "uarkB8ldMG0Wxowc",
   "name": "Straw Bird",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/straw-bird-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/straw-bird-portrait.webp",
   "prototypeToken": {
     "name": "Straw Bird",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/straw-bird-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/straw-bird-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

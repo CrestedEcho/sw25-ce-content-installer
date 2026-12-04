@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster requests Fairies, and they guide their decisions</p><p>A contracted fairy follows the caster and can converse in Sylvan, though it can't be commanded. Once, the caster may ask its help for +1 on a check. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

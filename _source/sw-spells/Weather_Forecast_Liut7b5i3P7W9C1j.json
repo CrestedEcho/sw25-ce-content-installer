@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Meteorology check +4</p><p>The target will more precisely monitor the weather around it.\n\nIf the target performs a Meteorology check within the spell's duration, it gains a +4 bonus.</p>",
     "clickitem": "all",

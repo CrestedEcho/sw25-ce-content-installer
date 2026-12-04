@@ -2,7 +2,7 @@
   "_id": "z0CLwzNsvaXpWeQ5",
   "name": "Akane's Flute",
   "type": "item",
-  "img": "assets/sw25-content/items/akanes-flute.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/akanes-flute.webp",
   "folder": "t5n6G62r0JbOGmrz",
   "sort": 300,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces Critical Threshold by -1</p><p>Caster sees through the eyes of a deity, detecting the enemy's unknown vulnerabilities.\n\nIf the target fails to resist, the critical threshold of any attack that hits it is reduced by 1 (criticals become more likely). This effect cannot reduce the critical threshold below 8.</p>",
     "clickitem": "all",

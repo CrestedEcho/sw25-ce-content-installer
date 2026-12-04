@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes the Fairy provide substantial assistance</p><p>Once during the duration, the target may call on a fairy for +2 to any one skill check, ending the spell. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "uOcB6iEKTV0RMPeM",
   "name": "Magic Cosmetics",
   "type": "item",
-  "img": "assets/sw25-content/items/magic-cosmetics.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-cosmetics.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2800,
   "system": {

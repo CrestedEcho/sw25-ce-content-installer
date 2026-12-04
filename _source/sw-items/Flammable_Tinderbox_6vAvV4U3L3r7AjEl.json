@@ -2,7 +2,7 @@
   "_id": "6vAvV4U3L3r7AjEl",
   "name": "Flammable Tinderbox",
   "type": "item",
-  "img": "assets/sw25-content/items/tinderbox.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tinderbox.webp",
   "folder": "X2JiRiOUjWPbdgcO",
   "sort": 200,
   "system": {

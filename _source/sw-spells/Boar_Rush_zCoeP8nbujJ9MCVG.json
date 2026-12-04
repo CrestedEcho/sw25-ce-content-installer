@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (13-19 + Magic Power) physical damage</p><p>Giant Boar's Spirit charges across the field, knocking into targets; roll 2d on the spell's table to set the physical damage. A successful Fortitude check avoids it. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

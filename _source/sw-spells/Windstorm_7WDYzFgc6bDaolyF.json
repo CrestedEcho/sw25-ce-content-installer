@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20 damage and makes the targets fall</p><p>A windstorm deals Power 20 + Magic Power magic damage in the area and knocks victims prone; multi-section creatures must be fully inside to fall. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

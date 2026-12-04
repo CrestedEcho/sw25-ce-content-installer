@@ -2,7 +2,7 @@
   "_id": "kpysj03c42yNrRmH",
   "name": "Choker",
   "type": "accessory",
-  "img": "assets/sw25-content/items/choker.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/choker.webp",
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 200,
   "system": {

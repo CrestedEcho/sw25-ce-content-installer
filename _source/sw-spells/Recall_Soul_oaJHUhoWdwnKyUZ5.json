@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Summon the souls of the dead within a Shallow Abyss</p><p>Summons the soul of someone who died in a Shallow Abyss and anchors it to a place as a Ghost that keeps its memories and knowledge. Lasts Permanent. The target may choose not to resist.</p>",
     "clickitem": "all",

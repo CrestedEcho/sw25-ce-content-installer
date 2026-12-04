@@ -2,7 +2,7 @@
   "_id": "bsTuKNvZ7PeUO5cf",
   "name": "Holy Parrot",
   "type": "accessory",
-  "img": "assets/sw25-content/items/holy-parrot.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/holy-parrot.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 1500,
   "system": {

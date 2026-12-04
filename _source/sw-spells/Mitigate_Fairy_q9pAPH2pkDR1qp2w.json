@@ -41,7 +41,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Weakens a Fairy</p><p>Only works on fairy monsters: -2 to all their checks and -2 to the damage they deal. MP cost equals the fairy's level. Lasts 3 minutes (18 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

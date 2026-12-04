@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces the cost of Abyssal Magic and creates a space that</p><p>Draws mana from a small Shallow Abyss: casters in the area pay half MP (rounded up) for Instant Abyssal Magic, with further boosts. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

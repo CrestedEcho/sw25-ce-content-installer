@@ -2,13 +2,13 @@
   "_id": "ddEYGH3libQMKC7j",
   "name": "Fungal Parasite",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/fungal-parasite-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fungal-parasite-portrait.webp",
   "prototypeToken": {
     "name": "Fungal Parasite",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/fungal-parasite-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fungal-parasite-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

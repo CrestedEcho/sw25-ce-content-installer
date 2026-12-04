@@ -2,7 +2,7 @@
   "_id": "Jcje2C8CkJm1cMid",
   "name": "Telescope",
   "type": "item",
-  "img": "assets/sw25-content/items/telescope.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/telescope.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 1300,
   "system": {

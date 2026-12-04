@@ -2,7 +2,7 @@
   "_id": "WhfIcr92ixoHNZ2q",
   "name": "Maul",
   "type": "weapon",
-  "img": "assets/sw25-content/items/maul.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/maul.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 1600,
   "system": {

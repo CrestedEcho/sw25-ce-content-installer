@@ -401,7 +401,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Caster of Magitech using magispheres. Casts any Magitech spell of their Artificer level or lower. Bullet spells are cast on bullets in a gun; gun Extra Damage is the Magitech Magic Power.</p>",
     "clickitem": "all",

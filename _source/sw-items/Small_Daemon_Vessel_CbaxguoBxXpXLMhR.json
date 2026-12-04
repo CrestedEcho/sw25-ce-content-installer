@@ -2,7 +2,7 @@
   "_id": "CbaxguoBxXpXLMhR",
   "name": "Small Daemon Vessel",
   "type": "item",
-  "img": "assets/sw25-content/items/small-daemon-vessel.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/small-daemon-vessel.webp",
   "folder": "OuFxnjkXMFRIhTyF",
   "sort": 300,
   "system": {

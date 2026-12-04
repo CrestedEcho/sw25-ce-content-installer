@@ -2,7 +2,7 @@
   "_id": "2xIOU1rBuSbODjW4",
   "name": "Chekan",
   "type": "weapon",
-  "img": "assets/sw25-content/items/chekan.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/chekan.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 3000,
   "system": {

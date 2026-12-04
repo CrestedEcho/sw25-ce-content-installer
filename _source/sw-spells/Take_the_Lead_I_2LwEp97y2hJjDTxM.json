@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>+1 to Initiative Check in a Shallow Abyss</p><p>Sensing hostility in a Shallow Abyss, the caster gains +1 Initiative there; Daemon's Blood can enhance it to affect more targets. The target may choose not to resist.</p>",
     "clickitem": "all",

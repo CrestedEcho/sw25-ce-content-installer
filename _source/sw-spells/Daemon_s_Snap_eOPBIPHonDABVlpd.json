@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Summons the Daemon Lada Adroda and makes them act</p><p>From the caster's own Abyss Gate, briefly summons the great daemon Lada Adroda to perform one action from the Daemon Action Chart.</p>",
     "clickitem": "all",

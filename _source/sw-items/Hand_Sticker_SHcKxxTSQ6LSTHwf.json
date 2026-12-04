@@ -2,7 +2,7 @@
   "_id": "SHcKxxTSQ6LSTHwf",
   "name": "Hand Sticker",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hand-sticker.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hand-sticker.webp",
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 600,
   "system": {

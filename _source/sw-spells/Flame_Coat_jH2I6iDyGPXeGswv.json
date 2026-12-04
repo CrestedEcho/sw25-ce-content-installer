@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Damage -5 and immune to negative effects from Water/Ice type</p><p>A flaming cloak makes the target immune to new Water/Ice effects and reduces Water/Ice damage taken by 5. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

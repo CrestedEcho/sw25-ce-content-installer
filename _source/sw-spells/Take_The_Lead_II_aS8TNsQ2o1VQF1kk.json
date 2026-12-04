@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>+2 to Initiative Check in a Shallow Abyss</p><p>The caster gains +2 Initiative within a Shallow Abyss; Crystallized Daemon's Blood can enhance it. The target may choose not to resist.</p>",
     "clickitem": "all",

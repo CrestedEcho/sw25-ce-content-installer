@@ -2,13 +2,13 @@
   "_id": "rm7vISmoY9khfErm",
   "name": "Pegasus",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/pegasus-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/pegasus-portrait.webp",
   "prototypeToken": {
     "name": "Pegasus",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/pegasus-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/pegasus-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

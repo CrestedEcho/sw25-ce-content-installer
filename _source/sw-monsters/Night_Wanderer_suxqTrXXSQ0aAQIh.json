@@ -2,13 +2,13 @@
   "_id": "suxqTrXXSQ0aAQIh",
   "name": "Night Wanderer",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/night-wanderer-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/night-wanderer-portrait.webp",
   "prototypeToken": {
     "name": "Night Wanderer",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/night-wanderer-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/night-wanderer-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

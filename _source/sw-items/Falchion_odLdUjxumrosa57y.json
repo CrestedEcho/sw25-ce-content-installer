@@ -2,7 +2,7 @@
   "_id": "odLdUjxumrosa57y",
   "name": "Falchion",
   "type": "weapon",
-  "img": "assets/sw25-content/items/falchion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/falchion.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2500,
   "system": {

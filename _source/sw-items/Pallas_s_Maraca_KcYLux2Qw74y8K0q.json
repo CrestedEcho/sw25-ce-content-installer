@@ -2,7 +2,7 @@
   "_id": "KcYLux2Qw74y8K0q",
   "name": "Pallas's Maraca",
   "type": "weapon",
-  "img": "assets/sw25-content/items/pallass-maraca.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/pallass-maraca.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1400,
   "system": {

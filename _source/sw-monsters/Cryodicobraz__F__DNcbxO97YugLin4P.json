@@ -2,13 +2,13 @@
   "_id": "DNcbxO97YugLin4P",
   "name": "Cryodicobraz (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/cryodicobraz-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/cryodicobraz-portrait-f.webp",
   "prototypeToken": {
     "name": "Cryodicobraz (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/cryodicobraz-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/cryodicobraz-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

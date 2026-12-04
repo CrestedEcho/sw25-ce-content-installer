@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Lift and move objects</p><p>As a Major Action, moves one object up to 3m per round, even into the air, but not through obstacles. Lasts 3 minutes (18 rounds).</p>",
     "clickitem": "all",

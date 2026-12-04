@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Removes Poison-, Disease-, Curse-, and Psychic-type effects</p><p>The power of the sun's rays attempts to remove all Poison-, Disease-, Curse-, and Psychic-type effects on the target. For each effect, a contested check is needed.\n\nThis spell can only be cast in direct sunlight or while within the range of the [Daybreak] spell. In that case, the [Daybreak] spell ends immediately after this spell is cast.</p>",
     "clickitem": "all",

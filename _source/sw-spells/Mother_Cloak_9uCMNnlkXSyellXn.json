@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target cannot move or perform Major or Minor Actions, but has Defense +5 and Magic Damage -5</p><p>This spell envelops the target in a holy robe made of mana, providing protection.\n\nThe target's Defense increases by 5 points, and any applied magic damage is reduced by 5 points.\n\nWhile under the spell's effects, the target cannot move or perform Major or Minor Actions.</p>",
     "clickitem": "all",

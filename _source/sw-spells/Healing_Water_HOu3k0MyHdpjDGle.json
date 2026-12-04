@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create water that heals Power (Magic Power + 4) HP</p><p>Creates healing water in the hands or a container; drinking it (a Major Action) restores Magic Power + 4 HP. The water stays potent for 3 minutes.</p>",
     "clickitem": "all",

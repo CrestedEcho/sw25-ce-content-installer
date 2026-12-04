@@ -2,7 +2,7 @@
   "_id": "4JzAhKuWaGfW1M0e",
   "name": "Sun Lantern",
   "type": "item",
-  "img": "assets/sw25-content/items/sun-lantern.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sun-lantern.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 200,
   "system": {

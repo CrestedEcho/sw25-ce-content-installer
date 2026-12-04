@@ -2,7 +2,7 @@
   "_id": "HLvFtX0LdZLlh3V5",
   "name": "Braid",
   "type": "accessory",
-  "img": "assets/sw25-content/items/braid.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/braid.webp",
   "folder": "UARRUthk1HbYiLxL",
   "sort": 100,
   "system": {

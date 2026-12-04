@@ -49,7 +49,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 20 Damage</p><p>Conjures an illusory explosion dealing Power 20 + Magic Power poison magic damage. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

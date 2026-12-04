@@ -2,7 +2,7 @@
   "_id": "ILvs00QCB4vAuT8d",
   "name": "Battle Mage Staff",
   "type": "weapon",
-  "img": "assets/sw25-content/items/battle-mage-staff.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/battle-mage-staff.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2200,
   "system": {

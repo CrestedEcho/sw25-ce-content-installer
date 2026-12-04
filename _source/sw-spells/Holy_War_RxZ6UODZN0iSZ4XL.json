@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Strengthen those of the same faith (Warrior-Type Classes +3</p><p>A target carrying the caster's holy symbol temporarily gains 3 levels in a chosen warrior-type class. The caster and None/Animal/Servant-intellect beings can't be targeted. Lasts 6 Hours. The target may choose not to resist.</p>",
     "clickitem": "all",

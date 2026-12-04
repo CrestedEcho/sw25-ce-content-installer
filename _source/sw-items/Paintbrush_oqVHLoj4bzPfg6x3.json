@@ -2,7 +2,7 @@
   "_id": "oqVHLoj4bzPfg6x3",
   "name": "Paintbrush",
   "type": "item",
-  "img": "assets/sw25-content/items/paintbrush.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/paintbrush.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 500,
   "system": {

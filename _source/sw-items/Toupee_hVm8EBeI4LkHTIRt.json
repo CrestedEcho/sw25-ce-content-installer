@@ -2,7 +2,7 @@
   "_id": "hVm8EBeI4LkHTIRt",
   "name": "Toupee",
   "type": "accessory",
-  "img": "assets/sw25-content/items/toupee.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/toupee.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 700,
   "system": {

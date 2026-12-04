@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 50 damage</p><p>Caster fires Aurmata's great Cannon, dealing Power 50 + Magic Power magic damage.</p>",
     "clickitem": "all",

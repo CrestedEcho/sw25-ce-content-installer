@@ -2,7 +2,7 @@
   "_id": "YxLSdz4waUdT9QmN",
   "name": "Puzzling Sign",
   "type": "item",
-  "img": "assets/sw25-content/items/puzzling-sign.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/puzzling-sign.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2900,
   "system": {

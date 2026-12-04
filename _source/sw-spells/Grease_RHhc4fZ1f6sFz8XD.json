@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Limited Move Distance +2m</p><p>Helps smooth movement of wheeled vehicles, Magitech, etc.\n\nIf the target's movement method is Wheels, the distance the target can move with Limited Move increases by 2m during the spell duration, or up to the target's Normal Move, whichever is lower.</p>",
     "clickitem": "all",

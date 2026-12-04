@@ -26,7 +26,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/metamagic-time.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/metamagic-time.webp",
   "system": {
     "description": "<p>Extend a spell's duration</p><p>In the turn you declare it, you choose for each spell cast whether to apply it. Duration is multiplied by a whole number and MP by the same factor. Instant and Permanent durations can't be extended, though the timed part of 'Instant/X' can.</p>",
     "clickitem": "all",

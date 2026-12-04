@@ -2,7 +2,7 @@
   "_id": "4VuzOHoMGZZYjfrj",
   "name": "Fake Moustache",
   "type": "accessory",
-  "img": "assets/sw25-content/items/fake-moustache.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fake-moustache.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 400,
   "system": {

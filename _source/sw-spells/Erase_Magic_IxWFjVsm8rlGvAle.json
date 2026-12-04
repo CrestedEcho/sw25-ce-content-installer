@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Blocks casts of 6 level/rank spells or lower</p><p>Prevents the target from casting spells of rank 6 or lower in one chosen magic system. Lasts 30 seconds (3 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

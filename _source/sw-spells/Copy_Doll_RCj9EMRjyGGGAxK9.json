@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a doll indistinguishable from the caster</p><p>Turns a doll into a perfect replica of the caster, which the caster inhabits and controls with all their abilities while their real body lies unconscious. The caster senses their body's condition; if it dies, so do they. Lasts 1 year.</p>",
     "clickitem": "all",

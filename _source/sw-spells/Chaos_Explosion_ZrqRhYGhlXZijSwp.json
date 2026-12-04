@@ -50,7 +50,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 80 damage</p><p>Fuses all fairy power into a massive explosion dealing Power 80 + Magic Power magic damage. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

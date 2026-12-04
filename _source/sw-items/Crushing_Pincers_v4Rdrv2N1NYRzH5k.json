@@ -2,7 +2,7 @@
   "_id": "v4Rdrv2N1NYRzH5k",
   "name": "Crushing Pincers",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-pincers.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-pincers.webp",
   "folder": "l10tqhRnEGCQ2vIP",
   "sort": 200,
   "system": {

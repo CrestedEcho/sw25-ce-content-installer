@@ -2,7 +2,7 @@
   "_id": "bih3NiYYzvnddF9x",
   "name": "Water Balloon",
   "type": "weapon",
-  "img": "assets/sw25-content/items/water-balloon.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/water-balloon.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 4000,
   "system": {

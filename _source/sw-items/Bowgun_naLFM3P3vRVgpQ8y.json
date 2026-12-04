@@ -2,7 +2,7 @@
   "_id": "naLFM3P3vRVgpQ8y",
   "name": "Bowgun",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bowgun.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bowgun.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 300,
   "system": {

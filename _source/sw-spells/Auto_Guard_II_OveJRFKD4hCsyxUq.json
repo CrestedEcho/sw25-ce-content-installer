@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion and Defense +2</p><p>The magisphere becomes a self-moving shield granting the caster +2 Evasion and +2 Defense. For multi-section characters only one section benefits; a Jockey and mount can target each other. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

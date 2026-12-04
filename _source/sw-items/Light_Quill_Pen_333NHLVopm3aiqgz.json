@@ -2,7 +2,7 @@
   "_id": "333NHLVopm3aiqgz",
   "name": "Light Quill Pen",
   "type": "item",
-  "img": "assets/sw25-content/items/light-quill-pen.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/light-quill-pen.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1300,
   "system": {

@@ -1552,7 +1552,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>This caster learns Divine Magic. Through faith, Priests heal and mitigate damage, as well as oppose Barbarous and Undead creatures. When you first become a Priest, you choose a single deity whom you worship, and they grant you specialized, thematic spells. Priests can cast any spell from the Divine list of their Priest level or lower. Out of their god's area of influence, Major-god priests pay +1 MP and Minor-god priests +2 MP per spell (Ancient gods: none), negated by Shrines, Missions, Portable Shrines or Purifying Holy Symbols.</p>",
     "clickitem": "all",

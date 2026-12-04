@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Can speak through remote shrines and temples</p><p>Paro allows for conversations with remote locations through Paro's shrines and temples.\n\nBy touching and speaking to a shrine or temple where this spell is cast, a voice can reach another character who is touching another shrine or temple where this spell is cast. Both characters can hear and talk to each other through the shrines or temples. Both characters should cast this spell in a Paro shrine or temple to create a connection.\n\nDuring the conversation, the target's body must be touching some part of the targeted shrine or temple (including the floor). When multiple characters touch the same shrine or temple, those people can talk to each other simultaneously. The effect of the spell lasts until it is deactivated, and any two people touching a shrine or temple at a distance can talk to each other at any time.\n\n◯Continuous Attack\n\nIf a monster successfully hits a target in melee, it may make a second attack against the same target.</p>",
     "clickitem": "all",

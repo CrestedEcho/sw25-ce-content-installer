@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>View the situation within a Shallow Abyss and locate the Abyss</p><p>Creates a small Abyssal Mirror showing the inside of a target Shallow Abyss to everyone present. Lasts 10 minutes (60 rounds).</p>",
     "clickitem": "all",

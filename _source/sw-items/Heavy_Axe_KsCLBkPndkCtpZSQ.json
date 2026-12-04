@@ -2,7 +2,7 @@
   "_id": "KsCLBkPndkCtpZSQ",
   "name": "Heavy Axe",
   "type": "weapon",
-  "img": "assets/sw25-content/items/axe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/axe.webp",
   "folder": "e6waDOXbnggBwN05",
   "sort": 200,
   "system": {

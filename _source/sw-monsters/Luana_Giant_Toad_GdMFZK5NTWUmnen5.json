@@ -2,13 +2,13 @@
   "_id": "GdMFZK5NTWUmnen5",
   "name": "Luana Giant Toad",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/luana-giant-toad-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/luana-giant-toad-portrait.webp",
   "prototypeToken": {
     "name": "Luana Giant Toad",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/luana-giant-toad-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/luana-giant-toad-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

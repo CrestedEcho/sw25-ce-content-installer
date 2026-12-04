@@ -2,7 +2,7 @@
   "_id": "EiIkA8mktOkBPT8D",
   "name": "Warhammer",
   "type": "weapon",
-  "img": "assets/sw25-content/items/warhammer.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/warhammer.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 4200,
   "system": {

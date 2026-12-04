@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Binds Humanoids, Strengthen Barbarous</p><p>Briefly inflicts a soulscar; Humanoids roll each turn and on 3 or less can't move or take Major Actions, with other effects for other creature types. Lasts 1 minute (6 rounds). If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

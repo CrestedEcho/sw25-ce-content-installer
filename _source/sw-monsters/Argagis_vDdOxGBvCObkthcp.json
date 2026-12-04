@@ -2,13 +2,13 @@
   "_id": "vDdOxGBvCObkthcp",
   "name": "Argagis",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/argagis-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/argagis-portrait.webp",
   "prototypeToken": {
     "name": "Argagis",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/argagis-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/argagis-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

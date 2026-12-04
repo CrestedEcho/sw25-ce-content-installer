@@ -2,7 +2,7 @@
   "_id": "ZMPFM33PyGIDLuEJ",
   "name": "Broad Tomahawk",
   "type": "weapon",
-  "img": "assets/sw25-content/items/broad-tomahawk.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/broad-tomahawk.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3800,
   "system": {

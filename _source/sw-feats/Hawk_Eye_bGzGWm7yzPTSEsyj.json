@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/hawk-eye.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/hawk-eye.webp",
   "system": {
     "description": "<p>See and shoot past blocking characters</p><p>Lines of sight blocked by enemies or a skirmish don't stop you; you can see through them and make ranged attacks or cast spells past them.</p>",
     "clickitem": "all",

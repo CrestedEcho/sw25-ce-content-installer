@@ -2,13 +2,13 @@
   "_id": "N2v3l55BUL0Vz0kg",
   "name": "Beartrap Creeper",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/beartrap-creeper-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/beartrap-creeper-portrait.webp",
   "prototypeToken": {
     "name": "Beartrap Creeper",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/beartrap-creeper-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/beartrap-creeper-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

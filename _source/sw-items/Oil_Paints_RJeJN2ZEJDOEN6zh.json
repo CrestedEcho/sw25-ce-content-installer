@@ -2,7 +2,7 @@
   "_id": "RJeJN2ZEJDOEN6zh",
   "name": "Oil Paints",
   "type": "item",
-  "img": "assets/sw25-content/items/oil-paints.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/oil-paints.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 700,
   "system": {

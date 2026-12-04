@@ -38,7 +38,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/cover-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/cover-i.webp",
   "system": {
     "description": "<p>Declared; for 1 round, take attacks aimed at one willing ally in the same area</p><p>On declaring, pick one willing character. For the next round, if that character is targeted by a melee attack, ranged attack or similar unique skill that can be evaded, you are hit instead; you get no Evasion check and the attack always lands. You and the ally must share the same area. Any effect riding on the attack hits you right after the swap. It triggers automatically, at most once per round. The swap doesn't count as retargeting: follow-up attacks (Chain Attack, the second Dual Wielding attack, Continuous Attack extras) still go at the original target.</p>",
     "clickitem": "all",

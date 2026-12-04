@@ -2,7 +2,7 @@
   "_id": "tsC0A2xHin0tLIJP",
   "name": "Daemon's Blood Plate",
   "type": "item",
-  "img": "assets/sw25-content/items/daemons-blood-plate.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/daemons-blood-plate.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 500,
   "system": {

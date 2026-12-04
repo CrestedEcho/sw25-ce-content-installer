@@ -2,7 +2,7 @@
   "_id": "psCsr0wtcjSx6iGX",
   "name": "Feathered Spear",
   "type": "weapon",
-  "img": "assets/sw25-content/items/feathered-spear.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/feathered-spear.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3100,
   "system": {

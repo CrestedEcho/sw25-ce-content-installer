@@ -2,7 +2,7 @@
   "_id": "wjILrfjinFylBQep",
   "name": "Boomerang",
   "type": "weapon",
-  "img": "assets/sw25-content/items/boomerang.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/boomerang.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 3200,
   "system": {

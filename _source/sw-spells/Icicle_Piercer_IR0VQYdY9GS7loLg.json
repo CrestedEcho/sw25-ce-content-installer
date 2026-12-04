@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Throw a thrown weapon and cause Extra Damage +3</p><p>A thrown weapon released by the caster hits the target, dealing physical damage equal to the weapon's power + Magic Power. This attack is considered a Water/Ice type magical weapon (still dealing physical damage as all magical weapons do), and Extra Damage gains +3 points. The weapon used is treated as having a bonus. There are no changes to critical hits or other effects.\n\nThe thrown weapon used with this spell must have inherent power. Items like stones can be used, but arrows, quarrels, bullets, and other items without inherent power cannot be used as weapons with this spell. Additionally, the thrown weapon must be held in one hand and be equipped. If multiple thrown weapons can be equipped and they are the same type, it is possible to use the spell on multiple targets simultaneously through [Metamagic/Targets].\n\nThe handling of thrown weapons used with this spell follows the rules of ranged attacks.</p>",
     "clickitem": "all",

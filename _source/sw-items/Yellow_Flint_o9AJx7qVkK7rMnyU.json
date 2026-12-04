@@ -2,7 +2,7 @@
   "_id": "o9AJx7qVkK7rMnyU",
   "name": "Yellow Flint",
   "type": "item",
-  "img": "assets/sw25-content/items/yellow-flint.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/yellow-flint.webp",
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 2300,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "1sJwj6MRubQKyzKT",
   "name": "Hard Kicker",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hard-kicker.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hard-kicker.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1000,
   "system": {

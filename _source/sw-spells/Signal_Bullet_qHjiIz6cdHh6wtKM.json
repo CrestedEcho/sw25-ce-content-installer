@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Make a signal bullet</p><p>Creates a signal round that lights a 10m radius where it lands for 1 round. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

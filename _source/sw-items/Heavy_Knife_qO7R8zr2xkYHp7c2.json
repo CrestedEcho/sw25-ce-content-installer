@@ -2,7 +2,7 @@
   "_id": "qO7R8zr2xkYHp7c2",
   "name": "Heavy Knife",
   "type": "weapon",
-  "img": "assets/sw25-content/items/knife.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/knife.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3400,
   "system": {

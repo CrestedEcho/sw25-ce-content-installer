@@ -2,13 +2,13 @@
   "_id": "GVklhob2aqqcv295",
   "name": "Areigo (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/areigo-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/areigo-portrait-f.webp",
   "prototypeToken": {
     "name": "Areigo (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/areigo-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/areigo-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

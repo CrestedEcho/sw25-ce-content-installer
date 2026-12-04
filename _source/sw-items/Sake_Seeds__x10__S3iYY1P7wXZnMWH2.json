@@ -2,7 +2,7 @@
   "_id": "S3iYY1P7wXZnMWH2",
   "name": "Sake Seeds (x10)",
   "type": "consumable",
-  "img": "assets/sw25-content/items/sake-seeds.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sake-seeds.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 500,
   "system": {

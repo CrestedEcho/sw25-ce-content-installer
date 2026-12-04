@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Stuns the target</p><p>The target automatically fails its next Evasion check, which ends the spell; multi-section creatures fail only one check in total. Lasts 10 seconds (1 round). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

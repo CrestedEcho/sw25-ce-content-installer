@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 90 damage</p><p>Charge through enemies and set them on fire. Deals Power 90 + Magic Power magic damage.\n\nThe spell's range in Standard Combat is determined by the caster's movement.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows target to withstand harsh environments</p><p>The magisphere becomes a sealed suit around the target, granting complete immunity to Poison-type effects and a constant air supply so they can move freely underwater. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

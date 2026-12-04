@@ -2,7 +2,7 @@
   "_id": "Myi2oMGYsozC2L3c",
   "name": "Percussion Flail",
   "type": "weapon",
-  "img": "assets/sw25-content/items/percussion-flail.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/percussion-flail.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 400,
   "system": {

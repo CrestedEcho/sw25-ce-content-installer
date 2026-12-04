@@ -2,7 +2,7 @@
   "_id": "PiH21juSErvTPPpC",
   "name": "Halberd",
   "type": "weapon",
-  "img": "assets/sw25-content/items/halberd.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/halberd.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 200,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The target can breathe underwater</p><p>The target breathes and speaks underwater and suffers no movement or action penalties while on the bottom. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

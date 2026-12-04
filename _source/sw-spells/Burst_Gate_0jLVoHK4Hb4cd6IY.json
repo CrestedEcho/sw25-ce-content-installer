@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Power 70 damage</p><p>Concentrated mana erupts from the caster's own Abyss Gate, dealing Power 70 + Magic Power damage. The spell originates from the Gate, and the caster must be within 30m of it. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

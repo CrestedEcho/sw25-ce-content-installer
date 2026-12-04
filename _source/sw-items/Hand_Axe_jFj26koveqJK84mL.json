@@ -2,7 +2,7 @@
   "_id": "jFj26koveqJK84mL",
   "name": "Hand Axe",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hand-axe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hand-axe.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 200,
   "system": {

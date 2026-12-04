@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Give a departed soul a new life</p><p>On a corpse under 24 hours old, the soul is reborn as a child within 7 days, regaining past-life memories only at a certain age. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

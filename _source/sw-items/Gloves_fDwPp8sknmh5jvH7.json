@@ -2,7 +2,7 @@
   "_id": "fDwPp8sknmh5jvH7",
   "name": "Gloves",
   "type": "accessory",
-  "img": "assets/sw25-content/items/gloves.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/gloves.webp",
   "folder": "aA6GHY0vU3O48VsT",
   "sort": 400,
   "system": {

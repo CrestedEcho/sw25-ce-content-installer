@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes the target jealous of all those around them</p><p>The target becomes jealous of every character around them, especially family, partners, and close friends, and will explicitly and vociferously express this newfound feeling.\n\nDuring the effect time, the target cannot perform any actions to assist or support other characters (regardless of its own gain or loss, advantage or disadvantage).</p>",
     "clickitem": "all",

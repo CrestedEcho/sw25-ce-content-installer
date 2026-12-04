@@ -2,7 +2,7 @@
   "_id": "2749dj3OcaGftRtf",
   "name": "Sharp Bite",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-bite.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-bite.webp",
   "folder": "28fFcCdD6txQ28zm",
   "sort": 400,
   "system": {

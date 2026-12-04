@@ -2,7 +2,7 @@
   "_id": "NFBvYoBASGsefUX6",
   "name": "Potion Ball",
   "type": "consumable",
-  "img": "assets/sw25-content/items/potion-ball.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/potion-ball.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 100,
   "system": {

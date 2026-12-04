@@ -45,7 +45,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/power-strike-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/power-strike-i.webp",
   "system": {
     "description": "<p>Declared melee attack +4 damage; Evasion -2</p><p>Declared at the time of any melee attack, effective for that attack. If it hits, damage +4. Risk: Evasion checks take -2. If multiple characters are hit, one random target gets the bonus (chosen before damage).</p>",
     "clickitem": "all",

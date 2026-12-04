@@ -36,7 +36,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/armor-piercer-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/armor-piercer-i.webp",
   "system": {
     "description": "<p>Halve target's Defense; Critical Threshold +1</p><p>Declare on a melee attack; on a hit, the target's Defense counts as half (round up) but Critical Threshold rises by 1 (13+ means no crit). Against several targets, apply to one random hit target chosen before damage.</p>",
     "clickitem": "all",

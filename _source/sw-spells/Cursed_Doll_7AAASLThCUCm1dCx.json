@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Inflicts Power 30 damage through the doll</p><p>Stabbing a doll with the magical implement curses the target for Power 30 + Magic Power magic damage; the doll breaks. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

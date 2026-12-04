@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals target with Power 50</p><p>Heals Power 50 + Magic Power HP. No effect on Constructs or Magitech; Undead take that amount as damage instead, halved if they resist.</p>",
     "clickitem": "all",

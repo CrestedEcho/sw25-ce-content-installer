@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Possible to fly with movement 30</p><p>Gives the target the power of Aurmata's mechanical wings.\n\nThe target can fly for the duration of the spell, with a Normal Move of 30.\n\nThe target cannot take any Major Action while flying under the effect of this spell.</p>",
     "clickitem": "all",

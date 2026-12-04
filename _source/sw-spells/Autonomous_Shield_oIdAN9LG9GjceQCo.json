@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The Abyss itself is used as a shield to protect against harm</p><p>Once while active, after damage is totaled the target may reduce it by 2d (rolled then, and not alterable by dice-changing effects); the spell then ends. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

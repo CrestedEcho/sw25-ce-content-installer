@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Guaranteed 14 Success Value on Initiative check</p><p>Tiger Spirit grants keen senses: an Initiative result below 14 becomes 14, with no automatic failure. Lasts Special. The target may choose not to resist.</p>",
     "clickitem": "all",

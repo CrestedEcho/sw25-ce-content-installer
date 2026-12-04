@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduces Wind-type damage by -3</p><p>A swirl of air reduces Wind damage by 3. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

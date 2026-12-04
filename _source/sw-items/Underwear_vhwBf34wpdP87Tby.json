@@ -2,7 +2,7 @@
   "_id": "vhwBf34wpdP87Tby",
   "name": "Underwear",
   "type": "item",
-  "img": "assets/sw25-content/items/underwear.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/underwear.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 100,
   "system": {

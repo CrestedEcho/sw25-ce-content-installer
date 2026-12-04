@@ -2,13 +2,13 @@
   "_id": "A3a5Cxh8jwN72W9H",
   "name": "Aetherbeast",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/aetherbeast-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/aetherbeast-portrait.webp",
   "prototypeToken": {
     "name": "Aetherbeast",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/aetherbeast-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/aetherbeast-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

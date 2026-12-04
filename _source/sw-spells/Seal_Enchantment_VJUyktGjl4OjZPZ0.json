@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Hides the magic of an object</p><p>Hides an object's magic from all detection spells and abilities; it doesn't stop Appraise checks. Lasts Permanent.</p>",
     "clickitem": "all",

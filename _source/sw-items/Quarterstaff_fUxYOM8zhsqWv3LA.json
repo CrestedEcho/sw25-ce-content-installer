@@ -2,7 +2,7 @@
   "_id": "fUxYOM8zhsqWv3LA",
   "name": "Quarterstaff",
   "type": "weapon",
-  "img": "assets/sw25-content/items/quarterstaff.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/quarterstaff.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 1900,
   "system": {

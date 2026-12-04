@@ -2,7 +2,7 @@
   "_id": "gaO9dFGnpkzZMDks",
   "name": "Champion's Buckle",
   "type": "accessory",
-  "img": "assets/sw25-content/items/champions-buckle.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/champions-buckle.webp",
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 1000,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "0Oj6Rr3GXgLGqXmr",
   "name": "Iron Knuckles",
   "type": "weapon",
-  "img": "assets/sw25-content/items/iron-knuckles.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/iron-knuckles.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 700,
   "system": {

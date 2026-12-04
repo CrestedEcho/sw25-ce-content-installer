@@ -2,7 +2,7 @@
   "_id": "WA058Am5NSqGmv2c",
   "name": "Temsgard's Light Dock",
   "type": "armor",
-  "img": "assets/sw25-content/items/temsgards-light-dock.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/temsgards-light-dock.webp",
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 1000,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "JYXVuR2IjbaA6Amc",
   "name": "Buckbaird",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/buckbaird-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/buckbaird-portrait.webp",
   "prototypeToken": {
     "name": "Buckbaird",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/buckbaird-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/buckbaird-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

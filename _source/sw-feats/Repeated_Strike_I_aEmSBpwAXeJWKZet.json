@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/repeated-strike-i.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/repeated-strike-i.webp",
   "system": {
     "description": "<p>If evaded, attack again</p><p>Declare on one melee attack with a Stance: 2H weapon. If it's evaded, immediately attack the same target again with the same weapon. With multi-target attacks, re-roll Accuracy against everyone who evaded; any target hit by either attack takes damage once.</p>",
     "clickitem": "all",

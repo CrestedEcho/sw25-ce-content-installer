@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>100 gamel worth of meals provide +3 max HP</p><p>Caster gains satisfaction from the quantity and value of the food they eat.\n\nThe caster gains +3 maximum HP by eating a meal worth at least 100 gamel for the duration of the spell. Their current HP is also increased (recovered) by 3 points. Regardless of the amount of food, the caster will gain this effect if they eat food worth 100 gamel or more.\n\nThis effect can only be obtained once per day.</p>",
     "clickitem": "all",

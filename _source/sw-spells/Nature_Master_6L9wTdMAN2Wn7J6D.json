@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gain knowledge about nature</p><p>Allows one Sage-style knowledge check about nature, plants, and animals using Nature Magic as the base. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

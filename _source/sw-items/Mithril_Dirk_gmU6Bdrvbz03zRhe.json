@@ -2,7 +2,7 @@
   "_id": "gmU6Bdrvbz03zRhe",
   "name": "Mithril Dirk",
   "type": "weapon",
-  "img": "assets/sw25-content/items/dirk.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/dirk.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 2700,
   "system": {

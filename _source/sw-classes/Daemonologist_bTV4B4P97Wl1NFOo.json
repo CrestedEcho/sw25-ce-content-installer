@@ -281,7 +281,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Wields Summoning Arts and summons Daemons (Monster Level &lt;= Adventurer Level) to fight alongside them. Casts any Summoning Arts spell of their Daemonologist level or lower.</p>",
     "clickitem": "all",

@@ -68,7 +68,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a melee weapon with Power 50</p><p>Gives the caster a Daemon's Blade magic sword for the round, using Daemonologist level + Dexterity bonus for Accuracy and Magic Power as extra damage (see power table). Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Fires a wire with a hook attached, grappling onto targets</p><p>The magisphere becomes a grappling gun that fires a 30m wire to entangle the target; the wire holds up to 200 kg. Lasts 3 minutes (18 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

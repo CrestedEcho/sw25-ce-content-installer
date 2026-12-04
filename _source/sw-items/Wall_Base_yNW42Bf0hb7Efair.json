@@ -2,7 +2,7 @@
   "_id": "yNW42Bf0hb7Efair",
   "name": "Wall Base",
   "type": "item",
-  "img": "assets/sw25-content/items/wall-base.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/wall-base.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 900,
   "system": {

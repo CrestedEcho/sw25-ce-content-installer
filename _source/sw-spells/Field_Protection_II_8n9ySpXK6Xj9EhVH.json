@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Reduce damage to the target by 2 points</p><p>Draws a protective circle: those inside take -2 damage from all physical and magical sources except Poison, Disease, and Curse. It cannot be resisted.</p>",
     "clickitem": "all",

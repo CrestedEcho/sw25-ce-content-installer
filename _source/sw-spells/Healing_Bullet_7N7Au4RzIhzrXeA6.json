@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes a healing bullet that heals with Power 0</p><p>Creates a healing bullet that restores Power 0 + Magic Power HP on a hit, which happens unless the roll is an automatic failure. No effect on Undead, Constructs, or Magitech. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

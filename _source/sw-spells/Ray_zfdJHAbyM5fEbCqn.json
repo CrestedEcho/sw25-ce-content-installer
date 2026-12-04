@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 10 damage, Undead +3</p><p>A beam of light bursts forth, dealing Power 10 + Magic Power magical damage. Undead creatures take additional +3 damage only on failed resistance.</p>",
     "clickitem": "all",

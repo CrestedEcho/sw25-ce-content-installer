@@ -2,7 +2,7 @@
   "_id": "PlI2NPCCEKi7MOX2",
   "name": "Axe of Judgment",
   "type": "weapon",
-  "img": "assets/sw25-content/items/axe-of-judgment.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/axe-of-judgment.webp",
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 2200,
   "system": {

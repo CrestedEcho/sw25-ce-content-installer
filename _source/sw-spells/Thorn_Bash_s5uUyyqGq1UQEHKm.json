@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals (4-13 + Magic Power) physical damage</p><p>Dancing Thorn's Spirit slams the target; roll 2d on the spell's table for physical damage. It cannot be resisted.</p>",
     "clickitem": "all",

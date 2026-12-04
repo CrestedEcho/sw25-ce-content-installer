@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>+2 success value from \"Daemon's Action Chart,\" +2 damage, -1</p><p>Strengthens the daemon pact: the caster's Daemons gain +2 success and +2 damage when acting on the Daemon's Action Chart. Lasts 10 Seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

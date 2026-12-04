@@ -2,13 +2,13 @@
   "_id": "oLAQFAUOJLfRcF20",
   "name": "Carbide Claws",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/carbide-claws-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/carbide-claws-portrait.webp",
   "prototypeToken": {
     "name": "Carbide Claws",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/carbide-claws-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/carbide-claws-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

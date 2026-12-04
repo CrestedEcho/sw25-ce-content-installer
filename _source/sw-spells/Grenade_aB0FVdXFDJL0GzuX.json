@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Destroys small magisphere to deal Power 30 damage to area</p><p>Turns a small magisphere into a bomb that explodes for Power 30 + Magic Power fire magic damage; the magisphere is destroyed. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

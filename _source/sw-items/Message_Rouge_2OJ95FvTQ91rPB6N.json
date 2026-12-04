@@ -2,7 +2,7 @@
   "_id": "2OJ95FvTQ91rPB6N",
   "name": "Message Rouge",
   "type": "consumable",
-  "img": "assets/sw25-content/items/message-rouge.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/message-rouge.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 1400,
   "system": {

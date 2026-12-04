@@ -2,13 +2,13 @@
   "_id": "G5JyKYh8UWlcOcA4",
   "name": "Swarm of Muryans",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/swarm-of-muryans-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/swarm-of-muryans-portrait.webp",
   "prototypeToken": {
     "name": "Swarm of Muryans",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/swarm-of-muryans-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/swarm-of-muryans-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

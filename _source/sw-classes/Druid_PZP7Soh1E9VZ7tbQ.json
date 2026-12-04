@@ -350,7 +350,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Caster of Nature Magic with help of animal and plant spirits; attack spells deal magical damage that cannot be resisted. Casts any Nature spell of Druid level or lower.</p>",
     "clickitem": "all",

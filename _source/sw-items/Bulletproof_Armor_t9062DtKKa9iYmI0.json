@@ -2,7 +2,7 @@
   "_id": "t9062DtKKa9iYmI0",
   "name": "Bulletproof Armor",
   "type": "item",
-  "img": "assets/sw25-content/items/bulletproof-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bulletproof-armor.webp",
   "folder": "galbYonq1U2W3ecy",
   "sort": 200,
   "system": {

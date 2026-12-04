@@ -47,7 +47,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Instantly swaps positions with the doll</p><p>The caster swaps places with a doll or puppet in range, ignoring walls, provided there is room. It lets them leave a skirmish automatically. Once per round.</p>",
     "clickitem": "all",

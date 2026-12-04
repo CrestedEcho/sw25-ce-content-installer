@@ -2,7 +2,7 @@
   "_id": "ENh4iglqC4BLLNpx",
   "name": "Rope",
   "type": "item",
-  "img": "assets/sw25-content/items/rope.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rope.webp",
   "folder": "KzxWqPe2n14fLk22",
   "sort": 300,
   "system": {

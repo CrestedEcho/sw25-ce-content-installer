@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Acquires a memory from the target</p><p>Removes a chosen span of memory from the target without them knowing; the caster spends time equal to the memory's length extracting it. Lasts Permanent. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

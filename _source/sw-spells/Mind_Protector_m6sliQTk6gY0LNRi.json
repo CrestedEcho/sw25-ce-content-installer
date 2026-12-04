@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Protects the target from and removes Psychic effects</p><p>Belladonna's Spirit blocks all Psychic damage and harmful effects on the target and removes those already present. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

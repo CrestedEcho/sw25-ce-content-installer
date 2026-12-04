@@ -2,7 +2,7 @@
   "_id": "OQJRa3Ci5BWa8Fco",
   "name": "Sorcerer's Staff",
   "type": "weapon",
-  "img": "assets/sw25-content/items/sorcerers-staff.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sorcerers-staff.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 2100,
   "system": {

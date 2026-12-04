@@ -2,13 +2,13 @@
   "_id": "0zYysEKvIrlGi2pq",
   "name": "Abyssal Lesser Dragon",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/abyssal-lesser-dragon-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/abyssal-lesser-dragon-portrait.webp",
   "prototypeToken": {
     "name": "Abyssal Lesser Dragon",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/abyssal-lesser-dragon-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/abyssal-lesser-dragon-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

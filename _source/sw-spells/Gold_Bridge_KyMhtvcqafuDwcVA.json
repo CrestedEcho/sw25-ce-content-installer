@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Builds stone bridge and stairs</p><p>Creates a stone bridge, stairs, or ladders (up to 3m wide) running straight from the caster to a chosen point for safe passage. Lasts 3 minutes (18 rounds).</p>",
     "clickitem": "all",

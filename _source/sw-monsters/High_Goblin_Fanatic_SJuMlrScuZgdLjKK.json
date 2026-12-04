@@ -2,13 +2,13 @@
   "_id": "SJuMlrScuZgdLjKK",
   "name": "High Goblin Fanatic",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/high-goblin-fanatic-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/high-goblin-fanatic-portrait.webp",
   "prototypeToken": {
     "name": "High Goblin Fanatic",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/high-goblin-fanatic-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/high-goblin-fanatic-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

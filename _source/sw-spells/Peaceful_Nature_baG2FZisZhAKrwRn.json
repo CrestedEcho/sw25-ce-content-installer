@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Pacifies a plant or animal</p><p>Only for Animals or Plants: they become harmless and stop fighting for an hour, though they still evade and resist; attacking them ends it.</p>",
     "clickitem": "all",

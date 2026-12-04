@@ -2,7 +2,7 @@
   "_id": "sMKEXvIQ08VqHFtM",
   "name": "Magic Perfume",
   "type": "consumable",
-  "img": "assets/sw25-content/items/magic-perfume.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-perfume.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 700,
   "system": {

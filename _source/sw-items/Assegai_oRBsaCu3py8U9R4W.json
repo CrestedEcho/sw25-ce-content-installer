@@ -2,7 +2,7 @@
   "_id": "oRBsaCu3py8U9R4W",
   "name": "Assegai",
   "type": "weapon",
-  "img": "assets/sw25-content/items/assegai.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/assegai.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 2300,
   "system": {

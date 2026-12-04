@@ -2,7 +2,7 @@
   "_id": "sWqwWuyvqH4pJ6r5",
   "name": "Long Sword",
   "type": "weapon",
-  "img": "assets/sw25-content/items/long-sword.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/long-sword.webp",
   "folder": "e6waDOXbnggBwN05",
   "sort": 900,
   "system": {

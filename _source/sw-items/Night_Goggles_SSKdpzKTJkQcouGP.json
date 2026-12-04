@@ -2,7 +2,7 @@
   "_id": "SSKdpzKTJkQcouGP",
   "name": "Night Goggles",
   "type": "accessory",
-  "img": "assets/sw25-content/items/night-goggles.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/night-goggles.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 1100,
   "system": {

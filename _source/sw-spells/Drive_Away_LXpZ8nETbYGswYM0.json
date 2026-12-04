@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>-1 per check to Evasion or Willpower (max -4/round)</p><p>Wears down the target with multiple troubles.\n\nThe target receives a -1 penalty for each Evasive or Willpower check made in response to a hostile action made with a Major Action. This effect is cumulative up to -4 for each effect check individually but disappears when the target's turn comes. If the target performs an Evasion check or a Willpower check within the time limit, the effect of the spell remains. The penalty is applied and accumulated again each time the target performs an Evasion check or a Willpower check.</p>",
     "clickitem": "all",

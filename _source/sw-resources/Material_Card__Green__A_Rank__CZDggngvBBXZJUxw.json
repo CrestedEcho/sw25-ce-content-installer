@@ -2,7 +2,7 @@
   "_id": "CZDggngvBBXZJUxw",
   "name": "Material Card (Green, A-Rank)",
   "type": "resource",
-  "img": "assets/sw25-content/items/material-card.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/material-card.webp",
   "folder": "xi2AemhDRdzaeMb4",
   "sort": 900000,
   "system": {

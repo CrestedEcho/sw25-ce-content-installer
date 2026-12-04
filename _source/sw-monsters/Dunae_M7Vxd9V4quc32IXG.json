@@ -2,13 +2,13 @@
   "_id": "M7Vxd9V4quc32IXG",
   "name": "Dunae",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/dunae-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dunae-portrait.webp",
   "prototypeToken": {
     "name": "Dunae",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/dunae-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dunae-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

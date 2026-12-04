@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Destroy the Abyss Core</p><p>Destroys an Abyss Core in the Shallow Abyss, which then vanishes after 10 minutes. Range becomes infinite for Cores the caster created with Fulfillment. It cannot be resisted.</p>",
     "clickitem": "all",

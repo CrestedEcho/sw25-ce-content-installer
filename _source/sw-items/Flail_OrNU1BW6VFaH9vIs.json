@@ -2,7 +2,7 @@
   "_id": "OrNU1BW6VFaH9vIs",
   "name": "Flail",
   "type": "weapon",
-  "img": "assets/sw25-content/items/flail.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/flail.webp",
   "folder": "e6waDOXbnggBwN05",
   "sort": 300,
   "system": {

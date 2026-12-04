@@ -2,7 +2,7 @@
   "_id": "1KDXTzZxm6JypmxT",
   "name": "Magic Pipe",
   "type": "item",
-  "img": "assets/sw25-content/items/magic-pipe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-pipe.webp",
   "folder": "E4ifPXVVgQEqaQ7j",
   "sort": 200,
   "system": {

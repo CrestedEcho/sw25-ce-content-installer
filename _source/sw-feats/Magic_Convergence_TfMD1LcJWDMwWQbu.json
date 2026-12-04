@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/magic-convergence.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/magic-convergence.webp",
   "system": {
     "description": "<p>Turn an area spell into a single-target spell</p><p>Your next spell this turn with 'Target: 1 area (XX radius)/Y' may be cast as 'Target: 1 Character' instead.</p>",
     "clickitem": "all",

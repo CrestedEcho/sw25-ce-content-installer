@@ -2,7 +2,7 @@
   "_id": "5DDyEwBydVscV5T5",
   "name": "Great Sword",
   "type": "weapon",
-  "img": "assets/sw25-content/items/great-sword.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/great-sword.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2800,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Fly into an anger-fueled rage</p><p>While affected by this spell, the caster increases their Accuracy, Fortitude, and Willpower by 3 points and deals an extra +6 physical damage. However, they also receive a -3 penalty to their Evasion and cannot cast any other spells.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "C94uqgb3Yv6wjwrI",
   "name": "Target Shield",
   "type": "armor",
-  "img": "assets/sw25-content/items/target-shield.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/target-shield.webp",
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 100,
   "system": {

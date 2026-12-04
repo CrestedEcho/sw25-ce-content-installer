@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Accuracy +1 and physical damage +2 against Barbarous and Undead</p><p>The target's attacks against Undead and Barbarous get +1 Accuracy and +2 physical damage and count as magic. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

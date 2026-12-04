@@ -2,7 +2,7 @@
   "_id": "lieqOdEfNX2nuzDN",
   "name": "Kick",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-kick.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-kick.webp",
   "folder": "5qRtMVC4DXJwJ4Mg",
   "sort": 700,
   "system": {

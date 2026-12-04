@@ -2,7 +2,7 @@
   "_id": "ousifASV2Od8dHi1",
   "name": "Flicker Hammer",
   "type": "item",
-  "img": "assets/sw25-content/items/flicker-hammer.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/flicker-hammer.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 1200,
   "system": {

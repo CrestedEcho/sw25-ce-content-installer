@@ -2,7 +2,7 @@
   "_id": "wr9AJEgb3b89TKXZ",
   "name": "Biliong",
   "type": "weapon",
-  "img": "assets/sw25-content/items/biliong.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/biliong.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1200,
   "system": {

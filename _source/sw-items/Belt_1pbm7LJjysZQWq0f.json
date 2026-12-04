@@ -2,7 +2,7 @@
   "_id": "1pbm7LJjysZQWq0f",
   "name": "Belt",
   "type": "accessory",
-  "img": "assets/sw25-content/items/belt.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/belt.webp",
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 100,
   "system": {

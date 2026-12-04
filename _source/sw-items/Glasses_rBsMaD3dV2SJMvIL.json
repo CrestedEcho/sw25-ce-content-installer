@@ -2,7 +2,7 @@
   "_id": "rBsMaD3dV2SJMvIL",
   "name": "Glasses",
   "type": "accessory",
-  "img": "assets/sw25-content/items/glasses.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/glasses.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 500,
   "system": {

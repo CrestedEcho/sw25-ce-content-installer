@@ -2,7 +2,7 @@
   "_id": "R5tcOq9NcZnRhmpB",
   "name": "Light Paintbrush",
   "type": "item",
-  "img": "assets/sw25-content/items/paintbrush.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/paintbrush.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1200,
   "system": {

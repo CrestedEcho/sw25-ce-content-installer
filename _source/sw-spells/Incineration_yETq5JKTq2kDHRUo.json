@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Instantly incinerates all combustible materials in a range</p><p>Instantly burns away all combustible material within the area without spreading fire beyond it.</p>",
     "clickitem": "all",

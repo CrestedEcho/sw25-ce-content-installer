@@ -2,7 +2,7 @@
   "_id": "CBcZD6UFPYhT6GB7",
   "name": "Cosmetics Set",
   "type": "item",
-  "img": "assets/sw25-content/items/cosmetics-set.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/cosmetics-set.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1600,
   "system": {

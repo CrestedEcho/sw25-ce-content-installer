@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Grants a type attribute to the target's weapon</p><p>Temporarily imbues the caster's weapon with the power of a fairy. When the target makes a melee attack or a ranged attack, treat the weapon used in that attack as a magical weapon (still dealing physical damage as all magical weapons do).\n\nAdditionally, it grants one of the following types to those attacks: \"Fire,\" \"Water/Ice,\" \"Earth,\" or \"Wind.\" The caster chooses the type when casting the spell. It is not possible to choose not to grant a type.</p>",
     "clickitem": "all",

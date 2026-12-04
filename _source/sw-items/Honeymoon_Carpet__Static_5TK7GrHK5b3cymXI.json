@@ -2,7 +2,7 @@
   "_id": "5TK7GrHK5b3cymXI",
   "name": "Honeymoon Carpet: Static",
   "type": "item",
-  "img": "assets/sw25-content/items/honeymoon-carpet-static.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/honeymoon-carpet-static.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 3700,
   "system": {

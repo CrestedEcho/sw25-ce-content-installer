@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster takes all damage in area</p><p>The caster can redirect any applied damage to any character in the affected area as fixed damage to the caster.\n\nFor the spell's duration, the caster is treated as if they have acquired the combat feat [Indomitable], and will automatically succeed (HP becomes 1) if they roll 10 or more on Death Checks during the spell's duration.\n\nThis spell can only be cast once per day.</p>",
     "clickitem": "all",

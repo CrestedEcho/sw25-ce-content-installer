@@ -2,7 +2,7 @@
   "_id": "RobwYFQ2acvPHZFC",
   "name": "Alchemy Kit",
   "type": "item",
-  "img": "assets/sw25-content/items/alchemy-kit.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/alchemy-kit.webp",
   "folder": "txMZhq0qm9aMIKbK",
   "sort": 200,
   "system": {

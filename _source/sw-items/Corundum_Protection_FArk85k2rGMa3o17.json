@@ -2,7 +2,7 @@
   "_id": "FArk85k2rGMa3o17",
   "name": "Corundum Protection",
   "type": "item",
-  "img": "assets/sw25-content/items/corundum-protection.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/corundum-protection.webp",
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 200,
   "system": {

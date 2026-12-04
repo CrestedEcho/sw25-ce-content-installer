@@ -2,7 +2,7 @@
   "_id": "oT3Xsv6gVZvDeZQ3",
   "name": "Waterfowl Mask",
   "type": "accessory",
-  "img": "assets/sw25-content/items/waterfowl-mask.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/waterfowl-mask.webp",
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 1400,
   "system": {

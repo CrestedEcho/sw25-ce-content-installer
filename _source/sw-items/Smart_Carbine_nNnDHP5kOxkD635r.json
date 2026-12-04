@@ -2,7 +2,7 @@
   "_id": "nNnDHP5kOxkD635r",
   "name": "Smart Carbine",
   "type": "weapon",
-  "img": "assets/sw25-content/items/smart-carbine.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/smart-carbine.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 1900,
   "system": {

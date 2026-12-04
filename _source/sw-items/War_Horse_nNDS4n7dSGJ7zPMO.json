@@ -2,7 +2,7 @@
   "_id": "nNDS4n7dSGJ7zPMO",
   "name": "War Horse",
   "type": "item",
-  "img": "assets/sw25-content/items/war-horse.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/war-horse.webp",
   "folder": "GK9EzqmKhuM2nPYD",
   "sort": 1500,
   "system": {

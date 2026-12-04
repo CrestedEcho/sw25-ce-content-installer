@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a tear gas bullet</p><p>A harmless bullet releases irritant gas; the struck target coughs and struggles to see, suffering penalties. Lasts 10 seconds (1 round).</p>",
     "clickitem": "all",

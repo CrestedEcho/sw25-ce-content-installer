@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>The \"Daemon Action Chart\" roll can be rerolled once</p><p>Reins in the caster's Daemons: when one acts on the Daemon Action Chart, the caster may reroll the 1d result. Lasts 30 seconds (3 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

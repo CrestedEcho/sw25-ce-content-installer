@@ -2,7 +2,7 @@
   "_id": "MxA579Nh09VQgxGL",
   "name": "Snowsuit",
   "type": "item",
-  "img": "assets/sw25-content/items/snowsuit.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/snowsuit.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 700,
   "system": {

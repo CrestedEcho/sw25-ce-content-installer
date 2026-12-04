@@ -2,7 +2,7 @@
   "_id": "rTCv5v4dhcGSW8Ny",
   "name": "Resist Barrier",
   "type": "item",
-  "img": "assets/sw25-content/items/resist-barrier.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/resist-barrier.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 1800,
   "system": {

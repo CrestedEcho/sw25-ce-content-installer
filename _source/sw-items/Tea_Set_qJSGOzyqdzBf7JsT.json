@@ -2,7 +2,7 @@
   "_id": "qJSGOzyqdzBf7JsT",
   "name": "Tea Set",
   "type": "item",
-  "img": "assets/sw25-content/items/tea-set.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/tea-set.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1500,
   "system": {

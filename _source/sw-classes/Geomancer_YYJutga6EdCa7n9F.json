@@ -982,7 +982,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Harnesses Qi (Heavenly, Earthly, Spirit; +1 each per 10 s while Geograph deployed, cap by Geograph) to create Aspects. Learns one Aspect per Geomancer level.</p>",
     "clickitem": "all",

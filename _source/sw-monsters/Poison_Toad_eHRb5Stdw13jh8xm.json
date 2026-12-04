@@ -2,13 +2,13 @@
   "_id": "eHRb5Stdw13jh8xm",
   "name": "Poison Toad",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/poison-toad-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/poison-toad-portrait.webp",
   "prototypeToken": {
     "name": "Poison Toad",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/poison-toad-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/poison-toad-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

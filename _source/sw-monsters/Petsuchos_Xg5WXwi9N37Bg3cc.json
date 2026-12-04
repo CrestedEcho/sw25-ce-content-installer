@@ -2,13 +2,13 @@
   "_id": "Xg5WXwi9N37Bg3cc",
   "name": "Petsuchos",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/petsuchos-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/petsuchos-portrait.webp",
   "prototypeToken": {
     "name": "Petsuchos",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/petsuchos-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/petsuchos-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

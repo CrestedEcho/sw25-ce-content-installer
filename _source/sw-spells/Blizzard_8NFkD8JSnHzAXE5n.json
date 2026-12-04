@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 30 damage</p><p>Summons a local snowstorm dealing Power 30 + Magic Power magic damage to up to 20 targets in the area. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

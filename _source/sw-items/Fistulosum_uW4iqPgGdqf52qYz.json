@@ -2,7 +2,7 @@
   "_id": "uW4iqPgGdqf52qYz",
   "name": "Fistulosum",
   "type": "weapon",
-  "img": "assets/sw25-content/items/fistulosum.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fistulosum.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1800,
   "system": {

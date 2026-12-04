@@ -2,7 +2,7 @@
   "_id": "aYMVfcycdLF8xNwm",
   "name": "Fluffy Snowsuit",
   "type": "item",
-  "img": "assets/sw25-content/items/snowsuit.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/snowsuit.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 600,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Casts the damage of the equipped weapon to a wide area</p><p>By entwining fire around an equipped weapon and swinging it as if dancing, the caster creates a storm of fire.\n\nThe weapon deals magic damage to the target equal to the power of the equipped weapon + Magic Power. If the caster has multiple equipped weapons or a weapon with multiple power tables, they can choose any one of them. The Critical Threshold of this magic corresponds to the chosen attack method. If the chosen attack is not feasible (e.g., selecting the power of \"Stance: 2H\" requires the caster to meet the minimum strength requirement and hold the weapon with both hands), they cannot choose that attack method. Additionally, any special effects of the weapon do not apply (for instance, even if they choose \"Throw\", the opponent will not be knocked down).\n\nExceptionally, even if the caster has not mastered the Combat Feat [Magic Control], they can exclude any target within range as if they had mastered it.\n\nDark Bully\n\nBully\n\nLevel 8 Daemon\n\nCost When Summoning: MP16 Cancellation Cost: MP8 Willpower: 10 (17) Summoning Sacrifice: Black Mantle (50G) Banish Tribute Price: 1,400G\n\nDark Bully monster data\n\n[Continuous Attack II]\n\nPerforms a Melee Attack, and if it hits a target, performs another Melee Attack against the same opponent. If it hits the second time, perform a third Melee Attack against the same opponent.</p>",
     "clickitem": "all",

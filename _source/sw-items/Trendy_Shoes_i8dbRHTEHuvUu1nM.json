@@ -2,7 +2,7 @@
   "_id": "i8dbRHTEHuvUu1nM",
   "name": "Trendy Shoes",
   "type": "accessory",
-  "img": "assets/sw25-content/items/trendy-shoes.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/trendy-shoes.webp",
   "folder": "l68sfq74d2SQQ9Pw",
   "sort": 200,
   "system": {

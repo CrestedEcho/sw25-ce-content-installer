@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Set Trap check +4</p><p>The target can set traps more skillfully.\n\nIf the target performs a Set Trap check during the spell's duration, it gains a +4 bonus.</p>",
     "clickitem": "all",

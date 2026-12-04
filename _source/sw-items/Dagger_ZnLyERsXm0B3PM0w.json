@@ -2,7 +2,7 @@
   "_id": "ZnLyERsXm0B3PM0w",
   "name": "Dagger",
   "type": "weapon",
-  "img": "assets/sw25-content/items/dagger.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/dagger.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2200,
   "system": {

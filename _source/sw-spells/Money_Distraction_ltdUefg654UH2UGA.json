@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Distrustful of monetary transactions</p><p>The target's financial sense and perception of important matters in business dealings will be distorted. They will start to prioritize trivial matters in business dealings and disregard important matters, persons, and pledges.\n\nAs a result, the target is unable to close any business transactions during the time of effect.</p>",
     "clickitem": "all",

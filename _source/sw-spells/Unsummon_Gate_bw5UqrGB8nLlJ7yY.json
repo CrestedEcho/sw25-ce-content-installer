@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Banish check +4, no MP recovery when banishing</p><p>Creates a one-way banishing gate for +4 on Banish checks against the caster's own Daemons, with some summoning MP refunded on success. Lasts 10 minutes (60 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "3H3kucE4Eu6euQ1l",
   "name": "Sword Crystal",
   "type": "item",
-  "img": "assets/sw25-content/items/sword-crystal.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sword-crystal.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 3800,
   "system": {

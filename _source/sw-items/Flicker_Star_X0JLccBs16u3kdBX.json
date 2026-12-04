@@ -2,7 +2,7 @@
   "_id": "X0JLccBs16u3kdBX",
   "name": "Flicker Star",
   "type": "item",
-  "img": "assets/sw25-content/items/flicker-star.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/flicker-star.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 1300,
   "system": {

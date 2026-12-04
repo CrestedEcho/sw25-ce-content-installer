@@ -2,7 +2,7 @@
   "_id": "0rdZyCYVXIRP2Ecx",
   "name": "Strong Tabbit's Carrot",
   "type": "consumable",
-  "img": "assets/sw25-content/items/strong-tabbits-carrot.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/strong-tabbits-carrot.webp",
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 500,
   "system": {

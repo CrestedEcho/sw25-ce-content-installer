@@ -2,13 +2,13 @@
   "_id": "n8XeNkRfcUV2hGZu",
   "name": "Shadow of the Shard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/shadow-of-the-shard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/shadow-of-the-shard-portrait.webp",
   "prototypeToken": {
     "name": "Shadow of the Shard",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/shadow-of-the-shard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/shadow-of-the-shard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

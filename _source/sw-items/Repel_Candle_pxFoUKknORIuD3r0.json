@@ -2,7 +2,7 @@
   "_id": "pxFoUKknORIuD3r0",
   "name": "Repel Candle",
   "type": "item",
-  "img": "assets/sw25-content/items/repel-candle.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/repel-candle.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2000,
   "system": {

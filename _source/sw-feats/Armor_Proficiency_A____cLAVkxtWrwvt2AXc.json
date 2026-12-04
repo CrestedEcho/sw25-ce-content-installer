@@ -37,7 +37,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/armor-proficiency-a.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/armor-proficiency-a.webp",
   "system": {
     "description": "<p>+1 Defense with the armor category; may wear A-rank</p><p>Pick an armour category (e.g. Metal Armor, Shield). While wearing that category you get +1 Defense and may wear A-rank items of it. Can be taken again for other categories; bonuses from different categories stack.</p>",
     "clickitem": "all",

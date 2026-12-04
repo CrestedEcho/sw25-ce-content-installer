@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Halves Dexterity, Agility and Defense -4</p><p>The target temporarily becomes extremely obese, severely restricting its movements and impairing its defensive actions. As a result, the target's Dexterity and Agility are halved (rounded up), and their Defense is reduced by 4 points (minimum 0).\n\nIf the target is a character with a fixed value, all Accuracy checks and Evasion are reduced by 2 points, and Defense is reduced by 4 points (minimum 0).</p>",
     "clickitem": "all",

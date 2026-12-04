@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Uses mana to open a lock</p><p>Opens a mundane lock; a magical seal requires a contested roll against its caster. The mechanism keeps working afterward. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

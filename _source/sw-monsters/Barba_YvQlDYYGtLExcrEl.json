@@ -2,13 +2,13 @@
   "_id": "YvQlDYYGtLExcrEl",
   "name": "Barba",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/barba-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/barba-portrait.webp",
   "prototypeToken": {
     "name": "Barba",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/barba-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/barba-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

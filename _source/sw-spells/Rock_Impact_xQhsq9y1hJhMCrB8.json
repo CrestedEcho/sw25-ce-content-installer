@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Defense +2, Extra Damage +2; change the target's weapon to Earth type and add [hammericon.png]</p><p>The caster's armor is covered with countless rocks imbued with magic power, increasing the caster's defense by 2 points.Furthermore, when the caster performs a melee attack or ranged attack, the weapon used in that attack is treated as an Earth-type magic weapon, adding 2 points to Extra Damage. At this time, the weapon is treated as having [hammericon.png]. There is no change to the critical value or other attributes.</p>",
     "clickitem": "all",

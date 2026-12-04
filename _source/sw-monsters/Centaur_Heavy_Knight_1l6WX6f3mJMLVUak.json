@@ -2,13 +2,13 @@
   "_id": "1l6WX6f3mJMLVUak",
   "name": "Centaur Heavy Knight",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/centaur-heavy-knight-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/centaur-heavy-knight-portrait.webp",
   "prototypeToken": {
     "name": "Centaur Heavy Knight",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/centaur-heavy-knight-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/centaur-heavy-knight-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

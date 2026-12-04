@@ -1653,7 +1653,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Inspires allies; increased Initiative, Stratagems and Maneuvers. Learns one Stratagem or Maneuver per level (+[Additional Stratagem/Maneuver]); gains Edge. Affects aware allies with Low+ intellect sharing a language; commanding area by Adventurer Rank (5m none ... 200m Sword of Genesis, +100m/star).</p>",
     "clickitem": "all",

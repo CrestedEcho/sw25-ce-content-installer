@@ -2,13 +2,13 @@
   "_id": "P81sxQMDRJlH4TGG",
   "name": "Banshee",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/banshee-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/banshee-portrait.webp",
   "prototypeToken": {
     "name": "Banshee",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/banshee-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/banshee-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

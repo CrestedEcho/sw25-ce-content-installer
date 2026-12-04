@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a space that continuously deals Power 30 damage</p><p>Fills a wide area around the caster with harmful mana: everyone inside takes Power 30 + Magic Power damage (no crits) at the end of their turn, followed by a Willpower check. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

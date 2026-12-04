@@ -2,7 +2,7 @@
   "_id": "IoLPTo4vrSLUFehp",
   "name": "Kukri",
   "type": "weapon",
-  "img": "assets/sw25-content/items/kukri.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/kukri.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 2300,
   "system": {

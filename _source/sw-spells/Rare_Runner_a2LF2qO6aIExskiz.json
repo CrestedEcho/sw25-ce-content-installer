@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Movement increased up to +10 in exchange for damage</p><p>Infuses running-bird leg strength: the target takes 1-10 fixed damage of their choice and gains movement bonuses scaled to it. Lasts 10 minutes (60 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

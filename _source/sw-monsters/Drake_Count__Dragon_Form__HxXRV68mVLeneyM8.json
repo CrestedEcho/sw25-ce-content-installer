@@ -2,13 +2,13 @@
   "_id": "HxXRV68mVLeneyM8",
   "name": "Drake Count (Dragon Form)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/drake-count-dragon-form-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/drake-count-dragon-form-portrait.webp",
   "prototypeToken": {
     "name": "Drake Count (Dragon Form)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/drake-count-dragon-form-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/drake-count-dragon-form-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

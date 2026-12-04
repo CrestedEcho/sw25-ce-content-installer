@@ -2,7 +2,7 @@
   "_id": "r9iNbqLbwCNCZ9Ny",
   "name": "Accel Brogue",
   "type": "weapon",
-  "img": "assets/sw25-content/items/accel-brogue.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/accel-brogue.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 700,
   "system": {

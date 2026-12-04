@@ -37,7 +37,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/mana-strike.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/mana-strike.webp",
   "system": {
     "description": "<p>Add Magic Power to melee damage</p><p>Declare on a melee attack; on a hit, add your Magic Power to the damage. Risk: -2 to your Fortitude and Willpower. Against several targets, one random hit target (chosen before damage) gets the bonus.</p>",
     "clickitem": "all",

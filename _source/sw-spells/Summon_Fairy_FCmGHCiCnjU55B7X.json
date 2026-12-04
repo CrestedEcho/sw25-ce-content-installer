@@ -42,7 +42,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Calls and uses a level 3 Fairy</p><p>Summons a level 3 fairy that follows the caster's orders as if under Obey Command, limited to fairies of elements the caster has contracted. Lasts 30 seconds (3 rounds).</p>",
     "clickitem": "all",

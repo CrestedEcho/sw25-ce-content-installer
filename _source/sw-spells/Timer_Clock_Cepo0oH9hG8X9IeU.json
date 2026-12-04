@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Changes [… Bomb] spell duration</p><p>Cast right before a Bomb spell to set a delay before that bomb goes off. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

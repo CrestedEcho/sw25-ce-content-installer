@@ -2,7 +2,7 @@
   "_id": "4KgarJ4wwfH0hzEL",
   "name": "Backpack",
   "type": "item",
-  "img": "assets/sw25-content/items/backpack.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/backpack.webp",
   "folder": "DjtWf6TUDM0HQ8Qq",
   "sort": 400,
   "system": {

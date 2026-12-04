@@ -2,7 +2,7 @@
   "_id": "vnzOlV4HdkZYBxnp",
   "name": "Material Card",
   "type": "item",
-  "img": "assets/sw25-content/items/material-card.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/material-card.webp",
   "folder": "txMZhq0qm9aMIKbK",
   "sort": 100,
   "system": {

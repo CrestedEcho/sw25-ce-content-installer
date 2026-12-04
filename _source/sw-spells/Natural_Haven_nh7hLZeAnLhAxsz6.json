@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create a dimensional shelter</p><p>Opens a 3m doorway to an interdimensional natural refuge; only those the caster allows may pass. Lasts 1 day.</p>",
     "clickitem": "all",

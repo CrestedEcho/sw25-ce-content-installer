@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Wakes a target up from being asleep or unconscious</p><p>Wakes a sleeping, stunned, or unconscious character, raising HP below 0 to 1; magical sleep requires a contested check. The character can act immediately but stays prone if prone. The target may choose not to resist.</p>",
     "clickitem": "all",

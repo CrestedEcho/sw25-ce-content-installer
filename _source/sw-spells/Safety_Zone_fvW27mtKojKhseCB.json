@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Secures a safe area within a Shallow Abyss</p><p>Suppresses a Shallow's effects in a space for safe rest; resting 3+ hours there doubles HP/MP recovery. Lasts 12 Hours.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "756b5npnGC0hrAv3",
   "name": "Great Axe",
   "type": "weapon",
-  "img": "assets/sw25-content/items/great-axe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/great-axe.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 100,
   "system": {

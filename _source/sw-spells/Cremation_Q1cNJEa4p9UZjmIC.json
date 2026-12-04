@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20 damage, +5 to Undead and Constructs</p><p>Burns the target for Power 20 + Magic Power magic damage, with +5 extra damage against Undead, Magitech, or Constructs even if they resist.</p>",
     "clickitem": "all",

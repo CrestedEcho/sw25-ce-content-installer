@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Turns magical damage into MP</p><p>Primes the caster so that the next time they take magic damage, they regain MP equal to the damage taken; the effect is then spent. Usable once per day. Lasts 1 day. The target may choose not to resist.</p>",
     "clickitem": "all",

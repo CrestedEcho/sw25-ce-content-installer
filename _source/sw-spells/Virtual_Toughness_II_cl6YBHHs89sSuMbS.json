@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Temporarily increase the target's HP</p><p>Adds Magic Power + 8 to current and max HP; when it ends, max HP reverts and current HP is capped at it. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

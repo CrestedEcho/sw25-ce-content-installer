@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion checks -2</p><p>A magical fog robs targets of depth perception, giving -2 to Evasion for 1 round to those who fail to resist.</p>",
     "clickitem": "all",

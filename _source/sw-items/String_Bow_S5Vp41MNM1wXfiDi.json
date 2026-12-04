@@ -2,7 +2,7 @@
   "_id": "S5Vp41MNM1wXfiDi",
   "name": "String Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/string-bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/string-bow.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 1400,
   "system": {

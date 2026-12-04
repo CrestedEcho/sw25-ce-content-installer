@@ -2,7 +2,7 @@
   "_id": "u5Owfgw9SriISfPk",
   "name": "Ink",
   "type": "item",
-  "img": "assets/sw25-content/items/ink.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/ink.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 200,
   "system": {

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Detects the presence of intruders in an area</p><p>Grants daemonic vigilance: the caster senses whenever a creature larger than a small animal enters or leaves the area. Those crossing the boundary can sense the spell exists but not its caster. Lasts 1 Day. It cannot be resisted.</p>",
     "clickitem": "all",

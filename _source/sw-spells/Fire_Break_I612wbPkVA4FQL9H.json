@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a zone where fire cannot burn</p><p>Creates a 1m-wide, 100m-long line where fire cannot burn or cross; burning objects brought in go out. It does not stop Fire-type damage. Lasts 1 hour.</p>",
     "clickitem": "all",

@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/stomp.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/stomp.webp",
   "system": {
     "description": "<p>Free Kick after a successful Throw</p><p>When your Throw succeeds you may follow up with a Kick on the target; if Improved Throw threw several sections, kick any one of them. Chain Attack can't be added to this Kick.</p>",
     "clickitem": "all",

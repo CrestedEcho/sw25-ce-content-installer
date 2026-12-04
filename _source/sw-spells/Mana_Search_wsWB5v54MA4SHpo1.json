@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Scans for items imbued with magic</p><p>The magisphere reveals the locations of magic items in range, but not their type or strength; range depends on magisphere size. It cannot be resisted.</p>",
     "clickitem": "all",

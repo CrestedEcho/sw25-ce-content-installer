@@ -2,7 +2,7 @@
   "_id": "iaHfu9XBhB2N8koo",
   "name": "Fast Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/fast-bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fast-bow.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 800,
   "system": {

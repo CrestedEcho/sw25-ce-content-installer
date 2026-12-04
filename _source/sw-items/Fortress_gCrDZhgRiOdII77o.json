@@ -2,7 +2,7 @@
   "_id": "gCrDZhgRiOdII77o",
   "name": "Fortress",
   "type": "armor",
-  "img": "assets/sw25-content/items/fortress.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/fortress.webp",
   "folder": "Xk1jUrJSo8E6q0dU",
   "sort": 800,
   "system": {

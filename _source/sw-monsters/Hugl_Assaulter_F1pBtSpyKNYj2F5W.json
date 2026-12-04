@@ -2,13 +2,13 @@
   "_id": "F1pBtSpyKNYj2F5W",
   "name": "Hugl Assaulter",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/hugl-assaulter-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/hugl-assaulter-portrait.webp",
   "prototypeToken": {
     "name": "Hugl Assaulter",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/hugl-assaulter-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/hugl-assaulter-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

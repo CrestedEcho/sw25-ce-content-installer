@@ -2,7 +2,7 @@
   "_id": "YEypvcSjt4mzIatB",
   "name": "Half Moon",
   "type": "armor",
-  "img": "assets/sw25-content/items/half-moon.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/half-moon.webp",
   "folder": "T0HGFSPsG8jErDEb",
   "sort": 100,
   "system": {

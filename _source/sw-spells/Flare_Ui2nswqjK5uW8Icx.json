@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Emits a flash of light that blinds everyone</p><p>A blinding flash blinds everyone in the area for 1 round. Characters with magic perception are unaffected. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

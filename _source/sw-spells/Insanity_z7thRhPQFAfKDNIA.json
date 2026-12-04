@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Makes the target temporarily insane</p><p>Afflicts the target with a random mental effect; roll 2d on the spell's table. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

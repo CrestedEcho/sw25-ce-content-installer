@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Appraise check +4</p><p>Mirtabar shows objects in detail and allows the caster to appraise them more accurately.\n\nCaster gains a +4 bonus to the success value of Appraise checks.</p>",
     "clickitem": "all",

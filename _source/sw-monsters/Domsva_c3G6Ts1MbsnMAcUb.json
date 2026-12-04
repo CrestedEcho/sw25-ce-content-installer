@@ -2,13 +2,13 @@
   "_id": "c3G6Ts1MbsnMAcUb",
   "name": "Domsva",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/domsva-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/domsva-portrait.webp",
   "prototypeToken": {
     "name": "Domsva",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/domsva-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/domsva-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

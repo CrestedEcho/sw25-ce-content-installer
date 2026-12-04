@@ -2,7 +2,7 @@
   "_id": "UJV4qBWIwKQtVirm",
   "name": "Grand Ariol",
   "type": "weapon",
-  "img": "assets/sw25-content/items/grand-ariol.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/grand-ariol.webp",
   "folder": "SnKOsk3lB0IF2qgi",
   "sort": 600,
   "system": {

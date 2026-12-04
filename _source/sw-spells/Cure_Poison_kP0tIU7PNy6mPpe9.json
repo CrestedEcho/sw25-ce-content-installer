@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Purges poison from the target's body</p><p>Ends one Poison-type spell or effect on the target with a contested check, without restoring HP already lost. The target may choose not to resist.</p>",
     "clickitem": "all",

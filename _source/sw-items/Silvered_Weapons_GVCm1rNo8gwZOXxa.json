@@ -2,7 +2,7 @@
   "_id": "GVCm1rNo8gwZOXxa",
   "name": "Silvered Weapons",
   "type": "item",
-  "img": "assets/sw25-content/items/silvered-weapons.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/silvered-weapons.webp",
   "folder": "kAMyFWSWddqv4EgO",
   "sort": 200,
   "system": {

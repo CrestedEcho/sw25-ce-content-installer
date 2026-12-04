@@ -2,7 +2,7 @@
   "_id": "6fJ3xVOiMMtwBcUH",
   "name": "Suit Armor",
   "type": "armor",
-  "img": "assets/sw25-content/items/suit-armor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/suit-armor.webp",
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 800,
   "system": {

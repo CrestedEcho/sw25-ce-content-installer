@@ -2,13 +2,13 @@
   "_id": "hO7Mx8neJC5l9k6B",
   "name": "Bayard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/bayard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bayard-portrait.webp",
   "prototypeToken": {
     "name": "Bayard",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/bayard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bayard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

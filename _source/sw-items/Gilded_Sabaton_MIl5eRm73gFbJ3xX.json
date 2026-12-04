@@ -2,7 +2,7 @@
   "_id": "MIl5eRm73gFbJ3xX",
   "name": "Gilded Sabaton",
   "type": "weapon",
-  "img": "assets/sw25-content/items/gilded-sabaton.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/gilded-sabaton.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 1000,
   "system": {

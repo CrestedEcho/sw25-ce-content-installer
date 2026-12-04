@@ -2,7 +2,7 @@
   "_id": "0Ig1j4T3dq5O766z",
   "name": "Heart Tracker",
   "type": "weapon",
-  "img": "assets/sw25-content/items/heart-tracker.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/heart-tracker.webp",
   "folder": "rlqUyUzDalw6u4mz",
   "sort": 3100,
   "system": {

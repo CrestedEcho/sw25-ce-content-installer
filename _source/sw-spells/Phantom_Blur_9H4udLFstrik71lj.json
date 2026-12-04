@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion +1</p><p>Abyssal miasma blurs the target's outline for +1 Evasion; useless against certain perception types. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Turn liquid into strong, poor-quality alcohol</p><p>Turns water or other liquids into poor-quality alcohol. The target liquid must be something the caster can touch directly and must be a contiguous volume of up to 10 liters.\n\nPoisons or drugs in the liquid can also be targeted, but in such cases, a comparison of Success Values is necessary.\n\nFor every liter of this alcohol consumed, a Fortitude check must be made against the Success Value at the time of creation. If failed, the drinker receives a -1 penalty to action checks for 6 hours after consumption. This effect is cumulative (up to a maximum of -4). This effect is Poison type.</p>",
     "clickitem": "all",

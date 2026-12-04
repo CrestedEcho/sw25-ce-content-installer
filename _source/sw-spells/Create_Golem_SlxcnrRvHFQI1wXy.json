@@ -39,7 +39,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Build and animate a Golem</p><p>Over one hour, the caster builds a Golem and gives it an order; see the Golems and Undead rules for its data. Lasts 1 day.</p>",
     "clickitem": "all",

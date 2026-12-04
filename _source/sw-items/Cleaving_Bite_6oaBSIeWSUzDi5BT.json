@@ -2,7 +2,7 @@
   "_id": "6oaBSIeWSUzDi5BT",
   "name": "Cleaving Bite",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-bite.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-bite.webp",
   "folder": "l10tqhRnEGCQ2vIP",
   "sort": 100,
   "system": {

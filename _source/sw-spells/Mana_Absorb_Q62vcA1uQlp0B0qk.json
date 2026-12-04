@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>MP consumption doubled; 3 HP recovered when MP is consumed</p><p>Creates a field where any MP-using ability costs double, and the user then heals 3 HP. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

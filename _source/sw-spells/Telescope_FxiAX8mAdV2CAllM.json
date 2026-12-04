@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a telescope to see far distances</p><p>The magisphere becomes a telescope for seeing detail at 100m/300m/1km by sphere size. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

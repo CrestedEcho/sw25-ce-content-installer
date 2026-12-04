@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates a small airship</p><p>Uses 5 large magispheres to create a Skyship; those magispheres can't cast other Magitech while it exists. Lasts 1 day.</p>",
     "clickitem": "all",

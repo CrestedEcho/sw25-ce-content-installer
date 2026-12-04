@@ -2,7 +2,7 @@
   "_id": "SICgr2o4lBn1x1ph",
   "name": "Knight Shield",
   "type": "armor",
-  "img": "assets/sw25-content/items/knight-shield.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/knight-shield.webp",
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 500,
   "system": {

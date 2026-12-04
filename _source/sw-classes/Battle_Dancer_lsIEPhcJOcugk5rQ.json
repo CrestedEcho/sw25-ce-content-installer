@@ -58,7 +58,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>A nimble warrior who eschews heavy armor and relies on dance-like movements, many Combat Feats and multiple attacks.</p>",
     "clickitem": "all",

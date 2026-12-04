@@ -2,7 +2,7 @@
   "_id": "V2FIYGMXhaUoxSeL",
   "name": "Magic Herb",
   "type": "consumable",
-  "img": "assets/sw25-content/items/magic-herb.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-herb.webp",
   "folder": "bKEhTtm5G1GVi5cN",
   "sort": 200,
   "system": {

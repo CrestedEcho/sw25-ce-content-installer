@@ -2,7 +2,7 @@
   "_id": "jOEvx1hbrXFtf7Gf",
   "name": "Heavy Mace",
   "type": "weapon",
-  "img": "assets/sw25-content/items/mace.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/mace.webp",
   "folder": "e6waDOXbnggBwN05",
   "sort": 500,
   "system": {

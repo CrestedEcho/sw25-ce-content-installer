@@ -2,13 +2,13 @@
   "_id": "KEhgIHIPHNQdkJzQ",
   "name": "Ogre Warlord",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/ogre-warlord-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/ogre-warlord-portrait.webp",
   "prototypeToken": {
     "name": "Ogre Warlord",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/ogre-warlord-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/ogre-warlord-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

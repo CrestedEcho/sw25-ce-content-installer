@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Haunts the target with horrific nightmares</p><p>Using a piece of the victim's body, curses them with caster-chosen nightmares whenever they sleep, inflicting the effects of missed sleep; no line of sight needed. Lasts Permanent (but see below). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

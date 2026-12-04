@@ -2,7 +2,7 @@
   "_id": "otmCyqg6u73NoZo4",
   "name": "Bolt Swarm",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bolt-swarm.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bolt-swarm.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 900,
   "system": {

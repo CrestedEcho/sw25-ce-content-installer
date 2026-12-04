@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Keeps track of the target's whereabouts and health status</p><p>The magisphere tracks the target's 3D position and current HP at any distance. Lasts 1 hour. The target may choose not to resist.</p>",
     "clickitem": "all",

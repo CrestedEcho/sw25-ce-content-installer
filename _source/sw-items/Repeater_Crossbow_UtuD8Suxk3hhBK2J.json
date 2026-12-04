@@ -2,7 +2,7 @@
   "_id": "UtuD8Suxk3hhBK2J",
   "name": "Repeater Crossbow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/repeater-crossbow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/repeater-crossbow.webp",
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 1300,
   "system": {

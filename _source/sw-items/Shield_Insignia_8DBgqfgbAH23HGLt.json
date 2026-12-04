@@ -2,7 +2,7 @@
   "_id": "8DBgqfgbAH23HGLt",
   "name": "Shield Insignia",
   "type": "item",
-  "img": "assets/sw25-content/items/shield-insignia.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/shield-insignia.webp",
   "folder": "CdXk4Ex5A8bFVlgW",
   "sort": 200,
   "system": {

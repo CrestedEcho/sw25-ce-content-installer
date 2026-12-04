@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>[Sacred …] spells also affect Daemons</p><p>Any [Sacred Shield] or [Sacred Weapon] spells cast by the caster for the duration of this spell will also affect Daemons.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target mimics a shadow</p><p>The target becomes the shadow of a chosen place or person, moving exactly with it and unable to act while mimicking. Lasts 1 Day. The target may choose not to resist.</p>",
     "clickitem": "all",

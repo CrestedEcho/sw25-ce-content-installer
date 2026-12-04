@@ -2,13 +2,13 @@
   "_id": "dzHJQcN5hTspNYyq",
   "name": "Drake Count (Human Form)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/drake-count-human-form-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/drake-count-human-form-portrait.webp",
   "prototypeToken": {
     "name": "Drake Count (Human Form)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/drake-count-human-form-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/drake-count-human-form-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,7 +2,7 @@
   "_id": "dKZl5MsGShhAZW1A",
   "name": "Stone",
   "type": "weapon",
-  "img": "assets/sw25-content/items/stone.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/stone.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3100,
   "system": {

@@ -2,13 +2,13 @@
   "_id": "HjggbCDY4yen1bzt",
   "name": "Corrupt Caterpillar",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/corrupt-caterpillar-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/corrupt-caterpillar-portrait.webp",
   "prototypeToken": {
     "name": "Corrupt Caterpillar",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/corrupt-caterpillar-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/corrupt-caterpillar-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

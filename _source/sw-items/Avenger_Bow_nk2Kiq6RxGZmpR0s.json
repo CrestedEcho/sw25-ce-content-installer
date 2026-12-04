@@ -2,7 +2,7 @@
   "_id": "nk2Kiq6RxGZmpR0s",
   "name": "Avenger Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/avenger-bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/avenger-bow.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 700,
   "system": {

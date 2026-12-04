@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Illuminates a space of 2 areas (semicircle with a radius of</p><p>The magisphere lights a 10m radius ahead, cancelling darkness penalties there (two areas in Simplified Combat). Lasts 6 hours. The target may choose not to resist.</p>",
     "clickitem": "all",

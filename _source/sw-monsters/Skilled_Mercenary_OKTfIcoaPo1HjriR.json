@@ -2,13 +2,13 @@
   "_id": "OKTfIcoaPo1HjriR",
   "name": "Skilled Mercenary",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/skilled-mercenary-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/skilled-mercenary-portrait.webp",
   "prototypeToken": {
     "name": "Skilled Mercenary",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/skilled-mercenary-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/skilled-mercenary-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

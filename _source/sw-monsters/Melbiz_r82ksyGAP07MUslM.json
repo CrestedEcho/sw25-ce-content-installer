@@ -2,13 +2,13 @@
   "_id": "r82ksyGAP07MUslM",
   "name": "Melbiz",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/melbiz-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/melbiz-portrait.webp",
   "prototypeToken": {
     "name": "Melbiz",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/melbiz-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/melbiz-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

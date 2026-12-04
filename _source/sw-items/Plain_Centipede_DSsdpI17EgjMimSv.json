@@ -2,7 +2,7 @@
   "_id": "DSsdpI17EgjMimSv",
   "name": "Plain Centipede",
   "type": "item",
-  "img": "assets/sw25-content/items/plain-centipede.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/plain-centipede.webp",
   "folder": "MzvTO8OckrCEeari",
   "sort": 600,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target cannot select a target in a skirmishes</p><p>During the next 3 minutes (18 rounds), any character affected by this spell cannot select an individual target character in a skirmish as a target for any action (weapon attack, spellcasting, finale, evocation, etc.). The target of those actions must be chosen randomly from within the skirmish. Combat feats [Targeting] and [Magic Control] lose their effects for the target. Even effects that allow them to arbitrarily choose a target are forced to choose a random target.\n\nThis restriction does not apply when the target is not within a skirmish.</p>",
     "clickitem": "all",

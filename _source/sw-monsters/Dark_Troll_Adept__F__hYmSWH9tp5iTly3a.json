@@ -2,13 +2,13 @@
   "_id": "hYmSWH9tp5iTly3a",
   "name": "Dark Troll Adept (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/dark-troll-adept-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dark-troll-adept-portrait-f.webp",
   "prototypeToken": {
     "name": "Dark Troll Adept (F)",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/dark-troll-adept-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dark-troll-adept-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

@@ -2,13 +2,13 @@
   "_id": "jcSTXTu2kBapXgKr",
   "name": "Rutile Raptor",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/rutile-raptor-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rutile-raptor-portrait.webp",
   "prototypeToken": {
     "name": "Rutile Raptor",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/rutile-raptor-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/rutile-raptor-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

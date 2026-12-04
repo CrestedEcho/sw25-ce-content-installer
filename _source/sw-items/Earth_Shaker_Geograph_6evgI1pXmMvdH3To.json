@@ -2,7 +2,7 @@
   "_id": "6evgI1pXmMvdH3To",
   "name": "Earth Shaker Geograph",
   "type": "item",
-  "img": "assets/sw25-content/items/earth-shaker-geograph.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/earth-shaker-geograph.webp",
   "folder": "uVj1JMbQJCyWzPuS",
   "sort": 600,
   "system": {

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Heals 10 points per round</p><p>Everyone in the area regains 10 HP at the end of their turn, including Undead, Magitech, and Constructs. Lasts 30 seconds (3 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

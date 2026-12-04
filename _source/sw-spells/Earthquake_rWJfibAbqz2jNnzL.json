@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals 50 damage and makes all in target area fall prone</p><p>Shakes the area for a fixed 50 earth magic damage; characters failing Willpower against the casting fall prone (multi-section creatures only partly inside don't). A successful resistance check halves the damage.</p>",
     "clickitem": "all",

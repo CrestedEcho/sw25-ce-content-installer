@@ -2,7 +2,7 @@
   "_id": "qbD2qnzB0Uv2k5VQ",
   "name": "Hat",
   "type": "accessory",
-  "img": "assets/sw25-content/items/hat.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hat.webp",
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 200,
   "system": {

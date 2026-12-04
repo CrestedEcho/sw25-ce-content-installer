@@ -2,7 +2,7 @@
   "_id": "Fr8loJOirAudsg6d",
   "name": "Death Scythe",
   "type": "weapon",
-  "img": "assets/sw25-content/items/death-scythe.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/death-scythe.webp",
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 300,
   "system": {

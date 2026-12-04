@@ -2,13 +2,13 @@
   "_id": "RWHaQLAldjprOC4J",
   "name": "Python",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/python-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/python-portrait.webp",
   "prototypeToken": {
     "name": "Python",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/python-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/python-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

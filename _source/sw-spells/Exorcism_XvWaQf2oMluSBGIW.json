@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Destroys Undead level 8 and below</p><p>Destroys an Undead of level 8 or lower outright, setting its HP and MP to 0. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

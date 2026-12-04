@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>+2 to Search, Track, Danger Sense, and Spot Trap Checks in a</p><p>In a Shallow Abyss, the caster gains +2 to Search, Track, Danger Sense, and Spot Trap checks. Lasts 1 Day. The target may choose not to resist.</p>",
     "clickitem": "all",

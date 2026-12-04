@@ -2,7 +2,7 @@
   "_id": "r9YC4aQnAQ7Q7aD4",
   "name": "Sturdy Lantern",
   "type": "item",
-  "img": "assets/sw25-content/items/lantern.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/lantern.webp",
   "folder": "X2JiRiOUjWPbdgcO",
   "sort": 600,
   "system": {

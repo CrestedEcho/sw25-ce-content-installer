@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 60, Death Check -20</p><p>A cursed cloud deals Power 60 + Magic Power damage; anyone dropped to 0 HP or less takes -20 on their next Death Check. A successful resistance check halves the damage.</p>",
     "clickitem": "all",

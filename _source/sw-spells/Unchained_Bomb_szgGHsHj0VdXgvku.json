@@ -35,7 +35,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Distorts visual perception</p><p>A bomb that bends light in the area; Five Senses and mechanical perceivers lose certain combat feats. If the target resists, the effect lasts only 10 seconds (1 round).</p>",
     "clickitem": "all",

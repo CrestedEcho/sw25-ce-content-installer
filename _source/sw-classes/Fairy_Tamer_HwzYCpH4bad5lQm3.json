@@ -690,7 +690,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Contracts with fairies. Casts any Basic spell, or spell matching their daily gem allotment, from the Fairy list of Fairy Tamer level or lower. Can summon Fairies (CR II p. 94).</p>",
     "clickitem": "all",

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Checks to create something +2</p><p>With more skillful handling of their fingertips, the caster can create more exquisite objects.\n\nFor the spell's duration, the user gains a +2 bonus to checks (such as Set Trap) that create or manipulate an object, or any similar checks which use Dexterity at a Standard Value.</p>",
     "clickitem": "all",

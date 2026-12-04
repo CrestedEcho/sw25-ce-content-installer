@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Take the form of a Pigeon</p><p>The caster transforms into a pigeon, losing all original abilities and gaining the ability to fly. The movement speed of the pigeon form is 15 (Flying).\n\nDuring the transformation, only checks based on Vitality, Intelligence, and Spirit can be performed using their original values. HP and MP remain the same as their original values.\n\nWhile in pigeon form, no classes can be used, and the caster is only able to make squeaking sounds. All clothing, accessories, and possessions, except for minimal clothing and the caster's holy symbol, are dropped at the time of casting. (This clothing and symbol transform as part of the pigeon's form, and are restored when the spell ends.)</p>",
     "clickitem": "all",

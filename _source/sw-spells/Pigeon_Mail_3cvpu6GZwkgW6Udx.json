@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deliver a letter to a distant area</p><p>A Pigeon Spirit carries a letter to a specified location in the same region within a day.</p>",
     "clickitem": "all",

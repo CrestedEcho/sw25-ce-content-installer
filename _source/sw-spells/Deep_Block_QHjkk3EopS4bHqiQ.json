@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Can use [Block] while underwater</p><p>If the target is underwater, it is treated as having acquired the combat feat [Block] (CR1 p. 222).</p>",
     "clickitem": "all",

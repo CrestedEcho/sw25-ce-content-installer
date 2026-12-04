@@ -2,7 +2,7 @@
   "_id": "D67Q87fxb6XJFi2H",
   "name": "Murderous Talons",
   "type": "weapon",
-  "img": "assets/sw25-content/items/innate-claws.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/innate-claws.webp",
   "folder": "akpJKBprvMGZalRk",
   "sort": 400,
   "system": {

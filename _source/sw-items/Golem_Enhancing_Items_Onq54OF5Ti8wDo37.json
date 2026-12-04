@@ -2,7 +2,7 @@
   "_id": "Onq54OF5Ti8wDo37",
   "name": "Golem Enhancing Items",
   "type": "item",
-  "img": "assets/sw25-content/items/golem-enhancing-items.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/golem-enhancing-items.webp",
   "folder": "u2fE0TCVjSMlAzNR",
   "sort": 300,
   "system": {

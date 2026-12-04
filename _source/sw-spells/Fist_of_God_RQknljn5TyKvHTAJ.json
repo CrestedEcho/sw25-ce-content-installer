@@ -97,7 +97,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Deals Power 20-40 damage</p><p>Manifests a divine fist dealing Power 20-40 + Magic Power magic damage. MP cost, power, and critical value depend on the caster's deity (see power table/note). A successful resistance check halves the damage.</p>",
     "clickitem": "all",

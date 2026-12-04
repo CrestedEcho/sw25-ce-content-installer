@@ -2,7 +2,7 @@
   "_id": "bmv7n2AGMdRWpr09",
   "name": "Sign of Valor",
   "type": "accessory",
-  "img": "assets/sw25-content/items/sign-of-valor.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sign-of-valor.webp",
   "folder": "UARRUthk1HbYiLxL",
   "sort": 1000,
   "system": {

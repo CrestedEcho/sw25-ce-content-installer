@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Evasion and Defense +1</p><p>The magisphere becomes a small autonomous shield granting the caster +1 Evasion and +1 Defense. Only one section of a multi-section character benefits; a Jockey and mount can target each other. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

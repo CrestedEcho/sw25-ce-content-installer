@@ -2,7 +2,7 @@
   "_id": "mosH6YBwx28eGm7w",
   "name": "Healing Potion +1",
   "type": "consumable",
-  "img": "assets/sw25-content/items/healing-potion.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/healing-potion.webp",
   "folder": "iSaS50KQzekEz4Id",
   "sort": 300,
   "system": {

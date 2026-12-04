@@ -2,7 +2,7 @@
   "_id": "isMml3ICCMP3XVji",
   "name": "Piercing Pick",
   "type": "weapon",
-  "img": "assets/sw25-content/items/piercing-pick.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/piercing-pick.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 4300,
   "system": {

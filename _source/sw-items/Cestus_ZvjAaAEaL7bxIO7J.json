@@ -2,7 +2,7 @@
   "_id": "ZvjAaAEaL7bxIO7J",
   "name": "Cestus",
   "type": "weapon",
-  "img": "assets/sw25-content/items/cestus.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/cestus.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 600,
   "system": {

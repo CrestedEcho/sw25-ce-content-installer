@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Increase all of the target's ability scores by +6</p><p>Raises all of the target's ability scores by +6 (+1 to every modifier and derived stats such as HP and MP). Fixed-value characters gain +1 Accuracy, Evasion, Fortitude, Willpower and +6 HP, Movement, and MP. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

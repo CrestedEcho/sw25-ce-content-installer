@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Creates fake gamel coins</p><p>This spell can create silver or gold coins that are indistinguishable from real ones.\n\nThe amount of money the caster can create is equal to this spell's Success Value x 1000 gamels.\n\nGamels created by this spell cannot be detected by ordinary means. Even if they are found, the Success Value of this spell must be compared to the Success Value of a Detect check in order to identify them.\n\nSilver and gold gamel coins created by this spell will disappear when the duration elapses. This spell can only be cast once per day and takes 1 hour to cast.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "2cCCAoaLtdUEmQSR",
   "name": "Goedendag",
   "type": "weapon",
-  "img": "assets/sw25-content/items/goedendag.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/goedendag.webp",
   "folder": "2PqWwi11ZHxnfvxX",
   "sort": 200,
   "system": {

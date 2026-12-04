@@ -38,7 +38,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>A warrior who stands on the frontline, fighting enemies with weapons. Provided that you meet the Minimum Strength and Rank proficiency, you can wield almost every melee and thrown weapon, with no particular limitations on armor or shields.</p>",
     "clickitem": "all",

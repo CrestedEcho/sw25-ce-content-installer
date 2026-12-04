@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster floats upon mana, hanging in midair</p><p>The caster floats up to 10m high and can move at Limited Move speed as if on ground. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

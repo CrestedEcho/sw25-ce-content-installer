@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Connects caster's gun with their inventory, automatically</p><p>The magisphere becomes an autoloader that instantly fills one of the caster's guns with as many bullets from their inventory as it holds.</p>",
     "clickitem": "all",

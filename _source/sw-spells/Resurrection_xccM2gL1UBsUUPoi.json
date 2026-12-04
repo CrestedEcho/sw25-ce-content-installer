@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Brings back the soul of the dead and returns them to life</p><p>An hour-long casting that returns a corpse with intact vital organs (head and spine for humanoids) to life. The Target Number equals days since death, and the usual soulscar rules apply. The target may choose not to resist.</p>",
     "clickitem": "all",

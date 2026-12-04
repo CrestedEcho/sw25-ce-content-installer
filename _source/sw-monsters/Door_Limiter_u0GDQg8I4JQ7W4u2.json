@@ -2,13 +2,13 @@
   "_id": "u0GDQg8I4JQ7W4u2",
   "name": "Door Limiter",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/door-limiter-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/door-limiter-portrait.webp",
   "prototypeToken": {
     "name": "Door Limiter",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/door-limiter-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/door-limiter-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

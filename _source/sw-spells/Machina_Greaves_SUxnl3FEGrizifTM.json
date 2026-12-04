@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Immune to poor foothold penalty, Kick damage +2</p><p>Gives the target the power of Aurmata's leg armor.\n\nThe target is immune to poor footing for the duration of the spell. Also, if the target attacks with Kick or a similar leg- or foot-based weapon, damage is increased by +2.</p>",
     "clickitem": "all",

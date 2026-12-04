@@ -2,7 +2,7 @@
   "_id": "yPx3SvuABH0EsgmC",
   "name": "Apothecary's Tools",
   "type": "item",
-  "img": "assets/sw25-content/items/apothecarys-tools.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/apothecarys-tools.webp",
   "folder": "E4ifPXVVgQEqaQ7j",
   "sort": 100,
   "system": {

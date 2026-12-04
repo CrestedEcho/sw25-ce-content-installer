@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Manipulates the water flow</p><p>Controls one river or stream in sight within 30m, setting its flow speed (up to 50 km/h) and direction, even uphill. Lasts 1 hour.</p>",
     "clickitem": "all",

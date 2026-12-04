@@ -2,7 +2,7 @@
   "_id": "bmjXC11W6MgBoF93",
   "name": "Skullsludger",
   "type": "weapon",
-  "img": "assets/sw25-content/items/skullsludger.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/skullsludger.webp",
   "folder": "AETh9FImqDLqGNPa",
   "sort": 200,
   "system": {

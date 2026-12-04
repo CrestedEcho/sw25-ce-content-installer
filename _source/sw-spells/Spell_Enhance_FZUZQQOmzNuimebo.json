@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Magic Power +1</p><p>Awakens innate magic for +1 Magic Power. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

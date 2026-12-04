@@ -2,13 +2,13 @@
   "_id": "YsoF42RuMszMZStv",
   "name": "Quepala'ula (F)",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/quepalaula-portrait-f.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/quepalaula-portrait-f.webp",
   "prototypeToken": {
     "name": "Quepala'ula (F)",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/quepalaula-portrait-f.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/quepalaula-portrait-f.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

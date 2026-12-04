@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target movement +5</p><p>This spell enhances a character's movement for a short period of time by summoning a wind to push their feet.\n\nThe target's Normal Move is increased by 5 meters (Full Move +15m), but Limited Move is unaffected. This effect does not apply in Simplified Combat.\n\nNote that the movement increase caused by this spell only affects ground-based movement.</p>",
     "clickitem": "all",

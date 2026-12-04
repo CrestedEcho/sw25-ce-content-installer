@@ -2,7 +2,7 @@
   "_id": "Yo3ptNSb8zzdginT",
   "name": "Rising Sun",
   "type": "weapon",
-  "img": "assets/sw25-content/items/rising-sun.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/rising-sun.webp",
   "folder": "2PqWwi11ZHxnfvxX",
   "sort": 100,
   "system": {

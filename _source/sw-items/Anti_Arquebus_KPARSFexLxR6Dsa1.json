@@ -2,7 +2,7 @@
   "_id": "KPARSFexLxR6Dsa1",
   "name": "Anti-Arquebus",
   "type": "armor",
-  "img": "assets/sw25-content/items/anti-arquebus.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/anti-arquebus.webp",
   "folder": "W5qO3cl56h7uf2wF",
   "sort": 700,
   "system": {

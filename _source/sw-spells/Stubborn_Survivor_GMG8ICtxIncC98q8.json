@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Gives protection against Poison and Disease types</p><p>Tree-like vitality gives +2 to Fortitude and Willpower checks against poison and disease, with extra help against afflictions already present. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

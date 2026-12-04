@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Shows the path that leads to a destination</p><p>Determines the path or corridor to the desired location.\n\nWhen this spell is cast, the caster designates a place that the caster has actually visited as the destination. That place doesn't need to be visible at the time of casting. Once the spell has been cast, the entire non-blocked path to the destination will appear luminous to the caster for the duration of the spell.\n\nWhatever the complexity of the path, if it eventually leads to the destination, the path will glow. It is useful for choosing a fork in the road and determining which way to go on a single path.\n\nA trail or pathway is also treated as a path, but if there is a place (including a closed door, etc.) where the caster's body cannot pass, the path or passage is considered to be cut off there (i.e., the shining will not lead past there).\n\nThis spell will have no affect unless the caster is standing on an obvious path or passageway.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Generates a barrier that can prevent up to 50 points of damage</p><p>A light barrier with 50 HP absorbs all physical, magical, and fixed damage the target takes until it breaks. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Physical damage +1</p><p>Infuses the target's weapon with mana: it counts as a magic weapon and deals +1 physical damage. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

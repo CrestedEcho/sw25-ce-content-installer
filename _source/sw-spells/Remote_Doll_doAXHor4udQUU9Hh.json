@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Control a doll as if it were the caster's own body</p><p>The caster's senses inhabit a doll they can move like their own body, with special senses but none of their class abilities. Lasts 1 hour.</p>",
     "clickitem": "all",

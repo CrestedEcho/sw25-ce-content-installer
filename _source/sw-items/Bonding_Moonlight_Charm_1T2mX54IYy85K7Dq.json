@@ -2,7 +2,7 @@
   "_id": "1T2mX54IYy85K7Dq",
   "name": "Bonding Moonlight Charm",
   "type": "consumable",
-  "img": "assets/sw25-content/items/moonlight-charm.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/moonlight-charm.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 1200,
   "system": {

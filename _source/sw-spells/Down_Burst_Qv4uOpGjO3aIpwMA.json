@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Strong winds push to the ground</p><p>A violent downdraft prevents jumping; flyers are forced down 10m at the start of their turn and cannot climb, without fall damage. Lasts 3 minutes (18 rounds). A successful resistance check negates the effect.</p>",
     "clickitem": "all",

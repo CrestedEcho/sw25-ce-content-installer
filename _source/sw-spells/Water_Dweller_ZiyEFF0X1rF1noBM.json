@@ -47,7 +47,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Allows target to act underwater</p><p>The target breathes and acts freely underwater and can speak the Sea Animal language. Lasts 10 minutes (60 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

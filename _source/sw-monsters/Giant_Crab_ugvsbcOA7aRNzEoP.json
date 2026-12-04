@@ -2,13 +2,13 @@
   "_id": "ugvsbcOA7aRNzEoP",
   "name": "Giant Crab",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/giant-crab-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/giant-crab-portrait.webp",
   "prototypeToken": {
     "name": "Giant Crab",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/giant-crab-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/giant-crab-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

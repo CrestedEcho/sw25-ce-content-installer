@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Damages random character with Power 10</p><p>Summons a lightning cloud overhead which strikes someone within range with lightning.\n\nThe target of this effect is chosen at random from all the characters (sections) in the area, and the target is dealt Power 10 + Magic Power magic damage.\n\nThe caster can choose not to apply this effect after checking the chosen target (similar to \"canceling\" Aspects of the Geomancer class (see Magus Arts, p. 21)).\n\nThis effect can only be used once per round.</p>",
     "clickitem": "all",

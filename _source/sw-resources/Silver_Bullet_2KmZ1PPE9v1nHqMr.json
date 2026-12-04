@@ -2,7 +2,7 @@
   "_id": "2KmZ1PPE9v1nHqMr",
   "name": "Silver Bullet",
   "type": "resource",
-  "img": "assets/sw25-content/items/bullet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bullet.webp",
   "folder": "AX7Zfbq78jLyaIYK",
   "sort": 400000,
   "system": {

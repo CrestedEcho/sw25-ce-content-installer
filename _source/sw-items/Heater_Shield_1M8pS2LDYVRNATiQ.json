@@ -2,7 +2,7 @@
   "_id": "1M8pS2LDYVRNATiQ",
   "name": "Heater Shield",
   "type": "armor",
-  "img": "assets/sw25-content/items/heater-shield.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/heater-shield.webp",
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 300,
   "system": {

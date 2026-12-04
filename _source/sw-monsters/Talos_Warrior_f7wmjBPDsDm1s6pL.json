@@ -2,13 +2,13 @@
   "_id": "f7wmjBPDsDm1s6pL",
   "name": "Talos Warrior",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/talos-warrior-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/talos-warrior-portrait.webp",
   "prototypeToken": {
     "name": "Talos Warrior",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/talos-warrior-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/talos-warrior-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

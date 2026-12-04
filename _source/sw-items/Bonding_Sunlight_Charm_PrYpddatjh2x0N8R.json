@@ -2,7 +2,7 @@
   "_id": "PrYpddatjh2x0N8R",
   "name": "Bonding Sunlight Charm",
   "type": "consumable",
-  "img": "assets/sw25-content/items/sunlight-charm.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/sunlight-charm.webp",
   "folder": "eyO2Urb17SDwapxp",
   "sort": 1300,
   "system": {

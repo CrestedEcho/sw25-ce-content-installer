@@ -2,13 +2,13 @@
   "_id": "IRuHfe8huX5nnAbo",
   "name": "Bone Knight",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/bone-knight-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bone-knight-portrait.webp",
   "prototypeToken": {
     "name": "Bone Knight",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/bone-knight-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/bone-knight-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

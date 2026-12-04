@@ -2,7 +2,7 @@
   "_id": "fsvT6yYs9ZKD7aJX",
   "name": "Defender",
   "type": "weapon",
-  "img": "assets/sw25-content/items/defender.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/defender.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 2500,
   "system": {

@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Enhances [Sacred …] and [Vice …] spells within Shallows</p><p>Enhances the target's ability to counter threats within the Shallows. If the target is in a Shallows or an environment deemed equivalent by the GM and during the duration of this spell is affected by [Sacred Weapon] or [Vice Weapon], the character benefiting from that effect will also be affecting Daemons and their damage will be increased by an additional +1 point (total +3 points).\n\nSimilarly, if affected by [Sacred Shield] or [Vice Shield], the character benefiting from that effect will also be affecting Daemons, and their Defense will be increased by an additional +1 point (total +4 points).\n\nThe [Sacred Weapon] or [Sacred Shield] enhanced by this effect will remain effective even if wielded on someone other than the caster for its duration.</p>",
     "clickitem": "all",

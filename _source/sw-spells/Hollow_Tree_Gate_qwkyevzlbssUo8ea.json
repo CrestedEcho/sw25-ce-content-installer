@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create gates that allow movement from tree to tree</p><p>Opens a harmless hollow in a tree at least 1m wide that links to other such trees the caster has prepared, allowing travel between them. Lasts Permanent.</p>",
     "clickitem": "all",

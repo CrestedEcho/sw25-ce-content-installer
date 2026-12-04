@@ -2,7 +2,7 @@
   "_id": "AlGV7cgHAb71XI26",
   "name": "Stuffed Toy/Doll",
   "type": "item",
-  "img": "assets/sw25-content/items/stuffed-toy.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/stuffed-toy.webp",
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1100,
   "system": {

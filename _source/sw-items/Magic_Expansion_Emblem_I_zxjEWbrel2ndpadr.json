@@ -2,7 +2,7 @@
   "_id": "zxjEWbrel2ndpadr",
   "name": "Magic Expansion Emblem I",
   "type": "item",
-  "img": "assets/sw25-content/items/magic-expansion-emblem.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/magic-expansion-emblem.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 400,
   "system": {

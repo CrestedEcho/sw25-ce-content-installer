@@ -2,7 +2,7 @@
   "_id": "NNhcFqUJcMhSOY0N",
   "name": "Scarf",
   "type": "accessory",
-  "img": "assets/sw25-content/items/scarf.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/scarf.webp",
   "folder": "UARRUthk1HbYiLxL",
   "sort": 400,
   "system": {

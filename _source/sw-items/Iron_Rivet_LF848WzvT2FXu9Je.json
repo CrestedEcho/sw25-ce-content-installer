@@ -2,7 +2,7 @@
   "_id": "LF848WzvT2FXu9Je",
   "name": "Iron Rivet",
   "type": "item",
-  "img": "assets/sw25-content/items/iron-rivet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/iron-rivet.webp",
   "folder": "6STjH23yGowNyzm5",
   "sort": 800,
   "system": {

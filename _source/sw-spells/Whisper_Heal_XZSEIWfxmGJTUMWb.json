@@ -37,7 +37,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Restore the target's HP by (Magic Power) points</p><p>Light fairy magic healing everyone in the area by the caster's Magic Power. No effect on Constructs, Magitech, or Undead. It cannot be resisted.</p>",
     "clickitem": "all",

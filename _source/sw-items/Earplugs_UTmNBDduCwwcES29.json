@@ -2,7 +2,7 @@
   "_id": "UTmNBDduCwwcES29",
   "name": "Earplugs",
   "type": "accessory",
-  "img": "assets/sw25-content/items/earplugs.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/earplugs.webp",
   "folder": "7w3z14X48M8J1sED",
   "sort": 400,
   "system": {

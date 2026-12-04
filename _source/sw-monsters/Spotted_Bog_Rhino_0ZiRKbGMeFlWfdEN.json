@@ -2,13 +2,13 @@
   "_id": "0ZiRKbGMeFlWfdEN",
   "name": "Spotted Bog Rhino",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/spotted-bog-rhino-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/spotted-bog-rhino-portrait.webp",
   "prototypeToken": {
     "name": "Spotted Bog Rhino",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/spotted-bog-rhino-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/spotted-bog-rhino-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

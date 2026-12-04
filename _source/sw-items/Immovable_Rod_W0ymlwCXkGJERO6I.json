@@ -2,7 +2,7 @@
   "_id": "W0ymlwCXkGJERO6I",
   "name": "Immovable Rod",
   "type": "item",
-  "img": "assets/sw25-content/items/immovable-rod.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/immovable-rod.webp",
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 3500,
   "system": {

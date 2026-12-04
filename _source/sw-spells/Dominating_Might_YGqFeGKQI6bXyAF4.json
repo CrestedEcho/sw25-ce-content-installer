@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Physical and magic damage +1 on successful Evasion, Fortitude, and Willpower checks</p><p>This ability turns the hatred of the target into the caster's power.\n\nFor the effect's duration, every successful Evasion, Fortitude, and Willpower check against an enemy character's attacks, spells, unique skills, etc., will result in +1 point of physical and magical damage dealt by the caster's attacks. The effect is cumulative up to +8 damage for each successful check.</p>",
     "clickitem": "all",

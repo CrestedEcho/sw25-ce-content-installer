@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Fortitude and Willpower +2 against Daemons</p><p>Imparts the ability to resist abilities used by Daemons. The target gains a +2 bonus to any Fortitude or Willpower checks against unique skills used by Daemons.</p>",
     "clickitem": "all",

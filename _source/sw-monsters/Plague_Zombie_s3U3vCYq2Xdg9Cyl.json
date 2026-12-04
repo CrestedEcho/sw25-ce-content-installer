@@ -2,13 +2,13 @@
   "_id": "s3U3vCYq2Xdg9Cyl",
   "name": "Plague Zombie",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/plague-zombie-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/plague-zombie-portrait.webp",
   "prototypeToken": {
     "name": "Plague Zombie",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/plague-zombie-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/plague-zombie-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

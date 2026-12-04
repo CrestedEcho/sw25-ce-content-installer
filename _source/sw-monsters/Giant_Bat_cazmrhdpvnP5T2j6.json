@@ -2,13 +2,13 @@
   "_id": "cazmrhdpvnP5T2j6",
   "name": "Giant Bat",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/giant-bat-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/giant-bat-portrait.webp",
   "prototypeToken": {
     "name": "Giant Bat",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/giant-bat-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/giant-bat-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

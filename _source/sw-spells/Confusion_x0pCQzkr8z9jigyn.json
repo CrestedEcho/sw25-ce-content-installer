@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Distorts the target's eyesight</p><p>If the target is performing a check which takes more than 1 minute (6 rounds), it will be canceled.\n\nAlso, if the target has learned the combat feat [Targeting] or has a similar ability, the caster can make it lose its effect. In this case, the combat feat or ability on which it is based also loses its effect.</p>",
     "clickitem": "all",

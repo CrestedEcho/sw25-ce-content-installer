@@ -2,13 +2,13 @@
   "_id": "5KlaHSo8QjhShn7J",
   "name": "Tarrasque",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/tarrasque-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tarrasque-portrait.webp",
   "prototypeToken": {
     "name": "Tarrasque",
     "disposition": 0,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/tarrasque-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tarrasque-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

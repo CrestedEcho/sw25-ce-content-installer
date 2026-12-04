@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Fairy lifts the target's spirits, momentarily strengthening its</p><p>A fairy bolsters the target's will, making them immune to new Psychic-type spells and effects (existing ones remain). Lasts 30 seconds (3 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

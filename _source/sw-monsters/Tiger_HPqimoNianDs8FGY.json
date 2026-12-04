@@ -2,13 +2,13 @@
   "_id": "HPqimoNianDs8FGY",
   "name": "Tiger",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/tiger-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tiger-portrait.webp",
   "prototypeToken": {
     "name": "Tiger",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/tiger-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/tiger-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

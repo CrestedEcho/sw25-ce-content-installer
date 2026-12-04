@@ -2,7 +2,7 @@
   "_id": "dUDSm0gn3LMLKlVz",
   "name": "Abyssal Knife",
   "type": "item",
-  "img": "assets/sw25-content/items/abyssal-knife.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/abyssal-knife.webp",
   "folder": "lDcgWxzTVjuvEDl6",
   "sort": 100,
   "system": {

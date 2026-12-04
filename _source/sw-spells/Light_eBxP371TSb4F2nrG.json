@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Illuminate a 10-meter radius with light</p><p>Lights a 10m radius around an object (not a character), removing darkness penalties; the light can be carried. Lasts 3 hours.</p>",
     "clickitem": "all",

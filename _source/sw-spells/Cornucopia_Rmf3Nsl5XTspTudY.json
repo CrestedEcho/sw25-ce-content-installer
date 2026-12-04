@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Create goat horn that produces endless food</p><p>In the hand of the caster, a goat horn appears.\n\nThe created goat horn can produce any food desired by the caster indefinitely for the duration of the effect. This food can be eaten as usual for the duration of the spell.\n\nThe food can be eaten by anyone, and any character who eats gains a +3 bonus to Fortitude and Willpower checks and Death Checks for the duration of the spell.\n\nFood that is produced but not eaten vanishes when the spell ends. The check bonuses are similarly lost, but food already eaten remains filling and nourishing.</p>",
     "clickitem": "all",

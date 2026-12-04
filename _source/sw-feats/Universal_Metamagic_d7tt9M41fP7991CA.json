@@ -25,7 +25,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/universal-metamagic.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/universal-metamagic.webp",
   "system": {
     "description": "<p>Use any metamagic, in any combination</p><p>In the turn you declare it, every spell may use any Metamagic effect, even ones you haven't learned, and several may be combined; MP is multiplied by every factor (e.g. 2 targets with x3 duration = 6x MP).</p>",
     "clickitem": "all",

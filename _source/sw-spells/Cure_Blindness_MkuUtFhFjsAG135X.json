@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Restores lost eyesight</p><p>Restores sight lost to spells or unique skills via a contested check; it cannot fix physical or congenital blindness. The target may choose not to resist.</p>",
     "clickitem": "all",

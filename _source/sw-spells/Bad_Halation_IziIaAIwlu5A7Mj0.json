@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Target's Evasion and Willpower -1</p><p>Shows the target a nightmarish vision, imposing -1 to Evasion and Willpower checks. Enhancements change resistance to Temporary or strengthen the effect. Lasts 3 minutes (18 rounds).</p>",
     "clickitem": "all",

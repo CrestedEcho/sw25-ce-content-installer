@@ -2,7 +2,7 @@
   "_id": "EVKlwdMj9ss13oT6",
   "name": "Lifegrass",
   "type": "consumable",
-  "img": "assets/sw25-content/items/lifegrass.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/lifegrass.webp",
   "folder": "bKEhTtm5G1GVi5cN",
   "sort": 100,
   "system": {

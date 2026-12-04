@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Raise the dead instantly; soulscar table rolled with +10</p><p>Revives a corpse instantly; the Target Number is the days since death, and the soulscar roll from Resurrection is made at +10. The target may choose not to resist.</p>",
     "clickitem": "all",

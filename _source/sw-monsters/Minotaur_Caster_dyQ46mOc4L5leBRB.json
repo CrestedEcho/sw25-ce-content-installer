@@ -2,13 +2,13 @@
   "_id": "dyQ46mOc4L5leBRB",
   "name": "Minotaur Caster",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/minotaur-caster-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/minotaur-caster-portrait.webp",
   "prototypeToken": {
     "name": "Minotaur Caster",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/minotaur-caster-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/minotaur-caster-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

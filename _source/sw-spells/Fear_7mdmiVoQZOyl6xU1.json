@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Negatively affects Undead and Humanoids</p><p>Each Undead or Humanoid in the area that fails to resist rolls 2d6 on the Banish/Fear Table for the result. Psychic-type against Humanoids.</p>",
     "clickitem": "all",

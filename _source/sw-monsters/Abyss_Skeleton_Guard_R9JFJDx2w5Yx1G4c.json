@@ -2,13 +2,13 @@
   "_id": "R9JFJDx2w5Yx1G4c",
   "name": "Abyss Skeleton Guard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/abyss-skeleton-guard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/abyss-skeleton-guard-portrait.webp",
   "prototypeToken": {
     "name": "Abyss Skeleton Guard",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/abyss-skeleton-guard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/abyss-skeleton-guard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

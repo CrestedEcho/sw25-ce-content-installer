@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Read the answer that comes to the mind of the target</p><p>The caster asks one precise question and reads the target's honest answer from its mind. Lasts Special. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

@@ -2,13 +2,13 @@
   "_id": "qewQdmg9g8neOBxr",
   "name": "Gevaudan",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/gevaudan-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/gevaudan-portrait.webp",
   "prototypeToken": {
     "name": "Gevaudan",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/gevaudan-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/gevaudan-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

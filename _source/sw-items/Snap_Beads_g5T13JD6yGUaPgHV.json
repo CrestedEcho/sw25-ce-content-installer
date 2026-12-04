@@ -2,7 +2,7 @@
   "_id": "g5T13JD6yGUaPgHV",
   "name": "Snap Beads",
   "type": "weapon",
-  "img": "assets/sw25-content/items/snap-beads.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/snap-beads.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 2700,
   "system": {

@@ -2,7 +2,7 @@
   "_id": "ihFpGDdwUizGuEXS",
   "name": "Masquerade",
   "type": "weapon",
-  "img": "assets/sw25-content/items/masquerade.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/masquerade.webp",
   "folder": "SnKOsk3lB0IF2qgi",
   "sort": 700,
   "system": {

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Caster understands the meaning of any written work just by</p><p>The caster can read one unknown written language, but can't speak it or understand it aloud. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

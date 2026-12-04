@@ -27,7 +27,7 @@
     }
   },
   "type": "combatability",
-  "img": "assets/icons/feats/survivability.webp",
+  "img": "modules/sw25-compendium/assets/icons/feats/survivability.webp",
   "system": {
     "description": "<p>Auto-succeed one natural-environment resistance check per day</p><p>Once a day in a natural environment (p. 101), declare before rolling to automatically pass a Fortitude or Willpower check.</p>",
     "clickitem": "all",

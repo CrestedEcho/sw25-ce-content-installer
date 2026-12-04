@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Ignore all disadvantageous effects; Action checks +2</p><p>During the duration of the effect, the caster may arbitrarily choose any effects they do not wish to receive and ignore their effects. Declared effects are treated as temporarily absent (they are not removed but are re-applied at the end of the duration of this spell).\n\nAlso, the caster gets a +2 bonus to all action checks during the spell's duration if there is even one effect to ignore.</p>",
     "clickitem": "all",

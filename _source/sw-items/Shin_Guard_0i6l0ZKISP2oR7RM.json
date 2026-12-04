@@ -2,7 +2,7 @@
   "_id": "0i6l0ZKISP2oR7RM",
   "name": "Shin Guard",
   "type": "weapon",
-  "img": "assets/sw25-content/items/shin-guard.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/shin-guard.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 1100,
   "system": {

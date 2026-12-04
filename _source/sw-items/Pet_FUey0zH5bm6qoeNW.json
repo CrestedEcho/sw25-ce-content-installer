@@ -2,7 +2,7 @@
   "_id": "FUey0zH5bm6qoeNW",
   "name": "Pet",
   "type": "item",
-  "img": "assets/sw25-content/items/pet.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/pet.webp",
   "folder": "t5n6G62r0JbOGmrz",
   "sort": 200,
   "system": {

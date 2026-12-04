@@ -2,13 +2,13 @@
   "_id": "AgGcAoq6hDd7QLfu",
   "name": "Dark Troll",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/dark-troll-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dark-troll-portrait.webp",
   "prototypeToken": {
     "name": "Dark Troll",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/dark-troll-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/dark-troll-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

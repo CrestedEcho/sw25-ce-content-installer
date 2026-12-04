@@ -2,13 +2,13 @@
   "_id": "55Jlmx3Ir2CMCqBK",
   "name": "Fossil Chrysalis",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/fossil-chrysalis-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fossil-chrysalis-portrait.webp",
   "prototypeToken": {
     "name": "Fossil Chrysalis",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/fossil-chrysalis-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/fossil-chrysalis-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

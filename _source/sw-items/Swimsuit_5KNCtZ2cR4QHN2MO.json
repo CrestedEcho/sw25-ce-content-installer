@@ -2,7 +2,7 @@
   "_id": "5KNCtZ2cR4QHN2MO",
   "name": "Swimsuit",
   "type": "item",
-  "img": "assets/sw25-content/items/swimsuit.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/swimsuit.webp",
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 400,
   "system": {

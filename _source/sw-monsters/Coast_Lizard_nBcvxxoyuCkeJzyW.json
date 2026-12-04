@@ -2,13 +2,13 @@
   "_id": "nBcvxxoyuCkeJzyW",
   "name": "Coast Lizard",
   "type": "monster",
-  "img": "assets/sw25-content/actors/monsters/coast-lizard-portrait.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/actors/monsters/coast-lizard-portrait.webp",
   "prototypeToken": {
     "name": "Coast Lizard",
     "disposition": -1,
     "actorLink": false,
     "texture": {
-      "src": "assets/sw25-content/actors/monsters/coast-lizard-portrait.webp",
+      "src": "modules/sw25-compendium/assets/sw25-content/actors/monsters/coast-lizard-portrait.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "fit": "contain",

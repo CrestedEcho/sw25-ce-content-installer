@@ -42,7 +42,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Calls and uses a level 9 Fairy</p><p>Works like Summon Fairy but calls a level 9 fairy. Lasts 30 seconds (3 rounds).</p>",
     "clickitem": "all",

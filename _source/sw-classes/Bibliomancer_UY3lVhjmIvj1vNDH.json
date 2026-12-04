@@ -57,7 +57,7 @@
     }
   },
   "type": "skill",
-  "img": "assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
   "system": {
     "description": "<p>Wields Arcane Magic from Grimoires. Spells are NOT auto-acquired: each must be obtained (bought or found) and transcribed. Prepared slot count/rank depends on level (see table).</p>",
     "clickitem": "all",

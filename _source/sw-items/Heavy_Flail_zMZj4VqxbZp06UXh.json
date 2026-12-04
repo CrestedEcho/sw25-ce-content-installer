@@ -2,7 +2,7 @@
   "_id": "zMZj4VqxbZp06UXh",
   "name": "Heavy Flail",
   "type": "weapon",
-  "img": "assets/sw25-content/items/flail.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/flail.webp",
   "folder": "e6waDOXbnggBwN05",
   "sort": 400,
   "system": {

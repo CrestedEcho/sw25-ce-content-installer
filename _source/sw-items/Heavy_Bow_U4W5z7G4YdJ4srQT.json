@@ -2,7 +2,7 @@
   "_id": "U4W5z7G4YdJ4srQT",
   "name": "Heavy Bow",
   "type": "weapon",
-  "img": "assets/sw25-content/items/bow.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bow.webp",
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 700,
   "system": {

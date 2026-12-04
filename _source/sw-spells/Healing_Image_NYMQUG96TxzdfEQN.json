@@ -48,7 +48,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Recovers the target with Power 0.</p><p>Heals Power 0 + Magic Power HP, also working on Undead, Constructs, and Magitech. The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Guaranteed 18 Success Value on Initiative check</p><p>Giant Eagle's Spirit grants keen senses: an Initiative result below 18 becomes 18, and a natural 2 is not an automatic failure. Lasts Special. The target may choose not to resist.</p>",
     "clickitem": "all",

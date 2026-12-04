@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Less visible in the natural environment</p><p>While in a natural environment (see CR I, p. 101), the caster blends into the terrain, becoming less visible.\n\nFor as long as the caster remains in a natural environment, all Accuracy checks and Spellcasting checks performed with or including the caster as a target will incur a penalty of -1 to the success value. This effect occurs even for Area: Line effects. If the caster is explicitly excluded from the target by [Magic Control], this effect will not occur.\n\nAdditionally, if the caster makes a Hide check in a natural environment, they gain a +4 bonus.</p>",
     "clickitem": "all",

@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Initiative Check -2</p><p>Cast just before the target rolls Initiative, giving it -2 to that Initiative. It can be cast multiple times on different targets. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

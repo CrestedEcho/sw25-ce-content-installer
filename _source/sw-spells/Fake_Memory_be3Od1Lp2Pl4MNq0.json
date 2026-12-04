@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Implant false memories</p><p>Implants chosen memories from the caster's own life into the target, who believes them as their own experiences. Lasts Permanent. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

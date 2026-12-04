@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Weapon imbued with Daemonic power, increasing damage and</p><p>The caster's weapons become Energy-type magic weapons dealing +2 physical damage and granting +2 Defense. One section of a multi-section caster can be chosen. Lasts 3 minutes (18 rounds). The target may choose not to resist.</p>",
     "clickitem": "all",

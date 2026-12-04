@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Shows the monetary value of goods</p><p>The caster can determine the monetary value of the target. The caster can determine its base price if the item has been published in rulebooks, supplements, or other sources.\n\nThe caster can obtain an approximate average value for items whose market price fluctuates significantly depending on factors such as time of year and availability.\n\nIf the target is a fake or has some other impediment to its value, and this is known by the caster, the caster can determine the fair price by subtracting (or adding) the impediment value.\n\nIf an object is damaged or has an extremely high added or scarcity value, this spell can only show its value as \"unknown.\"\n\nNote that this spell does not work on living creatures or characters.</p>",
     "clickitem": "all",

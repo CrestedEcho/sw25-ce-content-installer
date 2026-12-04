@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Monster Knowledge check +2 for Daemons</p><p>Caster gains insight from stars regarding the ecology and characteristics of Daemons.\n\nThis spell can be cast during Combat Preparation. The caster gains a +2 bonus to the Monster Knowledge check for Daemon monsters immediately following the check. If multiple Monster Knowledge checks for Daemons are required, this effect is applied to all of them.</p>",
     "clickitem": "all",

@@ -2,7 +2,7 @@
   "_id": "tXQGa0RLpuQfJnuX",
   "name": "Throwing Club",
   "type": "weapon",
-  "img": "assets/sw25-content/items/throwing-club.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/throwing-club.webp",
   "folder": "GtBoHEN5R1DmiVU8",
   "sort": 3300,
   "system": {

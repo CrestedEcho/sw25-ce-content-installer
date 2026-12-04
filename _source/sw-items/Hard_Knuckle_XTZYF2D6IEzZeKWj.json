@@ -2,7 +2,7 @@
   "_id": "XTZYF2D6IEzZeKWj",
   "name": "Hard Knuckle",
   "type": "weapon",
-  "img": "assets/sw25-content/items/hard-knuckle.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/hard-knuckle.webp",
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 500,
   "system": {

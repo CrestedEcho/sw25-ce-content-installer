@@ -36,7 +36,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Earth fairies grab the enemy's legs and pull them to the ground</p><p>Earth fairies drag the target prone regardless of sections or movement mode, unless it moves without touching the ground. A successful resistance check negates the effect.</p>",
     "clickitem": "all",

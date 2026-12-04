@@ -33,7 +33,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Can make Evasion checks with (Daemonologist Level + Agility</p><p>Grants daemonic agility: the caster's Evasion base becomes Daemonologist level + Agility modifier. Lasts 10 seconds (1 round). The target may choose not to resist.</p>",
     "clickitem": "all",

@@ -34,7 +34,7 @@
     }
   },
   "type": "spell",
-  "img": "assets/icons/spells/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/spells/_placeholder.webp",
   "system": {
     "description": "<p>Throws sticky substance that blocks movement</p><p>Only on prone targets: whenever the target tries to stand, it must beat the caster's Spellcasting with Fortitude or stay prone. Lasts 3 minutes (18 rounds). It cannot be resisted.</p>",
     "clickitem": "all",

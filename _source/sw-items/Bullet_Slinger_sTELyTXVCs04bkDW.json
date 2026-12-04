@@ -2,7 +2,7 @@
   "_id": "sTELyTXVCs04bkDW",
   "name": "Bullet Slinger",
   "type": "item",
-  "img": "assets/sw25-content/items/bullet-slinger.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/bullet-slinger.webp",
   "folder": "oqo5bF8Xyocmj1Ia",
   "sort": 300,
   "system": {

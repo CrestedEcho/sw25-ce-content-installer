@@ -2,7 +2,7 @@
   "_id": "EO1yEcV0pKa0OUva",
   "name": "Repair Tape III",
   "type": "consumable",
-  "img": "assets/sw25-content/items/repair-tape.webp",
+  "img": "modules/sw25-compendium/assets/sw25-content/items/repair-tape.webp",
   "folder": "jZgzwqaYuGgB6HlJ",
   "sort": 300,
   "system": {

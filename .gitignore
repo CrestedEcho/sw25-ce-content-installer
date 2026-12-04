@@ -1,3 +1,4 @@
 # built packs are generated from _source/
 packs/
 node_modules/
+module.zip

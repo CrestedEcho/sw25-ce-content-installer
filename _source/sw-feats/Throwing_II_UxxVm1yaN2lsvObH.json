@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>In addition to the effects of [Throwing I], all thrown weapon attacks that have &quot;Range: 1 (10m)&quot; (including the weapon Potion Ball) will now have a &quot;Range: 2 (20m).&quot;</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> [Throwing I], Adv. Level 5+ (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 201. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>In addition to the effects of [Throwing I], all thrown weapon attacks that have &quot;Range: 1 (10m)&quot; (including the weapon Potion Ball) will now have a &quot;Range: 2 (20m).&quot;</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> [Throwing I], Adv. Level 5+ (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 201. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>This combat feat can be declared using any Finale which has &quot;Resistance: Half.&quot; Once this declaration is made, the Finale is treated as &quot;Resistance: Can&#x27;t,&quot; but its Critical Threshold is changed to &quot;None.&quot;</p><p>Only a change in the type of resistance or immunities can negate the Finale&#x27;s effect.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> Bard Level 3+ (text only, not enforced)<br><strong>Use:</strong> Bard class<br><strong>Application:</strong> 1 Finale performance<br><strong>Risk:</strong> None</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 206. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>This combat feat can be declared using any Finale which has &quot;Resistance: Half.&quot; Once this declaration is made, the Finale is treated as &quot;Resistance: Can&#x27;t,&quot; but its Critical Threshold is changed to &quot;None.&quot;</p><p>Only a change in the type of resistance or immunities can negate the Finale&#x27;s effect.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> Bard Level 3+ (text only, not enforced)<br><strong>Use:</strong> Bard class<br><strong>Application:</strong> 1 Finale performance<br><strong>Risk:</strong> None</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 206. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

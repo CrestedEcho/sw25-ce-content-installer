@@ -6,7 +6,7 @@
   "folder": "kAMyFWSWddqv4EgO",
   "sort": 500,
   "system": {
-    "description": "<p><strong>Summary:</strong> Adds Extra Damage equal to wielder's Soulscars. Barbarous Rage, p. 69</p><p><strong>Price:</strong> 3,000/6,000/12,000/24,000<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Adds Extra Damage equal to wielder's Soulscars. Barbarous Rage, p. 69</p><p><strong>Price:</strong> 3,000/6,000/12,000/24,000<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

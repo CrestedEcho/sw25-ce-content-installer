@@ -4,7 +4,7 @@
   "type": "enhancearts",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The user of this Technique strengthens their immune system, driving off poisons and diseases.</p><p>When rolling a Fortitude or Willpower check for a Poison-type or Disease-type effect, the user gets a +4 bonus to that check.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 1 (text only, not enforced)<br><strong>Duration:</strong> 30 seconds (3 rounds)<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 183. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The user of this Technique strengthens their immune system, driving off poisons and diseases.</p><p>When rolling a Fortitude or Willpower check for a Poison-type or Disease-type effect, the user gets a +4 bonus to that check.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 1 (text only, not enforced)<br><strong>Duration:</strong> 30 seconds (3 rounds)<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 183. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

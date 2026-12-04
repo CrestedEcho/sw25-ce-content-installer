@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Makes it easier to spot traps (Details below)</p><p><strong>Price:</strong> 150<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> 3 meters pole<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>It is a white stick about 3m long. When held in both hands, this rod gives a +1 bonus to Spot Trap checks against traps set on the floor, ground, bushes, walls, ceiling, etc., in front of it. This bonus is cumulative with Protective Sandals.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Makes it easier to spot traps (Details below)</p><p><strong>Price:</strong> 150<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> 3 meters pole<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>It is a white stick about 3m long. When held in both hands, this rod gives a +1 bonus to Spot Trap checks against traps set on the floor, ground, bushes, walls, ceiling, etc., in front of it. This bonus is cumulative with Protective Sandals.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

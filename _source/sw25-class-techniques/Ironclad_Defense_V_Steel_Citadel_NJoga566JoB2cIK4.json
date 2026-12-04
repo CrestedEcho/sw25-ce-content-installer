@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Commands a strategy to effectively repel the enemy&#x27;s attack to the maximum extent possible.</p><p>The target&#x27;s Defense is increased by +7 for 10 seconds (1 round).</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 10 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 5<br><strong>Type:</strong> Defense<br><strong>Edge Cost:</strong> 5 Edge<br><strong>Edge Accumulation:</strong> None</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 39. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Commands a strategy to effectively repel the enemy&#x27;s attack to the maximum extent possible.</p><p>The target&#x27;s Defense is increased by +7 for 10 seconds (1 round).</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 10 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 5<br><strong>Type:</strong> Defense<br><strong>Edge Cost:</strong> 5 Edge<br><strong>Edge Accumulation:</strong> None</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 39. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

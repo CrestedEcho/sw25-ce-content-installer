@@ -6,7 +6,7 @@
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 1300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Breath attacks damage -2 (Details)</p><p><strong>Price:</strong> 10,000<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Long cloak<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>This is a replica of the cloak used by the famous Dragon Slayer, an ancient hero. It is available in a variety of colors and types.</p><p>The wearer receives -2 damage from attacks whose name ends with \"[… Breath]\" (e.g. [►Fire Breath], [►Energy Breath]).</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Breath attacks damage -2 (Details)</p><p><strong>Price:</strong> 10,000<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Long cloak<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>This is a replica of the cloak used by the famous Dragon Slayer, an ancient hero. It is available in a variety of colors and types.</p><p>The wearer receives -2 damage from attacks whose name ends with \"[… Breath]\" (e.g. [►Fire Breath], [►Energy Breath]).</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "DfHG4NQB6f02eCHS",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Requires Level 3 Grappler. Defense +2 (Details)</p><p><strong>Price:</strong> 20,000 + 80 reputation<br><strong>Class:</strong> Grappler<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> A black belt worn around the waist<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><p>The wearer of this belt gains +2 to Defense. This item does not stack with the Black Belt.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Requires Level 3 Grappler. Defense +2 (Details)</p><p><strong>Price:</strong> 20,000 + 80 reputation<br><strong>Class:</strong> Grappler<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> A black belt worn around the waist<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><p>The wearer of this belt gains +2 to Defense. This item does not stack with the Black Belt.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

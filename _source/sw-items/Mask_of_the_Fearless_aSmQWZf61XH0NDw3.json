@@ -6,7 +6,7 @@
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 1300,
   "system": {
-    "description": "<p><strong>Summary:</strong> When recovering from 0 HP or less to 1 or more, an additional 10 points of HP are recovered (Details).</p><p><strong>Price:</strong> 4,520<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Mask of the mythical beast with a prominent golden mane<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><p>Those equipped with this will recover an additional 10 points of HP as soon as their HP recovers from 0 or less to 1 or more. This also includes the case of recovery with the [Awaken] spell.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> When recovering from 0 HP or less to 1 or more, an additional 10 points of HP are recovered (Details).</p><p><strong>Price:</strong> 4,520<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Mask of the mythical beast with a prominent golden mane<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><p>Those equipped with this will recover an additional 10 points of HP as soon as their HP recovers from 0 or less to 1 or more. This also includes the case of recovery with the [Awaken] spell.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

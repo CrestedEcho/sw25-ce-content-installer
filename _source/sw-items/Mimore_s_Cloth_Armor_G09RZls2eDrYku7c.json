@@ -6,7 +6,7 @@
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 900,
   "system": {
-    "description": "<p><em>This armor is said to be a reproduction of the armor used by the famous martial arts master of the Magitech Civilization Period, known for their technique called \"Control,\" in which a person uses their hands to parry and dodge attacks.</em></p><p><strong>Summary:</strong> Grapplers may equip. Evasion check +2 when not holding anything in both hands (Details below)</p><p><strong>Price:</strong> 6,000<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>2</td><td>-</td><td>2</td></tr></table><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - B-Rank Nonmetallic Armor (private, book-derived)</small></p>",
+    "description": "<p><em>This armor is said to be a reproduction of the armor used by the famous martial arts master of the Magitech Civilization Period, known for their technique called \"Control,\" in which a person uses their hands to parry and dodge attacks.</em></p><p><strong>Summary:</strong> Grapplers may equip. Evasion check +2 when not holding anything in both hands (Details below)</p><p><strong>Price:</strong> 6,000<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>2</td><td>-</td><td>2</td></tr></table><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - B-Rank Nonmetallic Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "u2fE0TCVjSMlAzNR",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Various items used to strengthen the golems (Details here)</p><p><strong>Price:</strong> 100+<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Various items used to strengthen the golems (Details here)</p><p><strong>Price:</strong> 100+<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

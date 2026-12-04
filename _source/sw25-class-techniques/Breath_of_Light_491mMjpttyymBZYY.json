@@ -4,7 +4,7 @@
   "type": "barbarousskill",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Attacks a &quot;Target: 1 Character&quot; by spewing a mass of energy at &quot;Range/Area: 2 (30m) / Shot&quot;, causing &quot;Power 20 + Adventurer level + Vitality modifier&quot; points of Energy magic damage.</p><p>If Drake has learned the Combat Feat [Targeting], it will not cause a stray shot. This effect can only be used once per round, and cannot be used on consecutive turns.</p><p class=\"sw-facts\"><strong>Race:</strong> Drake<br><strong>Standard Value:</strong> Adventurer level + Vitality modifier<br><strong>Resistance:</strong> Fortitude / Half<br><strong>Rank:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 59. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Attacks a &quot;Target: 1 Character&quot; by spewing a mass of energy at &quot;Range/Area: 2 (30m) / Shot&quot;, causing &quot;Power 20 + Adventurer level + Vitality modifier&quot; points of Energy magic damage.</p><p>If Drake has learned the Combat Feat [Targeting], it will not cause a stray shot. This effect can only be used once per round, and cannot be used on consecutive turns.</p><p class=\"sw-facts\"><strong>Race:</strong> Drake<br><strong>Standard Value:</strong> Adventurer level + Vitality modifier<br><strong>Resistance:</strong> Fortitude / Half<br><strong>Rank:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 59. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

@@ -6,7 +6,7 @@
   "folder": "EsKbgpHZRaddEs3q",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> One week's worth of clothes.</p><p><strong>Price:</strong> 10+<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Clothing (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> One week's worth of clothes.</p><p><strong>Price:</strong> 10+<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Clothing</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

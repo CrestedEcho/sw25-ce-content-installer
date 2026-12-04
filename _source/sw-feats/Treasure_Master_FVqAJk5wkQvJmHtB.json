@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The master gains +1 to Loot Determination rolls. This effect accumulates with other Loot Determination-increasing effects.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Scout Level 12 (text only, not enforced)<br><strong>Use:</strong> -</p><p><small>Source: CR III p. 204. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The master gains +1 to Loot Determination rolls. This effect accumulates with other Loot Determination-increasing effects.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Scout Level 12 (text only, not enforced)<br><strong>Use:</strong> -</p><p><small>Source: CR III p. 204. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [
       {

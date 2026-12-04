@@ -6,7 +6,7 @@
   "folder": "wea7oqcN2656PFEw",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Ignores the increase of MP cost due to different continents and regions (Details below)</p><p><strong>Price:</strong> 13,800<br><strong>Class:</strong> Priest<br><strong>Equip:</strong> equip:Any<br><strong>Appearance:</strong> Large holy symbol<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 11</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p>When Divine Magic is cast using this holy symbol, it ignores the increase of MP cost due to different continents and regions (see CR II, p. 93).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Ignores the increase of MP cost due to different continents and regions (Details below)</p><p><strong>Price:</strong> 13,800<br><strong>Class:</strong> Priest<br><strong>Equip:</strong> equip:Any<br><strong>Appearance:</strong> Large holy symbol<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 11</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p>When Divine Magic is cast using this holy symbol, it ignores the increase of MP cost due to different continents and regions (see CR II, p. 93).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

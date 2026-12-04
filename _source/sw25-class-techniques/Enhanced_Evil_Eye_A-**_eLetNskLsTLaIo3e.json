@@ -4,7 +4,7 @@
   "type": "infusion",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Master can choose from any [**Evil Eye] that they have learned. The chosen Evil Eye will be usable with the effect of A rank.</p><p>This Infusion can be learned multiple times but is limited to different Evil Eye names.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 1 (text only)<br><strong>Group:</strong> Basilisks<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> Evil Eye<br><strong>Human Form:</strong> Yes</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 59. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Master can choose from any [**Evil Eye] that they have learned. The chosen Evil Eye will be usable with the effect of A rank.</p><p>This Infusion can be learned multiple times but is limited to different Evil Eye names.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 1 (text only)<br><strong>Group:</strong> Basilisks<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> Evil Eye<br><strong>Human Form:</strong> Yes</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 59. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

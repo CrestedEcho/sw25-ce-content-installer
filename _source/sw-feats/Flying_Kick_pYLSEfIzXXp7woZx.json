@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The master may attack a target with a Kick only after performing a Normal Move and moving at least 1 area (Simplified Combat) or 10 meters (Standard Combat). This attack does not activate [Chain Attack]. The master may then perform a normal Major Action.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Grappler Level 9+ (text only, not enforced)<br><strong>Use:</strong> Grappler class</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 201. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The master may attack a target with a Kick only after performing a Normal Move and moving at least 1 area (Simplified Combat) or 10 meters (Standard Combat). This attack does not activate [Chain Attack]. The master may then perform a normal Major Action.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Grappler Level 9+ (text only, not enforced)<br><strong>Use:</strong> Grappler class</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 201. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

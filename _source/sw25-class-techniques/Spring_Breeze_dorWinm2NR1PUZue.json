@@ -4,7 +4,7 @@
   "type": "magicalsong",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Deals Power 10 + Bardic Power magic damage to 1 target character.</p><p>Damage/recovery: use the Power button (Power 10, crit 10, + Bardic Power) or <code>/rp k10@10</code> plus Bardic Power.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 1 (text only)<br><strong>Kind:</strong> Finale<br><strong>Resistance:</strong> Half<br><strong>Type:</strong> Wind<br><strong>Rhythm Cost:</strong> ⮭2<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR II p. 196. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Deals Power 10 + Bardic Power magic damage to 1 target character.</p><p>Damage/recovery: use the Power button (Power 10, crit 10, + Bardic Power) or <code>/rp k10@10</code> plus Bardic Power.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 1 (text only)<br><strong>Kind:</strong> Finale<br><strong>Resistance:</strong> Half<br><strong>Type:</strong> Wind<br><strong>Rhythm Cost:</strong> ⮭2<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR II p. 196. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

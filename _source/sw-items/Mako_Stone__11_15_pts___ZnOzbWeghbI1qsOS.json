@@ -6,7 +6,7 @@
   "folder": "oqo5bF8Xyocmj1Ia",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Can substitute MP cost</p><p><strong>Price:</strong> 300 per point<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Can substitute MP cost</p><p><strong>Price:</strong> 300 per point<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

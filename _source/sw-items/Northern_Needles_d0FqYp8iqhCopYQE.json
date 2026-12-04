@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Summary:</strong> The needle in the box always points north (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A set of red-tipped needles and a small box<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 13<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A small wooden box and a set of small magic needles. When a needle is placed in the box, the red tip will always point north, no matter where you are.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> The needle in the box always points north (Details below)</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> A set of red-tipped needles and a small box<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 13<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>A small wooden box and a set of small magic needles. When a needle is placed in the box, the red tip will always point north, no matter where you are.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

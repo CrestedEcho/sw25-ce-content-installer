@@ -4,7 +4,7 @@
   "type": "ridingtrick",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The jockey manipulates the mount so that the passenger can ride comfortably.</p><p>The jockey&#x27;s passenger can use both hands, and the penalty for an Action Check is reduced to -1. This stunt affects the passenger even if the jockey is not riding.</p><p class=\"sw-facts\"><strong>Class:</strong> Rider 1 (text only)<br><strong>Prerequisite:</strong> None<br><strong>Compatible mounts:</strong> Animals, Mythical Beasts, Magitech<br><strong>Applicable part:</strong> None<br><strong>Timing:</strong> ◯ always on / ► Major Action / ⏩ Minor Action (CR III p. 180)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 183. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The jockey manipulates the mount so that the passenger can ride comfortably.</p><p>The jockey&#x27;s passenger can use both hands, and the penalty for an Action Check is reduced to -1. This stunt affects the passenger even if the jockey is not riding.</p><p class=\"sw-facts\"><strong>Class:</strong> Rider 1 (text only)<br><strong>Prerequisite:</strong> None<br><strong>Compatible mounts:</strong> Animals, Mythical Beasts, Magitech<br><strong>Applicable part:</strong> None<br><strong>Timing:</strong> ◯ always on / ► Major Action / ⏩ Minor Action (CR III p. 180)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 183. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

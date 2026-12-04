@@ -6,7 +6,7 @@
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Price:</strong> 100/400/2,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>◯Aimed Attack</p><p>When attacking, the Golem can gain a +2 bonus to Accuracy but receives a -4 penalty to damage dealt when doing so.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 100/400/2,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>◯Aimed Attack</p><p>When attacking, the Golem can gain a +2 bonus to Accuracy but receives a -4 penalty to damage dealt when doing so.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

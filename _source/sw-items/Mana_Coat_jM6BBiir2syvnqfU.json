@@ -6,7 +6,7 @@
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 1300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Defense is the Intelligence modifier of the wearer. Upper limit 6 (Details below)</p><p><strong>Price:</strong> 28,000<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor<br><strong>Appearance:</strong> Coat made of light fabric<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1</td><td>-</td><td>0</td></tr></table><p>This coat's Defense is equal to the wielder's Intelligence Modifier. The maximum value for Mana Coat is 6, and for Mana Coat+ is 8.</p><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - B-Rank Nonmetallic Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Defense is the Intelligence modifier of the wearer. Upper limit 6 (Details below)</p><p><strong>Price:</strong> 28,000<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor<br><strong>Appearance:</strong> Coat made of light fabric<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1</td><td>-</td><td>0</td></tr></table><p>This coat's Defense is equal to the wielder's Intelligence Modifier. The maximum value for Mana Coat is 6, and for Mana Coat+ is 8.</p><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - B-Rank Nonmetallic Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

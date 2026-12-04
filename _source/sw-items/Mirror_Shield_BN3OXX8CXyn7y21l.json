@@ -6,7 +6,7 @@
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Can be used as a mirror (Details below)</p><p><strong>Price:</strong> 870<br><strong>Rank:</strong> A<br><strong>Equip:</strong> shield<br><strong>Appearance:</strong> Small circular shield with polished surface<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>5</td><td>+1</td><td>0</td></tr></table><p>The surface of this shield is polished enough to be used as a mirror. If a character equips or holds this shield, they are considered to be holding a mirror in their hand during combat.</p><p><small>Source: SW2.5 wiki shields/shields - A-Rank Shields (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Can be used as a mirror (Details below)</p><p><strong>Price:</strong> 870<br><strong>Rank:</strong> A<br><strong>Equip:</strong> shield<br><strong>Appearance:</strong> Small circular shield with polished surface<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>5</td><td>+1</td><td>0</td></tr></table><p>The surface of this shield is polished enough to be used as a mirror. If a character equips or holds this shield, they are considered to be holding a mirror in their hand during combat.</p><p><small>Source: SW2.5 wiki shields/shields - A-Rank Shields</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

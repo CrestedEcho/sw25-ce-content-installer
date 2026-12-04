@@ -4,7 +4,7 @@
   "type": "infusion",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Master will be able to sense the signs of a battle and prepare for it.</p><p>They will be able to perform an Initiative check with the &quot;Heritor class level + Agility modifier&quot; as the Standard Value.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 1 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> Main Section<br><strong>Human Form:</strong> Yes</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 58. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Master will be able to sense the signs of a battle and prepare for it.</p><p>They will be able to perform an Initiative check with the &quot;Heritor class level + Agility modifier&quot; as the Standard Value.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 1 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> Main Section<br><strong>Human Form:</strong> Yes</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 58. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

@@ -4,7 +4,7 @@
   "type": "barbarousskill",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Choose something disadvantageous in the logic of the Daemon and apply it to the target.</p><p>All characters within &quot;1 area (Radius 6m)/20&quot; under &quot;Range/Area: 2(30m)/Target&quot; will gain a weak point (see CR I, p. 390, ML, p. 67) of &quot;+3 poison, disease, and curse type damage&quot; for 10 seconds (1 round).</p><p>This effect can only be used once per round. Also, using it will consume 4 MP.</p><p class=\"sw-facts\"><strong>Race:</strong> Diablo<br><strong>Standard Value:</strong> -<br><strong>Resistance:</strong> - / Can&#x27;t<br><strong>Rank:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 62. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Choose something disadvantageous in the logic of the Daemon and apply it to the target.</p><p>All characters within &quot;1 area (Radius 6m)/20&quot; under &quot;Range/Area: 2(30m)/Target&quot; will gain a weak point (see CR I, p. 390, ML, p. 67) of &quot;+3 poison, disease, and curse type damage&quot; for 10 seconds (1 round).</p><p>This effect can only be used once per round. Also, using it will consume 4 MP.</p><p class=\"sw-facts\"><strong>Race:</strong> Diablo<br><strong>Standard Value:</strong> -<br><strong>Resistance:</strong> - / Can&#x27;t<br><strong>Rank:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 62. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

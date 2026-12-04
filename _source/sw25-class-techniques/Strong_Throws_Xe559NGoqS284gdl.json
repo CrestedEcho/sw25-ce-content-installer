@@ -4,7 +4,7 @@
   "type": "essenceweave",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The physical damage caused by Dark Hunter&#x27;s thrown attack is increased by +1. If the attack target is a character classified as &quot;Daemon&quot; or &quot;Undead,&quot; it is further increased by +1 point (total +2 points).</p><p>When the user&#x27;s Dark Hunter class level reaches 5, the damage increase becomes +2 (+3 for Daemon and Undead).</p><p>When the user&#x27;s Dark Hunter class level reaches 10, the damage increase becomes +3 (+4 for Daemon and Undead).</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 1 (text only)<br><strong>Cost:</strong> -<br><strong>Prerequisite:</strong> None</p><p><small>Source: Abyss Breaker p. 31. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The physical damage caused by Dark Hunter&#x27;s thrown attack is increased by +1. If the attack target is a character classified as &quot;Daemon&quot; or &quot;Undead,&quot; it is further increased by +1 point (total +2 points).</p><p>When the user&#x27;s Dark Hunter class level reaches 5, the damage increase becomes +2 (+3 for Daemon and Undead).</p><p>When the user&#x27;s Dark Hunter class level reaches 10, the damage increase becomes +3 (+4 for Daemon and Undead).</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 1 (text only)<br><strong>Cost:</strong> -<br><strong>Prerequisite:</strong> None</p><p><small>Source: Abyss Breaker p. 31. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

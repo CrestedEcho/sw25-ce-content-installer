@@ -6,7 +6,7 @@
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 1400,
   "system": {
-    "description": "<p><strong>Price:</strong> 250/1,000/5,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>The Golem loses its Weak Point (it becomes \"None\"). If there is a [… Vulnerability] unique skill, remove it as well. The item must be used on all sections if a Golem has multiple sections.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 250/1,000/5,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>The Golem loses its Weak Point (it becomes \"None\"). If there is a [… Vulnerability] unique skill, remove it as well. The item must be used on all sections if a Golem has multiple sections.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

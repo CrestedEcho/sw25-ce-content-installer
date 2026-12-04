@@ -6,7 +6,7 @@
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Vitality modifier added to [Recovery] Technique (Details)</p><p><strong>Price:</strong> 6,000<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> Vividly colored cloth belt<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>When the wearer uses Technique [Recovery], they can add their Vitality modifier to it.</p><p>This item is considered to be one of Smaltier's Accessories.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Vitality modifier added to [Recovery] Technique (Details)</p><p><strong>Price:</strong> 6,000<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> Vividly colored cloth belt<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>When the wearer uses Technique [Recovery], they can add their Vitality modifier to it.</p><p>This item is considered to be one of Smaltier's Accessories.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "iSaS50KQzekEz4Id",
   "sort": 700,
   "system": {
-    "description": "<p><strong>Summary:</strong> Restores MP. ※Can be sprinkled. (Details below)</p><p><strong>Price:</strong> 600<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Perfume in a small bottle<br><strong>Item class:</strong> Potion<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>Sprinkling this perfume on \"Target: 1 Character\" (or yourself) instantly restores the target's MP by the user's Ranger level + Intelligence modifier. It is not a drink potion, but all of the other potion-like processes apply.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Potions (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Restores MP. ※Can be sprinkled. (Details below)</p><p><strong>Price:</strong> 600<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Perfume in a small bottle<br><strong>Item class:</strong> Potion<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>Sprinkling this perfume on \"Target: 1 Character\" (or yourself) instantly restores the target's MP by the user's Ranger level + Intelligence modifier. It is not a drink potion, but all of the other potion-like processes apply.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Potions</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

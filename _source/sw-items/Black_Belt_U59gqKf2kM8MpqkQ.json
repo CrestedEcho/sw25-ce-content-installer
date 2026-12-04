@@ -6,7 +6,7 @@
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 Defense (Details)</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> Black leather belt<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><p>It is said this belt is made from tanning a special leather.</p><p>The wearer of this belt has +1 Defense. This item does not stack with the True Black Belt.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 Defense (Details)</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> Black leather belt<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><p>It is said this belt is made from tanning a special leather.</p><p>The wearer of this belt has +1 Defense. This item does not stack with the True Black Belt.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

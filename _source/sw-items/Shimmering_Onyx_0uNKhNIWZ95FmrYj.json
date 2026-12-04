@@ -6,7 +6,7 @@
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 2100,
   "system": {
-    "description": "<p><strong>Price:</strong> -/600/3,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>◯Mana Coating</p><p>Any magic damage the section suffers is reduced by -3.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> -/600/3,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>◯Mana Coating</p><p>Any magic damage the section suffers is reduced by -3.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

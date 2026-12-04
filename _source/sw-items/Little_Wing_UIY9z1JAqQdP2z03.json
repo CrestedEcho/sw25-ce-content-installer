@@ -6,7 +6,7 @@
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 700,
   "system": {
-    "description": "<p><strong>Summary:</strong> Falling damage -20 pts (Details).</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Ornament of small white wings<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>Whenever the wearer falls a great distance, a gentle breeze buffers him and blunts the impact of his fall. All falling damage taken by the wearer is reduced by -20.</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Falling damage -20 pts (Details).</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Ornament of small white wings<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>Whenever the wearer falls a great distance, a gentle breeze buffers him and blunts the impact of his fall. All falling damage taken by the wearer is reduced by -20.</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

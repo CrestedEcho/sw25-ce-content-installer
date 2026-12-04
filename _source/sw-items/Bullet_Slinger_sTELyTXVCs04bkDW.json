@@ -6,7 +6,7 @@
   "folder": "oqo5bF8Xyocmj1Ia",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Holds 12 bullets. ※1</p><p><strong>Price:</strong> 40<br><strong>Equip:</strong> equip:Feet, Other</p><table><tr><th>Stance</th></tr><tr><td>Feet, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Holds 12 bullets. ※1</p><p><strong>Price:</strong> 40<br><strong>Equip:</strong> equip:Feet, Other</p><table><tr><th>Stance</th></tr><tr><td>Feet, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

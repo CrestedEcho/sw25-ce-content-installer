@@ -6,7 +6,7 @@
   "folder": "bxRSjw1vb8zens7G",
   "sort": 600000,
   "system": {
-    "description": "<p><strong>Summary:</strong> Adds Intelligence modifier to an Accuracy check (Details below)</p><p><strong>Price:</strong> 160<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Arrow clothed in pale light<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10</p><table><tr><th>Weapon</th></tr><tr><td>Bow</td></tr></table><p>This is an arrow that can be shot with a Bow. If a character shoots this arrow, they can add their Intelligence modifier as a bonus modifier to Accuracy checks.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Adds Intelligence modifier to an Accuracy check (Details below)</p><p><strong>Price:</strong> 160<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Arrow clothed in pale light<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 10</p><table><tr><th>Weapon</th></tr><tr><td>Bow</td></tr></table><p>This is an arrow that can be shot with a Bow. If a character shoots this arrow, they can add their Intelligence modifier as a bonus modifier to Accuracy checks.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

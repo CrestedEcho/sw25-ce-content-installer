@@ -6,7 +6,7 @@
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 to Insight and Search checks (Details).</p><p><strong>Price:</strong> 4,000<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Gold-framed glasses<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><p>The wearer of these glasses receives a +1 bonus to both their Insight and Search checks.</p><p>Also allows the user to read any text written with Mystic Ink.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 to Insight and Search checks (Details).</p><p><strong>Price:</strong> 4,000<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Gold-framed glasses<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><p>The wearer of these glasses receives a +1 bonus to both their Insight and Search checks.</p><p>Also allows the user to read any text written with Mystic Ink.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

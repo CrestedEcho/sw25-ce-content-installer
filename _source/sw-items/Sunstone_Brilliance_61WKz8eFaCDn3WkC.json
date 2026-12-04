@@ -6,7 +6,7 @@
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 2500,
   "system": {
-    "description": "<p><strong>Price:</strong> -/1,200/6,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>►Sunstone Brilliance</p><p>The Golem takes a large stance in preparation for the next attack. The next round's attack always hits and cannot be evaded. Damage will be increased (the increase is different for each Golem).</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> -/1,200/6,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>►Sunstone Brilliance</p><p>The Golem takes a large stance in preparation for the next attack. The next round's attack always hits and cannot be evaded. Damage will be increased (the increase is different for each Golem).</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

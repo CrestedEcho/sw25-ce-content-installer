@@ -6,7 +6,7 @@
   "folder": "AX7Zfbq78jLyaIYK",
   "sort": 200000,
   "system": {
-    "description": "<p><strong>Summary:</strong> 5G for 1 Bullet.</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> 5G for 1 Bullet.</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 12,

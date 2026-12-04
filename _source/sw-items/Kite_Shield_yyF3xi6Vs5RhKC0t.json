@@ -6,7 +6,7 @@
   "folder": "O8dtbcVcau6h092F",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Price:</strong> 500<br><strong>Rank:</strong> B<br><strong>Equip:</strong> shield</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>13</td><td>+1</td><td>1</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - B-Rank Shields (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 500<br><strong>Rank:</strong> B<br><strong>Equip:</strong> shield</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>13</td><td>+1</td><td>1</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - B-Rank Shields</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

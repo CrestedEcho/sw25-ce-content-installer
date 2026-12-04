@@ -6,7 +6,7 @@
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 1400,
   "system": {
-    "description": "<p><strong>Price:</strong> 800<br><strong>Rank:</strong> B<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type (inferred):</strong> magic - guns deal magic damage through their bullets (Blunt/Slashing Bullets change this)</p><table><tr><th>Stance</th><th>Min STR</th><th>Max Magazine</th><th>Accuracy</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>5</td><td>3</td><td>-</td><td>⑩</td><td>-</td><td>2(30m)</td></tr></table><p><small>Source: SW2.5 wiki weapons/guns - B-Rank Guns (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 800<br><strong>Rank:</strong> B<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type (inferred):</strong> magic - guns deal magic damage through their bullets (Blunt/Slashing Bullets change this)</p><table><tr><th>Stance</th><th>Min STR</th><th>Max Magazine</th><th>Accuracy</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>5</td><td>3</td><td>-</td><td>⑩</td><td>-</td><td>2(30m)</td></tr></table><p><small>Source: SW2.5 wiki weapons/guns - B-Rank Guns</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

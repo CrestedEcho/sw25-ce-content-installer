@@ -6,7 +6,7 @@
   "folder": "T0HGFSPsG8jErDEb",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Price:</strong> 47,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> shield<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>15</td><td>+1</td><td>5</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - SS-Rank Shields (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 47,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> shield<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>15</td><td>+1</td><td>5</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - SS-Rank Shields</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

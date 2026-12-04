@@ -6,7 +6,7 @@
   "folder": "b6qht3c6aV8H1nw3",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Can be used as a weapon, data below</p><p><strong>Price:</strong> 3,300<br><strong>Rank:</strong> A<br><strong>Equip:</strong> shield</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>2H</td><td>30</td><td>+1</td><td>3/3</td></tr></table><table><tr><th>stats</th><th>altModes</th><th>notes</th><th>line</th></tr><tr><td>{'Stance': '2H', 'Min STR': '30', 'Acc.': '-', 'Power': '40', 'Crit': '⑫', \"Add'l Dmg\": '-', 'powerTable': ['4', '5', '6', '7', '9', '10', '11', '11', '12', '13']}</td><td>[]</td><td></td><td>54</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - A-Rank Shields (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Can be used as a weapon, data below</p><p><strong>Price:</strong> 3,300<br><strong>Rank:</strong> A<br><strong>Equip:</strong> shield</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>2H</td><td>30</td><td>+1</td><td>3/3</td></tr></table><table><tr><th>stats</th><th>altModes</th><th>notes</th><th>line</th></tr><tr><td>{'Stance': '2H', 'Min STR': '30', 'Acc.': '-', 'Power': '40', 'Crit': '⑫', \"Add'l Dmg\": '-', 'powerTable': ['4', '5', '6', '7', '9', '10', '11', '11', '12', '13']}</td><td>[]</td><td></td><td>54</td></tr></table><p><small>Source: SW2.5 wiki shields/shields - A-Rank Shields</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

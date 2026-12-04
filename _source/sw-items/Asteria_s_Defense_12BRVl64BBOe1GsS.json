@@ -6,7 +6,7 @@
   "folder": "O8dtbcVcau6h092F",
   "sort": 900,
   "system": {
-    "description": "<p><em>A graceful circular shield blessed by the Goddess Asteria.</em></p><p><strong>Summary:</strong> Earth, Water/Ice, Fire, Wind damage -3 (Details below)</p><p><strong>Price:</strong> 40,000<br><strong>Rank:</strong> B<br><strong>Equip:</strong> shield<br><strong>Appearance:</strong> Small disk-shaped shield<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 19<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>6</td><td>-</td><td>2</td></tr></table><p>While equipped, the user receives -3 applied damage from Fire-, Water/Ice-, Wind- and Earth-type sources, whether physical or magical.</p><p><small>Source: SW2.5 wiki shields/shields - B-Rank Shields (private, book-derived)</small></p>",
+    "description": "<p><em>A graceful circular shield blessed by the Goddess Asteria.</em></p><p><strong>Summary:</strong> Earth, Water/Ice, Fire, Wind damage -3 (Details below)</p><p><strong>Price:</strong> 40,000<br><strong>Rank:</strong> B<br><strong>Equip:</strong> shield<br><strong>Appearance:</strong> Small disk-shaped shield<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 19<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>1H</td><td>6</td><td>-</td><td>2</td></tr></table><p>While equipped, the user receives -3 applied damage from Fire-, Water/Ice-, Wind- and Earth-type sources, whether physical or magical.</p><p><small>Source: SW2.5 wiki shields/shields - B-Rank Shields</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "l68sfq74d2SQQ9Pw",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Hide checks +2 (Details)</p><p><strong>Price:</strong> 5,000<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Shoes sewed from magical cloth<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><p>These shoes are constructed from a special material that creates no sound.</p><p>Anyone wearing these shoes receives a +2 bonus to Hide checks.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Hide checks +2 (Details)</p><p><strong>Price:</strong> 5,000<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Shoes sewed from magical cloth<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><p>These shoes are constructed from a special material that creates no sound.</p><p>Anyone wearing these shoes receives a +2 bonus to Hide checks.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

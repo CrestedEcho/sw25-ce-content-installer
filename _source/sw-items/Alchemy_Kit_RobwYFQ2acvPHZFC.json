@@ -6,7 +6,7 @@
   "folder": "txMZhq0qm9aMIKbK",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Allows use of Evocations</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Alchemist<br><strong>Equip:</strong> equip:R Hand, L Hand, Waist, Other</p><table><tr><th>Stance</th></tr><tr><td>R Hand, L Hand, Waist, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Allows use of Evocations</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Alchemist<br><strong>Equip:</strong> equip:R Hand, L Hand, Waist, Other</p><table><tr><th>Stance</th></tr><tr><td>R Hand, L Hand, Waist, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

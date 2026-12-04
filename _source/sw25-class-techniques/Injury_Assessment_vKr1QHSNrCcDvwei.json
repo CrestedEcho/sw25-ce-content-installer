@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Accurately assesses injuries to allies and provides accurate treatment instructions.</p><p>If the targets recover at least 1 point of HP for the next 10 seconds (1 round), they recover an additional 5 points of HP.</p><p>The Tactician using this Stratagem may choose to use a Rank 3 Stratagem of any type in the next round.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 10 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 2<br><strong>Type:</strong> Inspirational<br><strong>Edge Cost:</strong> 1 Edge<br><strong>Edge Accumulation:</strong> None</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 39. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Accurately assesses injuries to allies and provides accurate treatment instructions.</p><p>If the targets recover at least 1 point of HP for the next 10 seconds (1 round), they recover an additional 5 points of HP.</p><p>The Tactician using this Stratagem may choose to use a Rank 3 Stratagem of any type in the next round.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 10 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 2<br><strong>Type:</strong> Inspirational<br><strong>Edge Cost:</strong> 1 Edge<br><strong>Edge Accumulation:</strong> None</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 39. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

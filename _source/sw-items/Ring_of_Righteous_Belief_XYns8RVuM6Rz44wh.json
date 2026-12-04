@@ -6,7 +6,7 @@
   "folder": "aA6GHY0vU3O48VsT",
   "sort": 2900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Willpower +2 (Details)</p><p><strong>Price:</strong> 30,000<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Appearance:</strong> Silver ring/thin silver ring<br><strong>Item class:</strong> Accessory: Hand<br><strong>Era:</strong> Magitech Civilization, Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>Wearing this item gives a bonus to Willpower. The modifier is +1 for Ring Of The Mind and +2 for Ring of Righteous Belief. The effects of wearing both of these items at the same time are not cumulative, and only the effect of the Ring of Righteous Belief will be in effect.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Willpower +2 (Details)</p><p><strong>Price:</strong> 30,000<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Appearance:</strong> Silver ring/thin silver ring<br><strong>Item class:</strong> Accessory: Hand<br><strong>Era:</strong> Magitech Civilization, Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>Wearing this item gives a bonus to Willpower. The modifier is +1 for Ring Of The Mind and +2 for Ring of Righteous Belief. The effects of wearing both of these items at the same time are not cumulative, and only the effect of the Ring of Righteous Belief will be in effect.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

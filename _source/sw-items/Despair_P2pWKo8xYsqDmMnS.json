@@ -6,7 +6,7 @@
   "folder": "PHwb1UfY0RiIcz9W",
   "sort": 1100,
   "system": {
-    "description": "<p><strong>Price:</strong> 6,260<br><strong>Rank:</strong> S<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>19</td><td>-</td><td>44</td><td>⑩</td><td>+3</td><td>2(50m)</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>4</td><td>6</td><td>7</td><td>8</td><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr></table><p><small>Source: SW2.5 wiki weapons/crossbows - S-Rank Crossbows (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 6,260<br><strong>Rank:</strong> S<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>19</td><td>-</td><td>44</td><td>⑩</td><td>+3</td><td>2(50m)</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>4</td><td>6</td><td>7</td><td>8</td><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr></table><p><small>Source: SW2.5 wiki weapons/crossbows - S-Rank Crossbows</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

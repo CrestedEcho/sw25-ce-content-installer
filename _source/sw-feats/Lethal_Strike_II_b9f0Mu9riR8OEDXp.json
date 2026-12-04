@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Same as [Lethal Strike I], but with a reduced penalty modifier of -1 to the Evasion check risk.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> [Lethal Strike I], Adv. Level 7+ (text only, not enforced)<br><strong>Use:</strong> -<br><strong>Application:</strong> 1 melee attack<br><strong>Risk:</strong> Evasion check -1</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 208. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Same as [Lethal Strike I], but with a reduced penalty modifier of -1 to the Evasion check risk.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> [Lethal Strike I], Adv. Level 7+ (text only, not enforced)<br><strong>Use:</strong> -<br><strong>Application:</strong> 1 melee attack<br><strong>Risk:</strong> Evasion check -1</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 208. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

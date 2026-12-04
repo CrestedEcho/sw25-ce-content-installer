@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The master can use up to two mako stones simultaneously to cast a spell using their combined MP values. The number of MP consumed from either stone can be allocated freely, and it is possible to use a combination of both stones and one&#x27;s own MP.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Adv. Level 9+ (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 203. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The master can use up to two mako stones simultaneously to cast a spell using their combined MP values. The number of MP consumed from either stone can be allocated freely, and it is possible to use a combination of both stones and one&#x27;s own MP.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Adv. Level 9+ (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 203. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

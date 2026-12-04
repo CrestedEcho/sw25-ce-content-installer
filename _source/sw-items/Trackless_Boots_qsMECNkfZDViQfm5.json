@@ -6,7 +6,7 @@
   "folder": "l68sfq74d2SQQ9Pw",
   "sort": 900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Leave no footprints (Details)</p><p><strong>Price:</strong> 2,800<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Thin cloth shoes that fit the foot<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>The wearer of this item does not leave any footprints after walking or running. This effect is always present, and the wearer cannot intentionally leave footprints on the ground.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Leave no footprints (Details)</p><p><strong>Price:</strong> 2,800<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Thin cloth shoes that fit the foot<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>The wearer of this item does not leave any footprints after walking or running. This effect is always present, and the wearer cannot intentionally leave footprints on the ground.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

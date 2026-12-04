@@ -6,7 +6,7 @@
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.</p><p><strong>Price:</strong> 200 + 20 reputation<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.</p><p><strong>Price:</strong> 200 + 20 reputation<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

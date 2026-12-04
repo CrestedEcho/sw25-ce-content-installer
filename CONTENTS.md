@@ -1,6 +1,6 @@
 # Module contents
 
-`sw25-compendium` version **0.3.1** — Sword World 2.5 Compendium
+`sw25-compendium` version **0.3.2** — Sword World 2.5 Compendium
 Foundry 14+, requires system `sw25-ce`.
 
 **11 packs · 4097 entries · 586 in-pack folders**

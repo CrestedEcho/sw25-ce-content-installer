@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>When using an Evocation with a Major Action, the master may use two different Evocations once with each Major Action. An Evocation check is performed for each Evocation, and the target is defined separately for each Evocation.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Alchemist Level 5+ (text only, not enforced)<br><strong>Use:</strong> Alchemist class</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 201. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>When using an Evocation with a Major Action, the master may use two different Evocations once with each Major Action. An Evocation check is performed for each Evocation, and the target is defined separately for each Evocation.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Alchemist Level 5+ (text only, not enforced)<br><strong>Use:</strong> Alchemist class</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 201. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

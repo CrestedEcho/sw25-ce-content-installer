@@ -6,7 +6,7 @@
   "folder": "fckxugRNSus2y8Ss",
   "sort": 200000,
   "system": {
-    "description": "<p><strong>Summary:</strong> Used to cast Magitech</p><p><strong>Price:</strong> 500<br><strong>Class:</strong> Artificer<br><strong>Equip:</strong> equip:Back, Waist, Other<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>Back, Waist, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Used to cast Magitech</p><p><strong>Price:</strong> 500<br><strong>Class:</strong> Artificer<br><strong>Equip:</strong> equip:Back, Waist, Other<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>Back, Waist, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

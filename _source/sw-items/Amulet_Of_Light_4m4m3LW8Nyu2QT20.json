@@ -6,7 +6,7 @@
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 1000,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 Fortitude, Willpower, and Evasion vs. Undead attacks (Details).</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> Low-hanging necklace with white jewels<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>When attacked by Undead monsters, the wearer receives a +1 bonus to Evasion, Fortitude, and Willpower.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 Fortitude, Willpower, and Evasion vs. Undead attacks (Details).</p><p><strong>Price:</strong> 3,000<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> Low-hanging necklace with white jewels<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>When attacked by Undead monsters, the wearer receives a +1 bonus to Evasion, Fortitude, and Willpower.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

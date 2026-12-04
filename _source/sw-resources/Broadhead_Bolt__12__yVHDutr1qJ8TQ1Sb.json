@@ -6,7 +6,7 @@
   "folder": "oaYYvutWIUfjj7Fh",
   "sort": 200000,
   "system": {
-    "description": "<p><strong>Summary:</strong> Power +10, Critical Threshold +1. 10G for 1 Arrow (Details below)</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Wide and thick bolt<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p>This is a quarrel that can be shot with Crossbow. The arrowhead is a large one with two symmetrical or three triangular blades, which lacks power but deals large damage.</p><p>If the wielder shoots with this bolt, they add +10 to Power. On the other hand, the Critical Threshold will increase by +1 (less likely to crit).</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Power +10, Critical Threshold +1. 10G for 1 Arrow (Details below)</p><p><strong>Price:</strong> 100<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Wide and thick bolt<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p>This is a quarrel that can be shot with Crossbow. The arrowhead is a large one with two symmetrical or three triangular blades, which lacks power but deals large damage.</p><p>If the wielder shoots with this bolt, they add +10 to Power. On the other hand, the Critical Threshold will increase by +1 (less likely to crit).</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 12,

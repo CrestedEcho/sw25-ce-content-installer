@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Used for flag signals (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Two pairs of hand flags of two colors<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 6</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>In Alframe, signal flags are widely used in railroads. For existing railroad signals, characters can find their meanings with an Insight check of Target Number 12. Flags are sometimes used for secret communication among friends.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Used for flag signals (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Two pairs of hand flags of two colors<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 6</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>In Alframe, signal flags are widely used in railroads. For existing railroad signals, characters can find their meanings with an Insight check of Target Number 12. Flags are sometimes used for secret communication among friends.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

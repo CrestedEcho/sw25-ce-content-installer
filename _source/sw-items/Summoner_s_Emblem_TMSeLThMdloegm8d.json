@@ -6,7 +6,7 @@
   "folder": "OuFxnjkXMFRIhTyF",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Accessory which acts as an Imp Seal (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:Any<br><strong>Appearance:</strong> Small metal or wooden sculpture<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p>This small carving can be placed in any accessory slot and acts as an Imp Seal for Daemonologists.</p><p>The Summoner's Emblem does not infer any bonus or penalty.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Accessory which acts as an Imp Seal (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:Any<br><strong>Appearance:</strong> Small metal or wooden sculpture<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p>This small carving can be placed in any accessory slot and acts as an Imp Seal for Daemonologists.</p><p>The Summoner's Emblem does not infer any bonus or penalty.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

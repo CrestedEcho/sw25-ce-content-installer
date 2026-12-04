@@ -6,7 +6,7 @@
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 1100,
   "system": {
-    "description": "<p><em>Dontrecia was a powerful military state during the Magitech Civilization Period. This chain was the official equipment of its military.</em></p><p><strong>Summary:</strong> Defense +2 for each physical damage (Details below)</p><p><strong>Price:</strong> 12,700<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>20</td><td>-</td><td>6</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - B-Rank Metal Armor (private, book-derived)</small></p>",
+    "description": "<p><em>Dontrecia was a powerful military state during the Magitech Civilization Period. This chain was the official equipment of its military.</em></p><p><strong>Summary:</strong> Defense +2 for each physical damage (Details below)</p><p><strong>Price:</strong> 12,700<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>20</td><td>-</td><td>6</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - B-Rank Metal Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

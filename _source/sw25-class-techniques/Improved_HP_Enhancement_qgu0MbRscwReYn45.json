@@ -4,7 +4,7 @@
   "type": "ridingtrick",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Increase the Maximum HP of all sections of the mount by 5 points (total +10).</p><p class=\"sw-facts\"><strong>Class:</strong> Rider 5 (text only)<br><strong>Prerequisite:</strong> [HP Enhancement]<br><strong>Compatible mounts:</strong> Animals, Mythical Beasts<br><strong>Applicable part:</strong> All<br><strong>Timing:</strong> ◯ always on / ► Major Action / ⏩ Minor Action (CR III p. 180)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 187. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Increase the Maximum HP of all sections of the mount by 5 points (total +10).</p><p class=\"sw-facts\"><strong>Class:</strong> Rider 5 (text only)<br><strong>Prerequisite:</strong> [HP Enhancement]<br><strong>Compatible mounts:</strong> Animals, Mythical Beasts<br><strong>Applicable part:</strong> All<br><strong>Timing:</strong> ◯ always on / ► Major Action / ⏩ Minor Action (CR III p. 180)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 187. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

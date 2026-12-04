@@ -6,7 +6,7 @@
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 1400,
   "system": {
-    "description": "<p><strong>Summary:</strong> Gives bonus for all checks against poison and disease (Details)</p><p><strong>Price:</strong> 6,000<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Mask of the mythical beast with a prominent golden mane<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><p>The wearer of this mask gains knowledge and resistance against poison and disease. The wearer gains a +2 bonus for Fortitude, Willpower, Herbology, and Insight checks against Poison and Disease-type effects.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Gives bonus for all checks against poison and disease (Details)</p><p><strong>Price:</strong> 6,000<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Mask of the mythical beast with a prominent golden mane<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 8<br><strong>Magic item:</strong> yes</p><p>The wearer of this mask gains knowledge and resistance against poison and disease. The wearer gains a +2 bonus for Fortitude, Willpower, Herbology, and Insight checks against Poison and Disease-type effects.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

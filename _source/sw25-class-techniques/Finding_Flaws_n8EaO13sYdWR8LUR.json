@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Gives instructions to strike the enemy&#x27;s weak point more efficiently.</p><p>For 10 seconds (1 round), the targets gain a +1 to Extra Damage for detected weak points against enemies. The Tactician using this Stratagem may choose to use a Rank 2 Stratagem of any type in the next round.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 1 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 1<br><strong>Type:</strong> Inspirational<br><strong>Edge Cost:</strong> None<br><strong>Edge Accumulation:</strong> +1</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 36. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Gives instructions to strike the enemy&#x27;s weak point more efficiently.</p><p>For 10 seconds (1 round), the targets gain a +1 to Extra Damage for detected weak points against enemies. The Tactician using this Stratagem may choose to use a Rank 2 Stratagem of any type in the next round.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 1 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 1<br><strong>Type:</strong> Inspirational<br><strong>Edge Cost:</strong> None<br><strong>Edge Accumulation:</strong> +1</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 36. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

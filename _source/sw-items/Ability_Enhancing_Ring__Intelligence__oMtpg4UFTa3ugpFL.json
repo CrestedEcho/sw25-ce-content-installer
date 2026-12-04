@@ -6,7 +6,7 @@
   "folder": "aA6GHY0vU3O48VsT",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Intelligence +1; book name: Ring of Intelligence, blue gem; break after a roll: +13 to that roll instead</p><p><strong>Price:</strong> 500<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Magic item:</strong> yes</p><p>This ring raises Intelligence by +1.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Intelligence +1; book name: Ring of Intelligence, blue gem; break after a roll: +13 to that roll instead</p><p><strong>Price:</strong> 500<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Magic item:</strong> yes</p><p>This ring raises Intelligence by +1.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm</small></p>",
     "clickitem": "all",
     "rules": [
       {

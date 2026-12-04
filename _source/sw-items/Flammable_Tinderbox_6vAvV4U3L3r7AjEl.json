@@ -6,7 +6,7 @@
   "folder": "X2JiRiOUjWPbdgcO",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Ignites in 5 minutes.</p><p><strong>Price:</strong> 20 + 5 reputation<br><strong>Equip:</strong> equip:2H</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Lighting Equipment (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Ignites in 5 minutes.</p><p><strong>Price:</strong> 20 + 5 reputation<br><strong>Equip:</strong> equip:2H</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Lighting Equipment</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

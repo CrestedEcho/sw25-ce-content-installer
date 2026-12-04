@@ -6,7 +6,7 @@
   "folder": "kAMyFWSWddqv4EgO",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 (more) Accuracy and Extra Damage. Only for weapons with [magicicon.png] icon, Magic Weapon +1, or SS tier. Barbarous Rage, p. 69</p><p><strong>Price:</strong> 20,000/40,000/80,000/160,000<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 (more) Accuracy and Extra Damage. Only for weapons with [magicicon.png] icon, Magic Weapon +1, or SS tier. Barbarous Rage, p. 69</p><p><strong>Price:</strong> 20,000/40,000/80,000/160,000<br><strong>Equip:</strong> enhancement (applied to weapon)</p><p><small>Source: SW2.5 wiki weapons/weapon-and-armor-enhancements - Weapon Enhancement List</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

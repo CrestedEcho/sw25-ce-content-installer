@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2700,
   "system": {
-    "description": "<p><strong>Summary:</strong> Glows red when it senses the magic power contained in an object (Details below)</p><p><strong>Price:</strong> 4,000<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Twisted black horn<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>When this horn touches an object with any kind of magical power, its surface emits a red light.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Glows red when it senses the magic power contained in an object (Details below)</p><p><strong>Price:</strong> 4,000<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Twisted black horn<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>When this horn touches an object with any kind of magical power, its surface emits a red light.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

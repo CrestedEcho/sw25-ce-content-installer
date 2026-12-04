@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Same as [Infight I] (see CR I, p. 255), but the master not only gains a +2 bonus to Accuracy checks, but also gains +4 damage on a hit.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> [Infight I], Grappler Level 9+ (text only, not enforced)<br><strong>Use:</strong> Grappler class<br><strong>Application:</strong> 10 seconds (1 round)<br><strong>Risk:</strong> Evasion check -2</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 204. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Same as [Infight I] (see CR I, p. 255), but the master not only gains a +2 bonus to Accuracy checks, but also gains +4 damage on a hit.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> [Infight I], Grappler Level 9+ (text only, not enforced)<br><strong>Use:</strong> Grappler class<br><strong>Application:</strong> 10 seconds (1 round)<br><strong>Risk:</strong> Evasion check -2</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 204. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

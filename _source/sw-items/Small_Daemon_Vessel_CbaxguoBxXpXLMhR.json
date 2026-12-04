@@ -6,7 +6,7 @@
   "folder": "OuFxnjkXMFRIhTyF",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Imp Seal with Banish check +1 (Details below)</p><p><strong>Price:</strong> 500<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Container with lid or opening<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This is a small container such as a lamp or bottle. It must have a lid or opening. It must be used as a \"Stance: 1H\" item and must be held in the hand.</p><p>The Small Daemon Vessel gives a +1 bonus to a Daemonologist's Banish checks (see ML p. 34).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Imp Seal with Banish check +1 (Details below)</p><p><strong>Price:</strong> 500<br><strong>Class:</strong> Daemonologist<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Container with lid or opening<br><strong>Item class:</strong> Class-Specific Item<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This is a small container such as a lamp or bottle. It must have a lid or opening. It must be used as a \"Stance: 1H\" item and must be held in the hand.</p><p>The Small Daemon Vessel gives a +1 bonus to a Daemonologist's Banish checks (see ML p. 34).</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

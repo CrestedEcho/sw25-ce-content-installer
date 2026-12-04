@@ -4,7 +4,7 @@
   "type": "magicalsong",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>This is a clear melody that sharpens the mind of the listener. Those affected by this Spellsong gain a +1 bonus modifier to Spellcasting Checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 5 (text only)<br><strong>Kind:</strong> Spellsong<br><strong>Singing:</strong> Not Required<br><strong>Pet:</strong> Bird, Frog, Insect<br><strong>Effect Condition:</strong> None<br><strong>Resistance:</strong> Can&#x27;t<br><strong>Type:</strong> Psychic<br><strong>Base Rhythm:</strong> ⮭2<br><strong>Flourish Value:</strong> 18<br><strong>Extra Rhythm:</strong> ⮭1<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR II p. 193. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>This is a clear melody that sharpens the mind of the listener. Those affected by this Spellsong gain a +1 bonus modifier to Spellcasting Checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 5 (text only)<br><strong>Kind:</strong> Spellsong<br><strong>Singing:</strong> Not Required<br><strong>Pet:</strong> Bird, Frog, Insect<br><strong>Effect Condition:</strong> None<br><strong>Resistance:</strong> Can&#x27;t<br><strong>Type:</strong> Psychic<br><strong>Base Rhythm:</strong> ⮭2<br><strong>Flourish Value:</strong> 18<br><strong>Extra Rhythm:</strong> ⮭1<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR II p. 193. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

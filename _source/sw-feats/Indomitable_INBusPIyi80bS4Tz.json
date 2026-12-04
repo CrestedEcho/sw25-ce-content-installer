@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>If the master succeeds in making a Death Check, even if their HP is 0 or less, they will not be unconscious and can continue to perform actions; if they fail the Death Check, they die.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Ranger Level 7 (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 210. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>If the master succeeds in making a Death Check, even if their HP is 0 or less, they will not be unconscious and can continue to perform actions; if they fail the Death Check, they die.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Ranger Level 7 (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 210. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

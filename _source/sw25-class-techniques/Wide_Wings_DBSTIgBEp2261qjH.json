@@ -4,7 +4,7 @@
   "type": "enhancearts",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>An extensive set of eagle-like wings sprouts from the user&#x27;s back, allowing the user to fly. When flying, the user&#x27;s movement speed is 10 meters per round.</p><p>If the user can already fly, this technique increases the user&#x27;s movement speed by 20m. This extra movement speed can accumulate up to a 30m bonus.</p><p>This technique can be used once per round.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 5 (text only, not enforced)<br><strong>Duration:</strong> 3 minutes (18 rounds)<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 187. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>An extensive set of eagle-like wings sprouts from the user&#x27;s back, allowing the user to fly. When flying, the user&#x27;s movement speed is 10 meters per round.</p><p>If the user can already fly, this technique increases the user&#x27;s movement speed by 20m. This extra movement speed can accumulate up to a 30m bonus.</p><p>This technique can be used once per round.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 5 (text only, not enforced)<br><strong>Duration:</strong> 3 minutes (18 rounds)<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 187. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

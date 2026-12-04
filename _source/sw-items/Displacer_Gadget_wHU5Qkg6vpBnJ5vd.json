@@ -6,7 +6,7 @@
   "folder": "UARRUthk1HbYiLxL",
   "sort": 900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Get \"Accessory section: Other\" (Details).</p><p><strong>Price:</strong> 5,000<br><strong>Equip:</strong> accessory:any<br><strong>Appearance:</strong> Little green doll<br><strong>Item class:</strong> Accessory: Any<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>The wearer can equip an additional Accessory: Other. When this item is unequipped, any accessory equipped by the effect of this item also becomes unequipped and falls to the ground at the same time.</p><p><small>Source: SW2.5 wiki accessories/accessories-any - Accessories: Any (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Get \"Accessory section: Other\" (Details).</p><p><strong>Price:</strong> 5,000<br><strong>Equip:</strong> accessory:any<br><strong>Appearance:</strong> Little green doll<br><strong>Item class:</strong> Accessory: Any<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>The wearer can equip an additional Accessory: Other. When this item is unequipped, any accessory equipped by the effect of this item also becomes unequipped and falls to the ground at the same time.</p><p><small>Source: SW2.5 wiki accessories/accessories-any - Accessories: Any</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

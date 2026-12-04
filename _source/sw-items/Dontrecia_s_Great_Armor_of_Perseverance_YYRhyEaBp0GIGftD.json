@@ -6,7 +6,7 @@
   "folder": "Xk1jUrJSo8E6q0dU",
   "sort": 1100,
   "system": {
-    "description": "<p><em>Official equipment of Dontrecia, a military state in the Magitech Civilization Period, which was issued to the commanders and to soldiers who were recognized for their abilities.</em></p><p><strong>Summary:</strong> Defense +2 for each physical damage (Details below)</p><p><strong>Price:</strong> 26,400<br><strong>Rank:</strong> A<br><strong>Equip:</strong> armor<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>21</td><td>-</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - A-Rank Metal Armor (private, book-derived)</small></p>",
+    "description": "<p><em>Official equipment of Dontrecia, a military state in the Magitech Civilization Period, which was issued to the commanders and to soldiers who were recognized for their abilities.</em></p><p><strong>Summary:</strong> Defense +2 for each physical damage (Details below)</p><p><strong>Price:</strong> 26,400<br><strong>Rank:</strong> A<br><strong>Equip:</strong> armor<br><strong>Magic item:</strong> yes</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>21</td><td>-</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - A-Rank Metal Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

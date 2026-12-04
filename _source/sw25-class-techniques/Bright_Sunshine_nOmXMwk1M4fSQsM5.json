@@ -4,7 +4,7 @@
   "type": "magicalsong",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The HP of up to 5 target characters will be restored by Power 40 + Bardic Power points.</p><p>The effect of [Finale: Bright Sunshine] can be received only once per target character per day. This effect does not affect Undead, Construct, or Magitech characters.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 10 (text only)<br><strong>Kind:</strong> Finale<br><strong>Resistance:</strong> Optional<br><strong>Type:</strong> -<br><strong>Rhythm Cost:</strong> ⮭3♡3<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR III p. 179. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The HP of up to 5 target characters will be restored by Power 40 + Bardic Power points.</p><p>The effect of [Finale: Bright Sunshine] can be received only once per target character per day. This effect does not affect Undead, Construct, or Magitech characters.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 10 (text only)<br><strong>Kind:</strong> Finale<br><strong>Resistance:</strong> Optional<br><strong>Type:</strong> -<br><strong>Rhythm Cost:</strong> ⮭3♡3<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR III p. 179. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

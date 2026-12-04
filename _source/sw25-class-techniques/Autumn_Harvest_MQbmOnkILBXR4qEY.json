@@ -4,7 +4,7 @@
   "type": "magicalsong",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Restores one target character&#x27;s MP by Power 0 + Bardic Power points.</p><p>The effect of [Finale: Autumn Harvest] can only be received once per target character per day. Undead, Magitech, and Constructs cannot be affected by this Finale.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 1 (text only)<br><strong>Kind:</strong> Finale<br><strong>Resistance:</strong> Optional<br><strong>Type:</strong> -<br><strong>Rhythm Cost:</strong> ⮯1♡1<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR II p. 196. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Restores one target character&#x27;s MP by Power 0 + Bardic Power points.</p><p>The effect of [Finale: Autumn Harvest] can only be received once per target character per day. Undead, Magitech, and Constructs cannot be affected by this Finale.</p><p class=\"sw-facts\"><strong>Class:</strong> Bard 1 (text only)<br><strong>Kind:</strong> Finale<br><strong>Resistance:</strong> Optional<br><strong>Type:</strong> -<br><strong>Rhythm Cost:</strong> ⮯1♡1<br><strong>Check:</strong> Performance: Bard + Spirit (CR II p. 100); playing is a Major Action (CR II p. 103)</p><p><small>Source: CR II p. 196. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

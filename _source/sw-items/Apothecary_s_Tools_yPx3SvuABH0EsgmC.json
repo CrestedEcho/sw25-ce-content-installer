@@ -6,7 +6,7 @@
   "folder": "E4ifPXVVgQEqaQ7j",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Stabilizes herb recovery (1d+4 on Power Table roll) (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Ranger<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Boxes containing various instruments, bandages, etc.<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>When attempting to recover HP or MP with herbs, the user can use this item to roll 1d+4 on the Power Table instead of 2d. There is no effect if they do not use the Power table while using herbs.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Stabilizes herb recovery (1d+4 on Power Table roll) (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Ranger<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Boxes containing various instruments, bandages, etc.<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>When attempting to recover HP or MP with herbs, the user can use this item to roll 1d+4 on the Power Table instead of 2d. There is no effect if they do not use the Power table while using herbs.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Commands a well-honed strategy to finish off enemies.</p><p>For 10 seconds (1 round), the targets gain a +2 bonus to Accuracy checks and +2 points to physical damage when making melee or ranged attacks.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 10 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 5<br><strong>Type:</strong> Attack<br><strong>Edge Cost:</strong> 5 Edge<br><strong>Edge Accumulation:</strong> None</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 39. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Commands a well-honed strategy to finish off enemies.</p><p>For 10 seconds (1 round), the targets gain a +2 bonus to Accuracy checks and +2 points to physical damage when making melee or ranged attacks.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 10 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 5<br><strong>Type:</strong> Attack<br><strong>Edge Cost:</strong> 5 Edge<br><strong>Edge Accumulation:</strong> None</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 39. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

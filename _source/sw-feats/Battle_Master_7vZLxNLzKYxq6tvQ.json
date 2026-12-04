@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The master may declare two active combat feats in one round. The same active combat feat may not be declared more than once per action. It is possible to declare the same active combat feat for two different actions or to combine two different active combat feats for one action.</p><p>If the declared feats have risk, they are all cumulative.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Fighter or Grappler or Battle Dancer Lvl 13 (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 204. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The master may declare two active combat feats in one round. The same active combat feat may not be declared more than once per action. It is possible to declare the same active combat feat for two different actions or to combine two different active combat feats for one action.</p><p>If the declared feats have risk, they are all cumulative.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Fighter or Grappler or Battle Dancer Lvl 13 (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 204. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

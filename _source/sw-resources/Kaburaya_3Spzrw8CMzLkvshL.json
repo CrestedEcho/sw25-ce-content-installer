@@ -6,7 +6,7 @@
   "folder": "bxRSjw1vb8zens7G",
   "sort": 300000,
   "system": {
-    "description": "<p><strong>Summary:</strong> When shot from a bow, it makes a sound. (Details below)</p><p><strong>Price:</strong> 5<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Arrow with attached whistle<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Bow</td></tr></table><p>This is ammunition that can be shot with a Bow. Shooting this ammunition emits a loud, whistling sound that can be heard within 500m of the target.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> When shot from a bow, it makes a sound. (Details below)</p><p><strong>Price:</strong> 5<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Arrow with attached whistle<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Bow</td></tr></table><p>This is ammunition that can be shot with a Bow. Shooting this ammunition emits a loud, whistling sound that can be heard within 500m of the target.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

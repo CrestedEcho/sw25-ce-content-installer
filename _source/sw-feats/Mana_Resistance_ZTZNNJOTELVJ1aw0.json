@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Reduce all Magic Damage the master receives by 5 points.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Sage Level 12 (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 205. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Reduce all Magic Damage the master receives by 5 points.</p><p class=\"sw-facts\"><strong>Kind:</strong> Automatically acquired (passive)<br><strong>Gain:</strong> Sage Level 12 (text only, not enforced)<br><strong>Use:</strong> -</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 205. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

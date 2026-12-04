@@ -4,6 +4,7 @@
 [![Foundry](https://img.shields.io/badge/Foundry-v14-3b5a7a)](https://foundryvtt.com)
 [![System](https://img.shields.io/badge/system-sw25--ce-5a7a3b)](https://github.com/CrestedEcho/sw25-ce)
 [![Licence](https://img.shields.io/badge/content-fan%20work-b08d4a)](LICENSE.md)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/crestedecho72062)
 
 The compendium that fills out the **sw25-ce** — Sword World 2.5, Crested Echo edition — game
 system for Foundry VTT. Classes, races, feats, spells, class techniques, items, monsters and
@@ -81,15 +82,19 @@ a level-1 Enhancer is offered only level-1 techniques and never the same one twi
 its 59 infusions; the 21 Barbarous arts in that pack are reference content, because an infusion is
 what grants an art.
 
-### Everything carries its own art
+### Art, and where it stands
 
-1,719 images ship inside the module at 512 px webp: item icons, weapon and armour art, monster
-portraits and keyed map tokens. Documents point at `modules/sw25-compendium/assets/…`, so the
-pictures work on an install that never had the author's data directory.
+**2,514 of the 4,097 documents already carry their own picture** — all 892 monsters (a portrait for
+the sheet plus a keyed cut-out for the map), all 629 spells, all 25 classes, and the great majority
+of items, weapons, armour and accessories. 1,719 images ship inside the module at 512 px webp, and
+documents point at `modules/sw25-compendium/assets/…`, so they work on an install that never had
+the author's data directory.
+
+The rest still show Foundry's core icons: races (305), class techniques (308), monster loot (799),
+feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
+dropped in as it's finished, so a missing picture is a placeholder rather than a broken link.
 
 ![Item icons](docs/img/items.png)
-
-Monsters come as two files each — a portrait for the sheet, a transparent cut-out for the map.
 
 ## Building from source
 
@@ -136,11 +141,21 @@ Never hand-edit `packs/`. To pull newer content out of a world:
 fvtt package unpack <pack> --in <FoundryData>/modules/sw25-compendium/packs --out _source
 ```
 
+## Support the project
+
+The compendium is free, and stays free. If it saves you an evening of typing stat blocks, you can
+buy me a coffee — it goes straight back into the art and the data:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/crestedecho72062)
+
 ## Version
 
-**[v0.3.1](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — adds the
+**[v0.3.2](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — adds the
 art to the download. `module.json` and `module.zip` are attached to every release, and the
 `releases/latest/download/…` URLs above stay stable across versions.
+
+Release notes for this version: art bundled with the module, techniques consolidated into one pack
+with class grants wired through the class item, and the folder trees ordered.
 
 ## Rights
 

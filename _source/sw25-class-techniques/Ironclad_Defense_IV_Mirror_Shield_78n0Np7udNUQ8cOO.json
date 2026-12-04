@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Issues commands to anticipate any damage with the Tactician&#x27;s next move in mind.</p><p>When physical or magical damage is applied to the targets within 10 seconds (1 round), the damage is reduced by -1 point. Note that Poison-, Disease-, or Curse-type damage cannot be reduced.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 5 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 4<br><strong>Type:</strong> Defense<br><strong>Edge Cost:</strong> None<br><strong>Edge Accumulation:</strong> +2</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 38 (approx.). Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Issues commands to anticipate any damage with the Tactician&#x27;s next move in mind.</p><p>When physical or magical damage is applied to the targets within 10 seconds (1 round), the damage is reduced by -1 point. Note that Poison-, Disease-, or Curse-type damage cannot be reduced.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 5 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 4<br><strong>Type:</strong> Defense<br><strong>Edge Cost:</strong> None<br><strong>Edge Accumulation:</strong> +2</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 38 (approx.). Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

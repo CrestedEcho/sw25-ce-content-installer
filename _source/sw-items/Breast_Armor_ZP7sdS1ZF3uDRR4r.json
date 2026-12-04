@@ -6,7 +6,7 @@
   "folder": "Xk1jUrJSo8E6q0dU",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Price:</strong> 1,000<br><strong>Rank:</strong> A<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>10</td><td>-</td><td>5</td></tr></table><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - A-Rank Nonmetallic Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 1,000<br><strong>Rank:</strong> A<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>10</td><td>-</td><td>5</td></tr></table><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - A-Rank Nonmetallic Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

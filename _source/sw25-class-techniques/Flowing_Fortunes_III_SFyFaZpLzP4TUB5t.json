@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Issues commands to anticipate enemy attacks and directs movements to ensure the safety of allies.</p><p>For 10 seconds (1 round), the targets gain a +2 bonus to Evasion checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 5 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 3<br><strong>Type:</strong> Evasion<br><strong>Edge Cost:</strong> None<br><strong>Edge Accumulation:</strong> +1</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 38. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Issues commands to anticipate enemy attacks and directs movements to ensure the safety of allies.</p><p>For 10 seconds (1 round), the targets gain a +2 bonus to Evasion checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 5 (text only)<br><strong>Kind:</strong> Stratagem<br><strong>Rank:</strong> Rank 3<br><strong>Type:</strong> Evasion<br><strong>Edge Cost:</strong> None<br><strong>Edge Accumulation:</strong> +1</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 38. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

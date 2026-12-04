@@ -6,7 +6,7 @@
   "folder": "l68sfq74d2SQQ9Pw",
   "sort": 1400,
   "system": {
-    "description": "<p><strong>Summary:</strong> Cannot fall prone (Details)</p><p><strong>Price:</strong> 11,600<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Boots with feathers<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><p>The one equipped with these boots can get up immediately after falling down. They do not suffer the penalty for falling prone and getting up (see CR I, p. 97). Falling prone itself cannot be avoided, nor can damage caused by attacks similar to Throw be prevented.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Cannot fall prone (Details)</p><p><strong>Price:</strong> 11,600<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Boots with feathers<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><p>The one equipped with these boots can get up immediately after falling down. They do not suffer the penalty for falling prone and getting up (see CR I, p. 97). Falling prone itself cannot be avoided, nor can damage caused by attacks similar to Throw be prevented.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

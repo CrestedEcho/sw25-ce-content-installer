@@ -6,7 +6,7 @@
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 1500,
   "system": {
-    "description": "<p><strong>Summary:</strong> Reroll a Death Check (Details)</p><p><strong>Price:</strong> 10,000<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> Necklace with magical stones embedded<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>If the wearer of this necklace is unconscious and fails a Death Check, they can choose to have this item shatter. If they do, they may re-roll that Death Check but must take the result of this second roll.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Reroll a Death Check (Details)</p><p><strong>Price:</strong> 10,000<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> Necklace with magical stones embedded<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>If the wearer of this necklace is unconscious and fails a Death Check, they can choose to have this item shatter. If they do, they may re-roll that Death Check but must take the result of this second roll.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

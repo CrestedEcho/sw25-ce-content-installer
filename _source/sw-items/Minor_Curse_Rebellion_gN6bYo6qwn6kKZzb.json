@@ -6,7 +6,7 @@
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Damage to Daemons +1, damage received from Daemons -1 (Details)</p><p><strong>Price:</strong> 4,500<br><strong>Equip:</strong> accessory:neck<br><strong>Magic item:</strong> yes</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Damage to Daemons +1, damage received from Daemons -1 (Details)</p><p><strong>Price:</strong> 4,500<br><strong>Equip:</strong> accessory:neck<br><strong>Magic item:</strong> yes</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

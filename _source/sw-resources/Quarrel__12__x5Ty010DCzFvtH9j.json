@@ -6,7 +6,7 @@
   "folder": "oaYYvutWIUfjj7Fh",
   "sort": 300000,
   "system": {
-    "description": "<p><strong>Summary:</strong> 2G for 1 Quarrel</p><p><strong>Price:</strong> 20<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> 2G for 1 Quarrel</p><p><strong>Price:</strong> 20<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 12,

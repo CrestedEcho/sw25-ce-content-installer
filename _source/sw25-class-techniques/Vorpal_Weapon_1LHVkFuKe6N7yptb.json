@@ -4,7 +4,7 @@
   "type": "alchemytech",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The target deals additional physical damage based on the rank of the card used.</p><ul><li>B: +1 damage</li><li>A: +2 damage</li><li>S: +3 damage</li><li>SS: +6 damage</li></ul><p class=\"sw-facts\"><strong>Class:</strong> Alchemist 1 (text only)<br><strong>Cards:</strong> Red<br><strong>Target:</strong> 1 character<br><strong>Range/Area:</strong> 1 (10m) / Target<br><strong>Duration:</strong> 3 minutes (18 rounds)<br><strong>Resistance:</strong> Optional<br><strong>Check:</strong> Evocation check: Alchemist + Intelligence (CR III p. 82); none when used as a Minor Action</p><p><em>Cards are spent by hand (description only).</em></p><p><small>Source: CR III p. 191. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The target deals additional physical damage based on the rank of the card used.</p><ul><li>B: +1 damage</li><li>A: +2 damage</li><li>S: +3 damage</li><li>SS: +6 damage</li></ul><p class=\"sw-facts\"><strong>Class:</strong> Alchemist 1 (text only)<br><strong>Cards:</strong> Red<br><strong>Target:</strong> 1 character<br><strong>Range/Area:</strong> 1 (10m) / Target<br><strong>Duration:</strong> 3 minutes (18 rounds)<br><strong>Resistance:</strong> Optional<br><strong>Check:</strong> Evocation check: Alchemist + Intelligence (CR III p. 82); none when used as a Minor Action</p><p><em>Cards are spent by hand (description only).</em></p><p><small>Source: CR III p. 191. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

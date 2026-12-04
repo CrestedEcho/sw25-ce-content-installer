@@ -4,7 +4,7 @@
   "type": "ridingtrick",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The mount can now perform a Major Action even when performing [Steady Command]. The rider must still take a -4 penalty to action checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Rider 10 (text only)<br><strong>Prerequisite:</strong> [Steady Command]<br><strong>Compatible mounts:</strong> Animals, Mythical Beasts, Magitech<br><strong>Applicable part:</strong> All<br><strong>Timing:</strong> ◯ always on / ► Major Action / ⏩ Minor Action (CR III p. 180)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 189. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The mount can now perform a Major Action even when performing [Steady Command]. The rider must still take a -4 penalty to action checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Rider 10 (text only)<br><strong>Prerequisite:</strong> [Steady Command]<br><strong>Compatible mounts:</strong> Animals, Mythical Beasts, Magitech<br><strong>Applicable part:</strong> All<br><strong>Timing:</strong> ◯ always on / ► Major Action / ⏩ Minor Action (CR III p. 180)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 189. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

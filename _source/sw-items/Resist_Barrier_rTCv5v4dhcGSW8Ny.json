@@ -6,7 +6,7 @@
   "folder": "6STjH23yGowNyzm5",
   "sort": 1800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Magic Damage -2</p><p><strong>Price:</strong> 8,000<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> mount (barding/armament)</p><table><tr><th>Classification</th></tr><tr><td>Magitech</td></tr></table><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Magic Damage -2</p><p><strong>Price:</strong> 8,000<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> mount (barding/armament)</p><table><tr><th>Classification</th></tr><tr><td>Magitech</td></tr></table><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

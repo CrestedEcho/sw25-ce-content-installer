@@ -6,7 +6,7 @@
   "folder": "6STjH23yGowNyzm5",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Defense +1, Maximum MP +1</p><p><strong>Price:</strong> 800<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> mount (barding/armament)</p><table><tr><th>Classification</th></tr><tr><td>Animal, Mythical Beast</td></tr></table><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Defense +1, Maximum MP +1</p><p><strong>Price:</strong> 800<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> mount (barding/armament)</p><table><tr><th>Classification</th></tr><tr><td>Animal, Mythical Beast</td></tr></table><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

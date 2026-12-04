@@ -6,7 +6,7 @@
   "folder": "rLxvNc4I4FdTUT5U",
   "sort": 200000,
   "system": {
-    "description": "<p><strong>Price:</strong> 1,600<br><strong>Class:</strong> Abyss Gazer<br><strong>Equip:</strong> carried</p><p><small>Source: SW2.5 wiki other/class-specific-items - Enhancement Materials (private, book-derived)</small></p><p>Enhancement Materials, while mainly gained as Loot from Daemons, can also be purchased from the Adventurer's Guild by users of the Abyss Gazer Class. Casters cannot purchase Abyss Shards among the Enhancement Materials.</p>",
+    "description": "<p><strong>Price:</strong> 1,600<br><strong>Class:</strong> Abyss Gazer<br><strong>Equip:</strong> carried</p><p><small>Source: SW2.5 wiki other/class-specific-items - Enhancement Materials</small></p><p>Enhancement Materials, while mainly gained as Loot from Daemons, can also be purchased from the Adventurer's Guild by users of the Abyss Gazer Class. Casters cannot purchase Abyss Shards among the Enhancement Materials.</p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 0,

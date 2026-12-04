@@ -4,7 +4,7 @@
   "type": "enhancearts",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>A Jii is a mythical beast that is said to have an excellent sense of danger. With this technique, the Enhancer will be able to sense danger and know what will happen in the future, like the Jii, and gain a +2 bonus to the success value of Danger Sense and Initiative checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 10 (text only, not enforced)<br><strong>Duration:</strong> 1 hour<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 173. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>A Jii is a mythical beast that is said to have an excellent sense of danger. With this technique, the Enhancer will be able to sense danger and know what will happen in the future, like the Jii, and gain a +2 bonus to the success value of Danger Sense and Initiative checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 10 (text only, not enforced)<br><strong>Duration:</strong> 1 hour<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 173. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

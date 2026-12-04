@@ -6,7 +6,7 @@
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Can make First Aid check on target with \"Duration: Instant\" and gain +2 bonus (Details below)</p><p><strong>Price:</strong> 20<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Can make First Aid check on target with \"Duration: Instant\" and gain +2 bonus (Details below)</p><p><strong>Price:</strong> 20<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

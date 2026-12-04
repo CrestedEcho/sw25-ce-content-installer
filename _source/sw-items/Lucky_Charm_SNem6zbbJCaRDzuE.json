@@ -6,7 +6,7 @@
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Loot Determination rolls +1 (Details).</p><p><strong>Price:</strong> 2,000<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> A pendant with a picture of a bluebird<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>The wearer of this item gains +1 on the 2d roll to gain loot. They must be equipped with this item both during the encounter with the monster and when the monster is defeated to receive this effect.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Loot Determination rolls +1 (Details).</p><p><strong>Price:</strong> 2,000<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> A pendant with a picture of a bluebird<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>The wearer of this item gains +1 on the 2d roll to gain loot. They must be equipped with this item both during the encounter with the monster and when the monster is defeated to receive this effect.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

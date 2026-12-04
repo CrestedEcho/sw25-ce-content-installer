@@ -4,7 +4,7 @@
   "type": "infusion",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Defense of the Main Section is increased by an additional +2 (+4 in total), and their maximum HP is increased by an additional +10 (+20 in total).</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 10 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> [Resilient Core II]<br><strong>Applicable Section:</strong> Main Section<br><strong>Human Form:</strong> No</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 61. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Defense of the Main Section is increased by an additional +2 (+4 in total), and their maximum HP is increased by an additional +10 (+20 in total).</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 10 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> [Resilient Core II]<br><strong>Applicable Section:</strong> Main Section<br><strong>Human Form:</strong> No</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 61. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

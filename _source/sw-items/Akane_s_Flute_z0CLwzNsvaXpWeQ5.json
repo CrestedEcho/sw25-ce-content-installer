@@ -6,7 +6,7 @@
   "folder": "t5n6G62r0JbOGmrz",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Flourish Value -1 (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Bard<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Flute<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>When playing Spellsongs with this flute, the generation of Extra Rhythm can be checked as if the Flourish Value were 1 lower.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Flourish Value -1 (Details below)</p><p><strong>Price:</strong> 200<br><strong>Class:</strong> Bard<br><strong>Equip:</strong> equip:2H<br><strong>Appearance:</strong> Flute<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p>When playing Spellsongs with this flute, the generation of Extra Rhythm can be checked as if the Flourish Value were 1 lower.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

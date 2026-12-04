@@ -4,7 +4,7 @@
   "type": "essenceweave",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>When the target makes a weapon attack, treat the weapon used in that attack as a Magic Weapon of Bludgeoning, Earth, and Fire types.</p><p>HP cost: [[/r 1d6 # Type Infusion: Roar cost]]{Roll HP cost (1dHP)}. Roll it and pay the HP yourself; the Use button never spends a dice cost.</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 1 (text only)<br><strong>Cost:</strong> 1dHP<br><strong>Prerequisite:</strong> None<br><strong>Target:</strong> 1 Character<br><strong>Range/Area:</strong> 2 (30m) / Target<br><strong>Duration:</strong> 30 seconds (3 rounds)<br><strong>Resistance:</strong> Optional</p><p><small>Source: Abyss Breaker p. 31. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>When the target makes a weapon attack, treat the weapon used in that attack as a Magic Weapon of Bludgeoning, Earth, and Fire types.</p><p>HP cost: [[/r 1d6 # Type Infusion: Roar cost]]{Roll HP cost (1dHP)}. Roll it and pay the HP yourself; the Use button never spends a dice cost.</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 1 (text only)<br><strong>Cost:</strong> 1dHP<br><strong>Prerequisite:</strong> None<br><strong>Target:</strong> 1 Character<br><strong>Range/Area:</strong> 2 (30m) / Target<br><strong>Duration:</strong> 30 seconds (3 rounds)<br><strong>Resistance:</strong> Optional</p><p><small>Source: Abyss Breaker p. 31. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

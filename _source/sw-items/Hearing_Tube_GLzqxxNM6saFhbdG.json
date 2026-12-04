@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 400,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 to Listen checks (Details below)</p><p><strong>Price:</strong> 300<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Cylinder made of cardboard<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 6</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>The user can press presses this cylinder against a wall or other object to listen through it to improve listening accuracy. When this item is used, the user gets a +1 bonus to Listen check.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 to Listen checks (Details below)</p><p><strong>Price:</strong> 300<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Cylinder made of cardboard<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 6</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>The user can press presses this cylinder against a wall or other object to listen through it to improve listening accuracy. When this item is used, the user gets a +1 bonus to Listen check.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "28fFcCdD6txQ28zm",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> A<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1HW</td><td>1</td><td>+1</td><td>16</td><td>⑪</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1HW</td><td>1</td><td>2</td><td>3</td><td>4</td><td>4</td><td>5</td><td>6</td><td>7</td><td>7</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki weapons/innate-weapons - A-Rank Wrestling (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> A<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1HW</td><td>1</td><td>+1</td><td>16</td><td>⑪</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1HW</td><td>1</td><td>2</td><td>3</td><td>4</td><td>4</td><td>5</td><td>6</td><td>7</td><td>7</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki weapons/innate-weapons - A-Rank Wrestling</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -4,7 +4,7 @@
   "type": "tactics",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Tactician predicts enemy attacks.</p><p>For 10 seconds (1 round), the Tactician gets a +3 bonus to their own Evasion checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 1 (text only)<br><strong>Kind:</strong> Maneuver<br><strong>Edge Cost:</strong> 3 Edge<br><strong>Conditions:</strong> -<br><strong>Prerequisite:</strong> None (used with Minor Action)</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 40. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Tactician predicts enemy attacks.</p><p>For 10 seconds (1 round), the Tactician gets a +3 bonus to their own Evasion checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Tactician 1 (text only)<br><strong>Kind:</strong> Maneuver<br><strong>Edge Cost:</strong> 3 Edge<br><strong>Conditions:</strong> -<br><strong>Prerequisite:</strong> None (used with Minor Action)</p><p><em>Edge is tracked by hand (description only).</em></p><p><small>Source: Magus Arts p. 40. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

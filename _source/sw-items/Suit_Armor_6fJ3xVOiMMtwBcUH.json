@@ -6,7 +6,7 @@
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Cannot make Full Move. Dexterity -6</p><p><strong>Price:</strong> 2,500<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>24</td><td>-3</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - B-Rank Metal Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Cannot make Full Move. Dexterity -6</p><p><strong>Price:</strong> 2,500<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>24</td><td>-3</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - B-Rank Metal Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

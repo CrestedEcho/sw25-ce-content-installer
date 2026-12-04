@@ -6,7 +6,7 @@
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 1300,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 to Danger Sense checks (Details)</p><p><strong>Price:</strong> 2,500<br><strong>Equip:</strong> accessory:head<br><strong>Appearance:</strong> Black wig<br><strong>Item class:</strong> Accessory: Head<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>A character equipped with this wig gains a +1 bonus to the success value of any Danger Sense check. This causes all hair on this wig to stand back for 10 seconds (1 round) on a successful Danger Sense check.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Head (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 to Danger Sense checks (Details)</p><p><strong>Price:</strong> 2,500<br><strong>Equip:</strong> accessory:head<br><strong>Appearance:</strong> Black wig<br><strong>Item class:</strong> Accessory: Head<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>A character equipped with this wig gains a +1 bonus to the success value of any Danger Sense check. This causes all hair on this wig to stand back for 10 seconds (1 round) on a successful Danger Sense check.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Head</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

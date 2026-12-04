@@ -6,7 +6,7 @@
   "folder": "35KeCE6rr3ed1sL3",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Grappler Only</p><p><strong>Price:</strong> 2,750<br><strong>Rank:</strong> S<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>8</td><td>+2</td><td>3</td></tr></table><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - S-Rank Nonmetallic Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Grappler Only</p><p><strong>Price:</strong> 2,750<br><strong>Rank:</strong> S<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>8</td><td>+2</td><td>3</td></tr></table><p><small>Source: SW2.5 wiki armor/nonmetallic-armor - S-Rank Nonmetallic Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

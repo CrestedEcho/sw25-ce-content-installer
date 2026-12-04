@@ -6,7 +6,7 @@
   "folder": "SnKOsk3lB0IF2qgi",
   "sort": 700,
   "system": {
-    "description": "<p><strong>Price:</strong> 50,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (1H)<br><strong>Damage type (inferred):</strong> magic - guns deal magic damage through their bullets (Blunt/Slashing Bullets change this)<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Max Magazine</th><th>Accuracy</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>1H</td><td>5</td><td>4</td><td>+2</td><td>⑩</td><td>+2</td><td>1(10m)</td></tr></table><p><small>Source: SW2.5 wiki weapons/guns - SS-Rank Guns (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 50,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (1H)<br><strong>Damage type (inferred):</strong> magic - guns deal magic damage through their bullets (Blunt/Slashing Bullets change this)<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Max Magazine</th><th>Accuracy</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>1H</td><td>5</td><td>4</td><td>+2</td><td>⑩</td><td>+2</td><td>1(10m)</td></tr></table><p><small>Source: SW2.5 wiki weapons/guns - SS-Rank Guns</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

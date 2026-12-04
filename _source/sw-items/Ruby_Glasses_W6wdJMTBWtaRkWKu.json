@@ -6,7 +6,7 @@
   "folder": "um5KNPmsXBpCfvn3",
   "sort": 900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Nullifies a Fortitude and Willpower check for effects that cause sleep can be changed from a failure to success (Details).</p><p><strong>Price:</strong> 2,000<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Glasses with ruby lenses<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>If the wearer of the glasses fails the Fortitude and Willpower effect check for effects that cause sleep, destroying the glasses changes the check to automatic success.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Nullifies a Fortitude and Willpower check for effects that cause sleep can be changed from a failure to success (Details).</p><p><strong>Price:</strong> 2,000<br><strong>Equip:</strong> accessory:face<br><strong>Appearance:</strong> Glasses with ruby lenses<br><strong>Item class:</strong> Accessory: Face<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>If the wearer of the glasses fails the Fortitude and Willpower effect check for effects that cause sleep, destroying the glasses changes the check to automatic success.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Face</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "nGeYvsbwFXJYWKtE",
   "sort": 2100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Increases Fairy Magic Range (Details)</p><p><strong>Price:</strong> 20,000<br><strong>Equip:</strong> accessory:head<br><strong>Appearance:</strong> Circlet with engraved cattleya flowers<br><strong>Item class:</strong> Accessory: Head<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><p>This circlet has tiny bells that, while inaudible to most humanoids, are quite pleasing to fairies. When the wearer of this circlet casts Fairy Magic with \"Range: X (Ym)\", it is treated as if it had \"Range: 2 (Y+10m)\".</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Head (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Increases Fairy Magic Range (Details)</p><p><strong>Price:</strong> 20,000<br><strong>Equip:</strong> accessory:head<br><strong>Appearance:</strong> Circlet with engraved cattleya flowers<br><strong>Item class:</strong> Accessory: Head<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 14<br><strong>Magic item:</strong> yes</p><p>This circlet has tiny bells that, while inaudible to most humanoids, are quite pleasing to fairies. When the wearer of this circlet casts Fairy Magic with \"Range: X (Ym)\", it is treated as if it had \"Range: 2 (Y+10m)\".</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Head</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

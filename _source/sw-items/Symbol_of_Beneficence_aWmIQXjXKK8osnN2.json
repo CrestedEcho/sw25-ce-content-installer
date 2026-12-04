@@ -6,7 +6,7 @@
   "folder": "Pgcret1y0F9Jb90Q",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> For Symbolic Lore (see ML, p. 17)</p><p><strong>Price:</strong> 100<br><strong>Class:</strong> Druid<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> For Symbolic Lore (see ML, p. 17)</p><p><strong>Price:</strong> 100<br><strong>Class:</strong> Druid<br><strong>Equip:</strong> carried</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

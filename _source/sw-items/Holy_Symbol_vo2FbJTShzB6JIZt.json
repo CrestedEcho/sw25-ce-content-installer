@@ -6,7 +6,7 @@
   "folder": "wea7oqcN2656PFEw",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Used to cast Divine Magic</p><p><strong>Price:</strong> 100<br><strong>Class:</strong> Priest<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Used to cast Divine Magic</p><p><strong>Price:</strong> 100<br><strong>Class:</strong> Priest<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

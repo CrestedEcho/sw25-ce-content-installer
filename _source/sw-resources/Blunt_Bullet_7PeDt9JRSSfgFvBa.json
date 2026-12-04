@@ -6,7 +6,7 @@
   "folder": "AX7Zfbq78jLyaIYK",
   "sort": 100000,
   "system": {
-    "description": "<p><strong>Summary:</strong> Deals bludgeoning damage (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Bullets with sharpened/notched tips<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p>These are bullets that can be shot with Gun weapons. Damage from a Shooting Attack using these bullets becomes Bludgeoning or Slashing type. When [Element Bullet] is applied to these bullets, the type becomes \"Bludgeoning and XX\" or \"Slashing and XX\" (see CR III, p. 133).</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Deals bludgeoning damage (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Bullets with sharpened/notched tips<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p>These are bullets that can be shot with Gun weapons. Damage from a Shooting Attack using these bullets becomes Bludgeoning or Slashing type. When [Element Bullet] is applied to these bullets, the type becomes \"Bludgeoning and XX\" or \"Slashing and XX\" (see CR III, p. 133).</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "eyO2Urb17SDwapxp",
   "sort": 900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Bonus to Willpower. Can be used after rolling dice (Details below)</p><p><strong>Price:</strong> 500/1,500/5,000<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable) (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Bonus to Willpower. Can be used after rolling dice (Details below)</p><p><strong>Price:</strong> 500/1,500/5,000<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p><small>Source: SW2.5 wiki consumables/adventure-tools-consumable - Adventure Tools (Consumable)</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

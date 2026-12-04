@@ -6,7 +6,7 @@
   "folder": "nOhc7A1CsqJdYauO",
   "sort": 2300,
   "system": {
-    "description": "<p><strong>Summary:</strong> ※1: Slayer +2 (Undead, Constructs, Magitechs)</p><p><strong>Price:</strong> 16,500<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> blunt<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H</td><td>30</td><td>+2</td><td>50</td><td>⑫</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>4</td><td>6</td><td>8</td><td>10</td><td>10</td><td>12</td><td>12</td><td>13</td><td>15</td><td>15</td></tr></table><p><small>Source: SW2.5 wiki weapons/maces - A-Rank Maces (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> ※1: Slayer +2 (Undead, Constructs, Magitechs)</p><p><strong>Price:</strong> 16,500<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> blunt<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H</td><td>30</td><td>+2</td><td>50</td><td>⑫</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>4</td><td>6</td><td>8</td><td>10</td><td>10</td><td>12</td><td>12</td><td>13</td><td>15</td><td>15</td></tr></table><p><small>Source: SW2.5 wiki weapons/maces - A-Rank Maces</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

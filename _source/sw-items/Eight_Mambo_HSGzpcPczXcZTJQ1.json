@@ -6,7 +6,7 @@
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 700,
   "system": {
-    "description": "<p><strong>Price:</strong> 68,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>30</td><td>+1</td><td>60</td><td>⑩</td><td>+3</td><td>2(60m)</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>5</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>18</td></tr></table><p><small>Source: SW2.5 wiki weapons/bows - SS-Rank Bows (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 68,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>30</td><td>+1</td><td>60</td><td>⑩</td><td>+3</td><td>2(60m)</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>5</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>18</td></tr></table><p><small>Source: SW2.5 wiki weapons/bows - SS-Rank Bows</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

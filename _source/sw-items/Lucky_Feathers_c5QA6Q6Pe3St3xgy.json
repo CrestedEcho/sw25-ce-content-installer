@@ -6,7 +6,7 @@
   "folder": "l68sfq74d2SQQ9Pw",
   "sort": 1300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Makes it easier to dodge Line and Breakthrough effects (Details)</p><p><strong>Price:</strong> 10,080<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Short boots with feathered cuffs<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>When deciding whether or not a wearer is involved in an effect with \"Area: Line\" or \"Area: Breakthrough,\" the wearer is affected only on 1-2 (instead of 1-3).</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Makes it easier to dodge Line and Breakthrough effects (Details)</p><p><strong>Price:</strong> 10,080<br><strong>Equip:</strong> accessory:legs/feet<br><strong>Appearance:</strong> Short boots with feathered cuffs<br><strong>Item class:</strong> Accessory: Foot<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>When deciding whether or not a wearer is involved in an effect with \"Area: Line\" or \"Area: Breakthrough,\" the wearer is affected only on 1-2 (instead of 1-3).</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Legs/Feet</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

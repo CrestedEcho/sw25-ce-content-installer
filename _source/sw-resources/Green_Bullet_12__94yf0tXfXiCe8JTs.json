@@ -6,7 +6,7 @@
   "folder": "AX7Zfbq78jLyaIYK",
   "sort": 300000,
   "system": {
-    "description": "<p><strong>Summary:</strong> HP recovery power is increased by +10. 16G for 1 Bullet (Details below)</p><p><strong>Price:</strong> 160<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Green Bullets<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p>Ammunition that can be shot with a Gun. When this bullet is used to fire [Healing Bullet] or [Treat Bullet], its Power will be increased by 10. It can also be used as normal ammunition but will not affect the Power of other spells.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> HP recovery power is increased by +10. 16G for 1 Bullet (Details below)</p><p><strong>Price:</strong> 160<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Green Bullets<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 8</p><table><tr><th>Weapon</th></tr><tr><td>Gun</td></tr></table><p>Ammunition that can be shot with a Gun. When this bullet is used to fire [Healing Bullet] or [Treat Bullet], its Power will be increased by 10. It can also be used as normal ammunition but will not affect the Power of other spells.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 12,

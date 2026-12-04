@@ -6,7 +6,7 @@
   "folder": "X2JiRiOUjWPbdgcO",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Set of 6. Lasts 2 hours each, even if dropped.</p><p><strong>Price:</strong> 5<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Lighting Equipment (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Set of 6. Lasts 2 hours each, even if dropped.</p><p><strong>Price:</strong> 5<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Lighting Equipment</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

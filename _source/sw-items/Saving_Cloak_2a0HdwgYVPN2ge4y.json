@@ -6,7 +6,7 @@
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 1100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Reduces magic damage by -4 on failed or Resistance check (Details)</p><p><strong>Price:</strong> 8,000<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Cloak with a red pattern on the fabric<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 13<br><strong>Magic item:</strong> yes</p><p>If the wearer of this cloak fails an Evasion, Fortitude, or Willpower check against an effect that deals magic damage, the resultant damage will be reduced by -4.</p><p>This item has no effect on effects that do not require Evasion, Fortitude, or Willpower check.</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Reduces magic damage by -4 on failed or Resistance check (Details)</p><p><strong>Price:</strong> 8,000<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Cloak with a red pattern on the fabric<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Ancient Magic Civilization<br><strong>Popularity:</strong> 13<br><strong>Magic item:</strong> yes</p><p>If the wearer of this cloak fails an Evasion, Fortitude, or Willpower check against an effect that deals magic damage, the resultant damage will be reduced by -4.</p><p>This item has no effect on effects that do not require Evasion, Fortitude, or Willpower check.</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

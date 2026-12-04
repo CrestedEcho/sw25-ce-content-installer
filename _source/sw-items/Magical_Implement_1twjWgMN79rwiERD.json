@@ -6,7 +6,7 @@
   "folder": "HJ98m9yG2B0O7n4b",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Used to cast Truespeech Magic, Spiritualism Magic</p><p><strong>Price:</strong> 100 or weapon price + 100<br><strong>Class:</strong> Sorcerer/Conjurer<br><strong>Equip:</strong> equip:1H, 2H, R Hand, L Hand, Other</p><table><tr><th>Stance</th></tr><tr><td>1H, 2H, R Hand, L Hand, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Used to cast Truespeech Magic, Spiritualism Magic</p><p><strong>Price:</strong> 100 or weapon price + 100<br><strong>Class:</strong> Sorcerer/Conjurer<br><strong>Equip:</strong> equip:1H, 2H, R Hand, L Hand, Other</p><table><tr><th>Stance</th></tr><tr><td>1H, 2H, R Hand, L Hand, Other</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

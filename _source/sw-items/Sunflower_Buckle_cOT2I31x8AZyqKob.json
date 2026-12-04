@@ -6,7 +6,7 @@
   "folder": "BPZnS7UL7hoeZD3a",
   "sort": 600,
   "system": {
-    "description": "<p><strong>Summary:</strong> Fortitude and Willpower checks against Undead +1 (Details)</p><p><strong>Price:</strong> 1,500<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> Buckle in the shape of a circle<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>The wielder of this item gains a +1 bonus to Fortitude and Willpower when targeted with a spell or unique skill by an Undead character.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Fortitude and Willpower checks against Undead +1 (Details)</p><p><strong>Price:</strong> 1,500<br><strong>Equip:</strong> accessory:waist<br><strong>Appearance:</strong> Buckle in the shape of a circle<br><strong>Item class:</strong> Accessory: Waist<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>The wielder of this item gains a +1 bonus to Fortitude and Willpower when targeted with a spell or unique skill by an Undead character.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Waist</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "K1eTHeIoQ7rjiGaa",
   "sort": 700,
   "system": {
-    "description": "<p><strong>Price:</strong> 1,200<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>21</td><td>-2</td><td>7</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - B-Rank Metal Armor (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 1,200<br><strong>Rank:</strong> B<br><strong>Equip:</strong> armor</p><table><tr><th>Min STR</th><th>Evasion</th><th>Defense</th></tr><tr><td>21</td><td>-2</td><td>7</td></tr></table><p><small>Source: SW2.5 wiki armor/metal-armor - B-Rank Metal Armor</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

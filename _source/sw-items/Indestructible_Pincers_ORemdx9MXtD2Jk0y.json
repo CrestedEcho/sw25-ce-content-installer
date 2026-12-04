@@ -6,7 +6,7 @@
   "folder": "akpJKBprvMGZalRk",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1HW</td><td>1</td><td>+1</td><td>36</td><td>⑪</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1HW</td><td>3</td><td>5</td><td>5</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>11</td><td>12</td></tr></table><p><small>Source: SW2.5 wiki weapons/innate-weapons - SS-Rank Wrestling (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> -<br><strong>Restriction:</strong> Barbarous innate / body attack, not purchasable<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> innate<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1HW</td><td>1</td><td>+1</td><td>36</td><td>⑪</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1HW</td><td>3</td><td>5</td><td>5</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>11</td><td>12</td></tr></table><p><small>Source: SW2.5 wiki weapons/innate-weapons - SS-Rank Wrestling</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "uVj1JMbQJCyWzPuS",
   "sort": 500,
   "system": {
-    "description": "<p><strong>Summary:</strong> Geomancer class level 5 or higher</p><p><strong>Price:</strong> 2,000<br><strong>Class:</strong> Geomancer<br><strong>Equip:</strong> carried</p><table><tr><th>Domain Range</th><th>Heavenly Qi</th><th>Earthly Qi</th><th>Spirit Qi</th></tr><tr><td>All Areas (Radius 20m)</td><td>3</td><td>3</td><td>3</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Geograph List (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Geomancer class level 5 or higher</p><p><strong>Price:</strong> 2,000<br><strong>Class:</strong> Geomancer<br><strong>Equip:</strong> carried</p><table><tr><th>Domain Range</th><th>Heavenly Qi</th><th>Earthly Qi</th><th>Spirit Qi</th></tr><tr><td>All Areas (Radius 20m)</td><td>3</td><td>3</td><td>3</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Geograph List</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

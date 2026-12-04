@@ -4,7 +4,7 @@
   "type": "infusion",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>All sections will change the innate weapon they possess to rank A. If the Main Section has acquired the Combat Feat [Weapon Proficiency A/Wrestling], the increase in Extra Damage will also apply.</p><p>For sections without an innate weapon, this Infusion has no effect.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 1 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> All<br><strong>Human Form:</strong> No</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 58. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>All sections will change the innate weapon they possess to rank A. If the Main Section has acquired the Combat Feat [Weapon Proficiency A/Wrestling], the increase in Extra Damage will also apply.</p><p>For sections without an innate weapon, this Infusion has no effect.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 1 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> All<br><strong>Human Form:</strong> No</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 58. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

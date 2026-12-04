@@ -6,7 +6,7 @@
   "folder": "jZgzwqaYuGgB6HlJ",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Restores Power 10 HP to Constructs or Magitech</p><p><strong>Price:</strong> 200<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>-</td><td>10</td><td>None</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>-</td><td>1</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>5</td><td>6</td><td>7</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Repair Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Restores Power 10 HP to Constructs or Magitech</p><p><strong>Price:</strong> 200<br><strong>Equip:</strong> carried<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>-</td><td>10</td><td>None</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>-</td><td>1</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>5</td><td>6</td><td>7</td></tr></table><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Repair Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

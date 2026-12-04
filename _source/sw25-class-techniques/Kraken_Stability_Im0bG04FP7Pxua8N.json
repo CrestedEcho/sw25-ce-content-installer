@@ -4,7 +4,7 @@
   "type": "enhancearts",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The Enhancer&#x27;s lower body becomes as soft and strong as a Kraken&#x27;s tentacles. The Enhancer cannot become the target of Throw attacks and will not fall prone to any effect. The Enhancer cannot fall when their feet are directly on the ground or the bottom of a body of water.</p><p>This technique does not prevent a rider from falling from a horse.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 10 (text only, not enforced)<br><strong>Duration:</strong> 30 seconds (3 rounds)<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 173. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The Enhancer&#x27;s lower body becomes as soft and strong as a Kraken&#x27;s tentacles. The Enhancer cannot become the target of Throw attacks and will not fall prone to any effect. The Enhancer cannot fall when their feet are directly on the ground or the bottom of a body of water.</p><p>This technique does not prevent a rider from falling from a horse.</p><p class=\"sw-facts\"><strong>Class:</strong> Enhancer 10 (text only, not enforced)<br><strong>Duration:</strong> 30 seconds (3 rounds)<br><strong>MP:</strong> 3 MP (default for all Techniques, CR II p. 98)</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR III p. 173. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

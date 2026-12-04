@@ -6,7 +6,7 @@
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 2600,
   "system": {
-    "description": "<p><strong>Price:</strong> -/1,600/8,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>►Flame Breath</p><p>Fire-type attack. The data is different for each golem.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> -/1,600/8,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>►Flame Breath</p><p>Fire-type attack. The data is different for each golem.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

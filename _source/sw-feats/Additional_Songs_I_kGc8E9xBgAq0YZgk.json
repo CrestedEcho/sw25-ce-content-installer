@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>The mastery of this Combat Specialty will allow the mastery of one extra Spellsong or Finale. In other words, they can learn up to a total of (Bard Level + 1) Spellsongs and Finales in total.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Bard Level 1+ (text only, not enforced)<br><strong>Use:</strong> Bard class</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 200. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>The mastery of this Combat Specialty will allow the mastery of one extra Spellsong or Finale. In other words, they can learn up to a total of (Bard Level + 1) Spellsongs and Finales in total.</p><p class=\"sw-facts\"><strong>Kind:</strong> Passive (selectively acquired)<br><strong>Prerequisite:</strong> Bard Level 1+ (text only, not enforced)<br><strong>Use:</strong> Bard class</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 200. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

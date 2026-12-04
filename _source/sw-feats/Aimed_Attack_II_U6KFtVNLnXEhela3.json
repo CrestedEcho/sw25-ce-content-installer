@@ -4,7 +4,7 @@
   "type": "combatability",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Same as [Aimed Attack I] (see CR I, p. 257), except the bonus to the Accuracy check is +2, and there is no increase (or decrease) of the Critical Threshold.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> [Aimed Attack I], Adv. Level 7+ (text only, not enforced)<br><strong>Use:</strong> -<br><strong>Application:</strong> 1 weapon attack<br><strong>Risk:</strong> None</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 206. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Same as [Aimed Attack I] (see CR I, p. 257), except the bonus to the Accuracy check is +2, and there is no increase (or decrease) of the Critical Threshold.</p><p class=\"sw-facts\"><strong>Kind:</strong> Active (declared)<br><strong>Prerequisite:</strong> [Aimed Attack I], Adv. Level 7+ (text only, not enforced)<br><strong>Use:</strong> -<br><strong>Application:</strong> 1 weapon attack<br><strong>Risk:</strong> None</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: CR II p. 206. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

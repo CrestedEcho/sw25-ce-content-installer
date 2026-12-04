@@ -6,7 +6,7 @@
   "folder": "jDPaM9U6pvc1fzCP",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Allows jockey to carry a purchased Animal or Mythical Beast mount (Details CR III, p. 93)</p><p><strong>Price:</strong> 0<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> carried</p><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Carry Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Allows jockey to carry a purchased Animal or Mythical Beast mount (Details CR III, p. 93)</p><p><strong>Price:</strong> 0<br><strong>Class:</strong> Rider<br><strong>Equip:</strong> carried</p><p><small>Source: SW2.5 wiki armor/mount-items-weapons-armor - Mount Carry Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

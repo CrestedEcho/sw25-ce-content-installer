@@ -6,7 +6,7 @@
   "folder": "E4ifPXVVgQEqaQ7j",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> +1 for recovery of herbs on self (Details below)</p><p><strong>Price:</strong> 1,360<br><strong>Class:</strong> Ranger<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Pipe made from mandrake roots<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>When attempting to recover HP or MP using medicinal herbs, the recovery can be increased by +1 by using this pipe to inhale the smoke. This effect is only effective when the character using the pipe attempts to recover themselves.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> +1 for recovery of herbs on self (Details below)</p><p><strong>Price:</strong> 1,360<br><strong>Class:</strong> Ranger<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Pipe made from mandrake roots<br><strong>Item class:</strong> Class-Specific Items<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>When attempting to recover HP or MP using medicinal herbs, the recovery can be increased by +1 by using this pipe to inhale the smoke. This effect is only effective when the character using the pipe attempts to recover themselves.</p><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

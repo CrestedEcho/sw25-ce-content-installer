@@ -6,7 +6,7 @@
   "folder": "rNKfB7AQLPvgDnyc",
   "sort": 200000,
   "system": {
-    "description": "<p><strong>Summary:</strong> Can be shot underwater, always retrievable (Details below)</p><p><strong>Price:</strong> 920<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> This arrow/quarrel has the teeth of a sea serpent on its end<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Bow, Crossbow</td></tr></table><p>Ammunition that can be shot with a Bow or Crossbow. This arrow or quarrel can be used in water as well as on the ground, but with a -2 penalty to the Accuracy check. No matter how it is fired, it can be recovered and reused.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Can be shot underwater, always retrievable (Details below)</p><p><strong>Price:</strong> 920<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> This arrow/quarrel has the teeth of a sea serpent on its end<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Bow, Crossbow</td></tr></table><p>Ammunition that can be shot with a Bow or Crossbow. This arrow or quarrel can be used in water as well as on the ground, but with a -2 penalty to the Accuracy check. No matter how it is fired, it can be recovered and reused.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

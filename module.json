@@ -1,8 +1,8 @@
 {
   "id": "sw25-compendium",
   "title": "Sword World 2.5 Compendium",
-  "description": "<p>Compendium content for the <strong>Sword World 2.5</strong> game system: classes, races, feats, spells, class techniques, items, monsters and rules reference.</p><p>Requires the <em>sw25-ce</em> game system. Enable the module in <em>Manage Modules</em>, then drag entries from the Compendium tab.</p>",
-  "version": "0.3.1",
+  "description": "<p>Compendium content for the <strong>Sword World 2.5</strong> (Crested Echo edition) game system: classes, races, feats, spells, class techniques, items, monsters and rules reference, with art.</p><p>Requires the <em>sw25-ce</em> game system. Enable the module in <em>Manage Modules</em>, then drag entries from the Compendium tab.</p><p>2,514 of the 4,097 entries carry their own artwork; the rest use Foundry's core icons while the art is drawn.</p><p>If this saves you time at the table, you can support the work at <a href=\"https://ko-fi.com/crestedecho72062\">ko-fi.com/crestedecho72062</a>.</p>",
+  "version": "0.3.2",
   "authors": [
     {
       "name": "CrestedEcho"

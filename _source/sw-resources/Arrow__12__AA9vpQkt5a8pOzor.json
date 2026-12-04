@@ -6,7 +6,7 @@
   "folder": "bxRSjw1vb8zens7G",
   "sort": 100000,
   "system": {
-    "description": "<p><strong>Summary:</strong> 1G for 1 Arrow</p><p><strong>Price:</strong> 10<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Bow</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> 1G for 1 Arrow</p><p><strong>Price:</strong> 10<br><strong>Equip:</strong> ammo</p><table><tr><th>Weapon</th></tr><tr><td>Bow</td></tr></table><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 12,

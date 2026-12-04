@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 2100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Makes noise when touched by anyone other than the owner (Details below)</p><p><strong>Price:</strong> 2,480<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Ornament consisting of two stones, purple and pink<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This stone can be attached to any item. If anyone other than the person who attached it touches the item, it will make a piercing sound for 30 seconds (3 rounds).</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Makes noise when touched by anyone other than the owner (Details below)</p><p><strong>Price:</strong> 2,480<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Ornament consisting of two stones, purple and pink<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 11<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This stone can be attached to any item. If anyone other than the person who attached it touches the item, it will make a piercing sound for 30 seconds (3 rounds).</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

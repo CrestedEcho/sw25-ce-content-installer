@@ -6,7 +6,7 @@
   "folder": "m5H8QEtfX3ZaoatV",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Lantern that illuminates all areas (20m radius) (Details below)</p><p><strong>Price:</strong> 120<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Large lantern<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This large lantern is brighter than the regular ones and can illuminate all areas (20m radius).</p><p>However, it consumes oil twice as fast as a normal lantern.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Lantern that illuminates all areas (20m radius) (Details below)</p><p><strong>Price:</strong> 120<br><strong>Equip:</strong> equip:1H<br><strong>Appearance:</strong> Large lantern<br><strong>Item class:</strong> Adventure Tools<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p>This large lantern is brighter than the regular ones and can illuminate all areas (20m radius).</p><p>However, it consumes oil twice as fast as a normal lantern.</p><p><small>Source: SW2.5 wiki other/adventure-tools - Adventure Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -6,7 +6,7 @@
   "folder": "0w6RwfMLFsI8bfXW",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Frypan, Pan, Cooking Spoon</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> equip:2H</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Camping Equipment (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Frypan, Pan, Cooking Spoon</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> equip:2H</p><table><tr><th>Stance</th></tr><tr><td>2H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Camping Equipment</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

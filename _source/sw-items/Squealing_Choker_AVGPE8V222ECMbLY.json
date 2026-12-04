@@ -6,7 +6,7 @@
   "folder": "x8vzRuAvO8R2j95R",
   "sort": 700,
   "system": {
-    "description": "<p><strong>Summary:</strong> Can make animal noises (Details).</p><p><strong>Price:</strong> 1,500<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> Choker with animal design<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>This choker is decorated with a single sigil featuring an animal. The wearer can make the animal cry by pressing it and speaking. The sound is always the same and cannot have any linguistic meaning.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Can make animal noises (Details).</p><p><strong>Price:</strong> 1,500<br><strong>Equip:</strong> accessory:neck<br><strong>Appearance:</strong> Choker with animal design<br><strong>Item class:</strong> Accessory: Neck<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>This choker is decorated with a single sigil featuring an animal. The wearer can make the animal cry by pressing it and speaking. The sound is always the same and cannot have any linguistic meaning.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Neck</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

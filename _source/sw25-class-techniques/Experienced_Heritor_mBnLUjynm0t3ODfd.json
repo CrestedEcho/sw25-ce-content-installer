@@ -4,7 +4,7 @@
   "type": "infusion",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>From their experience of confronting a large number of monsters, the master can estimate the strength of the opponent.</p><p>The master will be able to perform a &quot;Monster Knowledge check&quot; (see CR I, p. 106) with the &quot;Heritor class level + Intelligence modifier&quot; as the Standard Value. In this check, the master cannot identify the weak point of the monsters.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 5 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> Main Section<br><strong>Human Form:</strong> Yes</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 60. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>From their experience of confronting a large number of monsters, the master can estimate the strength of the opponent.</p><p>The master will be able to perform a &quot;Monster Knowledge check&quot; (see CR I, p. 106) with the &quot;Heritor class level + Intelligence modifier&quot; as the Standard Value. In this check, the master cannot identify the weak point of the monsters.</p><p class=\"sw-facts\"><strong>Class:</strong> Heritor 5 (text only)<br><strong>Group:</strong> Common<br><strong>Prerequisite:</strong> None<br><strong>Applicable Section:</strong> Main Section<br><strong>Human Form:</strong> Yes</p><p><em>Effects are applied by hand (description only).</em></p><p><small>Source: Barbarous Rage p. 60. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

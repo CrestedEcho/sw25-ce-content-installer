@@ -6,7 +6,7 @@
   "folder": "CLSjTOlb8bY3k73H",
   "sort": 1600,
   "system": {
-    "description": "<p><strong>Price:</strong> 300/1,200/6,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>This Enhancing Item can only be equipped when the golem is already enhanced with Tiger's Eye Rivet. It replaces the [◯Continuous Attack] with the following./</p><p>◯Continuous Attack II</p><p>If the Golem successfully hits a target in melee, it may make a second attack. If a second attack hits, it can make a third attack against the same target.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 300/1,200/6,000<br><strong>Class:</strong> Conjurer<br><strong>Equip:</strong> golem<br><strong>Magic item:</strong> yes</p><p>This Enhancing Item can only be equipped when the golem is already enhanced with Tiger's Eye Rivet. It replaces the [◯Continuous Attack] with the following./</p><p>◯Continuous Attack II</p><p>If the Golem successfully hits a target in melee, it may make a second attack. If a second attack hits, it can make a third attack against the same target.</p><p><small>Source: SW2.5 wiki other/golem-enhancing-items - Golem-Enhancing Items</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

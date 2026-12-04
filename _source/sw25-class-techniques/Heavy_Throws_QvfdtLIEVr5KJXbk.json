@@ -4,7 +4,7 @@
   "type": "essenceweave",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Dark Hunter can use &quot;Stance: 2H&quot; melee weapons from categories other than Wrestling and weapons from the Thrown Weapon category for [Spectral Throw]. For melee weapons, &quot;Range: 1 (10m)&quot; applies (or &quot;Range: 2 (30m)&quot; if [Long-Range Technique] is acquired).</p><p>Regardless of the original weapon category, rank restrictions, and Extra Damage increases are determined by the rank of [Weapon Proficiency/Thrown Weapon].</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 10 (text only)<br><strong>Cost:</strong> -<br><strong>Prerequisite:</strong> [Universal Manipulation]</p><p><small>Source: Abyss Breaker p. 34. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Dark Hunter can use &quot;Stance: 2H&quot; melee weapons from categories other than Wrestling and weapons from the Thrown Weapon category for [Spectral Throw]. For melee weapons, &quot;Range: 1 (10m)&quot; applies (or &quot;Range: 2 (30m)&quot; if [Long-Range Technique] is acquired).</p><p>Regardless of the original weapon category, rank restrictions, and Extra Damage increases are determined by the rank of [Weapon Proficiency/Thrown Weapon].</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 10 (text only)<br><strong>Cost:</strong> -<br><strong>Prerequisite:</strong> [Universal Manipulation]</p><p><small>Source: Abyss Breaker p. 34. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

@@ -6,7 +6,7 @@
   "folder": "7w3z14X48M8J1sED",
   "sort": 900,
   "system": {
-    "description": "<p><strong>Summary:</strong> Listen check can be performed from 10m farther (Details).</p><p><strong>Price:</strong> 2,200<br><strong>Equip:</strong> accessory:ear<br><strong>Appearance:</strong> Silver, half-moon-shaped ear accessory<br><strong>Item class:</strong> Accessory: Ear<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>If the wielder wants to make a Listen check for sounds coming from behind a door or wall, they can do so from 10 meters away.</p><p>This item is considered to be one of Smaltier's Accessories.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Ear (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Listen check can be performed from 10m farther (Details).</p><p><strong>Price:</strong> 2,200<br><strong>Equip:</strong> accessory:ear<br><strong>Appearance:</strong> Silver, half-moon-shaped ear accessory<br><strong>Item class:</strong> Accessory: Ear<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 10<br><strong>Magic item:</strong> yes</p><p>If the wielder wants to make a Listen check for sounds coming from behind a door or wall, they can do so from 10 meters away.</p><p>This item is considered to be one of Smaltier's Accessories.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Ear</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

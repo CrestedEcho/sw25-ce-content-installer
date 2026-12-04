@@ -6,7 +6,7 @@
   "folder": "FRQWKO7NU7ST7rl8",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Price:</strong> 56,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>8</td><td>+1</td><td>43</td><td>⑩</td><td>+5</td><td>2(30m)</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr></table><p><small>Source: SW2.5 wiki weapons/crossbows - SS-Rank Crossbows (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 56,000<br><strong>Rank:</strong> SS<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged<br><strong>Magic item:</strong> yes</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th><th>Range</th></tr><tr><td>2H</td><td>8</td><td>+1</td><td>43</td><td>⑩</td><td>+5</td><td>2(30m)</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr></table><p><small>Source: SW2.5 wiki weapons/crossbows - SS-Rank Crossbows</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

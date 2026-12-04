@@ -6,7 +6,7 @@
   "folder": "VC4y7cHk1ZmwVgOh",
   "sort": 2600,
   "system": {
-    "description": "<p><strong>Price:</strong> 860<br><strong>Rank:</strong> B<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H</td><td>20</td><td>-</td><td>30</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>2</td><td>4</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>10</td><td>10</td></tr></table><p><small>Source: SW2.5 wiki weapons/swords - B-Rank Swords (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 860<br><strong>Rank:</strong> B<br><strong>Equip:</strong> weapon (2H)<br><strong>Damage type:</strong> edged</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>2H</td><td>20</td><td>-</td><td>30</td><td>⑩</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>2H</td><td>2</td><td>4</td><td>4</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>10</td><td>10</td></tr></table><p><small>Source: SW2.5 wiki weapons/swords - B-Rank Swords</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

@@ -4,7 +4,7 @@
   "type": "alchemytech",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>Extracts life from plants and restores the target&#x27;s HP. This effect also restores Undead, Magitech, and Construct characters.</p><ul><li>B: 3 HP</li><li>A: 10 HP</li><li>S: 20 HP</li><li>SS: 50 HP</li></ul><p class=\"sw-facts\"><strong>Class:</strong> Alchemist 1 (text only)<br><strong>Cards:</strong> Green x 2<br><strong>Target:</strong> 1 character<br><strong>Range/Area:</strong> 2 (30m) / Shot<br><strong>Duration:</strong> Instant<br><strong>Resistance:</strong> Optional<br><strong>Check:</strong> Evocation check: Alchemist + Intelligence (CR III p. 82); none when used as a Minor Action</p><p><em>Cards are spent by hand (description only).</em></p><p><small>Source: CR III p. 193. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>Extracts life from plants and restores the target&#x27;s HP. This effect also restores Undead, Magitech, and Construct characters.</p><ul><li>B: 3 HP</li><li>A: 10 HP</li><li>S: 20 HP</li><li>SS: 50 HP</li></ul><p class=\"sw-facts\"><strong>Class:</strong> Alchemist 1 (text only)<br><strong>Cards:</strong> Green x 2<br><strong>Target:</strong> 1 character<br><strong>Range/Area:</strong> 2 (30m) / Shot<br><strong>Duration:</strong> Instant<br><strong>Resistance:</strong> Optional<br><strong>Check:</strong> Evocation check: Alchemist + Intelligence (CR III p. 82); none when used as a Minor Action</p><p><em>Cards are spent by hand (description only).</em></p><p><small>Source: CR III p. 193. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

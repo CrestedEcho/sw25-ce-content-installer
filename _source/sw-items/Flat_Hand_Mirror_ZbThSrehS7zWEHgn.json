@@ -6,7 +6,7 @@
   "folder": "KzxWqPe2n14fLk22",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Gives +1 bonus to the wielder's Disguise check (see CR I, p. 103)</p><p><strong>Price:</strong> 50 + 20 reputation<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Adventurer's Tools (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Gives +1 bonus to the wielder's Disguise check (see CR I, p. 103)</p><p><strong>Price:</strong> 50 + 20 reputation<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Adventurer's Tools</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

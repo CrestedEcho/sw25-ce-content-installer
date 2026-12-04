@@ -4,7 +4,7 @@
   "type": "essenceweave",
   "img": "icons/svg/book.svg",
   "system": {
-    "description": "<p>When a Dark Hunter performs an Evasion check, or a Fortitude and Willpower check, they can consume 1d HP after seeing the roll result to increase their Success Value by +1. Using this effect is optional, but once the HP consumption is decided, it cannot be canceled.</p><p>Inside a Shallow Abyss, this +1 bonus to Success Value is applied automatically without HP consumption, and it also applies to Death Checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 5 (text only)<br><strong>Cost:</strong> -<br><strong>Prerequisite:</strong> None</p><p><small>Source: Abyss Breaker p. 33. Text from the SW2.5 fan wiki/translation (private, book-derived; do not publish).</small></p>",
+    "description": "<p>When a Dark Hunter performs an Evasion check, or a Fortitude and Willpower check, they can consume 1d HP after seeing the roll result to increase their Success Value by +1. Using this effect is optional, but once the HP consumption is decided, it cannot be canceled.</p><p>Inside a Shallow Abyss, this +1 bonus to Success Value is applied automatically without HP consumption, and it also applies to Death Checks.</p><p class=\"sw-facts\"><strong>Class:</strong> Dark Hunter 5 (text only)<br><strong>Cost:</strong> -<br><strong>Prerequisite:</strong> None</p><p><small>Source: Abyss Breaker p. 33. Text from the SW2.5 fan wiki/translation.</small></p>",
     "clickitem": "all",
     "rules": [],
     "checkbase": 0,

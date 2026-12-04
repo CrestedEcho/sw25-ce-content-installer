@@ -6,7 +6,7 @@
   "folder": "QVt7wVoIzm3SOyna",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Fire, Water/Ice damage -1 (Details).</p><p><strong>Price:</strong> 3,500<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Cloak made of thick, magical cloth<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>This cloak is designed to protect against extreme temperatures. Whether heading to the desert or the middle of the arctic, the wearer will always be comfortable.</p><p>Additionally, the mantle will prevent -1 damage from all Fire and Water/Ice sources.</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Fire, Water/Ice damage -1 (Details).</p><p><strong>Price:</strong> 3,500<br><strong>Equip:</strong> accessory:back<br><strong>Appearance:</strong> Cloak made of thick, magical cloth<br><strong>Item class:</strong> Accessory: Back<br><strong>Era:</strong> Magitech Civilization<br><strong>Popularity:</strong> 12<br><strong>Magic item:</strong> yes</p><p>This cloak is designed to protect against extreme temperatures. Whether heading to the desert or the middle of the arctic, the wearer will always be comfortable.</p><p>Additionally, the mantle will prevent -1 damage from all Fire and Water/Ice sources.</p><p><small>Source: SW2.5 wiki accessories/accessories-waist - Accessories: Back</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

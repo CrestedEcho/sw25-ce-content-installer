@@ -6,7 +6,7 @@
   "folder": "oaYYvutWIUfjj7Fh",
   "sort": 100000,
   "system": {
-    "description": "<p><strong>Summary:</strong> Power +10. 100G for 1 Bolt.</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Quarrel with a trick arrowhead<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p>This is a quarrel that can be shot with Crossbow. The arrowhead has a tiny blade deployed by a spring upon impact, inflicting a severe wound. If shot, the Power is increased by +10.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Power +10. 100G for 1 Bolt.</p><p><strong>Price:</strong> 1,000<br><strong>Equip:</strong> ammo<br><strong>Appearance:</strong> Quarrel with a trick arrowhead<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Weapon</th></tr><tr><td>Crossbow</td></tr></table><p>This is a quarrel that can be shot with Crossbow. The arrowhead has a tiny blade deployed by a spring upon impact, inflicting a severe wound. If shot, the Power is increased by +10.</p><p><small>Source: SW2.5 wiki weapons/ammunition - Ammunition</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 12,

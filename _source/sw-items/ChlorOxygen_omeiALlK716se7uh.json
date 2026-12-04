@@ -6,7 +6,7 @@
   "folder": "tvXMTgFxxCY21dTf",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> Rarely results in high recovery with medicinal herbs (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Powder in a bottle<br><strong>Item class:</strong> Chemicals<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This chemical is used and consumed at the same time as trying to restore HP or MP with herbs (herbs only, potions are not affected). When using the Power Table, the roll gains Critical Threshold 10 and can become critical.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Rarely results in high recovery with medicinal herbs (Details below)</p><p><strong>Price:</strong> 50<br><strong>Equip:</strong> carried<br><strong>Appearance:</strong> Powder in a bottle<br><strong>Item class:</strong> Chemicals<br><strong>Era:</strong> Current<br><strong>Popularity:</strong> 0</p><table><tr><th>Stance</th></tr><tr><td>-</td></tr></table><p>This chemical is used and consumed at the same time as trying to restore HP or MP with herbs (herbs only, potions are not affected). When using the Power Table, the roll gains Critical Threshold 10 and can become critical.</p><p><small>Source: SW2.5 wiki consumables/herbs-potions-chemicals-repair-tools - Chemicals</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

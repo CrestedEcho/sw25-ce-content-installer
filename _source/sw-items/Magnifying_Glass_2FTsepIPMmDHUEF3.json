@@ -6,7 +6,7 @@
   "folder": "cXARJrEpRPWndLhJ",
   "sort": 1700,
   "system": {
-    "description": "<p><strong>Price:</strong> 100<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Miscellaneous (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 100<br><strong>Equip:</strong> equip:1H</p><table><tr><th>Stance</th></tr><tr><td>1H</td></tr></table><p><small>Source: SW2.5 wiki other/general-equipment-and-supplies - Miscellaneous</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

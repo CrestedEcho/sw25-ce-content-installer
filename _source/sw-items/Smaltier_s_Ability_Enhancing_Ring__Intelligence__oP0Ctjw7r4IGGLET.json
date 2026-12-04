@@ -6,7 +6,7 @@
   "folder": "aA6GHY0vU3O48VsT",
   "sort": 800,
   "system": {
-    "description": "<p><strong>Summary:</strong> Intelligence +1; book name: Smaltier's Ring of Intelligence, blue gem</p><p><strong>Price:</strong> 400<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Magic item:</strong> yes</p><p>This ring raises Intelligence by +1.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm (private, book-derived)</small></p>",
+    "description": "<p><strong>Summary:</strong> Intelligence +1; book name: Smaltier's Ring of Intelligence, blue gem</p><p><strong>Price:</strong> 400<br><strong>Equip:</strong> accessory:hand/arm<br><strong>Magic item:</strong> yes</p><p>This ring raises Intelligence by +1.</p><p><small>Source: SW2.5 wiki accessories/accessories-detailed-descriptions - Accessories: Hand/Arm</small></p>",
     "clickitem": "all",
     "rules": [
       {

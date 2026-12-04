@@ -6,7 +6,7 @@
   "folder": "HQAHJeKDz62OtRg2",
   "sort": 1200,
   "system": {
-    "description": "<p><strong>Price:</strong> 460<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (1H)<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H</td><td>7</td><td>+1</td><td>17</td><td>⑫</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>5</td><td>6</td><td>7</td><td>7</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki weapons/maces - A-Rank Maces (private, book-derived)</small></p>",
+    "description": "<p><strong>Price:</strong> 460<br><strong>Rank:</strong> A<br><strong>Equip:</strong> weapon (1H)<br><strong>Damage type:</strong> blunt</p><table><tr><th>Stance</th><th>Min STR</th><th>Acc.</th><th>Power</th><th>Crit</th><th>Add'l Dmg</th></tr><tr><td>1H</td><td>7</td><td>+1</td><td>17</td><td>⑫</td><td>-</td></tr></table><table><tr><th>Power roll</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>1H</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>5</td><td>6</td><td>7</td><td>7</td><td>8</td></tr></table><p><small>Source: SW2.5 wiki weapons/maces - A-Rank Maces</small></p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,

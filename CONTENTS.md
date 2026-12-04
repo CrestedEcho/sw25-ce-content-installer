@@ -1,9 +1,9 @@
 # Module contents
 
-`sw25-compendium` version **0.1.0** — Sword World 2.5 Compendium
+`sw25-compendium` version **0.1.2** — Sword World 2.5 Compendium
 Foundry 14+, requires system `sw25-ce`.
 
-**17 packs · 4341 entries · 632 in-pack folders**
+**17 packs · 4322 entries · 631 in-pack folders**
 
 | Pack | id | Type | Entries | Contents | Folders |
 |---|---|---|---:|---|---:|
@@ -18,7 +18,7 @@ Foundry 14+, requires system `sw25-ce`.
 | Heritor Infusions | `sw25-heritor-infusions` | Item | 59 | 59 heritor infusions | 20 |
 | Rider Techniques | `sw25-rider` | Item | 31 | 31 rider stunts | 3 |
 | Tactician Techniques | `sw25-tactician` | Item | 50 | 50 stratagems | 7 |
-| Items & Equipment | `sw-items` | Item | 894 | 306 misc items, 301 weapons, 167 accessories, 74 armour & shields, 46 consumables | 126 |
+| Items & Equipment | `sw-items` | Item | 875 | 274 misc items, 301 weapons, 167 accessories, 74 armour & shields, 54 consumables, 5 resources (Mako stones, charge crystal) | 125 |
 | Monster Loot | `sw-monster-loot` | Item | 799 | 799 misc items | 2 |
 | Resources | `sw-resources` | Item | 61 | 61 resources | 9 |
 | Monsters | `sw-monsters` | Actor | 892 | 892 monsters | 184 |

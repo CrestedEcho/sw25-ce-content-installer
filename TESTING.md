@@ -36,7 +36,7 @@ Expected document counts:
 | Classes 32 | Races 349 | Feats 121 |
 | Spells 781 | Class Techniques 366 | Dark Hunter 31 |
 | Enhancer 33 | Geomancer 30 | Heritor Infusions 79 |
-| Rider 34 | Tactician 57 | Items 1020 |
+| Rider 34 | Tactician 57 | Items 1000 |
 | Monster Loot 801 | Resources 70 | **Monsters 1076** |
 | Gods 33 | Rules Reference 60 | |
 

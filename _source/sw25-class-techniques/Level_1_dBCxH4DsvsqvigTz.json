@@ -1,0 +1,16 @@
+{
+  "_id": "dBCxH4DsvsqvigTz",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "w6fhfeVwztdBJheN",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Geomancer Techniques/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!dBCxH4DsvsqvigTz"
+}

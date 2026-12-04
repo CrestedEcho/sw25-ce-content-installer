@@ -1,0 +1,16 @@
+{
+  "_id": "YRsd28IisXTOJEu0",
+  "name": "Rider Techniques",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Rider Techniques"
+    }
+  },
+  "description": "",
+  "_key": "!folders!YRsd28IisXTOJEu0"
+}

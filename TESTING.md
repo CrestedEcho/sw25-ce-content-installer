@@ -24,8 +24,7 @@ The **Compendium** tab should show one folder group with four folders:
 
 | Folder | Packs | Contents |
 |---|---|---|
-| Sword World 2.5 | 4 | Classes, Races, Feats, Spells |
-| Class Techniques | 8 | one pack per class: Alchemist, Bard, Dark Hunter, Enhancer, Geomancer, Heritor, Rider, Tactician |
+| Sword World 2.5 | 5 | Classes, Races, Feats, Spells, Class Techniques |
 | Items & Bestiary | 4 | Items & Equipment, Monster Loot, Resources, Monsters |
 | Lore | 2 | Gods, Rules Reference |
 
@@ -34,11 +33,9 @@ Expected document counts:
 | Pack | Pack | Pack |
 |---|---|---|
 | Classes 32 | Races 349 | Feats 121 |
-| Spells 781 | Items 1000 | **Monsters 1074** |
-| Monster Loot 801 | Resources 70 | Gods 33 |
-| Rules Reference 60 | Alchemist Evocations 29 | Bard Songs 38 |
-| Dark Hunter 31 | Enhancer 33 | Geomancer 30 |
-| Heritor Infusions 102 | Rider 34 | Tactician 57 |
+| Spells 781 | Class Techniques 362 | Items 1000 |
+| Monster Loot 801 | Resources 70 | **Monsters 1074** |
+| Gods 33 | Rules Reference 60 | |
 
 (Counts are pack files, folders included; **Monsters** is 892 creatures in 182 folders.)
 

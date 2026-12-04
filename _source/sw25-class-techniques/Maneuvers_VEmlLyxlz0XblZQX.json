@@ -1,0 +1,16 @@
+{
+  "_id": "VEmlLyxlz0XblZQX",
+  "name": "Maneuvers",
+  "type": "Item",
+  "folder": "7ZXi5H82Morxah1l",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques/Maneuvers"
+    }
+  },
+  "description": "",
+  "_key": "!folders!VEmlLyxlz0XblZQX"
+}

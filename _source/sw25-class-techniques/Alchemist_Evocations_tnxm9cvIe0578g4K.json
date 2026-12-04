@@ -1,0 +1,16 @@
+{
+  "_id": "tnxm9cvIe0578g4K",
+  "name": "Alchemist Evocations",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Alchemist Evocations"
+    }
+  },
+  "description": "",
+  "_key": "!folders!tnxm9cvIe0578g4K"
+}

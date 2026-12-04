@@ -2,7 +2,7 @@
   "id": "sw25-compendium",
   "title": "Sword World 2.5 Compendium",
   "description": "<p>Compendium content for the <strong>Sword World 2.5</strong> game system: classes, races, feats, spells, class techniques, items, monsters and rules reference.</p><p>Requires the <em>sw25-ce</em> game system. Enable the module in <em>Manage Modules</em>, then drag entries from the Compendium tab.</p>",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "authors": [
     {
       "name": "CrestedEcho"
@@ -71,86 +71,9 @@
       "system": "sw25-ce"
     },
     {
-      "name": "sw25-alchemist-evocation",
-      "label": "Alchemist Evocations",
-      "path": "packs/sw25-alchemist-evocation",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-bard-songs",
-      "label": "Bard Songs",
-      "path": "packs/sw25-bard-songs",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-dark-hunter",
-      "label": "Dark Hunter Techniques",
-      "path": "packs/sw25-dark-hunter",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-enhancer",
-      "label": "Enhancer Techniques",
-      "path": "packs/sw25-enhancer",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-geomancer",
-      "label": "Geomancer Techniques",
-      "path": "packs/sw25-geomancer",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-heritor-infusions",
-      "label": "Heritor Infusions",
-      "path": "packs/sw25-heritor-infusions",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-rider",
-      "label": "Rider Techniques",
-      "path": "packs/sw25-rider",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
-      "system": "sw25-ce"
-    },
-    {
-      "name": "sw25-tactician",
-      "label": "Tactician Techniques",
-      "path": "packs/sw25-tactician",
+      "name": "sw25-class-techniques",
+      "label": "Class Techniques",
+      "path": "packs/sw25-class-techniques",
       "type": "Item",
       "ownership": {
         "PLAYER": "OBSERVER",
@@ -232,22 +155,8 @@
         "sw-classes",
         "sw-races",
         "sw-feats",
-        "sw-spells"
-      ]
-    },
-    {
-      "name": "Class Techniques",
-      "sorting": "m",
-      "color": "#3b5a7a",
-      "packs": [
-        "sw25-alchemist-evocation",
-        "sw25-bard-songs",
-        "sw25-dark-hunter",
-        "sw25-enhancer",
-        "sw25-geomancer",
-        "sw25-heritor-infusions",
-        "sw25-rider",
-        "sw25-tactician"
+        "sw-spells",
+        "sw25-class-techniques"
       ]
     },
     {

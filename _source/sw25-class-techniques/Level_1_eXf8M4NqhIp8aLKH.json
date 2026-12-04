@@ -1,0 +1,16 @@
+{
+  "_id": "eXf8M4NqhIp8aLKH",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "r58G04VIuGbAft88",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Dark Hunter Techniques/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!eXf8M4NqhIp8aLKH"
+}

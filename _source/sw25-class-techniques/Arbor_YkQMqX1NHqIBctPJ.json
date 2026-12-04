@@ -1,0 +1,16 @@
+{
+  "_id": "YkQMqX1NHqIBctPJ",
+  "name": "Arbor",
+  "type": "Item",
+  "folder": "hsCdtFbZZdN6ZJnZ",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Arbor"
+    }
+  },
+  "description": "",
+  "_key": "!folders!YkQMqX1NHqIBctPJ"
+}

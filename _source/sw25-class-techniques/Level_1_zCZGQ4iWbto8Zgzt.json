@@ -1,0 +1,16 @@
+{
+  "_id": "zCZGQ4iWbto8Zgzt",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "we5B64BRuKSP49R0",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Diablo/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!zCZGQ4iWbto8Zgzt"
+}

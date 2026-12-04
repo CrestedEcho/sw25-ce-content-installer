@@ -1,0 +1,16 @@
+{
+  "_id": "8AHas7b5LLdS2kK7",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "we5B64BRuKSP49R0",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Diablo/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!8AHas7b5LLdS2kK7"
+}

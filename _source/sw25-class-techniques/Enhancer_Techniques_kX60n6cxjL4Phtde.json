@@ -1,0 +1,16 @@
+{
+  "_id": "kX60n6cxjL4Phtde",
+  "name": "Enhancer Techniques",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Enhancer Techniques"
+    }
+  },
+  "description": "",
+  "_key": "!folders!kX60n6cxjL4Phtde"
+}

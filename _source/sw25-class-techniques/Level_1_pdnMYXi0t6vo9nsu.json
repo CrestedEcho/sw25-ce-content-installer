@@ -1,0 +1,16 @@
+{
+  "_id": "pdnMYXi0t6vo9nsu",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "VEmlLyxlz0XblZQX",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques/Maneuvers/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!pdnMYXi0t6vo9nsu"
+}

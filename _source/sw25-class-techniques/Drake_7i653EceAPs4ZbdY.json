@@ -1,0 +1,16 @@
+{
+  "_id": "7i653EceAPs4ZbdY",
+  "name": "Drake",
+  "type": "Item",
+  "folder": "hsCdtFbZZdN6ZJnZ",
+  "sorting": "a",
+  "sort": 500000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Drake"
+    }
+  },
+  "description": "",
+  "_key": "!folders!7i653EceAPs4ZbdY"
+}

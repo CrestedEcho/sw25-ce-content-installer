@@ -1,0 +1,16 @@
+{
+  "_id": "qlWqbW67KRCVxN3Y",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "5atANkEMZYBX3maK",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Basilisk/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!qlWqbW67KRCVxN3Y"
+}

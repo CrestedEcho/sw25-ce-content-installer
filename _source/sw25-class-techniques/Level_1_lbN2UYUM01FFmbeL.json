@@ -1,0 +1,16 @@
+{
+  "_id": "lbN2UYUM01FFmbeL",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "li6cz47EAC5Yj2qN",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Common/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!lbN2UYUM01FFmbeL"
+}

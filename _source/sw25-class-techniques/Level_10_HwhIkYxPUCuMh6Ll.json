@@ -1,0 +1,16 @@
+{
+  "_id": "HwhIkYxPUCuMh6Ll",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "r58G04VIuGbAft88",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Dark Hunter Techniques/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!HwhIkYxPUCuMh6Ll"
+}

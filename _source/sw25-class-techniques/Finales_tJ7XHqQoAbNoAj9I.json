@@ -1,0 +1,16 @@
+{
+  "_id": "tJ7XHqQoAbNoAj9I",
+  "name": "Finales",
+  "type": "Item",
+  "folder": "Eh7rIOZyPfo2nZ26",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Bard Songs/Finales"
+    }
+  },
+  "description": "",
+  "_key": "!folders!tJ7XHqQoAbNoAj9I"
+}

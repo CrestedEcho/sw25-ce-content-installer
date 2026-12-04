@@ -1,0 +1,16 @@
+{
+  "_id": "hcVTVvuLSMTq5WpI",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "dpzhequVqB9qfihF",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Scissorscorpion/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!hcVTVvuLSMTq5WpI"
+}

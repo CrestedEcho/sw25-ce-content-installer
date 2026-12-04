@@ -1,0 +1,16 @@
+{
+  "_id": "AO1fJ6LqPndvajqI",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "w6fhfeVwztdBJheN",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Geomancer Techniques/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!AO1fJ6LqPndvajqI"
+}

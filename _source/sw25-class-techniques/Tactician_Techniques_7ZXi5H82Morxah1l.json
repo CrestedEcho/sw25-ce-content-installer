@@ -1,0 +1,16 @@
+{
+  "_id": "7ZXi5H82Morxah1l",
+  "name": "Tactician Techniques",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques"
+    }
+  },
+  "description": "",
+  "_key": "!folders!7ZXi5H82Morxah1l"
+}

@@ -1,0 +1,16 @@
+{
+  "_id": "y4ILSJst0GL20mC4",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "cYDAGKHP77sfTkNc",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques/Stratagems/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!y4ILSJst0GL20mC4"
+}

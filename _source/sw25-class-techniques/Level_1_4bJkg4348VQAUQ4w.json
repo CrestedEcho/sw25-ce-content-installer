@@ -1,0 +1,16 @@
+{
+  "_id": "4bJkg4348VQAUQ4w",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "YkQMqX1NHqIBctPJ",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Arbor/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!4bJkg4348VQAUQ4w"
+}

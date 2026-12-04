@@ -1,0 +1,16 @@
+{
+  "_id": "d4zREypM9iNJpBmj",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "cYDAGKHP77sfTkNc",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques/Stratagems/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!d4zREypM9iNJpBmj"
+}

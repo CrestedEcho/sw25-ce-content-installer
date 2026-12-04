@@ -1,0 +1,16 @@
+{
+  "_id": "E4bKH6qmvyBKSzzI",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "r58G04VIuGbAft88",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Dark Hunter Techniques/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!E4bKH6qmvyBKSzzI"
+}

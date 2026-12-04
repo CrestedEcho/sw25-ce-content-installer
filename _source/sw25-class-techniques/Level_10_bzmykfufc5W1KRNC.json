@@ -1,0 +1,16 @@
+{
+  "_id": "bzmykfufc5W1KRNC",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "YRsd28IisXTOJEu0",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Rider Techniques/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!bzmykfufc5W1KRNC"
+}

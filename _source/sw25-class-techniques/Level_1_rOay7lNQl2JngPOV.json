@@ -1,0 +1,16 @@
+{
+  "_id": "rOay7lNQl2JngPOV",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "cYDAGKHP77sfTkNc",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques/Stratagems/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!rOay7lNQl2JngPOV"
+}

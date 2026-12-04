@@ -1,0 +1,16 @@
+{
+  "_id": "ofBlBx2BrcoSSIKj",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "5atANkEMZYBX3maK",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Basilisk/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!ofBlBx2BrcoSSIKj"
+}

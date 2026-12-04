@@ -1,0 +1,16 @@
+{
+  "_id": "we5B64BRuKSP49R0",
+  "name": "Diablo",
+  "type": "Item",
+  "folder": "hsCdtFbZZdN6ZJnZ",
+  "sorting": "a",
+  "sort": 400000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Diablo"
+    }
+  },
+  "description": "",
+  "_key": "!folders!we5B64BRuKSP49R0"
+}

@@ -1,0 +1,16 @@
+{
+  "_id": "dpzhequVqB9qfihF",
+  "name": "Scissorscorpion",
+  "type": "Item",
+  "folder": "hsCdtFbZZdN6ZJnZ",
+  "sorting": "a",
+  "sort": 600000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Scissorscorpion"
+    }
+  },
+  "description": "",
+  "_key": "!folders!dpzhequVqB9qfihF"
+}

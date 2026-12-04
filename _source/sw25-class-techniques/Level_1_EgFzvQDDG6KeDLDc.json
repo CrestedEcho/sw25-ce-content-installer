@@ -1,0 +1,16 @@
+{
+  "_id": "EgFzvQDDG6KeDLDc",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "7i653EceAPs4ZbdY",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Drake/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!EgFzvQDDG6KeDLDc"
+}

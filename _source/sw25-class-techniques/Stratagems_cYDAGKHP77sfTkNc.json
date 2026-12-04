@@ -1,0 +1,16 @@
+{
+  "_id": "cYDAGKHP77sfTkNc",
+  "name": "Stratagems",
+  "type": "Item",
+  "folder": "7ZXi5H82Morxah1l",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Tactician Techniques/Stratagems"
+    }
+  },
+  "description": "",
+  "_key": "!folders!cYDAGKHP77sfTkNc"
+}

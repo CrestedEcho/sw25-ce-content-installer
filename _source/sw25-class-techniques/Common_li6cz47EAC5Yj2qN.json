@@ -1,0 +1,16 @@
+{
+  "_id": "li6cz47EAC5Yj2qN",
+  "name": "Common",
+  "type": "Item",
+  "folder": "hsCdtFbZZdN6ZJnZ",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Common"
+    }
+  },
+  "description": "",
+  "_key": "!folders!li6cz47EAC5Yj2qN"
+}

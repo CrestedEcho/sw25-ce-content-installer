@@ -1,0 +1,16 @@
+{
+  "_id": "hsCdtFbZZdN6ZJnZ",
+  "name": "Heritor Infusions",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions"
+    }
+  },
+  "description": "",
+  "_key": "!folders!hsCdtFbZZdN6ZJnZ"
+}

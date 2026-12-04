@@ -1,0 +1,16 @@
+{
+  "_id": "SYysiHWeYn34WV5V",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "YRsd28IisXTOJEu0",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Rider Techniques/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!SYysiHWeYn34WV5V"
+}

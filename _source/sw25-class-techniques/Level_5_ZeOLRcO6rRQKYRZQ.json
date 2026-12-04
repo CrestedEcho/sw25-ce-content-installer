@@ -1,0 +1,16 @@
+{
+  "_id": "ZeOLRcO6rRQKYRZQ",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": "w6fhfeVwztdBJheN",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Geomancer Techniques/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!ZeOLRcO6rRQKYRZQ"
+}

@@ -1,0 +1,16 @@
+{
+  "_id": "WcDUOlneFr2oLlCP",
+  "name": "Spellsongs",
+  "type": "Item",
+  "folder": "Eh7rIOZyPfo2nZ26",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Bard Songs/Spellsongs"
+    }
+  },
+  "description": "",
+  "_key": "!folders!WcDUOlneFr2oLlCP"
+}

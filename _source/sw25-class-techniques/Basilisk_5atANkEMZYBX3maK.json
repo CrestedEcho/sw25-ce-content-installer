@@ -1,0 +1,16 @@
+{
+  "_id": "5atANkEMZYBX3maK",
+  "name": "Basilisk",
+  "type": "Item",
+  "folder": "hsCdtFbZZdN6ZJnZ",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Heritor Infusions/Basilisk"
+    }
+  },
+  "description": "",
+  "_key": "!folders!5atANkEMZYBX3maK"
+}

@@ -1,0 +1,16 @@
+{
+  "_id": "Lrcp2TR5yQF6OjZ0",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": "kX60n6cxjL4Phtde",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Enhancer Techniques/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!Lrcp2TR5yQF6OjZ0"
+}

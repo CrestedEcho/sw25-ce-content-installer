@@ -1,0 +1,16 @@
+{
+  "_id": "trBMin7biF9HUVVR",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "kX60n6cxjL4Phtde",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Enhancer Techniques/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!trBMin7biF9HUVVR"
+}

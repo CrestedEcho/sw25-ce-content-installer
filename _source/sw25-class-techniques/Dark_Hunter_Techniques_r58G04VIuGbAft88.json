@@ -1,0 +1,16 @@
+{
+  "_id": "r58G04VIuGbAft88",
+  "name": "Dark Hunter Techniques",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Dark Hunter Techniques"
+    }
+  },
+  "description": "",
+  "_key": "!folders!r58G04VIuGbAft88"
+}

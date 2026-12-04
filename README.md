@@ -1,11 +1,19 @@
 # Sword World 2.5 — Crested Echo edition content
 
-Compendium content module for the **sw25-ce** game system: classes, races, feats, spells, class
-techniques, items, monsters and rules reference, ready to drag into a world.
+[![Latest release](https://img.shields.io/github/v/release/CrestedEcho/sw25-ce-content-installer?label=release&color=7a3b2e)](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)
+[![Foundry](https://img.shields.io/badge/Foundry-v14-3b5a7a)](https://foundryvtt.com)
+[![System](https://img.shields.io/badge/system-sw25--ce-5a7a3b)](https://github.com/CrestedEcho/sw25-ce)
+[![Licence](https://img.shields.io/badge/content-fan%20work-b08d4a)](LICENSE.md)
+
+The compendium that fills out the **sw25-ce** — Sword World 2.5, Crested Echo edition — game
+system for Foundry VTT. Classes, races, feats, spells, class techniques, items, monsters and
+rules reference, with the art, ready to drag onto a sheet.
+
+![The monsters in the compendium](docs/img/monsters.png)
 
 ## Install
 
-1. **System first** — in Foundry: *Install System → Manifest URL*:
+1. **The system first** — *Install System → Manifest URL*:
 
    ```
    https://github.com/CrestedEcho/sw25-ce/releases/latest/download/system.json
@@ -17,33 +25,71 @@ techniques, items, monsters and rules reference, ready to drag into a world.
    https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest/download/module.json
    ```
 
-3. Enable **Sword World 2.5 Compendium** in *Manage Modules*, then reload the world. Enabling
-   alone does not load the packs — Foundry reads them on the reload.
+3. Enable **Sword World 2.5 Compendium** in *Settings → Manage Modules*, then reload the world.
+   Enabling alone does not load anything: Foundry reads the packs on the reload.
 
 ## What is inside
 
-11 packs, 4,097 entries:
+**11 packs · 4,097 entries · 586 folders**, grouped in the sidebar as *Sword World 2.5*,
+*Items & Bestiary* and *Lore*.
 
-| Pack | Entries |
-|---|---:|
-| Classes | 25 |
-| Races | 305 |
-| Feats | 119 |
-| Spells | 629 |
-| Class Techniques (a folder per class) | 308 |
-| Items & Equipment | 875 |
-| Monster Loot | 799 |
-| Resources | 61 |
-| Monsters | 892 |
-| Gods | 30 |
-| Rules Reference | 54 |
+![Pack and folder structure](docs/img/structure.png)
 
-The sidebar groups them as **Sword World 2.5** (classes, races, feats, spells, class techniques),
-**Items & Bestiary**, and **Lore**.
+| Pack | Entries | Pack | Entries |
+|---|---:|---|---:|
+| Classes | 25 | Items & Equipment | 875 |
+| Races | 305 | Monster Loot | 799 |
+| Feats | 119 | Resources | 61 |
+| Spells | 629 | Monsters | 892 |
+| Class Techniques | 308 | Gods | 30 |
+| | | Rules Reference | 54 |
 
-Every class technique exists once, filed under its class and level inside the *Class Techniques*
-pack, and reaches a character sheet through the class item's own grants — so a character with
-Enhancer levels is offered exactly one copy of each technique it may learn.
+## How the content works
+
+### One document per technique, sorted into folders
+
+Class techniques used to be one compendium per class, with an aggregate pack duplicating 225 of
+the documents. Both are gone. There is **one Class Techniques pack**, and every technique appears
+in it **once**, filed under the class that learns it and then by level:
+
+```
+Class Techniques
+├── Alchemist Evocations   → Level 1 · 5 · 10
+├── Bard Songs             → Spellsongs · Finales
+├── Dark Hunter Techniques → Level 1 · 5 · 10
+├── Enhancer Techniques    → Level 1 · 5 · 10
+├── Geomancer Techniques   → Level 1 · 5 · 10
+├── Heritor Infusions      → Basilisk / Common / Diablo / Drake / Scissorscorpion → levels
+├── Rider Techniques       → Level 1 · 5 · 10
+└── Tactician Techniques   → Maneuvers / Stratagems → levels
+```
+
+That matters because a class grants techniques by **slug**. Two copies of `beetleskin` meant the
+resolver took whichever it found first, and a missing pack meant the pick silently granted
+nothing. One document per slug is what makes the next part work.
+
+### Techniques arrive through the class, not by hand
+
+Drop a class on a character and level it; the game asks which technique you learn and puts it on
+the sheet, tagged with where it came from. Here is a fresh character with Enhancer 5 and five
+picks made — *Beetleskin, Antibody, Meditation, Cat's Eyes, Fire Breath*:
+
+![A character sheet with granted techniques](docs/img/sheet-techniques.png)
+
+Every class item carries its own option list, level-gated from each document's `system.level`, so
+a level-1 Enhancer is offered only level-1 techniques and never the same one twice. Heritor offers
+its 59 infusions; the 21 Barbarous arts in that pack are reference content, because an infusion is
+what grants an art.
+
+### Everything carries its own art
+
+1,719 images ship inside the module at 512 px webp: item icons, weapon and armour art, monster
+portraits and keyed map tokens. Documents point at `modules/sw25-compendium/assets/…`, so the
+pictures work on an install that never had the author's data directory.
+
+![Item icons](docs/img/items.png)
+
+Monsters come as two files each — a portrait for the sheet, a transparent cut-out for the map.
 
 ## Building from source
 
@@ -52,35 +98,37 @@ instead of hiding inside a LevelDB blob. `packs/` is generated and not committed
 
 ```bash
 npm i -g @foundryvtt/foundryvtt-cli
-tools/build.sh              # _source/*.json -> packs/<pack>, then seals every pack
+tools/build.sh              # _source -> packs, then seals every pack
 node tools/verify.mjs       # manifest, packs, types, image paths — must print PASS
 tools/install.sh            # copy into <FoundryData>/modules/sw25-compendium
 ```
 
-`tools/seal-packs.mjs` is not optional. `fvtt package pack` leaves a database whose MANIFEST does
-not name the table it just wrote; Foundry opens packs passively and answers any error with its
-repair routine, which moves the documents into `lost/` and leaves the pack empty. Sealing writes
-the keys back through a batch and compacts, then proves it with the same passive open Foundry uses.
+`tools/seal-packs.mjs` runs inside the build and is not optional. `fvtt package pack` leaves a
+database whose MANIFEST does not name the table it just wrote; Foundry opens packs passively and
+answers any error with its repair routine, which moves the documents into `lost/` and leaves the
+pack empty. Sealing writes the keys back through a batch and compacts, then proves it with the
+same passive open Foundry uses.
 
-Three content tools do the same kind of job for the compendium itself:
+Content tools:
 
 ```bash
 tools/relink-techniques.py         # one copy per technique, a folder per class, class grants rebuilt
 tools/audit-technique-links.py     # every class option must resolve to exactly one technique
 tools/sort-folders.py --apply      # folder order inside every pack
+tools/stage-art.py --apply --resize '512x512>' --quality 80   # bundle art, rewrite paths
+tools/make-showcase.py             # regenerate the images in this README
 ```
-
-## Layout
 
 | Path | Purpose |
 |---|---|
 | `module.json` | Manifest. `id` must equal the folder name. |
-| `_source/<pack>/*.json` | One JSON document per entry — the editable source of truth. |
+| `_source/<pack>/*.json` | One document per file — the editable source of truth. |
 | `packs/<pack>/` | Built LevelDB packs. Generated; not committed. |
+| `assets/` | 1,719 images the documents reference (43.6 MB). |
 | `tools/` | Build, seal, install, verify and content-repair scripts. |
 | `RELEASING.md` | How modules work, how to cut a release. |
 | `TESTING.md` | Fresh-world test checklist. |
-| `CONTENTS.md` | Generated inventory of every pack. |
+| `CONTENTS.md` | Inventory of every pack. |
 
 Never hand-edit `packs/`. To pull newer content out of a world:
 
@@ -90,12 +138,13 @@ fvtt package unpack <pack> --in <FoundryData>/modules/sw25-compendium/packs --ou
 
 ## Version
 
-Current release: **v0.3.0** — the download and its `module.json` live under
-[Releases](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest).
+**[v0.3.1](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — adds the
+art to the download. `module.json` and `module.zip` are attached to every release, and the
+`releases/latest/download/…` URLs above stay stable across versions.
 
 ## Rights
 
 Content is derived from *Sword World 2.5*, published by Group SNE and KADOKAWA. That material
 remains theirs. This is an unofficial fan work, not affiliated with, endorsed by, or licensed by
-them; the `sw25-ce` system itself is Crested Echo's own implementation. See `LICENSE.md` for the
-full statement.
+them; the `sw25-ce` system itself is Crested Echo's own implementation. See [LICENSE.md](LICENSE.md)
+for the full statement.

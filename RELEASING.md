@@ -96,6 +96,36 @@ Or a public listing at `https://foundryvtt.com/packages/sw25-compendium` once su
 - Compendium packs must declare `system` whenever their type is Actor, Item or Adventure.
 - Module JavaScript only runs in the game view — never on Setup or Join screens.
 
-## 8. Rights
+## 8. Class technique grants
+
+A class item grants techniques through `system.autoFeats`, and each pick is stored as a **slug**
+(`beetleskin`) unless the entry carries a UUID. The system resolves that slug in
+`systems/sw25-ce/module/rules/grants.mjs` → `resolveRef()`.
+
+The resolver shipped in ce.38 searched only packs owned by the system
+(`p.metadata.packageName === "sw25-ce"`), and the system ships no item packs — so every technique
+grant in every module failed with `console.warn("grant not found")` and nothing reached the sheet.
+The fix searches the most local copy first: the world's Items sidebar, then world packs, then
+module packs, then system packs:
+
+```js
+const packs = game.packs
+  .filter((p) => p.documentName === "Item" && (p.metadata.system === SYS || p.metadata.packageName === SYS))
+  .sort((a, b) => rank(a) - rank(b));   // world 0, module 1, system 2
+```
+
+Ship that before advertising technique packs, or classes will appear to grant nothing.
+
+Content rules that keep grants resolvable:
+
+- **One document per technique slug, in one pack.** Two packs carrying the same slug make the
+  resolution order decide which one a player receives.
+- **`optionsMinLevel` must match the document's own `system.level`.** Run
+  `tools/audit-technique-links.py`; it fails on a phantom ref, an ambiguous slug or a wrong gate.
+- **Barbarous arts are not picks.** An infusion grants the art, so the class offers infusions and
+  the arts stay browsable content. Where an art shares a name with an infusion, the art takes a
+  `-art` slug.
+
+## 9. Rights
 
 Content is derived from *Sword World 2.5* (© Group SNE / KADOKAWA). See `LICENSE.md`.

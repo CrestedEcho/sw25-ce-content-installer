@@ -1,0 +1,16 @@
+{
+  "_id": "Eh7rIOZyPfo2nZ26",
+  "name": "Level 10",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Level 10"
+    }
+  },
+  "description": "",
+  "_key": "!folders!Eh7rIOZyPfo2nZ26"
+}

@@ -1,6 +1,6 @@
 {
   "_id": "fWCkd2m0mek6ofoN",
-  "name": "Soul Tethers Hands",
+  "name": "Soul Tethers Hands I",
   "type": "essenceweave",
   "img": "icons/svg/book.svg",
   "system": {
@@ -76,7 +76,7 @@
   "effects": [],
   "flags": {
     "sw25-ce": {
-      "slug": "soul-tethers-hands",
+      "slug": "soul-tethers-hands-i",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Abyss Breaker p. 32",
       "class": "dark-hunter"

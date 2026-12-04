@@ -1,0 +1,16 @@
+{
+  "_id": "tJ7XHqQoAbNoAj9I",
+  "name": "Level 1",
+  "type": "Item",
+  "folder": "WcDUOlneFr2oLlCP",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Arbor/Level 1"
+    }
+  },
+  "description": "",
+  "_key": "!folders!tJ7XHqQoAbNoAj9I"
+}

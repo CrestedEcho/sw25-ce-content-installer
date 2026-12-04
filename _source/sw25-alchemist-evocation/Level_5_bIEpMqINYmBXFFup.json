@@ -1,0 +1,16 @@
+{
+  "_id": "bIEpMqINYmBXFFup",
+  "name": "Level 5",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {
+    "sw25-ce": {
+      "path": "/Level 5"
+    }
+  },
+  "description": "",
+  "_key": "!folders!bIEpMqINYmBXFFup"
+}

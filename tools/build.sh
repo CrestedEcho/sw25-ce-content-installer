@@ -15,4 +15,10 @@ for src in _source/*/; do
   mkdir -p packs
   "$FVTT" package pack "$pack" --in "_source/$pack" --out packs
 done
+# Seal each pack: the CLI leaves a MANIFEST that does not reference the table it just wrote,
+# so Foundry's first open has to recover it. That recovery is a write, and when it races or
+# fails Foundry answers by repairing — which empties the pack. One open/close here fixes the
+# manifest so every later open is a read.
+node tools/seal-packs.mjs packs
+
 echo "done. packs/ = $(ls -1 packs | wc -l) pack(s)"

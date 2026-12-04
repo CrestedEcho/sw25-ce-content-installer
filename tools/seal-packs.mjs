@@ -1,13 +1,15 @@
-// Seal every built pack so Foundry never has to recover it on open.
+// Make every built pack a fully flushed, self-consistent LevelDB.
 //
-// `fvtt package pack` leaves a database whose MANIFEST does not reference the table it just
-// wrote (e.g. CURRENT -> MANIFEST-000002, data in 000005.ldb). LevelDB's first open therefore
-// rewrites the manifest — a write. Two concurrent opens (server and client, or two clients)
-// can race that recovery, and Foundry's LevelDatabase.connect() answers any error by running
-// LevelDatabase.repair(), which moves an unreferenced table into `lost/` and leaves the pack
-// empty. Opening and closing each pack once here makes the manifest authoritative, so every
-// later open is a read.
-import { readdir, stat } from "node:fs/promises";
+// `fvtt package pack` writes the documents into a table but leaves the MANIFEST without it
+// (CURRENT -> MANIFEST-000002; the data sits in 000005.ldb). LevelDB's ordinary open adopts the
+// file, so every offline tool reads the pack happily — but Foundry opens packs with
+// `open({passive: true})`, which does not replay the write-ahead log and does not adopt orphan
+// tables, and it answers any error with LevelDatabase.repair(): the documents land in `lost/`
+// and the pack reads 0 in game.
+//
+// Writing the keys back through a batch and compacting forces the data into a table the
+// MANIFEST names, so a passive open finds it.
+import { readdir, stat, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -15,7 +17,7 @@ const APP = process.env.FVTT_APP || "/home/echo/Foundry14360/FoundryVTT-Linux-14
 const { ClassicLevel } = await import(pathToFileURL(join(APP, "node_modules/classic-level/index.js")).href);
 
 const root = process.argv[2] || join(import.meta.dirname, "..", "packs");
-let sealed = 0, failed = 0;
+let ok = 0, failed = 0;
 
 for (const name of (await readdir(root)).sort()) {
   const dir = join(root, name);
@@ -23,17 +25,30 @@ for (const name of (await readdir(root)).sort()) {
   const db = new ClassicLevel(dir, { keyEncoding: "utf8", valueEncoding: "json" });
   try {
     await db.open();
-    let n = 0;
-    for await (const _ of db.iterator()) n++;
+    const entries = [];
+    for await (const [k, v] of db.iterator()) entries.push([k, v]);
+    if (entries.length) {
+      const batch = db.batch();
+      for (const [k, v] of entries) batch.put(k, v);
+      await batch.write();
+      await db.compactRange(null, null);
+    }
     await db.close();
-    console.log(`  sealed ${name.padEnd(24)} ${String(n).padStart(5)} keys`);
-    sealed++;
+
+    // prove it: a passive open must see every key without repairing anything
+    const check = new ClassicLevel(dir, { keyEncoding: "utf8", valueEncoding: "json", createIfMissing: true });
+    await check.open({ passive: true });
+    const n = (await check.keys().all()).length;
+    await check.close();
+    if (n !== entries.length) throw new Error(`passive open sees ${n} of ${entries.length} keys`);
+    console.log(`  ${name.padEnd(24)} ${String(n).padStart(5)} keys, passive open OK`);
+    ok++;
   } catch (e) {
     try { await db.close(); } catch {}
-    console.error(`  FAILED ${name}: ${String(e.message ?? e).slice(0, 120)}`);
+    console.error(`  ${name.padEnd(24)} FAILED: ${String(e.message ?? e).slice(0, 140)}`);
     failed++;
   }
 }
 
-console.log(`\n${sealed} pack(s) sealed${failed ? `, ${failed} failed` : ""}`);
+console.log(`\n${ok} pack(s) sealed${failed ? `, ${failed} failed` : ""}`);
 process.exit(failed ? 1 : 0);

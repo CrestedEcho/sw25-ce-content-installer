@@ -10,7 +10,7 @@ The compendium that fills out the **sw25-ce** — Sword World 2.5, Crested Echo 
 system for Foundry VTT. Classes, races, feats, spells, class techniques, items, monsters and
 rules reference, with the art, ready to drag onto a sheet.
 
-![The monsters in the compendium](docs/img/monsters.png)
+![Sword World 2.5 — Crested Echo edition compendium for Foundry VTT](docs/img/banner.png)
 
 ## Install
 
@@ -93,6 +93,8 @@ the author's data directory.
 The rest still show Foundry's core icons: races (305), class techniques (308), monster loot (799),
 feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
 dropped in as it's finished, so a missing picture is a placeholder rather than a broken link.
+
+![Monsters in the compendium](docs/img/monsters.png)
 
 ![Item icons](docs/img/items.png)
 

@@ -69,7 +69,15 @@
       "slug": "recovery",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 187",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "instant": {
+          "healPerClass": "Enhancer"
+        },
+        "oncePerRound": true
+      }
     }
   },
   "folder": "kMRZ9QSwbP1xEvj8",

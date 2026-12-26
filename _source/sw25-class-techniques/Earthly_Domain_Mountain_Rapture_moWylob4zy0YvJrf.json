@@ -71,7 +71,12 @@
       "slug": "earthly-domain-mountain-rapture",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 25",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Confirm the specific HP/unconscious state and resolve awakening and recovery."
+      }
     }
   },
   "folder": "ZeOLRcO6rRQKYRZQ",

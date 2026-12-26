@@ -89,7 +89,25 @@
       "slug": "resistance",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 188",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "sustained": true
+        },
+        "changes": [
+          {
+            "key": "system.effect.vitres",
+            "value": 1
+          },
+          {
+            "key": "system.effect.mndres",
+            "value": 1
+          }
+        ],
+        "manual": "Confirm range, listener eligibility and resistance; effects last only while the song is sustained."
+      }
     }
   },
   "folder": "WcDUOlneFr2oLlCP",

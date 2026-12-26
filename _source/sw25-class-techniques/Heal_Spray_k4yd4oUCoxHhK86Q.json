@@ -79,7 +79,26 @@
       "slug": "heal-spray",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 193",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "targetMax": 1,
+        "rankInstant": {
+          "b": {
+            "hp": 3
+          },
+          "a": {
+            "hp": 10
+          },
+          "s": {
+            "hp": 20
+          },
+          "ss": {
+            "hp": 50
+          }
+        }
+      }
     }
   },
   "folder": "PFCoGnJclNpEpJxV",

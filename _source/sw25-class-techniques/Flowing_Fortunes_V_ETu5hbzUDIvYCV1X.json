@@ -73,7 +73,22 @@
       "slug": "flowing-fortunes-v",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 39",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.attributes.efdodgemod",
+            "value": 4
+          }
+        ],
+        "stackGroup": "stratagem",
+        "manual": "Confirm eligible recipients and legal current stratagem/rank; do not stack conflicting stratagems."
+      }
     }
   },
   "folder": "d4zREypM9iNJpBmj",

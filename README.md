@@ -82,6 +82,23 @@ a level-1 Enhancer is offered only level-1 techniques and never the same one twi
 its 59 infusions; the 21 Barbarous arts in that pack are reference content, because an infusion is
 what grants an art.
 
+### Class Technique automation metadata (CE.44)
+
+The technique pack now carries versioned, data-driven activation and effect metadata on all
+308 existing technique documents, without modifying their rule descriptions, IDs, choice
+gates or passive rule collections. It is designed for the system's separate **Post → Resolve →
+Apply** cards and native ActiveEffects; owning a learned technique never activates a timed buff.
+The system includes a canonical type-and-slug fallback so existing character-owned copies can
+use the metadata without destructive replacement.
+
+Reviewed arithmetic effects include common enhancements, song modifiers and Finale power
+rolls, rank-based Evocations, straightforward stratagems, and selected Aspects. Conditional,
+triggered, section-specific and complex effects explicitly retain manual adjudication rather
+than being approximated as unconditional actor modifiers. Use the effect/technique's description,
+GM verification and editable resource/expiry controls for those. Install a compatible CE.44
+system containing the Techniques Engine to activate this functionality; older systems ignore the
+extra flags.
+
 ### Art, and where it stands
 
 The module bundles monster art (sheet portraits and map cut-outs), spell art, and artwork for many

@@ -69,7 +69,15 @@
       "slug": "strong-blood",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 184",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 3
+        },
+        "manual": "Reduce only Fire and Water/Ice damage by 5; do not grant universal damage reduction."
+      }
     }
   },
   "folder": "trBMin7biF9HUVVR",

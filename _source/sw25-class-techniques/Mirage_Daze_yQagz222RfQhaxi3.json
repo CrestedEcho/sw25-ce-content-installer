@@ -79,7 +79,37 @@
       "slug": "mirage-daze",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 193",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 6
+        },
+        "targetMax": 1,
+        "rankChanges": {
+          "b": [],
+          "a": [
+            {
+              "key": "system.attributes.efhitmod",
+              "value": -1
+            }
+          ],
+          "s": [
+            {
+              "key": "system.attributes.efhitmod",
+              "value": -2
+            }
+          ],
+          "ss": [
+            {
+              "key": "system.attributes.efhitmod",
+              "value": -4
+            }
+          ]
+        },
+        "manual": "Verify chosen action, target and resistance; if resistance shortens the effect, use the resulting duration."
+      }
     }
   },
   "folder": "PFCoGnJclNpEpJxV",

@@ -79,7 +79,16 @@
       "slug": "bind-ability",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 195",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 6
+        },
+        "targetMax": 1,
+        "manual": "Limit the penalty to eligible unique skills; do not reduce resistance or monster base checks."
+      }
     }
   },
   "folder": "bIEpMqINYmBXFFup",

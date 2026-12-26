@@ -89,7 +89,17 @@
       "slug": "breath-of-the-meadows",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 197",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Confirm eligible living recipients; healing limits are per recipient (once per hour). Do not heal excluded creature categories.",
+        "targetMax": 3,
+        "powerResult": "hp",
+        "powerRate": 30,
+        "critical": 13,
+        "checkRequired": true
+      }
     }
   },
   "folder": "tJ7XHqQoAbNoAj9I",

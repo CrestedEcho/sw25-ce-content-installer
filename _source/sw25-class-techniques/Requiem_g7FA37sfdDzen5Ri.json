@@ -89,7 +89,15 @@
       "slug": "requiem",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 191",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "sustained": true
+        },
+        "manual": "Confirm Undead eligibility; avoid an unconditional blanket penalty."
+      }
     }
   },
   "folder": "WcDUOlneFr2oLlCP",

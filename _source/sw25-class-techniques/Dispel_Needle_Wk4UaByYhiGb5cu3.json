@@ -79,7 +79,13 @@
       "slug": "dispel-needle",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 194",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "targetMax": 1,
+        "manual": "Select only removable technique/song/evocation/unique-skill effects, not spell/item effects."
+      }
     }
   },
   "folder": "bIEpMqINYmBXFFup",

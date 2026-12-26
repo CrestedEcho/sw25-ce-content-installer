@@ -69,7 +69,21 @@
       "slug": "giant-arms",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 186",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.abilities.str.efvaluemodify",
+            "value": 12
+          }
+        ],
+        "manual": "For fixed-value NPCs/monsters, verify the fixed damage adjustment manually."
+      }
     }
   },
   "folder": "kMRZ9QSwbP1xEvj8",

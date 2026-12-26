@@ -89,7 +89,17 @@
       "slug": "roar-of-the-water-dragon",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 179",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Confirm recipients and resistance; apply only the proper resisted/unresisted result.",
+        "targetMax": 5,
+        "powerResult": "magicDamage",
+        "powerRate": 30,
+        "critical": 10,
+        "checkRequired": true
+      }
     }
   },
   "folder": "tJ7XHqQoAbNoAj9I",

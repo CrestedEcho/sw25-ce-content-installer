@@ -74,7 +74,12 @@
       "slug": "dark-life",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Abyss Breaker p. 33",
-      "class": "dark-hunter"
+      "class": "dark-hunter",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Apply the optional HP cost after seeing the specified eligible roll; do not automatically modify every resistance/evasion check."
+      }
     }
   },
   "folder": "E4bKH6qmvyBKSzzI",

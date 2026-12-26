@@ -89,7 +89,15 @@
       "slug": "lullaby",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 194",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "sustained": true
+        },
+        "manual": "Resolve sleep/drowsiness conditions and duration; do not silently alter unrelated status effects."
+      }
     }
   },
   "folder": "WcDUOlneFr2oLlCP",

@@ -71,7 +71,15 @@
       "slug": "spirit-domain-dream-eater",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 25 (approx.)",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "instant": {
+          "damagePerQi": 2
+        },
+        "manual": "Confirm the eligible target under the current domain rules before applying. Qi and the numeric result are calculated separately."
+      }
     }
   },
   "folder": "ZeOLRcO6rRQKYRZQ",

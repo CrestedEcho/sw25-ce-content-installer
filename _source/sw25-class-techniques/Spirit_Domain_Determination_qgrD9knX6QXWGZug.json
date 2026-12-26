@@ -71,7 +71,12 @@
       "slug": "spirit-domain-determination",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 25",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Choose the valid effect and compare the Qi-derived success value."
+      }
     }
   },
   "folder": "dBCxH4DsvsqvigTz",

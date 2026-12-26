@@ -71,7 +71,15 @@
       "slug": "heavenly-domain-mana-break",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 26",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "instant": {
+          "mpPerQi": -2
+        },
+        "manual": "Confirm the eligible target under the current domain rules before applying. Qi and the numeric result are calculated separately."
+      }
     }
   },
   "folder": "AO1fJ6LqPndvajqI",

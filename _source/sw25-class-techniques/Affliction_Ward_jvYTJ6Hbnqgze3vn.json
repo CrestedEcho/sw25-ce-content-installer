@@ -79,7 +79,15 @@
       "slug": "affliction-ward",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Abyss Breaker p. 33",
-      "class": "dark-hunter"
+      "class": "dark-hunter",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "manual": "Confirm the target, prerequisite, rolled/capped HP cost as applicable, resistance and any attack-type or conditional effect described."
+      }
     }
   },
   "folder": "E4bKH6qmvyBKSzzI",

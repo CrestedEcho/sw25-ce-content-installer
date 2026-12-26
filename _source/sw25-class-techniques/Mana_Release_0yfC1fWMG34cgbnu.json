@@ -70,7 +70,12 @@
       "slug": "mana-release",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Barbarous Rage p. 61",
-      "class": "heritor"
+      "class": "heritor",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Verify the Heritor ancestry, current form, prerequisite and applicable section. Apply the stated section-specific change, not a global actor modifier."
+      }
     }
   },
   "folder": "YAd4ehzuI1Jct4rf",

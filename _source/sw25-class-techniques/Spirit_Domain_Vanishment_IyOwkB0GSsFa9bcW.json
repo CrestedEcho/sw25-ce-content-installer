@@ -71,7 +71,15 @@
       "slug": "spirit-domain-vanishment",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 27",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 1
+        },
+        "manual": "Verify the domain and eligible target under the Geomancer rules, then adjudicate the selected Qi expenditure and any special result."
+      }
     }
   },
   "folder": "AO1fJ6LqPndvajqI",

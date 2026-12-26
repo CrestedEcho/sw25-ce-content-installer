@@ -71,7 +71,21 @@
       "slug": "earthly-domain-sand-shield",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 24 (approx.)",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 1
+        },
+        "qiChanges": [
+          {
+            "key": "system.attributes.efppmod",
+            "perQi": 2
+          }
+        ],
+        "manual": "Confirm the eligible target under the current domain rules before applying. Qi and the numeric result are calculated separately."
+      }
     }
   },
   "folder": "ZeOLRcO6rRQKYRZQ",

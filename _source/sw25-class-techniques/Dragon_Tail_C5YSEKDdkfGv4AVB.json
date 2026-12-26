@@ -69,7 +69,15 @@
       "slug": "dragon-tail",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 184",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 18
+        },
+        "manual": "Confirm whether the actor already has a tail and choose the appropriate tail-only modifier/weapon."
+      }
     }
   },
   "folder": "trBMin7biF9HUVVR",

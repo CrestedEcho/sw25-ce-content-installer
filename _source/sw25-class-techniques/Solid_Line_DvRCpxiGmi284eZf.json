@@ -73,7 +73,12 @@
       "slug": "solid-line",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 41 (approx.)",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "manual": "Confirm the requisite healing event occurred before granting Edge."
+      }
     }
   },
   "folder": "2MUbnVhSjUAyqJLh",

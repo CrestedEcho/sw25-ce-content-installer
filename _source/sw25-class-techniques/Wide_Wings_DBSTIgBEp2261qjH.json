@@ -69,7 +69,15 @@
       "slug": "wide-wings",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 187",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 18
+        },
+        "manual": "Track flight and the appropriate flying speed, not ground movement."
+      }
     }
   },
   "folder": "kMRZ9QSwbP1xEvj8",

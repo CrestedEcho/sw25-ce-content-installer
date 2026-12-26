@@ -69,7 +69,15 @@
       "slug": "spider-web",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 174",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 18
+        },
+        "manual": "Confirm the technique-specific trigger and resolve its non-numeric or conditional behavior from the item description; no general modifier is implied."
+      }
     }
   },
   "folder": "Lrcp2TR5yQF6OjZ0",

@@ -79,7 +79,42 @@
       "slug": "barkmail",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 192",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 18
+        },
+        "targetMax": 1,
+        "rankChanges": {
+          "b": [
+            {
+              "key": "system.attributes.efppmod",
+              "value": 1
+            }
+          ],
+          "a": [
+            {
+              "key": "system.attributes.efppmod",
+              "value": 2
+            }
+          ],
+          "s": [
+            {
+              "key": "system.attributes.efppmod",
+              "value": 4
+            }
+          ],
+          "ss": [
+            {
+              "key": "system.attributes.efppmod",
+              "value": 8
+            }
+          ]
+        },
+        "manual": "Verify chosen action, target and resistance; if resistance shortens the effect, use the resulting duration."
+      }
     }
   },
   "folder": "PFCoGnJclNpEpJxV",

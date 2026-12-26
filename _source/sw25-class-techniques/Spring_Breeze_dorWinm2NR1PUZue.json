@@ -89,7 +89,17 @@
       "slug": "spring-breeze",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 196",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Confirm recipients and resistance; apply only the proper resisted/unresisted result.",
+        "targetMax": 1,
+        "powerResult": "magicDamage",
+        "powerRate": 10,
+        "critical": 10,
+        "checkRequired": true
+      }
     }
   },
   "folder": "tJ7XHqQoAbNoAj9I",

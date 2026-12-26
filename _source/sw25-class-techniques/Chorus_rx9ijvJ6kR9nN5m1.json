@@ -89,7 +89,15 @@
       "slug": "chorus",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 176",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "sustained": true
+        },
+        "manual": "Confirm hearing, eligibility, required Rhythm, resistance and ongoing performance; adjudicate the remaining effect as described on the item."
+      }
     }
   },
   "folder": "WcDUOlneFr2oLlCP",

@@ -69,7 +69,21 @@
       "slug": "improved-attack-obstruction",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 189",
-      "class": "rider"
+      "class": "rider",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "condition": "mounted"
+        },
+        "changes": [
+          {
+            "key": "system.attributes.efdodgemod",
+            "value": 1
+          }
+        ],
+        "manual": "Verify only the incremental +1 is applied in addition to the prerequisite, not +2 twice."
+      }
     }
   },
   "folder": "bzmykfufc5W1KRNC",

@@ -73,7 +73,22 @@
       "slug": "surging-offense-iv-blaze",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 38",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.attributes.efdmod",
+            "value": 3
+          }
+        ],
+        "stackGroup": "stratagem",
+        "manual": "Confirm eligible recipients and legal current stratagem/rank; do not stack conflicting stratagems."
+      }
     }
   },
   "folder": "y4ILSJst0GL20mC4",

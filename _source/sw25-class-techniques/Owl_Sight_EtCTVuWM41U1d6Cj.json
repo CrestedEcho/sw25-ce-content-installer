@@ -69,7 +69,15 @@
       "slug": "owl-sight",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 183",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 18
+        },
+        "manual": "Track darkvision as a temporary condition; changes in token sight are GM-controlled."
+      }
     }
   },
   "folder": "trBMin7biF9HUVVR",

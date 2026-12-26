@@ -89,7 +89,15 @@
       "slug": "reduction",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 178",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "sustained": true
+        },
+        "manual": "Apply only to spell MP costs, respecting minimum and metamagic ordering; not a global MP reduction."
+      }
     }
   },
   "folder": "WcDUOlneFr2oLlCP",

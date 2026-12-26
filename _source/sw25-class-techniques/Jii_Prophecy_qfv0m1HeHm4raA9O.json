@@ -69,7 +69,15 @@
       "slug": "jii-prophecy",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 173",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "seconds": 3600
+        },
+        "manual": "Apply only the specific Danger Sense modifier and resolve foreknowledge manually."
+      }
     }
   },
   "folder": "Lrcp2TR5yQF6OjZ0",

@@ -73,7 +73,15 @@
       "slug": "unexpected-blow-i",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 40",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "manual": "Confirm the stratagem line/rank or maneuver trigger and legal recipients; adjudicate the remaining effect from the item description."
+      }
     }
   },
   "folder": "pdnMYXi0t6vo9nsu",

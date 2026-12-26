@@ -73,7 +73,15 @@
       "slug": "careful-guard-ii",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 41",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "manual": "Damage reduction excludes Poison, Disease and Curse; adjudicate per damage instance."
+      }
     }
   },
   "folder": "2MUbnVhSjUAyqJLh",

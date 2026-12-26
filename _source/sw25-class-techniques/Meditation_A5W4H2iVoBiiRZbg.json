@@ -69,7 +69,15 @@
       "slug": "meditation",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 185",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 3
+        },
+        "manual": "Apply +4 only to Psychic Willpower checks."
+      }
     }
   },
   "folder": "trBMin7biF9HUVVR",

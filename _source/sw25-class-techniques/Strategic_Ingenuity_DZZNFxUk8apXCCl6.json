@@ -73,7 +73,12 @@
       "slug": "strategic-ingenuity",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 40",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "manual": "Choose the alternative Tactician plus Intelligence initiative basis in the initiative roll."
+      }
     }
   },
   "folder": "pdnMYXi0t6vo9nsu",

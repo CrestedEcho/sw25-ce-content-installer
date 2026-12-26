@@ -75,7 +75,12 @@
       "slug": "fire-shield-arbor",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Barbarous Rage p. 68",
-      "class": "heritor"
+      "class": "heritor",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Resolve the ancestry/section, selected skill rank, activation, resistance and any unique attack or state changes from the item description."
+      }
     }
   },
   "folder": "4bJkg4348VQAUQ4w",

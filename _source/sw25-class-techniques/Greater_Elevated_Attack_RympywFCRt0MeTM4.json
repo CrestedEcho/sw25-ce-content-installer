@@ -69,7 +69,21 @@
       "slug": "greater-elevated-attack",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 188",
-      "class": "rider"
+      "class": "rider",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "condition": "mounted"
+        },
+        "changes": [
+          {
+            "key": "system.attributes.efdmod",
+            "value": 2
+          }
+        ],
+        "manual": "Apply the incremental +2 over both prerequisites, never the cumulative value twice."
+      }
     }
   },
   "folder": "bzmykfufc5W1KRNC",

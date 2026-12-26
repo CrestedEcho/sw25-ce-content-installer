@@ -73,7 +73,15 @@
       "slug": "flowing-fortunes-i",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 36",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 1
+        },
+        "manual": "Bonus is consumed by the first Evasion check, rather than persisting for all checks in the round."
+      }
     }
   },
   "folder": "rOay7lNQl2JngPOV",

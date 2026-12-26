@@ -69,7 +69,21 @@
       "slug": "elevated-attack",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 183",
-      "class": "rider"
+      "class": "rider",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "condition": "mounted"
+        },
+        "changes": [
+          {
+            "key": "system.attributes.efdmod",
+            "value": 1
+          }
+        ],
+        "manual": "Verify the actor is mounted; the damage bonus applies to the jockey’s physical attacks."
+      }
     }
   },
   "folder": "qTtUjYYQXzwmmlQJ",

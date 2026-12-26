@@ -73,7 +73,12 @@
       "slug": "defiant-stand-iv",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 38",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Confirm the stratagem line/rank or maneuver trigger and legal recipients; adjudicate the remaining effect from the item description."
+      }
     }
   },
   "folder": "y4ILSJst0GL20mC4",

@@ -73,7 +73,15 @@
       "slug": "great-challenge",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 39",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 1
+        },
+        "manual": "Handle target choice, forced attack behavior and legal stratagem conditions manually."
+      }
     }
   },
   "folder": "d4zREypM9iNJpBmj",

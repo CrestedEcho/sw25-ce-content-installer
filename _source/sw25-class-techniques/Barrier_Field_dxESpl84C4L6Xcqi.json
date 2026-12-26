@@ -79,7 +79,12 @@
       "slug": "barrier-field",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 197",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Resolve the chosen material card rank, target eligibility, resistance and any special or conditional effect using the item description."
+      }
     }
   },
   "folder": "xqPd4XvJ8brJaK7Y",

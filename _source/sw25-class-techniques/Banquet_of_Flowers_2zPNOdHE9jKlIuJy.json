@@ -89,7 +89,17 @@
       "slug": "banquet-of-flowers",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 197",
-      "class": "bard"
+      "class": "bard",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Confirm eligible recipients and once-per-recipient-per-day limit. Do not restore MP of excluded categories.",
+        "targetMax": 3,
+        "powerResult": "mp",
+        "powerRate": 10,
+        "critical": 13,
+        "checkRequired": true
+      }
     }
   },
   "folder": "tJ7XHqQoAbNoAj9I",

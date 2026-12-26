@@ -69,7 +69,21 @@
       "slug": "sphinx-knowledge",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 186",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.abilities.int.efvaluemodify",
+            "value": 6
+          }
+        ],
+        "manual": "For fixed-value NPCs/monsters, apply the appropriate fixed-value Magic Power or other intelligence-based adjustment manually."
+      }
     }
   },
   "folder": "kMRZ9QSwbP1xEvj8",

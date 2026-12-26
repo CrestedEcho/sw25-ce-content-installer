@@ -73,7 +73,20 @@
       "slug": "foresight-i",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 40",
-      "class": "tactician"
+      "class": "tactician",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.attributes.efdodgemod",
+            "value": 3
+          }
+        ]
+      }
     }
   },
   "folder": "pdnMYXi0t6vo9nsu",

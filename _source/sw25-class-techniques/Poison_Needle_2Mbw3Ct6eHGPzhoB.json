@@ -79,7 +79,16 @@
       "slug": "poison-needle",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 192",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "duration": {
+          "rounds": 6
+        },
+        "targetMax": 1,
+        "manual": "Track the rank-based Poison damage at the caster’s turn end; do not apply universal damage."
+      }
     }
   },
   "folder": "PFCoGnJclNpEpJxV",

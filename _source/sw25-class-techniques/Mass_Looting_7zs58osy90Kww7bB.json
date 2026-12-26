@@ -74,7 +74,12 @@
       "slug": "mass-looting",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Abyss Breaker p. 31",
-      "class": "dark-hunter"
+      "class": "dark-hunter",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Handle the qualifying always-obtained low-price loot manually; the plain Loot roll does not allocate loot."
+      }
     }
   },
   "folder": "eXf8M4NqhIp8aLKH",

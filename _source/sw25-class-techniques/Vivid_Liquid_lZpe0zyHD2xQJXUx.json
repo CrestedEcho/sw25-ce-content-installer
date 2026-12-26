@@ -79,7 +79,26 @@
       "slug": "vivid-liquid",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 195",
-      "class": "alchemist"
+      "class": "alchemist",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "targetMax": 1,
+        "rankInstant": {
+          "b": {
+            "mp": 0
+          },
+          "a": {
+            "mp": 3
+          },
+          "s": {
+            "mp": 10
+          },
+          "ss": {
+            "mp": 20
+          }
+        }
+      }
     }
   },
   "folder": "bIEpMqINYmBXFFup",

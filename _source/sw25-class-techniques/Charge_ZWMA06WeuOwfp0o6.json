@@ -69,7 +69,12 @@
       "slug": "charge",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR III p. 184",
-      "class": "rider"
+      "class": "rider",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "manual": "Verify the mount, its type and affected sections/passengers. This stunt changes mount-specific mechanics; apply under the stated mounted conditions."
+      }
     }
   },
   "folder": "qTtUjYYQXzwmmlQJ",

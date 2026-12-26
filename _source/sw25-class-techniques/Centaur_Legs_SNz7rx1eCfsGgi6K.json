@@ -69,7 +69,21 @@
       "slug": "centaur-legs",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "CR II p. 186",
-      "class": "enhancer"
+      "class": "enhancer",
+      "technique": {
+        "version": 1,
+        "target": "self",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.abilities.agi.efvaluemodify",
+            "value": 6
+          }
+        ],
+        "manual": "For fixed-value NPCs/monsters, verify the stated Initiative and Evasion adjustment rather than assuming raw ability scores exist."
+      }
     }
   },
   "folder": "kMRZ9QSwbP1xEvj8",

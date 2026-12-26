@@ -71,7 +71,16 @@
       "slug": "earthly-domain-healing-earth",
       "bundle": "sw25-techniques-2026-11-30",
       "source": "Magus Arts p. 24",
-      "class": "geomancer"
+      "class": "geomancer",
+      "technique": {
+        "version": 1,
+        "target": "selected",
+        "instant": {
+          "hpPerQi": 2
+        },
+        "daily": true,
+        "manual": "Confirm the eligible target under the current domain rules before applying. Qi and the numeric result are calculated separately."
+      }
     }
   },
   "folder": "dBCxH4DsvsqvigTz",

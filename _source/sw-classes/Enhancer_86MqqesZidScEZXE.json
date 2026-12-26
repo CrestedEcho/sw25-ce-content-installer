@@ -1169,7 +1169,7 @@
     }
   },
   "type": "skill",
-  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/enhancer.webp",
   "system": {
     "description": "<p><strong>Enhancer — Physical Techniques</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Techniques generally do not use a wizard casting check.</p><p><strong>Equipment and restrictions:</strong> Must breathe freely; speech not necessary. Cannot use a Technique after a Full Move. No class-specific gear restriction. Fluorites cannot become Enhancers; Grassrunners have no natural MP.</p><p><strong>Advancement:</strong> Select one eligible Technique each level; normal base MP cost is 3 per Technique. Techniques are nonmagical.</p><p><strong>Optional combat feats:</strong> Muscle Mastery (Enhancer 5). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Select techniques such as Cats Eyes or Gazelle Feet where eligible and track their duration and cost.</p><p><em>Rules reference: CR II, p. 97; ET, p. 42; MA, p. 159. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",

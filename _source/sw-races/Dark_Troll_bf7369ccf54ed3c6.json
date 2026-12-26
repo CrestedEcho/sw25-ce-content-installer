@@ -2,7 +2,7 @@
   "_id": "bf7369ccf54ed3c6",
   "name": "Dark Troll",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/dark-troll.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Dark Troll:</strong> Massive muscular warriors with a powerful nocturnal constitution and an aversion to harsh sunlight.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 1d, STR 2d, VIT 2d+6, INT 1d, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Barbaric and Giantish spoken/written; unrestricted. 4 Soulscars; magic +2 weakness.</p><p><strong>Racial abilities:</strong> Darkvision. Troll Physique Defense +1. Weakened: −2 Accuracy/Evasion in direct sunlight.</p><p><strong>Advancement:</strong> Lv6: Limited Regeneration once/day as Major Action, restore AL ×5 HP. Lv11: Minor Action instead.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.90ef8ce332e1a0fb]{Darkvision}, @UUID[Compendium.sw25-compendium.sw-races.Item.b91d39551a2e9711]{Weakened}, @UUID[Compendium.sw25-compendium.sw-races.Item.7d5f0111ce83431a]{Troll Physique}, @UUID[Compendium.sw25-compendium.sw-races.Item.65b4dd14a239e63e]{Limited Regeneration (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.30a8753c1a47a675]{Limited Regeneration (Lv6) (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: BR, p. 24. Original play aid; consult the source for full adjudication.</small></p>",

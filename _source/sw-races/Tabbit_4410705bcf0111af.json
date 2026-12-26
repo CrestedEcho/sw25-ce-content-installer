@@ -2,7 +2,7 @@
   "_id": "4410705bcf0111af",
   "name": "Tabbit",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/tabbit.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Tabbit:</strong> Small upright rabbitlike humanoids driven by curiosity, particularly suited to scholarly and wizardly paths.</p><p><strong>Creation dice:</strong> DEX 1d, AGI 1d, STR 1d, VIT 2d, INT 2d+6, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Ancient Celestial reading; Trade Common spoken/written; no Priest.</p><p><strong>Racial abilities:</strong> Sixth Sense: Danger Sense checks use AL + INT modifier.</p><p><strong>Advancement:</strong> Lv6: same formula for Spot Trap checks. Lv11: +4 Danger Sense and Avoid Trap.</p><p><strong>Variant options (choose separately):</strong> Pico: DEX/AGI +3, STR/VIT −3, high-frequency spoken Picospeak (100m). Lupus: AGI/STR +3, INT/MND −3, gains Darkvision. Both keep Sixth Sense progression.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.e8afc654c4f58377]{Sixth Sense}, @UUID[Compendium.sw25-compendium.sw-races.Item.5314cc2c60243b88]{Sixth Sense (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.eee1130b9621a740]{Sixth Sense (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: CR I, p. 66; CR II, p. 264; AR, p. 36 &amp; 76; AR, p. 37 &amp; 77. Original play aid; consult the source for full adjudication.</small></p>",

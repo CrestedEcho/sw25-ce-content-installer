@@ -2,7 +2,7 @@
   "_id": "39d4604a8979ec70",
   "name": "Runefolk",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/runefolk.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Runefolk:</strong> Artificial humanoids with mechanical origins and specialized communities; natural magitech users despite limited connection to spirits.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 1d, STR 2d, VIT 2d, INT 2d, MND 1d</p><p><strong>Starting languages and restrictions:</strong> Magitech and Trade Common spoken/written; no Fairy Tamer, Priest or Druid.</p><p><strong>Racial abilities:</strong> Darkvision. HP Conversion Major Action once/day restores MP equal to HP voluntarily spent.</p><p><strong>Advancement:</strong> Lv6: Minor Action or preparation. Lv11: two uses/day.</p><p><strong>Variant options (choose separately):</strong> Guardian Type uses Fellowship; Combat Type uses Will to Perform. Replace incompatible baseline HP Conversion progression when choosing a variant.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.d23c292e075772ab]{Darkvision}, @UUID[Compendium.sw25-compendium.sw-races.Item.6ee707ede9ae2ecf]{HP Conversion}, @UUID[Compendium.sw25-compendium.sw-races.Item.a1df996f931dc251]{HP Conversion (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.5ee8e641956a4318]{HP Conversion (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: CR I, p. 67; CR II, p. 265; AR, p. 38 &amp; 77; AR, p. 39 &amp; 77. Original play aid; consult the source for full adjudication.</small></p>",

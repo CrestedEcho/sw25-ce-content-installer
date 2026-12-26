@@ -2,7 +2,7 @@
   "_id": "256ef1373d07fa83",
   "name": "Human",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/human.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Human:</strong> Versatile humanoids spread throughout Raxia; short lifespans relative to Elves and adaptable traditions suit any class.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 2d, STR 2d, VIT 2d, INT 2d, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Trade Common and regional dialect spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Change Fate: once/day on own skill, damage or loot check, flip both dice to opposite faces (each becomes 7 minus face); double ones and sixes interchange.</p><p><strong>Advancement:</strong> Lv6: +1 to changed total; Lv11: +2. Power lookup capped at 12; automatic outcomes require the actual changed double.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.258c9230db3fda7c]{Sword&#x27;s Grace/Change Fate}, @UUID[Compendium.sw25-compendium.sw-races.Item.c5c21d7e484ace32]{Sword&#x27;s Grace/Change Fate (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.f67a296cbd70b12a]{Sword&#x27;s Grace/Change Fate (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: CR I, p. 63; CR II, p. 262. Original play aid; consult the source for full adjudication.</small></p>",

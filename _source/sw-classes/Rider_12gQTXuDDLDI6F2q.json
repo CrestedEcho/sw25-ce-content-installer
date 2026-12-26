@@ -1097,7 +1097,7 @@
     }
   },
   "type": "skill",
-  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/rider.webp",
   "system": {
     "description": "<p><strong>Rider — Mounted tactics</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Tumble, Riding, Weakness, Cartography, Monster Knowledge for identification only (not revealing weak points); First Aid.</p><p><strong>Equipment and restrictions:</strong> No class-specific gear prohibition. Obtain suitable mount, license/rental and appropriate equipment. Rider level must meet mount’s minimum appropriate level. No additional racial restriction specific to this class in the cited class entry. Confirm restrictions on your chosen race.</p><p><strong>Advancement:</strong> Choose one eligible Stunt each level. With a qualifying mount may steer one-handed, mount/dismount as Minor Action, make Riding checks and use Stunts; mount level may match adventurer level under mount rules.</p><p><strong>Optional combat feats:</strong> Review mounted-weapon and movement feats against their exact requirements; general @UUID[Compendium.sw25-compendium.sw-feats.Item.fDlMYA5tyOHi1Ylk]{Targeting} (no prerequisite) applies to suitable ranged attacks. These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Account for the mount’s own sections, actions, HP/MP, restrictions and Stunts.</p><p><em>Rules reference: CR III, p. 84; ET, p. 46; MA, p. 173. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",

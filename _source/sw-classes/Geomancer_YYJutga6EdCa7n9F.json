@@ -982,7 +982,7 @@
     }
   },
   "type": "skill",
-  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/geomancer.webp",
   "system": {
     "description": "<p><strong>Geomancer — Qi-based battlefield Aspects</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Search and Meteorology.</p><p><strong>Equipment and restrictions:</strong> Deploy a Geograph. No class-specific weapon/armor/shield prohibition. Limited Move on a turn dispatching an Aspect while deployed. No additional racial restriction specific to this class in the cited class entry. Confirm restrictions on your chosen race.</p><p><strong>Advancement:</strong> Choose one Aspect each level. Gain one Heavenly, Earthly and Spirit Qi per 10 seconds while deployed up to device capacity; spend appropriate Qi for Aspects, whose eligible targets are randomly determined each turn.</p><p><strong>Optional combat feats:</strong> Spreading Triad (Geomancer 1); Dividing Triad (Geomancer 3). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Track Qi, deployment and target rolls according to the device and Aspect.</p><p><em>Rules reference: MA, p. 18; MA, p. 49. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",

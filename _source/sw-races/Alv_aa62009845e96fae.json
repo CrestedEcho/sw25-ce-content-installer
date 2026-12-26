@@ -2,7 +2,7 @@
   "_id": "aa62009845e96fae",
   "name": "Alv",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/alv.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Alv:</strong> Slender northern humanoids with pale skin and dark sclera; their need for external mana shapes relationships and travel.</p><p><strong>Creation dice:</strong> DEX 1d, AGI 1d+3, STR 2d+3, VIT 2d, INT 1d+6, MND 1d</p><p><strong>Starting languages and restrictions:</strong> Trade Common and a regional dialect, spoken/written; unrestricted classes.</p><p><strong>Racial abilities:</strong> Darkvision. Spirit Drain: Major Action, touch a humanoid other than Alv or Barbarous target; steal up to Spirit modifier + Soulscars MP without resistance; use Spirit modifier times/day. A week without drain causes −4 checks and prevents recovery, two weeks is fatal; draining again ends the condition.</p><p><strong>Advancement:</strong> Lv6: range 10m. Lv11: drain amount +2.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.56e3d647f23fe70c]{Darkvision}, @UUID[Compendium.sw25-compendium.sw-races.Item.37e9ba9812b8aeab]{Spirit Drain}, @UUID[Compendium.sw25-compendium.sw-races.Item.656d7c9a23a0ccd6]{Spirit Drain (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.2ad3c4cc441c7882]{Spirit Drain (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: OPB, p. 30; AR. p. 26. Original play aid; consult the source for full adjudication.</small></p>",

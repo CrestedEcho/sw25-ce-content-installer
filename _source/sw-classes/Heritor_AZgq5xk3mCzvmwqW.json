@@ -813,7 +813,7 @@
     }
   },
   "type": "skill",
-  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/heritor.webp",
   "system": {
     "description": "<p><strong>Heritor — Multi-section racial control</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Eligible non-Main Section checks use the Heritor standard value when permitted by the relevant section rule.</p><p><strong>Equipment and restrictions:</strong> No class-specific weapon/armor/shield restriction. Only genuinely multi-section characters benefit. Useful for multi-section Diablos, Drakes, Basilisks and Scissorscorpions; no blanket prohibition on other races.</p><p><strong>Advancement:</strong> Choose one Infusion each level and update section base HP/MP/Defense from the BR table. Some Infusions are exclusive to specific races.</p><p><strong>Optional combat feats:</strong> Section-specific options include Body Effects Continuation I (no prerequisite), Body Effects Continuation II (I), and Section Quick Reaction I (no prerequisite); available only to qualifying multi-section characters under BR. These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Section values and Infusions are separate from main-body class bonuses; apply the source table manually as necessary.</p><p><em>Rules reference: BR p. 57. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",

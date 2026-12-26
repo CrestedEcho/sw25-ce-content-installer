@@ -942,7 +942,7 @@
     }
   },
   "type": "skill",
-  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/alchemist.webp",
   "system": {
     "description": "<p><strong>Alchemist — Card-based tactical support</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Evocation uses class level + Intelligence bonus; Insight, Literature and Herbology.</p><p><strong>Equipment and restrictions:</strong> Equip an Alchemy Kit (or suitable Card Shooter) and carry required colored Material Cards of matching rank. No class-specific gear prohibition. No Full Move on a turn using an Evocation. No additional racial restriction specific to this class in the cited class entry. Confirm restrictions on your chosen race.</p><p><strong>Advancement:</strong> Choose one Evocation at each class level. Gain spoken and written Magitech.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.fDHt0cYWl7yh0hvH]{Enhanced Evocations I} (Alchemist 3); @UUID[Compendium.sw25-compendium.sw-feats.Item.ifrbuGBMM0xJO8U8]{Card Reduction}, @UUID[Compendium.sw25-compendium.sw-feats.Item.msAPFxRkDQKQrq77]{Consecutive Evocation} and @UUID[Compendium.sw25-compendium.sw-feats.Item.aATcvRG74KfueUEB]{Distant Evocations} (Alchemist 5). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Check card color, rank and consumption on the chosen Evocation.</p><p><em>Rules reference: CR III, p. 107; ET, p. 48; MA, p. 178. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",

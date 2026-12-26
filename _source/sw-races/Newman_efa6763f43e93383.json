@@ -2,7 +2,7 @@
   "_id": "efa6763f43e93383",
   "name": "Newman",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/newman.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Newman:</strong> Short-lived, magically altered humanoids with strong affinity for spellcasting and inherited flashes of knowledge.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 1d, STR 2d, VIT 1d, INT 1d, MND 1d</p><p><strong>Starting languages and restrictions:</strong> Arcana and Trade Common spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Child of Magic +1 all Magic Power; automatic success on casting costs no MP, even with Metamagic/other sources. Déjà Vu once/day +2 Observation or Knowledge package check declared before roll.</p><p><strong>Advancement:</strong> Lv6: automatic failures also cost no MP. Lv11: Magic Power +2 total.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.a6e935446c9b040c]{Child of Magic}, @UUID[Compendium.sw25-compendium.sw-races.Item.9894fcae8489a10f]{Déjà Vu}, @UUID[Compendium.sw25-compendium.sw-races.Item.d48e607fc68c76b3]{Child of Magic (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.43b46e669da1ec0d]{Child of Magic (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: AR, p. 20. Original play aid; consult the source for full adjudication.</small></p>",

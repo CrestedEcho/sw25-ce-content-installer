@@ -2,7 +2,7 @@
   "_id": "c694eabae332d6ad",
   "name": "Valkyrie",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/valkyrie.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Valkyrie:</strong> Rare human-born maidens associated with divine grace and protecting others; legacy 2.0 source, verify adaptation.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 1d, STR 2d, VIT 2d, INT 1d, MND 1d+6</p><p><strong>Starting languages and restrictions:</strong> Trade Common and one regional dialect spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Light Wings: while conscious land safely from any height, carry up to 200kg; not true flight. Blessing Minor Action once/day other nearby Humanoid, Animal or Mythical Beast (not own mount), +2 Fortitude/Willpower for 18 rounds.</p><p><strong>Advancement:</strong> Lv6: grants Defense +3 and magical damage −3. Lv11: two uses/day.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.6f1534b04ba4562b]{Light Wings of the War-Maiden}, @UUID[Compendium.sw25-compendium.sw-races.Item.cc0513839495532c]{Blessing of the War-Maiden}, @UUID[Compendium.sw25-compendium.sw-races.Item.5858d6182151d2e3]{Blessing of the War-Maiden (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.bb431db6319f71b9]{Blessing of the War-Maiden (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier. Legacy source rules may need adaptation to this SW2.5 campaign.</em></p><p><small>Reference: Lumiere Legacy (SW2.0 Supplement), p. 14. Original play aid; consult the source for full adjudication.</small></p>",

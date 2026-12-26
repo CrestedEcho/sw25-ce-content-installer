@@ -152,12 +152,10 @@ buy me a coffee — it goes straight back into the art and the data:
 
 ## Version
 
-**[v0.3.2](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — adds the
-art to the download. `module.json` and `module.zip` are attached to every release, and the
+**[v0.3.4](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — expands the race and class reference descriptions. `module.json` and `module.zip` are attached to every release, and the
 `releases/latest/download/…` URLs above stay stable across versions.
 
-Release notes for this version: art bundled with the module, techniques consolidated into one pack
-with class grants wired through the class item, and the folder trees ordered.
+Release notes for this version: all 44 race and 25 class descriptions now include concise, sourced rules summaries, requirements, advancement and references to relevant ability or feat cards. Existing document IDs, rules, grants, statistics and other content are unchanged. Some older ancestries and draft options are explicitly labeled for GM review.
 
 ## Rights
 

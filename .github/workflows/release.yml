@@ -1,0 +1,92 @@
+name: Build and release SW25 Compendium
+
+on:
+  push:
+    branches: [main]
+    paths: [module.json]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sw25-compendium-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sw25-compendium
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: sw25-compendium
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Determine release
+        id: version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="v$(node -p "require('./module.json').version")"
+          if [[ "$GITHUB_REF_TYPE" == tag && "$GITHUB_REF_NAME" != "$TAG" ]]; then
+            echo "Tag must match module.json version"; exit 1
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            echo "Release $TAG exists; leaving it unchanged."
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install build tooling
+        run: npm install --no-save --no-package-lock @foundryvtt/foundryvtt-cli@3.0.5 classic-level@3.0.0
+      - name: Build and seal compendiums
+        run: |
+          set -euo pipefail
+          export XDG_DATA_HOME="$RUNNER_TEMP/fvtt-config"
+          mkdir -p "$XDG_DATA_HOME"
+          FVTT="$PWD/node_modules/.bin/fvtt" FVTT_APP="$PWD" tools/build.sh
+      - name: Verify content, references and class techniques
+        run: |
+          set -euo pipefail
+          TEST_DATA="$RUNNER_TEMP/FoundryData"
+          mkdir -p "$TEST_DATA/modules" "$TEST_DATA/systems/sw25-ce"
+          ln -s "$PWD" "$TEST_DATA/modules/sw25-compendium"
+          curl -fsSL https://github.com/CrestedEcho/sw25-ce/releases/download/v3.0.0-ce.43-release/system.json -o "$TEST_DATA/systems/sw25-ce/system.json"
+          python3 tools/audit-technique-links.py
+          node tools/verify.mjs --data "$TEST_DATA"
+          node tools/verify-race-class-descriptions.mjs
+      - name: Package module
+        if: steps.version.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          zip -qr module.zip module.json packs assets README.md LICENSE.md -x '*/LOCK' '*/LOG' '*/LOG.old'
+          unzip -tq module.zip
+          python3 - <<'PY'
+          import json, zipfile
+          with zipfile.ZipFile("module.zip") as z:
+              assert z.testzip() is None
+              m = json.loads(z.read("module.json"))
+              assert m == json.load(open("module.json"))
+              for pack in m["packs"]:
+                  assert any(n.startswith(pack["path"]+"/") and n.endswith(".ldb") for n in z.namelist()), pack
+          PY
+      - name: Publish verified release
+        if: steps.version.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          gh release create "$TAG" module.zip module.json --target "$GITHUB_SHA" --draft \
+            --title "Sword World 2.5 Compendium $TAG" \
+            --notes "Reference description update for 44 races and 25 classes. Adds requirements, advancement, feat and racial ability links, and citations without changing mechanics or document IDs."
+          assets="$(gh release view "$TAG" --json assets --jq '[.assets[].name] | sort | join(",")')"
+          test "$assets" = "module.json,module.zip"
+          gh release edit "$TAG" --draft=false --latest

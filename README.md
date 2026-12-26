@@ -150,10 +150,10 @@ buy me a coffee — it goes straight back into the art and the data:
 
 ## Version
 
-**[v0.3.5](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — adds a dedicated thumbnail to each race and class entry. `module.json` and `module.zip` are attached to every release, and the
+**[v0.3.6](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — corrects the Leprechaun ancestry thumbnail. `module.json` and `module.zip` are attached to every release, and the
 `releases/latest/download/…` URLs above stay stable across versions.
 
-Release notes for this version: original unique square WebP thumbnails for all 44 ancestry cards and 25 class cards, replacing generic placeholders. The expanded reference descriptions from v0.3.4 and all document IDs, rules, grants and statistics remain unchanged.
+Release notes for this version: the Leprechaun portrait now matches the ancestry’s characteristic large, hairy ears. The unique thumbnails for the other ancestry and class cards, expanded reference descriptions and all mechanics remain unchanged.
 
 ## Rights
 

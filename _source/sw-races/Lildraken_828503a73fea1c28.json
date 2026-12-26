@@ -50,10 +50,10 @@
     ],
     "appearance": "<p>Lildrakens take the appearance of upright walking human-like dragons, complete with wings and tails. They count among the Humanoid races due to the blessing of the Sword of Harmony, Lumiere. Despite their ferocious appearances, many tend to be wise merchants and appreciate their contact with the rest of Raxia. They are born from eggs and are treated as adults after three molts (about 30 years old). Their lifespan is about 300 years.</p>",
     "portraits": {
-      "male": "assets/sw25-content/races/lildraken-m.webp",
-      "female": "assets/sw25-content/races/lildraken-f.webp",
-      "f": "assets/sw25-content/races/lildraken-f.webp",
-      "m": "assets/sw25-content/races/lildraken-m.webp"
+      "male": "modules/sw25-compendium/assets/sw25-content/races/lildraken-m.webp",
+      "female": "modules/sw25-compendium/assets/sw25-content/races/lildraken-f.webp",
+      "f": "modules/sw25-compendium/assets/sw25-content/races/lildraken-f.webp",
+      "m": "modules/sw25-compendium/assets/sw25-content/races/lildraken-m.webp"
     }
   },
   "effects": [],

@@ -86,7 +86,7 @@ jobs:
           set -euo pipefail
           gh release create "$TAG" module.zip module.json --target "$GITHUB_SHA" --draft \
             --title "Sword World 2.5 Compendium $TAG" \
-            --notes "Replaced all 44 race thumbnail images with crops of the existing ancestry portraits. Class emblems, reference descriptions, mechanics and document IDs are unchanged."
+            --notes "Remade male and female Lildraken and Scissorscorpion portraits to match their racial anatomy, with matching thumbnails. Other image references, descriptions, mechanics and document IDs are unchanged."
           assets="$(gh release view "$TAG" --json assets --jq '[.assets[].name] | sort | join(",")')"
           test "$assets" = "module.json,module.zip"
           gh release edit "$TAG" --draft=false --latest

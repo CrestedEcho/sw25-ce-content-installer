@@ -50,10 +50,10 @@
     ],
     "appearance": "<p>Scissorscorpions are Barbarous, with a human upper body growing from the head of a huge scorpion. They are known by this name due to their two powerful scissor-like forelimbs. Compared to their fellow Androscorpions, Scissorscorpions are considered superior warriors of high rank. Androscorpions are emotionless, prioritize the will of the group, and have the nature to sacrifice individuals to save the many. They are unusually good at orderly behavior for Barbarous, are loyal to their mission, and do not hesitate to sacrifice themselves if necessary. They have similarities to social insects like ants and bees. Scissorscorpions have a rare aptitude for Barbarous for Magitech, and many of them can handle Magitech by mastering magispheres. They do not understand the essence of Magitech, but they know how to make it useful for themselves. Most Androscorpions are born and raised in their own kind's settlements and rarely leave. However, Scissorscorpions, who have more freedom and flexibility of thought, may leave their homes and act alone for scouting, exploration, or training. Scissorscorpions are oviparous and are considered adults at the age of</p><p>• Aging begins at around 120, and when they are judged by the group to</p><p>be unable to work, they are expelled. The lifespan is about 200 years.</p>",
     "portraits": {
-      "male": "assets/sw25-content/races/scissorscorpion-m.webp",
-      "female": "assets/sw25-content/races/scissorscorpion-f.webp",
-      "f": "assets/sw25-content/races/scissorscorpion-f.webp",
-      "m": "assets/sw25-content/races/scissorscorpion-m.webp"
+      "male": "modules/sw25-compendium/assets/sw25-content/races/scissorscorpion-m.webp",
+      "female": "modules/sw25-compendium/assets/sw25-content/races/scissorscorpion-f.webp",
+      "f": "modules/sw25-compendium/assets/sw25-content/races/scissorscorpion-f.webp",
+      "m": "modules/sw25-compendium/assets/sw25-content/races/scissorscorpion-m.webp"
     }
   },
   "effects": [],

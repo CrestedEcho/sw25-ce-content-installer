@@ -31,6 +31,11 @@ for(const [pack,count] of [["sw-races",44],["sw-classes",25]]){
      assert.equal(built.img,doc.img);
      assert(doc.img.startsWith("modules/sw25-compendium/assets/icons/") && !doc.img.includes("_placeholder"), doc.name+" missing thumbnail");
      await fs.access(path.join(root,doc.img.replace("modules/sw25-compendium/","")));
+     for(const portrait of Object.values(doc.system.portraits??{})){
+       if(typeof portrait==="string" && portrait.startsWith("modules/sw25-compendium/")){
+         await fs.access(path.join(root,portrait.replace("modules/sw25-compendium/","")));
+       }
+     }
      assert.deepEqual(built.system,doc.system,doc.name+" system");
      assert.deepEqual(built.flags,doc.flags,doc.name+" flags");
      const description=doc.system.description;

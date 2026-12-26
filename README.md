@@ -150,10 +150,10 @@ buy me a coffee — it goes straight back into the art and the data:
 
 ## Version
 
-**[v0.3.7](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — matches the race thumbnails to the existing ancestry portraits. `module.json` and `module.zip` are attached to every release, and the
+**[v0.3.8](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — corrects the Lildraken and Scissorscorpion portrait sets. `module.json` and `module.zip` are attached to every release, and the
 `releases/latest/download/…` URLs above stay stable across versions.
 
-Release notes for this version: the 44 race thumbnails now reuse cropped versions of the existing character portraits, retaining the established anime style. The three Sentian entries share their two existing reference portraits. Class emblem thumbnails, expanded descriptions and all mechanics remain unchanged.
+Release notes for this version: replaced the male and female Lildraken and Scissorscorpion portraits with ancestry-accurate illustrations and matching thumbnails. All 42 other race thumbnails, class emblems, expanded descriptions and mechanics remain unchanged.
 
 ## Rights
 

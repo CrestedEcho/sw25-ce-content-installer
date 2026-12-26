@@ -2,7 +2,7 @@
   "_id": "de26fd0bf3c9afcf",
   "name": "Kobold",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/kobold.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Kobold:</strong> Small canine-featured Barbarous often valued for crafts or service; careful specialists rather than high-level warriors.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 2d, STR 1d, VIT 1d, INT 2d, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Barbaric and Trade Common spoken/written; Youma spoken; 1 Soulscar; magic +2 weakness.</p><p><strong>Racial abilities:</strong> Species Limit: adventurer classes capped at Lv5. Disregard once/combat asks GM to redirect an attack/skill legally. Attention to Detail: +2 noncombat DEX checks; total work skills up to 15, each capped at 5 at creation.</p><p><strong>Advancement:</strong> No Lv6/Lv11 upgrades.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.d2657e46fb9794de]{Species Limit}, @UUID[Compendium.sw25-compendium.sw-races.Item.835b4686c0b3a566]{Disregard}, @UUID[Compendium.sw25-compendium.sw-races.Item.76269683a4e9ee26]{Attention to Detail}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: BR, p. 48. Original play aid; consult the source for full adjudication.</small></p>",

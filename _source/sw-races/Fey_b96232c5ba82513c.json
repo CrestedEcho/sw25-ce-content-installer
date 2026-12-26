@@ -2,7 +2,7 @@
   "_id": "b96232c5ba82513c",
   "name": "Fey",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/fey.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Fey:</strong> Fairylike humanoids with elemental affinity and an unusual floating gait; a legacy SW2.0 ancestry, verify conversion with GM.</p><p><strong>Creation dice:</strong> DEX 1d, AGI 2d+6, STR 1d, VIT 1d, INT 1d, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Sylvan spoken, Trade Common spoken/written; no Priest or Artificer.</p><p><strong>Racial abilities:</strong> Fairy&#x27;s Blessing: Minor Action per round choose Earth, Water/Ice, Fire, Wind; damage of that type dealt +2 and received −2, six rounds/day. Floating removes footing penalties, lets user move atop water; not flight; burden limit about 40kg and no passengers.</p><p><strong>Advancement:</strong> Lv6: modifiers ±3. Lv11: twelve rounds/day; choose up to two elements.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.9dc1b35913c17ab7]{Fairy&#x27;s Blessing}, @UUID[Compendium.sw25-compendium.sw-races.Item.5becef47634140de]{Floating}, @UUID[Compendium.sw25-compendium.sw-races.Item.f28580b9a0b44210]{Fairy&#x27;s Blessing (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.679c1e16a0b2e58d]{Fairy&#x27;s Blessing (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier. Legacy source rules may need adaptation to this SW2.5 campaign.</em></p><p><small>Reference: Cardia Grace (SW2.0 Sourcebook), p. 15. Original play aid; consult the source for full adjudication.</small></p>",

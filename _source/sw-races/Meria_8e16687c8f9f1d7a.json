@@ -2,7 +2,7 @@
   "_id": "8e16687c8f9f1d7a",
   "name": "Meria",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/meria.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Meria:</strong> Plant humanoids ranging from short-lived flowering types to long-lived woody forms. Their daily cycle supports unusual endurance.</p><p><strong>Creation dice:</strong> DEX 1d, AGI 1d, STR 1d, VIT 2d+6, INT 1d, MND 1d</p><p><strong>Starting languages and restrictions:</strong> Sylvan spoken; Trade Common spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Thriving Life: no need to sleep; at 6AM regain 20% maximum HP rounded up and restore MP fully; sleep itself gives no recovery.</p><p><strong>Advancement:</strong> Lv6: +4 Fortitude and Death checks under natural conditions and sunlight. Lv11: same recovery again at 6PM.</p><p><strong>Variant options (choose separately):</strong> Carnivorous Meria use Predatory Life and Fungi Meria use Sporulation instead of Thriving Life. Both tolerate sleeplessness but require ordinary sleep recovery; use variant cards only.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.ce3575fac51a3795]{Thriving Life}, @UUID[Compendium.sw25-compendium.sw-races.Item.5a14d2dd9e7e515b]{Thriving Life (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.ce575c438249f3b7]{Thriving Life (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: CR II, pp. 28 &amp; 269; AR, p. 48 &amp; 82. Original play aid; consult the source for full adjudication.</small></p>",

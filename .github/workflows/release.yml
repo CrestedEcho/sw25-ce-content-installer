@@ -86,7 +86,7 @@ jobs:
           set -euo pipefail
           gh release create "$TAG" module.zip module.json --target "$GITHUB_SHA" --draft \
             --title "Sword World 2.5 Compendium $TAG" \
-            --notes "Reference description update for 44 races and 25 classes. Adds requirements, advancement, feat and racial ability links, and citations without changing mechanics or document IDs."
+            --notes "Unique original thumbnails for all 44 race entries and 25 classes. Existing descriptions, mechanics and document IDs are unchanged."
           assets="$(gh release view "$TAG" --json assets --jq '[.assets[].name] | sort | join(",")')"
           test "$assets" = "module.json,module.zip"
           gh release edit "$TAG" --draft=false --latest

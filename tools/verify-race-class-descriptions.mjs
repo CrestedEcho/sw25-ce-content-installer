@@ -28,6 +28,9 @@ for(const [pack,count] of [["sw-races",44],["sw-classes",25]]){
    for(const doc of entries){
      const built=await db.get("!items!"+doc._id);
      assert.equal(built.name,doc.name);
+     assert.equal(built.img,doc.img);
+     assert(doc.img.startsWith("modules/sw25-compendium/assets/icons/") && !doc.img.includes("_placeholder"), doc.name+" missing thumbnail");
+     await fs.access(path.join(root,doc.img.replace("modules/sw25-compendium/","")));
      assert.deepEqual(built.system,doc.system,doc.name+" system");
      assert.deepEqual(built.flags,doc.flags,doc.name+" flags");
      const description=doc.system.description;

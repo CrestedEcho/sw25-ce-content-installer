@@ -967,7 +967,7 @@
     }
   },
   "type": "skill",
-  "img": "modules/sw25-compendium/assets/icons/classes/_placeholder.webp",
+  "img": "modules/sw25-compendium/assets/icons/classes/dark-hunter.webp",
   "system": {
     "description": "<p><strong>Dark Hunter — Daemon specialist and life-force techniques</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Monster Knowledge against Daemons only; Mental Power = level + Spirit bonus.</p><p><strong>Equipment and restrictions:</strong> No class-specific weapon, armor or shield restriction. A Major Action Essence Weaving cannot follow a Full Move. No additional racial restriction specific to this class in the cited class entry. Confirm restrictions on your chosen race.</p><p><strong>Advancement:</strong> Choose one Essence Weaving per class level, meeting its restrictions. Handle weapon attacks with appropriate eligible warrior class when required.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.fDlMYA5tyOHi1Ylk]{Targeting} (no prerequisite) for a compatible ranged build; Enhanced Resistance I (adventurer level 3). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Pay the cost specified by the Weaving; do not treat Mental Power as ordinary wizard Magic Power.</p><p><em>Rules reference: AB p. 28. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",

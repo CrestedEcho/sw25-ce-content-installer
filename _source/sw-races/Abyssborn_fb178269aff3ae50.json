@@ -2,7 +2,7 @@
   "_id": "fb178269aff3ae50",
   "name": "Abyssborn",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/abyssborn.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Abyssborn:</strong> Abyss-marked people, known to arise from human births near Shallow Abysses, resemble daemons in complexion and may face prejudice. Their adaptable physiques suit martial and magical paths.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 1d, STR 1d+6, VIT 2d, INT 2d, MND 1d</p><p><strong>Starting languages and restrictions:</strong> Trade Common and a regional dialect, spoken and written; no class restriction.</p><p><strong>Racial abilities:</strong> Abyssal Bastard: choose Body (Defense +1), Arm (+2 melee extra damage with the affected arm), or Eye (+1 Accuracy while open, up to six rounds/day). Roll a corresponding Curse; it is dormant in a Shallow Abyss and may be rerolled using three Abyss Shards.</p><p><strong>Advancement:</strong> Lv6: Body Defense +2, Arm damage +3, Eye Accuracy +2. Lv11: Body +3, Arm +4, or Eye use becomes unlimited.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.784448947baaa69a]{Abyssal Bastard}, @UUID[Compendium.sw25-compendium.sw-races.Item.ec74bc6f0b553ed8]{Abyssal Bastard (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.b51a5b02af35043b]{Abyssal Bastard (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: AR, p. 18. Original play aid; consult the source for full adjudication.</small></p>",

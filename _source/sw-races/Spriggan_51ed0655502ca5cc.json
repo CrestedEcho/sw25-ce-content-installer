@@ -2,7 +2,7 @@
   "_id": "51ed0655502ca5cc",
   "name": "Spriggan",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/spriggan.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Spriggan:</strong> An ancient race whose ordinary small stature conceals a powerful giant form.</p><p><strong>Creation dice:</strong> DEX 1d, AGI 2d, STR 1d, VIT 1d, INT 2d, MND 1d</p><p><strong>Starting languages and restrictions:</strong> Trade Common, Arcana and Giantish spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Darkvision. Giantization Major Action twice/day, 10min: AGI −6, STR/VIT +12 and max HP rises; prepared armor/hand gear swaps, then reverts automatically after ten minutes.</p><p><strong>Advancement:</strong> Lv6: three uses/day; may revert voluntarily as Major Action. Lv11: both changes Minor Action or preparation.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.25b2fd29f4d13f2d]{Darkvision}, @UUID[Compendium.sw25-compendium.sw-races.Item.8584bfeb8278d5bf]{Giantization}, @UUID[Compendium.sw25-compendium.sw-races.Item.bba9a792e5b9450b]{Giantization (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.31e8a3d726a9289f]{Giantization (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: AR, p. 16. Original play aid; consult the source for full adjudication.</small></p>",

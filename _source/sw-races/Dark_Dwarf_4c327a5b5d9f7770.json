@@ -2,7 +2,7 @@
   "_id": "4c327a5b5d9f7770",
   "name": "Dark Dwarf",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/dark-dwarf.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Dark Dwarf:</strong> Dark Dwarves have ancestral ties to Barbarous alliances but remain humanoids without inherent Soulscars; black flame makes them formidable weapon users.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 1d, STR 2d, VIT 1d, INT 1d, MND 2d+6</p><p><strong>Starting languages and restrictions:</strong> Trade Common, Barbaric, Dwarven spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Darkvision. Black Flame Master: Minor Action, 3 HP for first damage event this round (each target of a simultaneous event), physical/magical weapon damage becomes Fire and +3, bypassing even Fire immunity. Six rounds/day; once/round.</p><p><strong>Advancement:</strong> Lv6: option 5 HP for +5. Lv11: option 10 HP for +5 and target Defense −2 for one round (min 0).</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.026e4e5dd243dc98]{Darkvision}, @UUID[Compendium.sw25-compendium.sw-races.Item.009f3ffaa7b67cc0]{Black Flame Master}, @UUID[Compendium.sw25-compendium.sw-races.Item.800e08e1d48d579c]{Black Flame Master (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.99d61878c53b4d58]{Black Flame Master (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: AR, p. 24 &amp; 76. Original play aid; consult the source for full adjudication.</small></p>",

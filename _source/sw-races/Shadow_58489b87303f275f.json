@@ -2,7 +2,7 @@
   "_id": "58489b87303f275f",
   "name": "Shadow",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/shadow.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Shadow:</strong> Dark-skinned humanoids marked by a third eye and acute perception; often skilled duelists and scouts.</p><p><strong>Creation dice:</strong> DEX 1d, AGI 1d, STR 2d, VIT 2d, INT 2d, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Shadow and Trade Common spoken/written; unrestricted.</p><p><strong>Racial abilities:</strong> Darkvision; Moonlight&#x27;s Protection permanently grants +4 Willpower.</p><p><strong>Advancement:</strong> Lv6: reduce Poison/Disease/Curse physical/magic damage by 3. Lv11: Willpower +6 total and damage reduction 6.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.18b62c1b67be8a89]{Darkvision}, @UUID[Compendium.sw25-compendium.sw-races.Item.eb8334aa3ec66e9f]{Moonlight&#x27;s Protection}, @UUID[Compendium.sw25-compendium.sw-races.Item.2567ab30032e8ac3]{Moonlight&#x27;s Protection (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.5b54c8f9dac51ffc]{Moonlight&#x27;s Protection (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: OPB, p. 32. Original play aid; consult the source for full adjudication.</small></p>",

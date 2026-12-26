@@ -84,14 +84,12 @@ what grants an art.
 
 ### Art, and where it stands
 
-**2,514 of the 4,097 documents already carry their own picture** — all 892 monsters (a portrait for
-the sheet plus a keyed cut-out for the map), all 629 spells, all 25 classes, and the great majority
-of items, weapons, armour and accessories. 1,719 images ship inside the module at 512 px webp, and
-documents point at `modules/sw25-compendium/assets/…`, so they work on an install that never had
-the author's data directory.
+The module bundles monster art (sheet portraits and map cut-outs), spell art, and artwork for many
+items, weapons, armour and accessories. The 69 new WebP thumbnails use compact 256–384 px assets,
+optimized for Foundry’s directories. Bundled documents point at `modules/sw25-compendium/assets/…`,
+so they work on an install that never had the author’s data directory.
 
-The rest still show Foundry's core icons: races (305), class techniques (308), monster loot (799),
-feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
+All 44 playable ancestry entries and all 25 classes now have distinct bundled thumbnails. The remaining placeholders include 261 separate racial ability cards, class techniques (308), monster loot (799), feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
 dropped in as it's finished, so a missing picture is a placeholder rather than a broken link.
 
 ![Monsters in the compendium](docs/img/monsters.png)
@@ -152,10 +150,10 @@ buy me a coffee — it goes straight back into the art and the data:
 
 ## Version
 
-**[v0.3.4](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — expands the race and class reference descriptions. `module.json` and `module.zip` are attached to every release, and the
+**[v0.3.5](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — adds a dedicated thumbnail to each race and class entry. `module.json` and `module.zip` are attached to every release, and the
 `releases/latest/download/…` URLs above stay stable across versions.
 
-Release notes for this version: all 44 race and 25 class descriptions now include concise, sourced rules summaries, requirements, advancement and references to relevant ability or feat cards. Existing document IDs, rules, grants, statistics and other content are unchanged. Some older ancestries and draft options are explicitly labeled for GM review.
+Release notes for this version: original unique square WebP thumbnails for all 44 ancestry cards and 25 class cards, replacing generic placeholders. The expanded reference descriptions from v0.3.4 and all document IDs, rules, grants and statistics remain unchanged.
 
 ## Rights
 

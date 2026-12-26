@@ -2,7 +2,7 @@
   "_id": "df5864b38fa6629a",
   "name": "Arbor",
   "type": "race",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/sw25-compendium/assets/icons/races/arbor.webp",
   "sort": 300,
   "system": {
     "description": "<p><strong>Arbor:</strong> Plant-derived Barbarous with birchlike pale skin and foliage; fire is both their tool and vulnerability.</p><p><strong>Creation dice:</strong> DEX 2d, AGI 2d, STR 1d, VIT 1d+3, INT 2d, MND 2d</p><p><strong>Starting languages and restrictions:</strong> Trade Common, Barbaric and Drakish spoken/written; Sylvan spoken; no class restriction. 2 Soulscars; fire damage +3 weak point.</p><p><strong>Racial abilities:</strong> Flame of Anger: at creation choose Fire Weapon or Fire Shield from Arbor skills.</p><p><strong>Advancement:</strong> Lv6: Fire Weapon becomes Minor Action, or Fire Shield retaliation improves to +3 magic damage. Lv11: Fire Weapon&#x27;s physical bonus becomes +4, or Fire Shield Defense +5.</p><p><strong>Ability cards:</strong> @UUID[Compendium.sw25-compendium.sw-races.Item.b1bdb5fc840a25f4]{Flame of Anger}, @UUID[Compendium.sw25-compendium.sw-races.Item.e95caece6ee54323]{Flame of Anger (Lv6)}, @UUID[Compendium.sw25-compendium.sw-races.Item.58d3c76d9ecaefd2]{Flame of Anger (Lv11)}.</p><p><em>The linked ability cards retain the full details. Apply only compatible race choices and check the sheet’s rule automation before adding any manual modifier.</em></p><p><small>Reference: BR, p. 28. Original play aid; consult the source for full adjudication.</small></p>",

@@ -89,7 +89,7 @@ items, weapons, armour and accessories. The 69 new WebP thumbnails use compact 2
 optimized for Foundry’s directories. Bundled documents point at `modules/sw25-compendium/assets/…`,
 so they work on an install that never had the author’s data directory.
 
-All 44 playable ancestry entries and all 25 classes now have distinct bundled thumbnails. The remaining placeholders include 261 separate racial ability cards, class techniques (308), monster loot (799), feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
+All 44 playable ancestry entries have bundled thumbnails cropped from the existing race portraits, and all 25 classes have distinctive emblems. The remaining placeholders include 261 separate racial ability cards, class techniques (308), monster loot (799), feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
 dropped in as it's finished, so a missing picture is a placeholder rather than a broken link.
 
 ![Monsters in the compendium](docs/img/monsters.png)
@@ -150,10 +150,10 @@ buy me a coffee — it goes straight back into the art and the data:
 
 ## Version
 
-**[v0.3.6](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — corrects the Leprechaun ancestry thumbnail. `module.json` and `module.zip` are attached to every release, and the
+**[v0.3.7](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — matches the race thumbnails to the existing ancestry portraits. `module.json` and `module.zip` are attached to every release, and the
 `releases/latest/download/…` URLs above stay stable across versions.
 
-Release notes for this version: the Leprechaun portrait now matches the ancestry’s characteristic large, hairy ears. The unique thumbnails for the other ancestry and class cards, expanded reference descriptions and all mechanics remain unchanged.
+Release notes for this version: the 44 race thumbnails now reuse cropped versions of the existing character portraits, retaining the established anime style. The three Sentian entries share their two existing reference portraits. Class emblem thumbnails, expanded descriptions and all mechanics remain unchanged.
 
 ## Rights
 

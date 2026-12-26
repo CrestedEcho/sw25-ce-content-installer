@@ -86,7 +86,7 @@ jobs:
           set -euo pipefail
           gh release create "$TAG" module.zip module.json --target "$GITHUB_SHA" --draft \
             --title "Sword World 2.5 Compendium $TAG" \
-            --notes "Corrected Leprechaun portrait to show the distinctive large, hairy ears. All other artwork, descriptions, mechanics and document IDs are unchanged."
+            --notes "Replaced all 44 race thumbnail images with crops of the existing ancestry portraits. Class emblems, reference descriptions, mechanics and document IDs are unchanged."
           assets="$(gh release view "$TAG" --json assets --jq '[.assets[].name] | sort | join(",")')"
           test "$assets" = "module.json,module.zip"
           gh release edit "$TAG" --draft=false --latest

@@ -1,0 +1,146 @@
+name: Build and release SW25 CE Testing Compendium
+
+on:
+  push:
+    branches: [testing]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sw25-compendium-testing-release
+  cancel-in-progress: false
+
+jobs:
+  testing:
+    # Never run this publishing job from main or a stable release tag.
+    if: github.ref == 'refs/heads/testing'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Determine independent testing version
+        id: version
+        working-directory: source
+        run: |
+          set -euo pipefail
+          BASE="$(node -p "require('./module.json').version.split('-')[0]")"
+          HIGHEST=0
+          while IFS= read -r tag; do
+            suffix="${tag##*.}"
+            [[ "$suffix" =~ ^[0-9]+$ ]] || continue
+            if (( suffix > HIGHEST )); then HIGHEST="$suffix"; fi
+          done < <(git tag --list "testing-v$BASE-testing.*")
+          VERSION="$BASE-testing.$((HIGHEST+1))"
+          TAG="testing-v$VERSION"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+      - name: Stage independently namespaced testing content
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          python3 source/tools/stage-testing.py "$GITHUB_WORKSPACE/sw25-compendium-test" "$VERSION" "$TAG"
+      - name: Install build tooling
+        working-directory: sw25-compendium-test
+        run: npm install --no-save --no-package-lock @foundryvtt/foundryvtt-cli@3.0.5 classic-level@3.0.0
+      - name: Build and seal all testing compendiums
+        working-directory: sw25-compendium-test
+        run: |
+          set -euo pipefail
+          export XDG_DATA_HOME="$RUNNER_TEMP/fvtt-config"
+          mkdir -p "$XDG_DATA_HOME"
+          FVTT="$PWD/node_modules/.bin/fvtt" FVTT_APP="$PWD" tools/build.sh
+      - name: Verify content, references, technique metadata, and assets
+        working-directory: sw25-compendium-test
+        run: |
+          set -euo pipefail
+          TEST_DATA="$RUNNER_TEMP/TestingFoundryData"
+          mkdir -p "$TEST_DATA/modules" "$TEST_DATA/systems/sw25-ce-test"
+          ln -s "$PWD" "$TEST_DATA/modules/sw25-compendium-test"
+          # Structural fixture only; CE Testing is released by its own independent pipeline.
+          printf '%s\n' '{"id":"sw25-ce-test","version":"3.0.0-testing.1"}' > "$TEST_DATA/systems/sw25-ce-test/system.json"
+          python3 tools/audit-technique-links.py
+          python3 tools/author-technique-metadata.py
+          node tools/verify.mjs --data "$TEST_DATA"
+          node tools/verify-race-class-descriptions.mjs
+          node tools/verify-technique-metadata.mjs
+      - name: Package and verify isolated module
+        working-directory: sw25-compendium-test
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          zip -qr module.zip module.json packs assets README.md LICENSE.md -x '*/LOCK' '*/LOG' '*/LOG.old'
+          unzip -tq module.zip
+          python3 - <<'PY'
+          import json, os, zipfile
+          with zipfile.ZipFile("module.zip") as z:
+              assert z.testzip() is None
+              m = json.loads(z.read("module.json"))
+              assert m == json.load(open("module.json"))
+              assert m["id"] == "sw25-compendium-test"
+              assert m["version"] == os.environ["VERSION"]
+              assert m["manifest"] == "https://raw.githubusercontent.com/CrestedEcho/sw25-ce-content-installer/testing-manifest/module.json"
+              assert m["download"] == "https://github.com/CrestedEcho/sw25-ce-content-installer/releases/download/"+os.environ["TAG"]+"/module.zip"
+              assert len(m["packs"]) == 11
+              assert m["relationships"]["systems"][0]["id"] == "sw25-ce-test"
+              for pack in m["packs"]:
+                  assert pack.get("system", "sw25-ce-test") == "sw25-ce-test"
+                  assert any(n.startswith(pack["path"]+"/") and n.endswith(".ldb") for n in z.namelist()), pack
+              assert not any(n.startswith(("_source/", "tools/", ".github/", ".git/")) for n in z.namelist())
+          print("PASS — testing package manifest, paths, system, pack archives, and ZIP integrity.")
+          PY
+      - name: Publish verified TESTING prerelease only
+        working-directory: sw25-compendium-test
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          STABLE_BEFORE="$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)"
+          gh release create "$TAG" module.zip module.json --target "$GITHUB_SHA" --draft --prerelease --latest=false \
+            --title "Sword World 2.5 CE Testing Compendium $TAG" \
+            --notes "Isolated testing content, for sw25-ce-test only. Stable package and documents are unchanged. Do not install into the live campaign."
+          assets="$(gh release view "$TAG" --json assets --jq '[.assets[].name] | sort | join(",")')"
+          test "$assets" = "module.json,module.zip"
+          gh release edit "$TAG" --draft=false --prerelease --latest=false
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = "$STABLE_BEFORE"
+          echo "Verified stable latest unchanged: $STABLE_BEFORE"
+      - name: Advance fixed testing update manifest
+        working-directory: sw25-compendium-test
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          BASE="repos/$GH_REPO/git"
+          # Publish only module.json on a dedicated manifest branch. The release
+          # asset is immutable and already published before this pointer advances.
+          BLOB="$(jq -n --arg content "$(base64 -w0 module.json)" '{content:$content,encoding:"base64"}' | gh api "$BASE/blobs" --method POST --input - --jq .sha)"
+          TREE="$(jq -n --arg sha "$BLOB" '{tree:[{path:"module.json",mode:"100644",type:"blob",sha:$sha}]}' | gh api "$BASE/trees" --method POST --input - --jq .sha)"
+          if OLD="$(gh api "$BASE/ref/heads/testing-manifest" --jq .object.sha 2>/dev/null)"; then
+            PARENT="$OLD"
+            EXISTS="true"
+          else
+            PARENT="$GITHUB_SHA"
+            EXISTS="false"
+          fi
+          COMMIT="$(jq -n --arg tree "$TREE" --arg parent "$PARENT" --arg message "Publish testing module manifest for $TAG" '{tree:$tree,parents:[$parent],message:$message}' | gh api "$BASE/commits" --method POST --input - --jq .sha)"
+          if [[ "$EXISTS" == "true" ]]; then
+            gh api "$BASE/refs/heads/testing-manifest" --method PATCH -f sha="$COMMIT" -F force=false --silent
+          else
+            gh api "$BASE/refs" --method POST -f ref=refs/heads/testing-manifest -f sha="$COMMIT" --silent
+          fi
+          echo "Testing install/update URL: https://raw.githubusercontent.com/$GH_REPO/testing-manifest/module.json"

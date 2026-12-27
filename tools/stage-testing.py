@@ -16,7 +16,7 @@ SYSTEM, MODULE = "sw25-ce", "sw25-compendium"
 TEST_SYSTEM, TEST_MODULE = SYSTEM + "-test", MODULE + "-test"
 REPO = "CrestedEcho/sw25-ce-content-installer"
 CHANNEL_MANIFEST = f"https://raw.githubusercontent.com/{REPO}/testing-manifest/module.json"
-SYSTEM_MANIFEST = "https://raw.githubusercontent.com/CrestedEcho/sw25-ce/testing-manifest/system.json"
+SYSTEM_MANIFEST = "https://raw.githubusercontent.com/CrestedEcho/sw25-ce/refs/heads/testing-manifest/system.json"
 STABLE_SYSTEM_MANIFEST = "https://github.com/CrestedEcho/sw25-ce/releases/latest/download/system.json"
 STABLE_MODULE_MANIFEST = f"https://github.com/{REPO}/releases/latest/download/module.json"
 

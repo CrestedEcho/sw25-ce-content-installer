@@ -8,7 +8,7 @@ to the stable latest release.
 - Test module ID: `sw25-compendium-test`
 - Required game system: `sw25-ce-test`
 - Install/update manifest: https://raw.githubusercontent.com/CrestedEcho/sw25-ce-content-installer/testing-manifest/module.json
-- Test system manifest: https://raw.githubusercontent.com/CrestedEcho/sw25-ce/testing-manifest/system.json
+- Test system manifest: https://raw.githubusercontent.com/CrestedEcho/sw25-ce/refs/heads/testing-manifest/system.json
 
 After installing the CE Testing system alongside stable, create a disposable
 world using CE Testing. Enable only this testing module in that world. Check for

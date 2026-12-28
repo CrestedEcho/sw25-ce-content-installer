@@ -93,7 +93,7 @@ def stage(dest, version, tag):
     manifest["description"] = (
         "<p><strong>TESTING ONLY.</strong> Enable only in a new disposable "
         "Sword World 2.5 CE Testing world. Stable package IDs remain separate.</p>"
-        + manifest["description"]
+        + re.sub(r"<p>[\d,]+ of the [\d,]+ entries carry their own artwork;[^<]*</p>", "<p>Includes illustrated abilities, equipment, monsters, and optional 2.0-to-2.5 conversions.</p>", manifest["description"])
     )
     manifest["version"] = version
     manifest["url"] = f"https://github.com/{REPO}/tree/testing"
@@ -113,8 +113,17 @@ def stage(dest, version, tag):
         folder["name"] += " (Testing)"
     (dest / "module.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # Repair known imported spell placeholders in this isolated channel only.
+    # Source-cited new equipment is materialized before the legacy catalogue so
+    # the latter can exclude all canonical 2.5 names. The legacy generator adds
+    # its own pack to this testing manifest, never to the original stable file.
     import subprocess
+    subprocess.run([sys.executable, str(dest / "tools/item-expansion/generate.py"), str(dest)], check=True)
+    subprocess.run([sys.executable, str(dest / "tools/legacy-items/generate.py"), str(dest)], check=True)
+    manifest = json.loads((dest / "module.json").read_text(encoding="utf-8"))
+    assert {p["name"] for p in manifest["packs"]} == {p.name for p in (dest / "_source").iterdir() if p.is_dir()}
+    assert all(p.get("system", TEST_SYSTEM) == TEST_SYSTEM for p in manifest["packs"])
+
+    # Repair known imported spell placeholders in this isolated channel only.
     subprocess.run([sys.executable, str(dest / "tools/spell-metadata/repair.py"), str(dest)], check=True)
 
     # Build testing-only authored ability illustrations after namespace conversion.

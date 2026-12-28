@@ -1,0 +1,3911 @@
+[
+ {
+  "index": 0,
+  "name": "Armsphere",
+  "status": "authored",
+  "entries": [
+   "Armsphere"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 1,
+  "name": "Astral Lance",
+  "status": "authored",
+  "entries": [
+   "Astral Lance"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 2,
+  "name": "Bad Twins",
+  "status": "authored",
+  "entries": [
+   "Bad Twins"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 3,
+  "name": "Blessing of the Great Mother",
+  "status": "authored",
+  "entries": [
+   "Blessing of the Great Mother"
+  ],
+  "source": "Arcane Relic",
+  "page": "117"
+ },
+ {
+  "index": 4,
+  "name": "Bloodclaim Mask (Minor)",
+  "status": "authored",
+  "entries": [
+   "Bloodclaim Mask (Minor)"
+  ],
+  "source": "Arcane Relic",
+  "page": "118"
+ },
+ {
+  "index": 5,
+  "name": "Celestial Lance",
+  "status": "authored",
+  "entries": [
+   "Celestial Lance"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 6,
+  "name": "Couse of Crimson Flame",
+  "status": "authored",
+  "entries": [
+   "Couse of Crimson Flame"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 7,
+  "name": "Crystal Eye of Past Vision",
+  "status": "authored",
+  "entries": [
+   "Crystal Eye of Past Vision"
+  ],
+  "source": "Arcane Relic",
+  "page": "118"
+ },
+ {
+  "index": 8,
+  "name": "Dragon Scale of Temporary Awakening",
+  "status": "authored",
+  "entries": [
+   "Dragon Scale of Temporary Awakening"
+  ],
+  "source": "Arcane Relic",
+  "page": "117"
+ },
+ {
+  "index": 9,
+  "name": "Dragon's Bead of the Lesser Dragon",
+  "status": "authored",
+  "entries": [
+   "Dragon's Bead of the Lesser Dragon"
+  ],
+  "source": "Arcane Relic",
+  "page": "116"
+ },
+ {
+  "index": 10,
+  "name": "Glacial Spear",
+  "status": "authored",
+  "entries": [
+   "Glacial Spear"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 11,
+  "name": "Golden Fruit of Life",
+  "status": "authored",
+  "entries": [
+   "Golden Fruit of Life"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 12,
+  "name": "Golden Honey Drop",
+  "status": "authored",
+  "entries": [
+   "Golden Honey Drop"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 13,
+  "name": "Halberd of Crimson Flame",
+  "status": "authored",
+  "entries": [
+   "Halberd of Crimson Flame"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 14,
+  "name": "Ice Prison Chain",
+  "status": "authored",
+  "entries": [
+   "Ice Prison Chain"
+  ],
+  "source": "Arcane Relic",
+  "page": "116"
+ },
+ {
+  "index": 15,
+  "name": "Ice Prison Whip",
+  "status": "authored",
+  "entries": [
+   "Ice Prison Whip"
+  ],
+  "source": "Arcane Relic",
+  "page": "116"
+ },
+ {
+  "index": 16,
+  "name": "Ice Spear",
+  "status": "authored",
+  "entries": [
+   "Ice Spear"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 17,
+  "name": "Mystical Leaf",
+  "status": "authored",
+  "entries": [
+   "Mystical Leaf"
+  ],
+  "source": "Arcane Relic",
+  "page": "117"
+ },
+ {
+  "index": 18,
+  "name": "Necklace of the Ancestral Spirits",
+  "status": "authored",
+  "entries": [
+   "Necklace of the Ancestral Spirits"
+  ],
+  "source": "Arcane Relic",
+  "page": "118"
+ },
+ {
+  "index": 19,
+  "name": "Shadow Boots",
+  "status": "authored",
+  "entries": [
+   "Shadow Boots"
+  ],
+  "source": "Arcane Relic",
+  "page": "119"
+ },
+ {
+  "index": 20,
+  "name": "Small King's Head Ring",
+  "status": "authored",
+  "entries": [
+   "Small King's Head Ring"
+  ],
+  "source": "Arcane Relic",
+  "page": "118"
+ },
+ {
+  "index": 21,
+  "name": "Spellcutter",
+  "status": "authored",
+  "entries": [
+   "Spellcutter"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 22,
+  "name": "Staff of Love and Hate",
+  "status": "authored",
+  "entries": [
+   "Staff of Love and Hate"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 23,
+  "name": "Sun Stone",
+  "status": "authored",
+  "entries": [
+   "Sun Stone"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 24,
+  "name": "Swiftwind",
+  "status": "authored",
+  "entries": [
+   "Swiftwind"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 25,
+  "name": "The Sword of the Strong",
+  "status": "authored",
+  "entries": [
+   "The Sword of the Strong"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 26,
+  "name": "Three-Flamberge",
+  "status": "authored",
+  "entries": [
+   "Three-Flamberge"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 27,
+  "name": "Thunderbash",
+  "status": "authored",
+  "entries": [
+   "Thunderbash"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 28,
+  "name": "Thundersmash",
+  "status": "authored",
+  "entries": [
+   "Thundersmash"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 29,
+  "name": "Trusty Sidecar",
+  "status": "authored",
+  "entries": [
+   "Trusty Sidecar"
+  ],
+  "source": "Arcane Relic",
+  "page": "103"
+ },
+ {
+  "index": 30,
+  "name": "Two-Flamberge",
+  "status": "authored",
+  "entries": [
+   "Two-Flamberge"
+  ],
+  "source": "Arcane Relic",
+  "page": "111–114"
+ },
+ {
+  "index": 31,
+  "name": "Variable Blade",
+  "status": "authored",
+  "entries": [
+   "Variable Blade"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 32,
+  "name": "Variable Brand",
+  "status": "authored",
+  "entries": [
+   "Variable Brand"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 33,
+  "name": "Variable Sword",
+  "status": "authored",
+  "entries": [
+   "Variable Sword"
+  ],
+  "source": "Arcane Relic",
+  "page": "115"
+ },
+ {
+  "index": 34,
+  "name": "Barbarous Portable Set",
+  "status": "authored",
+  "entries": [
+   "Barbarous Portable Set"
+  ],
+  "source": "Barbarous Rage",
+  "page": "69"
+ },
+ {
+  "index": 35,
+  "name": "Blessed Bead of Ignis",
+  "status": "authored",
+  "entries": [
+   "Blessed Bead of Ignis"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 36,
+  "name": "Camouflage of Soulscars",
+  "status": "authored",
+  "entries": [
+   "Camouflage of Soulscars"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 37,
+  "name": "Claw Wedge",
+  "status": "authored",
+  "entries": [
+   "Claw Wedge"
+  ],
+  "source": "Barbarous Rage",
+  "page": "126"
+ },
+ {
+  "index": 38,
+  "name": "Hell's Earrings",
+  "status": "authored",
+  "entries": [
+   "Hell's Earrings"
+  ],
+  "source": "Barbarous Rage",
+  "page": "72"
+ },
+ {
+  "index": 39,
+  "name": "Humanoid Blood",
+  "status": "authored",
+  "entries": [
+   "Humanoid Blood"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 40,
+  "name": "Ignis Charm",
+  "status": "authored",
+  "entries": [
+   "Ignis Charm"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 41,
+  "name": "Jet Black Revitalizing Wine",
+  "status": "authored",
+  "entries": [
+   "Jet Black Revitalizing Wine"
+  ],
+  "source": "Barbarous Rage",
+  "page": "70"
+ },
+ {
+  "index": 42,
+  "name": "Numerous Earrings",
+  "status": "authored",
+  "entries": [
+   "Numerous Earrings"
+  ],
+  "source": "Barbarous Rage",
+  "page": "72"
+ },
+ {
+  "index": 43,
+  "name": "Residual Chalk",
+  "status": "authored",
+  "entries": [
+   "Residual Chalk"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 44,
+  "name": "Soulscar Night Visor",
+  "status": "authored",
+  "entries": [
+   "Soulscar Night Visor"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 45,
+  "name": "Soulscar Shackles",
+  "status": "authored",
+  "entries": [
+   "Soulscar Shackles"
+  ],
+  "source": "Barbarous Rage",
+  "page": "70"
+ },
+ {
+  "index": 46,
+  "name": "Soulscarred Dried Meat",
+  "status": "authored",
+  "entries": [
+   "Soulscarred Dried Meat"
+  ],
+  "source": "Barbarous Rage",
+  "page": "70"
+ },
+ {
+  "index": 47,
+  "name": "Stone Dance Earrings",
+  "status": "authored",
+  "entries": [
+   "Stone Dance Earrings"
+  ],
+  "source": "Barbarous Rage",
+  "page": "72"
+ },
+ {
+  "index": 48,
+  "name": "Tinted Potion",
+  "status": "authored",
+  "entries": [
+   "Tinted Potion"
+  ],
+  "source": "Barbarous Rage",
+  "page": "70"
+ },
+ {
+  "index": 49,
+  "name": "Untrue Collar: Thick",
+  "status": "authored",
+  "entries": [
+   "Untrue Collar: Thick"
+  ],
+  "source": "Barbarous Rage",
+  "page": "72"
+ },
+ {
+  "index": 50,
+  "name": "Untrue Collar: Thin",
+  "status": "authored",
+  "entries": [
+   "Untrue Collar: Thin"
+  ],
+  "source": "Barbarous Rage",
+  "page": "72"
+ },
+ {
+  "index": 51,
+  "name": "Wrath Cloaker",
+  "status": "authored",
+  "entries": [
+   "Wrath Cloaker"
+  ],
+  "source": "Barbarous Rage",
+  "page": "71"
+ },
+ {
+  "index": 52,
+  "name": "Assault Crossbow",
+  "status": "authored",
+  "entries": [
+   "Assault Crossbow"
+  ],
+  "source": "Battle Mastery",
+  "page": "90"
+ },
+ {
+  "index": 53,
+  "name": "Cape of El Elena",
+  "status": "authored",
+  "entries": [
+   "Cape of El Elena"
+  ],
+  "source": "Battle Mastery",
+  "page": "91"
+ },
+ {
+  "index": 54,
+  "name": "Crescent Epic",
+  "status": "authored",
+  "entries": [
+   "Crescent Epic"
+  ],
+  "source": "Battle Mastery",
+  "page": "89"
+ },
+ {
+  "index": 55,
+  "name": "Cross Pointer",
+  "status": "authored",
+  "entries": [
+   "Cross Pointer"
+  ],
+  "source": "Battle Mastery",
+  "page": "90"
+ },
+ {
+  "index": 56,
+  "name": "Flex Grip",
+  "status": "authored",
+  "entries": [
+   "Flex Grip (B)",
+   "Flex Grip (A)",
+   "Flex Grip (S)",
+   "Flex Grip (SS)"
+  ],
+  "source": "Battle Mastery",
+  "page": "91"
+ },
+ {
+  "index": 57,
+  "name": "Giant Bear Fang",
+  "status": "authored",
+  "entries": [
+   "Giant Bear Fang"
+  ],
+  "source": "Battle Mastery",
+  "page": "88"
+ },
+ {
+  "index": 58,
+  "name": "Hard Steps",
+  "status": "authored",
+  "entries": [
+   "Hard Steps"
+  ],
+  "source": "Battle Mastery",
+  "page": "89"
+ },
+ {
+  "index": 59,
+  "name": "Michal War Spade",
+  "status": "authored",
+  "entries": [
+   "Michal War Spade"
+  ],
+  "source": "Battle Mastery",
+  "page": "88"
+ },
+ {
+  "index": 60,
+  "name": "Outer Guard",
+  "status": "authored",
+  "entries": [
+   "Outer Guard"
+  ],
+  "source": "Battle Mastery",
+  "page": "91"
+ },
+ {
+  "index": 61,
+  "name": "Polar Bear Mantle",
+  "status": "authored",
+  "entries": [
+   "Polar Bear Mantle"
+  ],
+  "source": "Battle Mastery",
+  "page": "92"
+ },
+ {
+  "index": 62,
+  "name": "Ring of Field Fellowship",
+  "status": "authored",
+  "entries": [
+   "Ring of Field Fellowship (Ring)",
+   "Ring of Field Fellowship (Bracelet)"
+  ],
+  "source": "Battle Mastery",
+  "page": "92"
+ },
+ {
+  "index": 63,
+  "name": "Rosellini’s Magic Brush",
+  "status": "authored",
+  "entries": [
+   "Rosellini’s Magic Brush"
+  ],
+  "source": "Battle Mastery",
+  "page": "91"
+ },
+ {
+  "index": 64,
+  "name": "Rosellini’s Magic Mark Paint",
+  "status": "authored",
+  "entries": [
+   "Rosellini’s Magic Mark Paint"
+  ],
+  "source": "Battle Mastery",
+  "page": "92"
+ },
+ {
+  "index": 65,
+  "name": "Scale Guard",
+  "status": "authored",
+  "entries": [
+   "Scale Guard"
+  ],
+  "source": "Battle Mastery",
+  "page": "90"
+ },
+ {
+  "index": 66,
+  "name": "Silent Death",
+  "status": "authored",
+  "entries": [
+   "Silent Death"
+  ],
+  "source": "Battle Mastery",
+  "page": "90"
+ },
+ {
+  "index": 67,
+  "name": "Snow, Moon, Flower Jewelry",
+  "status": "authored",
+  "entries": [
+   "Snow, Moon, Flower Jewelry"
+  ],
+  "source": "Battle Mastery",
+  "page": "91"
+ },
+ {
+  "index": 68,
+  "name": "Stibble Feet",
+  "status": "authored",
+  "entries": [
+   "Stibble Feet"
+  ],
+  "source": "Battle Mastery",
+  "page": "92"
+ },
+ {
+  "index": 69,
+  "name": "Symbol of Light",
+  "status": "authored",
+  "entries": [
+   "Symbol of Light"
+  ],
+  "source": "Battle Mastery",
+  "page": "92"
+ },
+ {
+  "index": 70,
+  "name": "Wald Gauntlet",
+  "status": "authored",
+  "entries": [
+   "Wald Gauntlet"
+  ],
+  "source": "Battle Mastery",
+  "page": "92"
+ },
+ {
+  "index": 71,
+  "name": "War Spade",
+  "status": "authored",
+  "entries": [
+   "War Spade"
+  ],
+  "source": "Battle Mastery",
+  "page": "89"
+ },
+ {
+  "index": 72,
+  "name": "Rosellini’s Harmonizer",
+  "status": "authored",
+  "entries": [
+   "Rosellini’s Harmonizer"
+  ],
+  "source": "Battle Mastery; Battle Mastery",
+  "page": "88; 92"
+ },
+ {
+  "index": 73,
+  "name": "Magilamp",
+  "status": "authored",
+  "entries": [
+   "Magilamp"
+  ],
+  "source": "Constellation of Colonies Cyrecode",
+  "page": "114"
+ },
+ {
+  "index": 74,
+  "name": "Pocket Heater",
+  "status": "authored",
+  "entries": [
+   "Pocket Heater"
+  ],
+  "source": "Constellation of Colonies Cyrecode",
+  "page": "114"
+ },
+ {
+  "index": 75,
+  "name": "Smoked Ice Trout",
+  "status": "authored",
+  "entries": [
+   "Smoked Ice Trout"
+  ],
+  "source": "Constellation of Colonies Cyrecode",
+  "page": "114"
+ },
+ {
+  "index": 76,
+  "name": "Snow Clip",
+  "status": "authored",
+  "entries": [
+   "Snow Clip"
+  ],
+  "source": "Constellation of Colonies Cyrecode",
+  "page": "114"
+ },
+ {
+  "index": 77,
+  "name": "Wind Reading Feather",
+  "status": "authored",
+  "entries": [
+   "Wind Reading Feather"
+  ],
+  "source": "Constellation of Colonies Cyrecode",
+  "page": "114"
+ },
+ {
+  "index": 78,
+  "name": "Wings of Safety",
+  "status": "authored",
+  "entries": [
+   "Wings of Safety"
+  ],
+  "source": "Constellation of Colonies Cyrecode",
+  "page": "114"
+ },
+ {
+  "index": 79,
+  "name": "Shredded Tobacco",
+  "status": "authored",
+  "entries": [
+   "Shredded Tobacco"
+  ],
+  "source": "Core Rulebook I",
+  "page": "292"
+ },
+ {
+  "index": 80,
+  "name": "Smoking Pipe",
+  "status": "authored",
+  "entries": [
+   "Smoking Pipe"
+  ],
+  "source": "Core Rulebook I",
+  "page": "292"
+ },
+ {
+  "index": 81,
+  "name": "Tobacco",
+  "status": "authored",
+  "entries": [
+   "Tobacco"
+  ],
+  "source": "Core Rulebook I",
+  "page": "292"
+ },
+ {
+  "index": 82,
+  "name": "Fabled Lute",
+  "status": "authored",
+  "entries": [
+   "Fabled Lute"
+  ],
+  "source": "Core Rulebook II; Epic Treasury",
+  "page": "230; 142"
+ },
+ {
+  "index": 83,
+  "name": "Horn of the Muse",
+  "status": "authored",
+  "entries": [
+   "Horn of the Muse"
+  ],
+  "source": "Core Rulebook II; Epic Treasury",
+  "page": "231; 142"
+ },
+ {
+  "index": 84,
+  "name": "Mana Coat+",
+  "status": "authored",
+  "entries": [
+   "Mana Coat+"
+  ],
+  "source": "Epic Treasury",
+  "page": "134"
+ },
+ {
+  "index": 85,
+  "name": "Daemon Seminarium",
+  "status": "authored",
+  "entries": [
+   "Daemon Seminarium"
+  ],
+  "source": "Monstrous Lore",
+  "page": "35"
+ },
+ {
+  "index": 86,
+  "name": "Summoner's Tattoo (Mark of the Devil)",
+  "status": "authored",
+  "entries": [
+   "Summoner's Tattoo (Mark of the Devil)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "35"
+ },
+ {
+  "index": 87,
+  "name": "Antiseptic Leather Armor",
+  "status": "authored",
+  "entries": [
+   "Antiseptic Leather Armor"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 88,
+  "name": "Blood Revolver",
+  "status": "authored",
+  "entries": [
+   "Blood Revolver"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 89,
+  "name": "Blue Trident",
+  "status": "authored",
+  "entries": [
+   "Blue Trident"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "36"
+ },
+ {
+  "index": 90,
+  "name": "Cloak of Abyssal Church",
+  "status": "authored",
+  "entries": [
+   "Cloak of Abyssal Church"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "43"
+ },
+ {
+  "index": 91,
+  "name": "Colorful Kickers",
+  "status": "authored",
+  "entries": [
+   "Colorful Kickers"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "36"
+ },
+ {
+  "index": 92,
+  "name": "Cotton Crown Cushion",
+  "status": "authored",
+  "entries": [
+   "Cotton Crown Cushion (B rank)",
+   "Cotton Crown Cushion (A rank)",
+   "Cotton Crown Cushion (S rank)",
+   "Cotton Crown Cushion (SS rank)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "42"
+ },
+ {
+  "index": 93,
+  "name": "Death Revolver",
+  "status": "authored",
+  "entries": [
+   "Death Revolver"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 94,
+  "name": "Free Bullet (12 bullets)",
+  "status": "authored",
+  "entries": [
+   "Free Bullet (12 bullets)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 95,
+  "name": "Glamour Pole",
+  "status": "authored",
+  "entries": [
+   "Glamour Pole"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "42"
+ },
+ {
+  "index": 96,
+  "name": "Golden Tassels Replica",
+  "status": "authored",
+  "entries": [
+   "Golden Tassels Replica"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "40"
+ },
+ {
+  "index": 97,
+  "name": "Honey Red Jam",
+  "status": "authored",
+  "entries": [
+   "Honey Red Jam"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "41"
+ },
+ {
+  "index": 98,
+  "name": "Mirage Drape",
+  "status": "authored",
+  "entries": [
+   "Mirage Drape"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "43"
+ },
+ {
+  "index": 99,
+  "name": "Monster Bait",
+  "status": "authored",
+  "entries": [
+   "Monster Bait"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "43"
+ },
+ {
+  "index": 100,
+  "name": "Ocean Trident",
+  "status": "authored",
+  "entries": [
+   "Ocean Trident"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "36"
+ },
+ {
+  "index": 101,
+  "name": "One-Shot Golden Tassels",
+  "status": "authored",
+  "entries": [
+   "One-Shot Golden Tassels (B rank)",
+   "One-Shot Golden Tassels (A rank)",
+   "One-Shot Golden Tassels (S rank)",
+   "One-Shot Golden Tassels (SS rank)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "42"
+ },
+ {
+  "index": 102,
+  "name": "Protective Lantern",
+  "status": "authored",
+  "entries": [
+   "Protective Lantern"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "42"
+ },
+ {
+  "index": 103,
+  "name": "Pullback Rope",
+  "status": "authored",
+  "entries": [
+   "Pullback Rope"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "41"
+ },
+ {
+  "index": 104,
+  "name": "Puppet Orchestra Doll",
+  "status": "authored",
+  "entries": [
+   "Puppet Orchestra Doll"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "40"
+ },
+ {
+  "index": 105,
+  "name": "Puppet Orchestra Doll (Rare)",
+  "status": "authored",
+  "entries": [
+   "Puppet Orchestra Doll (Rare)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "40"
+ },
+ {
+  "index": 106,
+  "name": "Puppet Orchestra Foundation",
+  "status": "authored",
+  "entries": [
+   "Puppet Orchestra Foundation"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "40"
+ },
+ {
+  "index": 107,
+  "name": "Puppet Orchestra Foundation (Spellsong Version)",
+  "status": "authored",
+  "entries": [
+   "Puppet Orchestra Foundation (Spellsong Version)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "40"
+ },
+ {
+  "index": 108,
+  "name": "Pyroclastic Magisphere",
+  "status": "authored",
+  "entries": [
+   "Pyroclastic Magisphere"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "41"
+ },
+ {
+  "index": 109,
+  "name": "Rainbow Kickers",
+  "status": "authored",
+  "entries": [
+   "Rainbow Kickers"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "36"
+ },
+ {
+  "index": 110,
+  "name": "Rapid-Fire Bullet (12 bullets)",
+  "status": "authored",
+  "entries": [
+   "Rapid-Fire Bullet (12 bullets)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 111,
+  "name": "Red Blood Contract Stone",
+  "status": "authored",
+  "entries": [
+   "Red Blood Contract Stone"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "41"
+ },
+ {
+  "index": 112,
+  "name": "Ricochet Bullet (12 bullets)",
+  "status": "authored",
+  "entries": [
+   "Ricochet Bullet (12 bullets)"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 113,
+  "name": "Royal Honey Red Jam",
+  "status": "authored",
+  "entries": [
+   "Royal Honey Red Jam"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "41"
+ },
+ {
+  "index": 114,
+  "name": "Royal Pamana Mead",
+  "status": "authored",
+  "entries": [
+   "Royal Pamana Mead"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "40"
+ },
+ {
+  "index": 115,
+  "name": "Sea Trident",
+  "status": "authored",
+  "entries": [
+   "Sea Trident"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "36"
+ },
+ {
+  "index": 116,
+  "name": "Secret Tree Worm Medicine",
+  "status": "authored",
+  "entries": [
+   "Secret Tree Worm Medicine"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "41"
+ },
+ {
+  "index": 117,
+  "name": "Separating Blade",
+  "status": "authored",
+  "entries": [
+   "Separating Blade"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 118,
+  "name": "Separating Falchion",
+  "status": "authored",
+  "entries": [
+   "Separating Falchion"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 119,
+  "name": "Separating Sword",
+  "status": "authored",
+  "entries": [
+   "Separating Sword"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "39"
+ },
+ {
+  "index": 120,
+  "name": "Spectrum Kickers",
+  "status": "authored",
+  "entries": [
+   "Spectrum Kickers"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "36"
+ },
+ {
+  "index": 121,
+  "name": "Thunder Feather",
+  "status": "authored",
+  "entries": [
+   "Thunder Feather"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "43"
+ },
+ {
+  "index": 122,
+  "name": "Advanced Signalman's Combat Uniform MK II",
+  "status": "authored",
+  "entries": [
+   "Advanced Signalman's Combat Uniform MK II"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 123,
+  "name": "Advanced Signalsman's Combat Uniform",
+  "status": "authored",
+  "entries": [
+   "Advanced Signalsman's Combat Uniform"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 124,
+  "name": "Barraganbuk Recipe",
+  "status": "authored",
+  "entries": [
+   "Barraganbuk Recipe"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "41"
+ },
+ {
+  "index": 125,
+  "name": "Fairy Compass",
+  "status": "authored",
+  "entries": [
+   "Fairy Compass"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "41"
+ },
+ {
+  "index": 126,
+  "name": "Fireless Pot",
+  "status": "authored",
+  "entries": [
+   "Fireless Pot"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 127,
+  "name": "Flame Stone Earrings",
+  "status": "authored",
+  "entries": [
+   "Flame Stone Earrings"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "43"
+ },
+ {
+  "index": 128,
+  "name": "Floating Pareo",
+  "status": "authored",
+  "entries": [
+   "Floating Pareo"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "43"
+ },
+ {
+  "index": 129,
+  "name": "Food Preservation Tags",
+  "status": "authored",
+  "entries": [
+   "Food Preservation Tags"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "42"
+ },
+ {
+  "index": 130,
+  "name": "Fragrance Cane",
+  "status": "authored",
+  "entries": [
+   "Fragrance Cane"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "36"
+ },
+ {
+  "index": 131,
+  "name": "Fragrance Stick",
+  "status": "authored",
+  "entries": [
+   "Fragrance Stick"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "36"
+ },
+ {
+  "index": 132,
+  "name": "Geothermal War Fan",
+  "status": "authored",
+  "entries": [
+   "Geothermal War Fan"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "42"
+ },
+ {
+  "index": 133,
+  "name": "Gevaudan's Tail Lance",
+  "status": "authored",
+  "entries": [
+   "Gevaudan's Tail Lance"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "39"
+ },
+ {
+  "index": 134,
+  "name": "Heavy Fragrance Cane",
+  "status": "authored",
+  "entries": [
+   "Heavy Fragrance Cane"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "36"
+ },
+ {
+  "index": 135,
+  "name": "Heavy Fragrance Stick",
+  "status": "authored",
+  "entries": [
+   "Heavy Fragrance Stick"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "36"
+ },
+ {
+  "index": 136,
+  "name": "Hithdur Steel Utility Knife",
+  "status": "authored",
+  "entries": [
+   "Hithdur Steel Utility Knife"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 137,
+  "name": "Lantern Lily",
+  "status": "authored",
+  "entries": [
+   "Lantern Lily"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 138,
+  "name": "Memorial Sapling",
+  "status": "authored",
+  "entries": [
+   "Memorial Sapling"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "42"
+ },
+ {
+  "index": 139,
+  "name": "Nernaeanin Fragrance",
+  "status": "authored",
+  "entries": [
+   "Nernaeanin Fragrance"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "41"
+ },
+ {
+  "index": 140,
+  "name": "Northern Fang Mattock",
+  "status": "authored",
+  "entries": [
+   "Northern Fang Mattock"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "39"
+ },
+ {
+  "index": 141,
+  "name": "Purifying Incense Burner",
+  "status": "authored",
+  "entries": [
+   "Purifying Incense Burner"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "42"
+ },
+ {
+  "index": 142,
+  "name": "Pyroclastic War Fan",
+  "status": "authored",
+  "entries": [
+   "Pyroclastic War Fan"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "42"
+ },
+ {
+  "index": 143,
+  "name": "Queen's Blood Mead",
+  "status": "authored",
+  "entries": [
+   "Queen's Blood Mead"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "41"
+ },
+ {
+  "index": 144,
+  "name": "Rail Eater Kiln",
+  "status": "authored",
+  "entries": [
+   "Rail Eater Kiln"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "42"
+ },
+ {
+  "index": 145,
+  "name": "Silent Red Fang",
+  "status": "authored",
+  "entries": [
+   "Silent Red Fang"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "41"
+ },
+ {
+  "index": 146,
+  "name": "Tarrasque Shield",
+  "status": "authored",
+  "entries": [
+   "Tarrasque Shield"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 147,
+  "name": "Abyssal Blackstone",
+  "status": "authored",
+  "entries": [
+   "Abyssal Blackstone"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "40"
+ },
+ {
+  "index": 148,
+  "name": "Dancing Gatagoyle",
+  "status": "authored",
+  "entries": [
+   "Dancing Gatagoyle"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "37"
+ },
+ {
+  "index": 149,
+  "name": "Drug Groove Processing",
+  "status": "authored",
+  "entries": [
+   "Drug Groove Processing"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "39"
+ },
+ {
+  "index": 150,
+  "name": "Elixir Essence: Elemental Lament",
+  "status": "authored",
+  "entries": [
+   "Elixir Essence: Elemental Lament"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "37"
+ },
+ {
+  "index": 151,
+  "name": "Elixir Essence: Fairy's Temptation",
+  "status": "authored",
+  "entries": [
+   "Elixir Essence: Fairy's Temptation"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "38"
+ },
+ {
+  "index": 152,
+  "name": "Elixir Essence: Spirit's Wrath",
+  "status": "authored",
+  "entries": [
+   "Elixir Essence: Spirit's Wrath"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "37"
+ },
+ {
+  "index": 153,
+  "name": "Evil Vine",
+  "status": "authored",
+  "entries": [
+   "Evil Vine"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "40"
+ },
+ {
+  "index": 154,
+  "name": "Fairy Instrument Processing (2)",
+  "status": "authored",
+  "entries": [
+   "Fairy Instrument Processing (2)"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "39"
+ },
+ {
+  "index": 155,
+  "name": "Fairy Instrument Processing (4)",
+  "status": "authored",
+  "entries": [
+   "Fairy Instrument Processing (4)"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "39"
+ },
+ {
+  "index": 156,
+  "name": "Flying Fish of the Forest Sea",
+  "status": "authored",
+  "entries": [
+   "Flying Fish of the Forest Sea"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "38"
+ },
+ {
+  "index": 157,
+  "name": "Gatagoyle Miniature",
+  "status": "authored",
+  "entries": [
+   "Gatagoyle Miniature"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "37"
+ },
+ {
+  "index": 158,
+  "name": "Horse Head Cowl",
+  "status": "authored",
+  "entries": [
+   "Horse Head Cowl"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "42"
+ },
+ {
+  "index": 159,
+  "name": "Horse Milk Wine",
+  "status": "authored",
+  "entries": [
+   "Horse Milk Wine"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "38"
+ },
+ {
+  "index": 160,
+  "name": "Kiparithos Eggnog",
+  "status": "authored",
+  "entries": [
+   "Kiparithos Eggnog"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "38"
+ },
+ {
+  "index": 161,
+  "name": "Magical Essence Activator",
+  "status": "authored",
+  "entries": [
+   "Magical Essence Activator"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "39"
+ },
+ {
+  "index": 162,
+  "name": "Matouqin",
+  "status": "authored",
+  "entries": [
+   "Matouqin"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "39"
+ },
+ {
+  "index": 163,
+  "name": "Oak Sleipnir Miniature",
+  "status": "authored",
+  "entries": [
+   "Oak Sleipnir Miniature"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "37"
+ },
+ {
+  "index": 164,
+  "name": "Plucking Horn",
+  "status": "authored",
+  "entries": [
+   "Plucking Horn"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "40"
+ },
+ {
+  "index": 165,
+  "name": "Racing Reins",
+  "status": "authored",
+  "entries": [
+   "Racing Reins"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "42"
+ },
+ {
+  "index": 166,
+  "name": "Rainbow Shell",
+  "status": "authored",
+  "entries": [
+   "Rainbow Shell"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "38"
+ },
+ {
+  "index": 167,
+  "name": "Saddle Arrow Case",
+  "status": "authored",
+  "entries": [
+   "Saddle Arrow Case"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "42"
+ },
+ {
+  "index": 168,
+  "name": "Scroll of Grudges",
+  "status": "authored",
+  "entries": [
+   "Scroll of Grudges"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "40"
+ },
+ {
+  "index": 169,
+  "name": "Sleipnir Sack",
+  "status": "authored",
+  "entries": [
+   "Sleipnir Sack"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "40"
+ },
+ {
+  "index": 170,
+  "name": "Solid Scale Processing",
+  "status": "authored",
+  "entries": [
+   "Solid Scale Processing (B rank)",
+   "Solid Scale Processing (A rank)",
+   "Solid Scale Processing (S rank)",
+   "Solid Scale Processing (SS rank)"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "39"
+ },
+ {
+  "index": 171,
+  "name": "Spirit Horse Milk Wine",
+  "status": "authored",
+  "entries": [
+   "Spirit Horse Milk Wine"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "38"
+ },
+ {
+  "index": 172,
+  "name": "Wind-cutting Spear",
+  "status": "authored",
+  "entries": [
+   "Wind-cutting Spear"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 173,
+  "name": "Curse Suppression Tag I/II",
+  "status": "authored",
+  "entries": [
+   "Curse Suppression Tag I",
+   "Curse Suppression Tag II"
+  ],
+  "source": "Arcane Relic",
+  "page": "117"
+ },
+ {
+  "index": 174,
+  "name": "Lesser Armsphere I/II/III",
+  "status": "authored",
+  "entries": [
+   "Lesser Armsphere I",
+   "Lesser Armsphere II",
+   "Lesser Armsphere III"
+  ],
+  "source": "Arcane Relic",
+  "page": "119"
+ },
+ {
+  "index": 175,
+  "name": "Small Sun Stone I/II/III",
+  "status": "authored",
+  "entries": [
+   "Small Sun Stone I",
+   "Small Sun Stone II",
+   "Small Sun Stone III"
+  ],
+  "source": "Arcane Relic",
+  "page": "116"
+ },
+ {
+  "index": 176,
+  "name": "Soulscarred Horn I/II/III",
+  "status": "authored",
+  "entries": [
+   "Soulscarred Horn I",
+   "Soulscarred Horn II",
+   "Soulscarred Horn III"
+  ],
+  "source": "Arcane Relic",
+  "page": "104"
+ },
+ {
+  "index": 177,
+  "name": "Bold Stone/  Bold Hammer",
+  "status": "authored",
+  "entries": [
+   "Bold Stone",
+   "Bold Hammer"
+  ],
+  "source": "Battle Mastery",
+  "page": "89"
+ },
+ {
+  "index": 178,
+  "name": "Bolted Lance/  Long Bolted Lance",
+  "status": "authored",
+  "entries": [
+   "Bolted Lance",
+   "Long Bolted Lance"
+  ],
+  "source": "Battle Mastery",
+  "page": "89"
+ },
+ {
+  "index": 179,
+  "name": "Iron Sand Fist/  Iron Sand Steel Fist/  Iron Sand Adamantine Fist",
+  "status": "authored",
+  "entries": [
+   "Iron Sand Fist",
+   "Iron Sand Steel Fist",
+   "Iron Sand Adamantine Fist"
+  ],
+  "source": "Battle Mastery",
+  "page": "89"
+ },
+ {
+  "index": 180,
+  "name": "Head Cooling Needle I/II/III",
+  "status": "authored",
+  "entries": [
+   "Head Cooling Needle I",
+   "Head Cooling Needle II",
+   "Head Cooling Needle III"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "43"
+ },
+ {
+  "index": 181,
+  "name": "Sand Armor I/II",
+  "status": "authored",
+  "entries": [
+   "Sand Armor I",
+   "Sand Armor II"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "42"
+ },
+ {
+  "index": 182,
+  "name": "Self-injuring Instruction Circuit I/II/III",
+  "status": "authored",
+  "entries": [
+   "Self-injuring Instruction Circuit I",
+   "Self-injuring Instruction Circuit II",
+   "Self-injuring Instruction Circuit III"
+  ],
+  "source": "Natural History of Burlight",
+  "page": "42"
+ },
+ {
+  "index": 183,
+  "name": "Fragrant Arrow/Quarrel (12)",
+  "status": "authored",
+  "entries": [
+   "Fragrant Arrow (12)",
+   "Fragrant Quarrel (12)"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "39"
+ },
+ {
+  "index": 184,
+  "name": "Banish Tribute",
+  "status": "authored",
+  "entries": [
+   "Banish Tribute"
+  ],
+  "source": "Monstrous Lore",
+  "page": "54"
+ },
+ {
+  "index": 185,
+  "name": "Summoning Sacrifice",
+  "status": "authored",
+  "entries": [
+   "Summoning Sacrifice"
+  ],
+  "source": "Monstrous Lore",
+  "page": "54"
+ },
+ {
+  "index": 186,
+  "name": "Ancestral Blessing Pillar",
+  "status": "authored",
+  "entries": [
+   "Ancestral Blessing Pillar"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 187,
+  "name": "Back-to-Back",
+  "status": "authored",
+  "entries": [
+   "Back-to-Back"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 188,
+  "name": "Barbarous Mask",
+  "status": "authored",
+  "entries": [
+   "Barbarous Mask"
+  ],
+  "source": "Arcane Relic",
+  "page": "118"
+ },
+ {
+  "index": 189,
+  "name": "Bloodclaim Mask",
+  "status": "authored",
+  "entries": [
+   "Bloodclaim Mask"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 190,
+  "name": "Book of Divine Names",
+  "status": "authored",
+  "entries": [
+   "Book of Divine Names"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 191,
+  "name": "Breakdown Pick I-IV",
+  "status": "authored",
+  "entries": [
+   "Breakdown Pick I",
+   "Breakdown Pick II",
+   "Breakdown Pick III",
+   "Breakdown Pick IV"
+  ],
+  "source": "Arcane Relic",
+  "page": "116"
+ },
+ {
+  "index": 192,
+  "name": "Clouded Eyes of Time",
+  "status": "authored",
+  "entries": [
+   "Clouded Eyes of Time"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 193,
+  "name": "Conqueror's Crown",
+  "status": "authored",
+  "entries": [
+   "Conqueror's Crown"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 194,
+  "name": "Crown of Coercion",
+  "status": "authored",
+  "entries": [
+   "Crown of Coercion"
+  ],
+  "source": "Arcane Relic",
+  "page": "118"
+ },
+ {
+  "index": 195,
+  "name": "Curse Suppression Pearl",
+  "status": "authored",
+  "entries": [
+   "Curse Suppression Pearl"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 196,
+  "name": "Divine Annihilator Armor",
+  "status": "authored",
+  "entries": [
+   "Divine Annihilator Armor"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 197,
+  "name": "Double-Edged Sword of Asteria",
+  "status": "authored",
+  "entries": [
+   "Double-Edged Sword of Asteria"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 198,
+  "name": "Dragon Bead of Awakening",
+  "status": "authored",
+  "entries": [
+   "Dragon Bead of Awakening"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 199,
+  "name": "Eiryak's Warship",
+  "status": "authored",
+  "entries": [
+   "Eiryak's Warship"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 200,
+  "name": "Giga Breakdown Pick",
+  "status": "authored",
+  "entries": [
+   "Giga Breakdown Pick"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 201,
+  "name": "Ice Barrier Cage",
+  "status": "authored",
+  "entries": [
+   "Ice Barrier Cage"
+  ],
+  "source": "Arcane Relic",
+  "page": "117"
+ },
+ {
+  "index": 202,
+  "name": "Ice Barrier Prison",
+  "status": "authored",
+  "entries": [
+   "Ice Barrier Prison"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 203,
+  "name": "King's Sword",
+  "status": "authored",
+  "entries": [
+   "King's Sword"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 204,
+  "name": "Magic Turner",
+  "status": "authored",
+  "entries": [
+   "Magic Turner"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 205,
+  "name": "Magnetite Anchor",
+  "status": "authored",
+  "entries": [
+   "Magnetite Anchor"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 206,
+  "name": "Mark of the Devil King",
+  "status": "authored",
+  "entries": [
+   "Mark of the Devil King"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 207,
+  "name": "Mirtabar's Scalpel",
+  "status": "authored",
+  "entries": [
+   "Mirtabar's Scalpel"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 208,
+  "name": "Moonlight Bow of Sien",
+  "status": "authored",
+  "entries": [
+   "Moonlight Bow of Sien"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 209,
+  "name": "Piece of the Great Mother",
+  "status": "authored",
+  "entries": [
+   "Piece of the Great Mother"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 210,
+  "name": "Red Lotus, Blazing Emperor Axe",
+  "status": "authored",
+  "entries": [
+   "Red Lotus, Blazing Emperor Axe"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 211,
+  "name": "Ring of Fortune",
+  "status": "authored",
+  "entries": [
+   "Ring of Fortune"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 212,
+  "name": "Shadow King's Boots",
+  "status": "authored",
+  "entries": [
+   "Shadow King's Boots"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 213,
+  "name": "Slip-through Ring",
+  "status": "authored",
+  "entries": [
+   "Slip-through Ring"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 214,
+  "name": "Sword of Freedom",
+  "status": "authored",
+  "entries": [
+   "Sword of Freedom"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 215,
+  "name": "The Beyond King's Sword",
+  "status": "authored",
+  "entries": [
+   "The Beyond King's Sword"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 216,
+  "name": "The Crystal Eyes of Destiny",
+  "status": "authored",
+  "entries": [
+   "The Crystal Eyes of Destiny"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 217,
+  "name": "Throne of the Hundred Swords and Whispering Magic Sword",
+  "status": "authored",
+  "entries": [
+   "Throne of the Hundred Swords and Whispering Magic Sword"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 218,
+  "name": "Tidan's Piercing Beads",
+  "status": "authored",
+  "entries": [
+   "Tidan's Piercing Beads"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 219,
+  "name": "Wanderer's Door and Wanderer's Journey Key",
+  "status": "authored",
+  "entries": [
+   "Wanderer's Door and Wanderer's Journey Key"
+  ],
+  "source": "Arcane Relic",
+  "page": "90–114"
+ },
+ {
+  "index": 220,
+  "name": "Diablo Core",
+  "status": "authored",
+  "entries": [
+   "Diablo Core"
+  ],
+  "source": "Barbarous Rage",
+  "page": "69"
+ },
+ {
+  "index": 221,
+  "name": "Drake’s Magic Sword",
+  "status": "authored",
+  "entries": [
+   "Drake’s Magic Sword"
+  ],
+  "source": "Barbarous Rage",
+  "page": "69"
+ },
+ {
+  "index": 222,
+  "name": "Eye Of Stone",
+  "status": "authored",
+  "entries": [
+   "Eye Of Stone"
+  ],
+  "source": "Barbarous Rage",
+  "page": "69"
+ },
+ {
+  "index": 223,
+  "name": "Wing of Judgement",
+  "status": "existing spelling alias",
+  "source": "Barbarous Rage",
+  "page": "64",
+  "detail": "Wing of Judgment (SS, STR 1, power 36, C11) already present, ID HZv3iAzBDhhtwvFx. Preserve original."
+ },
+ {
+  "index": 224,
+  "name": "Dorden Platinum Ticket",
+  "status": "authored",
+  "entries": [
+   "Dorden Platinum Ticket"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "40"
+ },
+ {
+  "index": 225,
+  "name": "Hundred-litre Pail",
+  "status": "authored",
+  "entries": [
+   "Hundred-litre Pail"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "41"
+ },
+ {
+  "index": 226,
+  "name": "Seabed Staff",
+  "status": "authored",
+  "entries": [
+   "Seabed Staff"
+  ],
+  "source": "Natural History of Dorden",
+  "page": "39"
+ },
+ {
+  "index": 227,
+  "name": "Phantom Fist-Beginner",
+  "status": "authored",
+  "entries": [
+   "Phantom Fist-Beginner"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 228,
+  "name": "Phantom Fist-Mastery",
+  "status": "authored",
+  "entries": [
+   "Phantom Fist-Mastery"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 229,
+  "name": "Phantom Fist-Proficiency",
+  "status": "authored",
+  "entries": [
+   "Phantom Fist-Proficiency"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 230,
+  "name": "Phantom Fist-Study",
+  "status": "authored",
+  "entries": [
+   "Phantom Fist-Study"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 231,
+  "name": "Phantom Kick-Beginner",
+  "status": "authored",
+  "entries": [
+   "Phantom Kick-Beginner"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 232,
+  "name": "Phantom Kick-Mastery",
+  "status": "authored",
+  "entries": [
+   "Phantom Kick-Mastery"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 233,
+  "name": "Phantom Kick-Proficiency",
+  "status": "authored",
+  "entries": [
+   "Phantom Kick-Proficiency"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 234,
+  "name": "Phantom Kick-Study",
+  "status": "authored",
+  "entries": [
+   "Phantom Kick-Study"
+  ],
+  "source": "Natural History of Ursyla",
+  "page": "36"
+ },
+ {
+  "index": 235,
+  "name": "Angel Sphere",
+  "status": "authored",
+  "entries": [
+   "Angel Sphere"
+  ],
+  "source": "The Peoples of Raxia",
+  "page": "PDF 74–75"
+ },
+ {
+  "index": 236,
+  "name": "Magitech Angel Armor",
+  "status": "authored",
+  "entries": [
+   "Magitech Angel Armor"
+  ],
+  "source": "The Peoples of Raxia",
+  "page": "PDF 74–75"
+ },
+ {
+  "index": 237,
+  "name": "Magitech Angel Shield",
+  "status": "authored",
+  "entries": [
+   "Magitech Angel Shield"
+  ],
+  "source": "The Peoples of Raxia",
+  "page": "PDF 74–75"
+ },
+ {
+  "index": 238,
+  "name": "Magitech Angel Spear",
+  "status": "authored",
+  "entries": [
+   "Magitech Angel Spear"
+  ],
+  "source": "The Peoples of Raxia",
+  "page": "PDF 74–75"
+ },
+ {
+  "index": 239,
+  "name": "Avar the Sword of Greed",
+  "status": "authored",
+  "entries": [
+   "Avar the Sword of Greed"
+  ],
+  "source": "Ancient Blue",
+  "page": "131"
+ },
+ {
+  "index": 240,
+  "name": "Book of Bonds",
+  "status": "authored",
+  "entries": [
+   "Book of Bonds"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 241,
+  "name": "Divine Spirit Medicine",
+  "status": "authored",
+  "entries": [
+   "Divine Spirit Medicine"
+  ],
+  "source": "Ancient Blue",
+  "page": "132"
+ },
+ {
+  "index": 242,
+  "name": "Fatigue Recovery Potion/Advanced Fatigue Recovery Potion",
+  "status": "authored",
+  "entries": [
+   "Fatigue Recovery Potion",
+   "Advanced Fatigue Recovery Potion"
+  ],
+  "source": "Ancient Blue",
+  "page": "132"
+ },
+ {
+  "index": 243,
+  "name": "Golden Moon Barrier Talisman",
+  "status": "authored",
+  "entries": [
+   "Golden Moon Barrier Talisman"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 244,
+  "name": "Healing Needle",
+  "status": "authored",
+  "entries": [
+   "Healing Needle"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 245,
+  "name": "Ira the Sword of Wrath",
+  "status": "authored",
+  "entries": [
+   "Ira the Sword of Wrath"
+  ],
+  "source": "Ancient Blue",
+  "page": "131"
+ },
+ {
+  "index": 246,
+  "name": "Jijintoshika Pill",
+  "status": "authored",
+  "entries": [
+   "Jijintoshika Pill"
+  ],
+  "source": "Ancient Blue",
+  "page": "132"
+ },
+ {
+  "index": 247,
+  "name": "Lucky Medal",
+  "status": "authored",
+  "entries": [
+   "Lucky Medal"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 248,
+  "name": "Purifying Mask",
+  "status": "authored",
+  "entries": [
+   "Purifying Mask"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 249,
+  "name": "Sandworm Abrasive/Superior Sandworm Abrasive",
+  "status": "authored",
+  "entries": [
+   "Sandworm Abrasive",
+   "Superior Sandworm Abrasive"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 250,
+  "name": "Sandworm Liver Wine",
+  "status": "authored",
+  "entries": [
+   "Sandworm Liver Wine"
+  ],
+  "source": "Ancient Blue",
+  "page": "132"
+ },
+ {
+  "index": 251,
+  "name": "Stingraw's Scale Token",
+  "status": "authored",
+  "entries": [
+   "Stingraw's Scale Token"
+  ],
+  "source": "Ancient Blue",
+  "page": "133"
+ },
+ {
+  "index": 252,
+  "name": "Superbia the Sword of Pride",
+  "status": "authored",
+  "entries": [
+   "Superbia the Sword of Pride"
+  ],
+  "source": "Ancient Blue",
+  "page": "131"
+ },
+ {
+  "index": 253,
+  "name": "Aerial Sphere",
+  "status": "authored",
+  "entries": [
+   "Aerial Sphere"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "185"
+ },
+ {
+  "index": 254,
+  "name": "Autonomous Self-Propelled Toolbox",
+  "status": "authored",
+  "entries": [
+   "Autonomous Self-Propelled Toolbox"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "182"
+ },
+ {
+  "index": 255,
+  "name": "Bind Chain",
+  "status": "authored",
+  "entries": [
+   "Bind Chain"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "177"
+ },
+ {
+  "index": 256,
+  "name": "Bubble Blow",
+  "status": "authored",
+  "entries": [
+   "Bubble Blow"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "172"
+ },
+ {
+  "index": 257,
+  "name": "Bubble Bullet",
+  "status": "authored",
+  "entries": [
+   "Bubble Bullet"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "172"
+ },
+ {
+  "index": 258,
+  "name": "Bubble Maker",
+  "status": "authored",
+  "entries": [
+   "Bubble Maker"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "172"
+ },
+ {
+  "index": 259,
+  "name": "Car Magisphere",
+  "status": "authored",
+  "entries": [
+   "Car Magisphere"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "189"
+ },
+ {
+  "index": 260,
+  "name": "Chainsaw Blade",
+  "status": "authored",
+  "entries": [
+   "Chainsaw Blade (one-handed)",
+   "Chainsaw Blade (two-handed)"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "170"
+ },
+ {
+  "index": 261,
+  "name": "Guide Sphere",
+  "status": "authored",
+  "entries": [
+   "Guide Sphere"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "178"
+ },
+ {
+  "index": 262,
+  "name": "Humanoid magitech for grappling training, Wooden Dummy",
+  "status": "authored",
+  "entries": [
+   "Humanoid magitech for grappling training, Wooden Dummy"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "176"
+ },
+ {
+  "index": 263,
+  "name": "Invisible Armor",
+  "status": "authored",
+  "entries": [
+   "Invisible Armor"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "189"
+ },
+ {
+  "index": 264,
+  "name": "Invisible Shield",
+  "status": "authored",
+  "entries": [
+   "Invisible Shield"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "189"
+ },
+ {
+  "index": 265,
+  "name": "Loader Gauntlet",
+  "status": "authored",
+  "entries": [
+   "Loader Gauntlet"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "184"
+ },
+ {
+  "index": 266,
+  "name": "Loud Mega Horn",
+  "status": "authored",
+  "entries": [
+   "Loud Mega Horn"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "185"
+ },
+ {
+  "index": 267,
+  "name": "Marker Bolt",
+  "status": "authored",
+  "entries": [
+   "Marker Bolt"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "177"
+ },
+ {
+  "index": 268,
+  "name": "Sous Vide Machine",
+  "status": "authored",
+  "entries": [
+   "Sous Vide Machine"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "192"
+ },
+ {
+  "index": 269,
+  "name": "Twin Spiral",
+  "status": "authored",
+  "entries": [
+   "Twin Spiral"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "175"
+ },
+ {
+  "index": 270,
+  "name": "Vernier Charger",
+  "status": "authored",
+  "entries": [
+   "Vernier Charger"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "175"
+ },
+ {
+  "index": 271,
+  "name": "Vibroblade",
+  "status": "authored",
+  "entries": [
+   "Vibroblade"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "175"
+ },
+ {
+  "index": 272,
+  "name": "Voice Response Search Magisphere",
+  "status": "authored",
+  "entries": [
+   "Voice Response Search Magisphere"
+  ],
+  "source": "At the City Where Magitech Rains",
+  "page": "182"
+ },
+ {
+  "index": 273,
+  "name": "Air Shoes",
+  "status": "authored",
+  "entries": [
+   "Air Shoes"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 274,
+  "name": "Artificer's Toolbox",
+  "status": "authored",
+  "entries": [
+   "Artificer's Toolbox"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 275,
+  "name": "Blessed Harula's Holy Symbol",
+  "status": "authored",
+  "entries": [
+   "Blessed Harula's Holy Symbol"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 276,
+  "name": "Dragon Caller",
+  "status": "authored",
+  "entries": [
+   "Dragon Caller"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 277,
+  "name": "Fairy Glasses",
+  "status": "authored",
+  "entries": [
+   "Fairy Glasses"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 278,
+  "name": "Fairy Princess Gem",
+  "status": "authored",
+  "entries": [
+   "Fairy Princess Gem"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 279,
+  "name": "Kujata's Gem",
+  "status": "authored",
+  "entries": [
+   "Kujata's Gem"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 280,
+  "name": "Lapis Lazuli Amulet",
+  "status": "authored",
+  "entries": [
+   "Lapis Lazuli Amulet"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 281,
+  "name": "Magi-Repeater",
+  "status": "authored",
+  "entries": [
+   "Magi-Repeater"
+  ],
+  "source": "Daemon's Line",
+  "page": "110"
+ },
+ {
+  "index": 282,
+  "name": "Magitech Belt",
+  "status": "authored",
+  "entries": [
+   "Magitech Belt"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 283,
+  "name": "Murakka",
+  "status": "authored",
+  "entries": [
+   "Murakka"
+  ],
+  "source": "Daemon's Line",
+  "page": "110"
+ },
+ {
+  "index": 284,
+  "name": "Nomari Antidote",
+  "status": "authored",
+  "entries": [
+   "Nomari Antidote"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 285,
+  "name": "Nomari Fatigue Remedy",
+  "status": "authored",
+  "entries": [
+   "Nomari Fatigue Remedy"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 286,
+  "name": "Nomari Remedy",
+  "status": "authored",
+  "entries": [
+   "Nomari Remedy"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 287,
+  "name": "Nomari Sensory Pills",
+  "status": "authored",
+  "entries": [
+   "Nomari Sensory Pills"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 288,
+  "name": "Nomari's Flash Medicine",
+  "status": "authored",
+  "entries": [
+   "Nomari's Flash Medicine"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 289,
+  "name": "Polar Staff",
+  "status": "authored",
+  "entries": [
+   "Polar Staff"
+  ],
+  "source": "Daemon's Line",
+  "page": "110"
+ },
+ {
+  "index": 290,
+  "name": "Shield of the Great Sacred Tree",
+  "status": "authored",
+  "entries": [
+   "Shield of the Great Sacred Tree"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 291,
+  "name": "Snow Mountain Tent",
+  "status": "authored",
+  "entries": [
+   "Snow Mountain Tent (small)",
+   "Snow Mountain Tent (medium)",
+   "Snow Mountain Tent (large)"
+  ],
+  "source": "Daemon's Line",
+  "page": "112"
+ },
+ {
+  "index": 292,
+  "name": "Spring Fruit",
+  "status": "authored",
+  "entries": [
+   "Spring Fruit"
+  ],
+  "source": "Daemon's Line",
+  "page": "111"
+ },
+ {
+  "index": 293,
+  "name": "Thunderfist",
+  "status": "authored",
+  "entries": [
+   "Thunderfist"
+  ],
+  "source": "Daemon's Line",
+  "page": "110"
+ },
+ {
+  "index": 294,
+  "name": "Young Dryad Branch",
+  "status": "authored",
+  "entries": [
+   "Young Dryad Branch"
+  ],
+  "source": "Daemon's Line",
+  "page": "110"
+ },
+ {
+  "index": 295,
+  "name": "Bracelet of Everlasting Shadow",
+  "status": "authored",
+  "entries": [
+   "Bracelet of Everlasting Shadow"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "108"
+ },
+ {
+  "index": 296,
+  "name": "Break Shot Glasses",
+  "status": "authored",
+  "entries": [
+   "Break Shot Glasses"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "107"
+ },
+ {
+  "index": 297,
+  "name": "Chaos Bracelet",
+  "status": "authored",
+  "entries": [
+   "Chaos Bracelet"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "108"
+ },
+ {
+  "index": 298,
+  "name": "Charm of Cunning",
+  "status": "authored",
+  "entries": [
+   "Charm of Cunning"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "107"
+ },
+ {
+  "index": 299,
+  "name": "Daredevil's Belt",
+  "status": "authored",
+  "entries": [
+   "Daredevil's Belt"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "108"
+ },
+ {
+  "index": 300,
+  "name": "Fargo Knife",
+  "status": "authored",
+  "entries": [
+   "Fargo Knife"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "106"
+ },
+ {
+  "index": 301,
+  "name": "Fatal Bracelet",
+  "status": "authored",
+  "entries": [
+   "Fatal Bracelet"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "108"
+ },
+ {
+  "index": 302,
+  "name": "Griffin Feather Arrow (12)",
+  "status": "authored",
+  "entries": [
+   "Griffin Feather Arrow (12)"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "106"
+ },
+ {
+  "index": 303,
+  "name": "King Robber's Loincloth",
+  "status": "authored",
+  "entries": [
+   "King Robber's Loincloth"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "108"
+ },
+ {
+  "index": 304,
+  "name": "Mask of Confusion",
+  "status": "authored",
+  "entries": [
+   "Mask of Confusion"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "107"
+ },
+ {
+  "index": 305,
+  "name": "Poisoned Blade Sheath",
+  "status": "authored",
+  "entries": [
+   "Poisoned Blade Sheath"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "106"
+ },
+ {
+  "index": 306,
+  "name": "Power Bangle",
+  "status": "authored",
+  "entries": [
+   "Power Bangle"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "108"
+ },
+ {
+  "index": 307,
+  "name": "Swing Boots",
+  "status": "authored",
+  "entries": [
+   "Swing Boots"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "109"
+ },
+ {
+  "index": 308,
+  "name": "The Bow of the Golden Grove",
+  "status": "authored",
+  "entries": [
+   "The Bow of the Golden Grove"
+  ],
+  "source": "Swords, Wilderness and Vagrants 1",
+  "page": "106"
+ },
+ {
+  "index": 309,
+  "name": "Antidote Ring",
+  "status": "authored",
+  "entries": [
+   "Antidote Ring"
+  ],
+  "source": "Vice City",
+  "page": "113"
+ },
+ {
+  "index": 310,
+  "name": "Encyclopedia of Daemons",
+  "status": "authored",
+  "entries": [
+   "Encyclopedia of Daemons"
+  ],
+  "source": "Vice City",
+  "page": "112"
+ },
+ {
+  "index": 311,
+  "name": "Experimental Drugs No. 9/No. 13/No. 19/No. 28/No. 32",
+  "status": "authored",
+  "entries": [
+   "Experimental Drug No. 9",
+   "Experimental Drug No. 13",
+   "Experimental Drug No. 19",
+   "Experimental Drug No. 28",
+   "Experimental Drug No. 32"
+  ],
+  "source": "Vice City",
+  "page": "112"
+ },
+ {
+  "index": 312,
+  "name": "Golden Butterfly Flower",
+  "status": "authored",
+  "entries": [
+   "Golden Butterfly Flower"
+  ],
+  "source": "Vice City",
+  "page": "112"
+ },
+ {
+  "index": 313,
+  "name": "Lamp of Homecoming",
+  "status": "authored",
+  "entries": [
+   "Lamp of Homecoming"
+  ],
+  "source": "Vice City",
+  "page": "112"
+ },
+ {
+  "index": 314,
+  "name": "Magical Rotating Saw",
+  "status": "authored",
+  "entries": [
+   "Magical Rotating Saw"
+  ],
+  "source": "Vice City",
+  "page": "112"
+ },
+ {
+  "index": 315,
+  "name": "Mithril Under Armor",
+  "status": "authored",
+  "entries": [
+   "Mithril Under Armor"
+  ],
+  "source": "Vice City",
+  "page": "113"
+ },
+ {
+  "index": 316,
+  "name": "Necklace of the Temple of the Divine Ancestor",
+  "status": "authored",
+  "entries": [
+   "Necklace of the Temple of the Divine Ancestor"
+  ],
+  "source": "Vice City",
+  "page": "113"
+ },
+ {
+  "index": 317,
+  "name": "Quick Ring",
+  "status": "authored",
+  "entries": [
+   "Quick Ring"
+  ],
+  "source": "Vice City",
+  "page": "113"
+ },
+ {
+  "index": 318,
+  "name": "Vice Mask",
+  "status": "authored",
+  "entries": [
+   "Vice Mask"
+  ],
+  "source": "Vice City",
+  "page": "113"
+ },
+ {
+  "index": 319,
+  "name": "Walter's Drugs",
+  "status": "authored",
+  "entries": [
+   "Walter's Drugs"
+  ],
+  "source": "Vice City",
+  "page": "112"
+ },
+ {
+  "index": 320,
+  "name": "Diving Mask",
+  "status": "authored",
+  "entries": [
+   "Diving Mask"
+  ],
+  "source": "Returnable Crown (Unofficial Replay)",
+  "page": "27"
+ },
+ {
+  "index": 321,
+  "name": "Drowning Net",
+  "status": "authored",
+  "entries": [
+   "Drowning Net"
+  ],
+  "source": "Returnable Crown (Unofficial Replay)",
+  "page": "27"
+ },
+ {
+  "index": 322,
+  "name": "Swimming Vest",
+  "status": "authored",
+  "entries": [
+   "Swimming Vest"
+  ],
+  "source": "Returnable Crown (Unofficial Replay)",
+  "page": "27"
+ },
+ {
+  "index": 323,
+  "name": "Variable Mobility Exoskeleton",
+  "status": "existing/alias",
+  "detail": "Existing: Variable Mobility Exoskeleton (item)",
+  "source": "Arcane Relic",
+  "page": "100"
+ },
+ {
+  "index": 324,
+  "name": "Indestructible Pincers",
+  "status": "existing/alias",
+  "detail": "Innate weapon, verify racial upgrade.; Existing: Indestructible Pincers (weapon)",
+  "source": "Barbarous Rage",
+  "page": "64"
+ },
+ {
+  "index": 325,
+  "name": "Preserved Food (1 Day)",
+  "status": "existing/alias",
+  "detail": "Search alias: Rations; Existing: Preserved Food (1 Day) (consumable)",
+  "source": "Core Rulebook I",
+  "page": "292"
+ },
+ {
+  "index": 326,
+  "name": "Preserved Food (1 Week)",
+  "status": "existing/alias",
+  "detail": "Search alias: Rations; Existing: Preserved Food (1 Week) (consumable)",
+  "source": "Core Rulebook I",
+  "page": "292"
+ },
+ {
+  "index": 327,
+  "name": "Devil Arm",
+  "status": "existing/alias",
+  "detail": "Search alias: Imp Seal; Existing: Devil Arm (item)",
+  "source": "Monstrous Lore",
+  "page": "35"
+ },
+ {
+  "index": 328,
+  "name": "Large Daemon Vessel",
+  "status": "existing/alias",
+  "detail": "Search alias: Imp Seal; Existing: Large Daemon Vessel (item)",
+  "source": "Monstrous Lore",
+  "page": "35"
+ },
+ {
+  "index": 329,
+  "name": "Raw Sacred Wood",
+  "status": "existing/alias",
+  "detail": "Existing: Raw Sacred Wood (item)",
+  "source": "Monstrous Lore",
+  "page": "54"
+ },
+ {
+  "index": 330,
+  "name": "Small Daemon Vessel",
+  "status": "existing/alias",
+  "detail": "Search alias: Imp Seal; Existing: Small Daemon Vessel (item)",
+  "source": "Monstrous Lore",
+  "page": "35"
+ },
+ {
+  "index": 331,
+  "name": "Staff of the Sacred Tree",
+  "status": "existing/alias",
+  "detail": "Existing: Staff of the Sacred Tree (item)",
+  "source": "Monstrous Lore",
+  "page": "54"
+ },
+ {
+  "index": 332,
+  "name": "Summoner's Emblem",
+  "status": "existing/alias",
+  "detail": "Search alias: Imp Seal; Existing: Summoner's Emblem (item)",
+  "source": "Monstrous Lore",
+  "page": "35"
+ },
+ {
+  "index": 333,
+  "name": "Symbol of Beneficence",
+  "status": "existing/alias",
+  "detail": "Existing: Symbol of Beneficence (item)",
+  "source": "Monstrous Lore",
+  "page": "54"
+ },
+ {
+  "index": 334,
+  "name": "Enhancing Bracelet",
+  "status": "existing/alias",
+  "detail": "Ability-Enhancing Ring/Bracelet variants",
+  "source": "Core Rulebook I",
+  "page": "308"
+ },
+ {
+  "index": 335,
+  "name": "Hairpin/Snowflake Hairpin",
+  "status": "existing/alias",
+  "detail": "Salamander/Lightning-Bolt/Snowflake Hairpin (verify individual variant)",
+  "source": "Core Rulebook I",
+  "page": "305"
+ },
+ {
+  "index": 336,
+  "name": "Moonlight Charm/Sunlight Charm",
+  "status": "existing/alias",
+  "detail": "Moonlight Charm and Sunlight Charm",
+  "source": "Core Rulebook I",
+  "page": "305"
+ },
+ {
+  "index": 337,
+  "name": "Mana Coat/  Mana Coat+",
+  "status": "existing/alias",
+  "detail": "Mana Coat exists; missing named Mana Coat+ separately listed.",
+  "source": "Core Rulebook III",
+  "page": "233"
+ },
+ {
+  "index": 338,
+  "name": "Perseverance",
+  "status": "existing/alias",
+  "detail": "Dontrecia’s three Armor of Perseverance variants",
+  "source": "Core Rulebook III",
+  "page": "234"
+ },
+ {
+  "index": 339,
+  "name": "Repair Tape I/II/III",
+  "status": "existing/alias",
+  "detail": "Repair Tape I, II, III",
+  "source": "Core Rulebook III",
+  "page": "235"
+ },
+ {
+  "index": 340,
+  "name": "Goddess's Veil",
+  "status": "existing/alias",
+  "detail": "Goddess’ Veil",
+  "source": "Core Rulebook III; Epic Treasury",
+  "page": "239; 152"
+ },
+ {
+  "index": 341,
+  "name": "Ability-Enhancing Bracelet",
+  "status": "existing/alias",
+  "detail": "Ability-Enhancing Bracelet (ability variants)",
+  "source": "Epic Treasury",
+  "page": "159"
+ },
+ {
+  "index": 342,
+  "name": "Ability-Enhancing Ring",
+  "status": "existing/alias",
+  "detail": "Ability-Enhancing Ring (ability variants)",
+  "source": "Epic Treasury",
+  "page": "159"
+ },
+ {
+  "index": 343,
+  "name": "Blunt Bullet/Slashing Bullet",
+  "status": "existing/alias",
+  "detail": "Blunt Bullet and Slashing Bullet",
+  "source": "Epic Treasury",
+  "page": "133"
+ },
+ {
+  "index": 344,
+  "name": "Joints Lubricants",
+  "status": "existing/alias",
+  "detail": "Joint Lubricant",
+  "source": "Epic Treasury",
+  "page": "148"
+ },
+ {
+  "index": 345,
+  "name": "Mana Cartridge",
+  "status": "existing/alias",
+  "detail": "Mana Cartridge (X/XI/XX/XXI)",
+  "source": "Epic Treasury",
+  "page": "146"
+ },
+ {
+  "index": 346,
+  "name": "Smaltier's Ability-Enhancing Bracelet",
+  "status": "existing/alias",
+  "detail": "Smaltier’s Ability-Enhancing Bracelet (ability variants)",
+  "source": "Epic Treasury",
+  "page": "159"
+ },
+ {
+  "index": 347,
+  "name": "Smaltier's Ability-Enhancing Ring",
+  "status": "existing/alias",
+  "detail": "Smaltier’s Ability-Enhancing Ring (ability variants)",
+  "source": "Epic Treasury",
+  "page": "159"
+ },
+ {
+  "index": 348,
+  "name": "Mako Stones (1–20 capacity variants)",
+  "status": "authored",
+  "entries": [
+   "Mako Stone (1 MP)",
+   "Mako Stone (2 MP)",
+   "Mako Stone (3 MP)",
+   "Mako Stone (4 MP)",
+   "Mako Stone (5 MP)",
+   "Mako Stone (6 MP)",
+   "Mako Stone (7 MP)",
+   "Mako Stone (8 MP)",
+   "Mako Stone (9 MP)",
+   "Mako Stone (10 MP)",
+   "Mako Stone (11 MP)",
+   "Mako Stone (12 MP)",
+   "Mako Stone (13 MP)",
+   "Mako Stone (14 MP)",
+   "Mako Stone (15 MP)",
+   "Mako Stone (16 MP)",
+   "Mako Stone (17 MP)",
+   "Mako Stone (18 MP)",
+   "Mako Stone (19 MP)",
+   "Mako Stone (20 MP)"
+  ],
+  "source": "Core Rulebook I",
+  "page": "295,304"
+ },
+ {
+  "index": 349,
+  "name": "Moonlight/Sunlight Charm (tier variants)",
+  "status": "authored",
+  "entries": [
+   "Moonlight Charm (+2)",
+   "Moonlight Charm (+3)",
+   "Sunlight Charm (+2)",
+   "Sunlight Charm (+3)"
+  ],
+  "source": "Core Rulebook I",
+  "page": "304"
+ },
+ {
+  "index": 350,
+  "name": "Pearls of Flowing Life (2-Qi variant)",
+  "status": "authored",
+  "entries": [
+   "Pearls of Flowing Life (2 Qi)"
+  ],
+  "source": "Magus Arts",
+  "page": "22"
+ },
+ {
+  "offeringIndex": 0,
+  "name": "Zombie Eye",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Zombie Eye (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "60"
+ },
+ {
+  "offeringIndex": 1,
+  "name": "Bat Wing",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Bat Wing (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "60"
+ },
+ {
+  "offeringIndex": 2,
+  "name": "Shrimp",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Shrimp (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "20"
+ },
+ {
+  "offeringIndex": 3,
+  "name": "Live Frog",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Live Frog (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "10"
+ },
+ {
+  "offeringIndex": 4,
+  "name": "Animal Fur",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Animal Fur (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "40"
+ },
+ {
+  "offeringIndex": 5,
+  "name": "Gem",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Gem (daemon offering, 150G)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "150"
+ },
+ {
+  "offeringIndex": 6,
+  "name": "Spider Legs",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Spider Legs (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "50"
+ },
+ {
+  "offeringIndex": 7,
+  "name": "Octopus Tentacle",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Octopus Tentacle (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "100"
+ },
+ {
+  "offeringIndex": 8,
+  "name": "Poisonous Spider",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Poisonous Spider (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "100"
+ },
+ {
+  "offeringIndex": 9,
+  "name": "Broken Horn",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Broken Horn (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "60"
+ },
+ {
+  "offeringIndex": 10,
+  "name": "Anteater's Tongue",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Anteater's Tongue (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "100"
+ },
+ {
+  "offeringIndex": 11,
+  "name": "Mask",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Mask (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "60"
+ },
+ {
+  "offeringIndex": 12,
+  "name": "Pierced Tongue",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Pierced Tongue (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "100"
+ },
+ {
+  "offeringIndex": 13,
+  "name": "Magical Vine",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Magical Vine (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "60"
+ },
+ {
+  "offeringIndex": 14,
+  "name": "Horse Tail",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Horse Tail (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "50"
+ },
+ {
+  "offeringIndex": 15,
+  "name": "Clear Jewel",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Clear Jewel (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "400"
+ },
+ {
+  "offeringIndex": 16,
+  "name": "Black Mantle",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Black Mantle (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "50"
+ },
+ {
+  "offeringIndex": 17,
+  "name": "Fangs",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Fangs (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "200"
+ },
+ {
+  "offeringIndex": 18,
+  "name": "Headless Humanoid Corpse",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Headless Humanoid Corpse (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "restricted"
+ },
+ {
+  "offeringIndex": 19,
+  "name": "Humanoid Blood",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Humanoid Blood (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "200"
+ },
+ {
+  "offeringIndex": 20,
+  "name": "False-dragon Scale",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "False-dragon Scale (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "700"
+ },
+ {
+  "offeringIndex": 21,
+  "name": "Gem",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Gem (daemon offering, 500G)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "500"
+ },
+ {
+  "offeringIndex": 22,
+  "name": "Trunk of an Elephant",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Trunk of an Elephant (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "500"
+ },
+ {
+  "offeringIndex": 23,
+  "name": "Large Fish",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Large Fish (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "500"
+ },
+ {
+  "offeringIndex": 24,
+  "name": "White Mantle",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "White Mantle (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "200"
+ },
+ {
+  "offeringIndex": 25,
+  "name": "Mythical Beast Hide",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Mythical Beast Hide (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "140"
+ },
+ {
+  "offeringIndex": 26,
+  "name": "Limestone",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Limestone (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "700"
+ },
+ {
+  "offeringIndex": 27,
+  "name": "Arcana-Language Book",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Arcana-Language Book (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "340"
+ },
+ {
+  "offeringIndex": 28,
+  "name": "Heater Shield",
+  "status": "existing equipment",
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "1000"
+ },
+ {
+  "offeringIndex": 29,
+  "name": "Dead Goat",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Dead Goat (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "500"
+ },
+ {
+  "offeringIndex": 30,
+  "name": "Fast Bow",
+  "status": "existing equipment",
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "1200"
+ },
+ {
+  "offeringIndex": 31,
+  "name": "Living Giant Monkey",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Living Giant Monkey (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "2000"
+ },
+ {
+  "offeringIndex": 32,
+  "name": "Live Crocodile",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Live Crocodile (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "1000"
+ },
+ {
+  "offeringIndex": 33,
+  "name": "Human Brain",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Human Brain (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "restricted"
+ },
+ {
+  "offeringIndex": 34,
+  "name": "Suit Armor",
+  "status": "existing equipment",
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "2500"
+ },
+ {
+  "offeringIndex": 35,
+  "name": "Human Spine",
+  "status": "authored distinct purchase offering",
+  "entries": [
+   "Human Spine (daemon offering)"
+  ],
+  "source": "Monstrous Lore",
+  "page": "39",
+  "cost": "restricted"
+ }
+]

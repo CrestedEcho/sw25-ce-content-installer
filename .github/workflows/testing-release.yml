@@ -70,6 +70,8 @@ jobs:
           printf '%s\n' '{"id":"sw25-ce-test","version":"3.0.0-testing.1"}' > "$TEST_DATA/systems/sw25-ce-test/system.json"
           python3 tools/audit-technique-links.py
           python3 tools/author-technique-metadata.py
+          python3 tools/item-expansion/verify.py .
+          python3 tools/verify-item-expansion.py . --baseline ../source
           node tools/verify.mjs --data "$TEST_DATA"
           node tools/verify-race-class-descriptions.mjs
           node tools/verify-technique-metadata.mjs
@@ -93,7 +95,10 @@ jobs:
               assert m["version"] == os.environ["VERSION"]
               assert m["manifest"] == "https://raw.githubusercontent.com/CrestedEcho/sw25-ce-content-installer/testing-manifest/module.json"
               assert m["download"] == "https://github.com/CrestedEcho/sw25-ce-content-installer/releases/download/"+os.environ["TAG"]+"/module.zip"
-              assert len(m["packs"]) == 12
+              assert len(m["packs"]) == 13
+              legacy = [p for p in m["packs"] if p["name"] == "sw-legacy-equipment"]
+              assert len(legacy) == 1 and legacy[0]["type"] == "Item"
+              assert "2.0" in legacy[0]["label"] and "Conversion" in legacy[0]["label"]
               test_packs = [p for p in m["packs"] if p["name"] == "sw-test-adventurers"]
               assert len(test_packs) == 1
               assert test_packs[0]["type"] == "Actor" and test_packs[0]["system"] == "sw25-ce-test"

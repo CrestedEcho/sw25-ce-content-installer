@@ -1,0 +1,773 @@
+lead,extractedName,book,page,disposition,target,reason
+1,"Arcane Magic, Truespeech Magic, Spiritualism Magic, and  Grimoire of Truth",Age of Grimoire,38,converted,Grimoire of Truth,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+2,Grimoire of Divine Wisdom,Age of Grimoire,38,converted,Grimoire of Divine Wisdom,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+3,Grimoire of Reason,Age of Grimoire,38,converted,Grimoire of Reason,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+4,Grimoire of Unity,Age of Grimoire,38,converted,Grimoire of Unity,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+5,Initiates Grimoire,Age of Grimoire,38,converted,Initiate's Grimoire,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+6,Scholar’s Grimoire,Age of Grimoire,38,converted,Scholar’s Grimoire,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+7,Teacher’s Grimoire,Age of Grimoire,38,converted,Teacher’s Grimoire,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+8,Artemarans,Age of Grimoire,97,converted,Artemarans,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+9,Dawnbringer,Age of Grimoire,97,converted,Dawnbringer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+10,Gnosis,Age of Grimoire,97,converted,Gnosis,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+11,Silver Rose,Age of Grimoire,97,reference,Silver Rose,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+12,Divine Hand,Age of Grimoire,98,converted,Divine Hand,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+13,Lunatic Moon,Age of Grimoire,98,converted,Lunatic Moon,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+14,Mana Bracer,Age of Grimoire,98,converted,Mana Bracer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+15,Mana Grieves,Age of Grimoire,98,converted,Mana Grieves,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+16,Navagraha,Age of Grimoire,98,converted,Navagraha,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+17,Ninehead Serpent,Age of Grimoire,98,reference,Ninehead Serpent,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+18,Smart Legs,Age of Grimoire,98,converted,Smart Legs,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+19,Celestial Cloak,Age of Grimoire,99,converted,Celestial Cloak,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+20,Emperor's Might,Age of Grimoire,99,converted,Emperor's Might,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+21,High Slope Armor,Age of Grimoire,99,converted,High Slope Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+22,Le Sierra,Age of Grimoire,99,converted,Le Sierra,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+23,Running Tiger Arrow,Age of Grimoire,99,converted,Running Tiger Arrow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+24,Silent Runner,Age of Grimoire,99,converted,Silent Runner,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+25,Spiritual Garment,Age of Grimoire,99,converted,Spiritual Garment,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+26,Unbreakable Titan,Age of Grimoire,99,converted,Unbreakable Titan,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+27,Magic Armor +1 (Magic Civilization),Age of Grimoire,100,excluded,,Modern magic armor enhancement service; not standalone gear
+28,Magic Armor +2 (Magic Civilization),Age of Grimoire,100,excluded,,Magic armor upgrade service rather than separate equipment; avoid duplicating modern upgrade mechanics
+29,Magic Weapon +1 (Magic Civilization),Age of Grimoire,100,excluded,,Modern magic weapon enhancement service
+30,Magic Weapon +2 (Magic Civilization),Age of Grimoire,100,excluded,,Magic weapon upgrade service rather than separate equipment; source rank tiers differ
+31,Mako Charge Crystal (6 - 10 points),Age of Grimoire,100,converted,Mako Charge Crystal (6 points); Mako Charge Crystal (7 points); Mako Charge Crystal (8 points); Mako Charge Crystal (9 points); Mako Charge Crystal (10 points),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+32,Mana Potion,Age of Grimoire,100,converted,Mana Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+33,Potion of Vigor,Age of Grimoire,100,converted,Potion of Vigor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+34,Crown of Thorns,Age of Grimoire,101,converted,Crown of Thorns,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+35,Lonely Wings,Age of Grimoire,101,converted,Lonely Wings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+36,Mount Reduction Tag I-IV,Age of Grimoire,101,converted,Mount Reduction Tag IV,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+37,Necklace of Life,Age of Grimoire,101,converted,Necklace of Life,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+38,Scholar Glasses,Age of Grimoire,101,converted,Scholar Glasses,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+39,Ability-enhancing Magic Crest,Age of Grimoire,102,converted,Ability-enhancing Magic Crest,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+40,Belt of Renewal,Age of Grimoire,102,converted,Belt of Renewal,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+41,Harbinger Mark,Age of Grimoire,102,converted,Harbinger Mark,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+42,Lucky Shoes,Age of Grimoire,102,converted,Lucky Shoes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+43,Magic Resistant Crest,Age of Grimoire,102,converted,Magic Resistant Crest,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+44,Berserker's Soul,Alchemist Works,97,excluded,,"Existing 2.5 Berserker's Sword (same 13,000 restricted black cursed blade)"
+45,Blessed Sword,Alchemist Works,97,reference,Blessed Sword,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+46,Elemental Blade,Alchemist Works,97,converted,Elemental Blade,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+47,Shifting Sword,Alchemist Works,97,reference,Shifting Sword,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+48,Sum.  Era  Shotel,Alchemist Works,97,converted,Shotel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+49,Terbutje,Alchemist Works,97,converted,Terbutje,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+50,Zantetsuken,Alchemist Works,98,converted,Zantetsuken,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+51,"A much heavier lance, the weight of the  Staff of Deception",Alchemist Works,99,converted,Staff of Deception,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+52,Judgment Spear,Alchemist Works,99,reference,Judgment Spear,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+53,Magus,Alchemist Works,100,converted,Magus,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+54,Staff Of House,Alchemist Works,100,converted,Staff Of House,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+55,Sum.  Increase Magic Damage  Era  Current  Daemonthresher,Alchemist Works,100,excluded,,Daemonthresher (sw-items)
+56,Drain Net,Alchemist Works,101,reference,Drain Net,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+57,Golden Mattock,Alchemist Works,101,excluded,,"Existing Golden Mattocks (same 11,880 weapon)"
+58,Kusari-Fundo,Alchemist Works,101,reference,Kusari-Fundo,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+59,Meteor Hammer,Alchemist Works,101,reference,Meteor Hammer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+60,Net,Alchemist Works,101,reference,Net,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+61,Whip,Alchemist Works,101,reference,Whip,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+62,Cat o' Nine Tails,Alchemist Works,102,reference,Cat o' Nine Tails,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+63,Chain Net,Alchemist Works,102,reference,Chain Net,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+64,Entanglement occurs immediately after the Accuracy and Evasion rolls.  Legs Of Honor,Alchemist Works,102,excluded,,Legs Of Honor (sw-items)
+65,Era  Current  Hands of Glory,Alchemist Works,102,excluded,,Hands Of Glory (sw-items)
+66,Kusari-Gama,Alchemist Works,102,reference,Kusari-Gama,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+67,Rose Whip,Alchemist Works,102,reference,Rose Whip,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+68,Urumi,Alchemist Works,102,converted,Urumi,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+69,Weapon A  Easy Grips,Alchemist Works,102,excluded,,Easy Grips (sw-items)
+70,Bola,Alchemist Works,103,converted,Bola,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+71,Bounce Ball,Alchemist Works,103,reference,Bounce Ball,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+72,Clear Chakram,Alchemist Works,103,converted,Clear Chakram,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+73,Manaspirator,Alchemist Works,103,reference,Manaspirator,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+74,Poison Dart,Alchemist Works,104,reference,Poison Dart,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+75,Rapid Crossbow,Alchemist Works,104,converted,Rapid Crossbow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+76,Ripper Knife,Alchemist Works,104,reference,Ripper Knife,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+77,Civilization  Green Bullet,Alchemist Works,105,excluded,,Existing 2.5 index Green Bullet (12)
+78,Solid Instant Bowgun,Alchemist Works,105,converted,Solid Instant Bowgun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+79,Sum. Can be used as a musical instrument  Era  Current  Kaburaya,Alchemist Works,105,excluded,,Kaburaya (2.5 index)
+80,Flash Stone,Alchemist Works,106,converted,Flash Stone,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+81,Paralyzing Arrow,Alchemist Works,106,converted,Paralyzing Arrow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+82,Stone is the same as that of a Stone or Sling.  Explosive Stone,Alchemist Works,106,converted,Explosive Stone,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+83,Ammunition  Robe Of Wild Roses,Alchemist Works,107,reference,Robe Of Wild Roses,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+84,Cursed Arrow/Quarrel,Alchemist Works,107,converted,Cursed Arrow/Quarrel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+85,Lildraken Costume,Alchemist Works,107,reference,Lildraken Costume,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+86,Windmill Shield,Alchemist Works,108,converted,Windmill Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+87,Yscaean Magical Armor,Alchemist Works,108,reference,Yscaean Magical Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+88,Evil Target,Alchemist Works,109,converted,Evil Target,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+89,Rank Effect  Soulscarred Wine,Alchemist Works,109,converted,Soulscarred Wine,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+90,Tabbit's Carrot,Alchemist Works,109,converted,Tabbit's Carrot,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+91,Indomitable Potion,Alchemist Works,110,converted,Indomitable Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+92,Ready Powder,Alchemist Works,110,converted,Ready Powder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+93,Charge Horn,Alchemist Works,111,converted,Charge Horn,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+94,Create a golem with [Create Golem]  Ancient Magic  Mask of Rage,Alchemist Works,111,converted,Mask of Rage,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+95,Flame Horseshoes,Alchemist Works,111,converted,Flame Horseshoes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+96,Mount Reduction Tag I/II/III,Alchemist Works,111,excluded,,"Mount Reduction Tag I, II and III already in 2.5; grade IV screened separately"
+97,Apparatus,Alchemist Works,112,converted,Apparatus,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+98,Sheet of Fate Music,Alchemist Works,112,converted,Sheet of Fate Music,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+99,Class  Repel Candle,Alchemist Works,113,excluded,,Repel Candle (sw-items)
+100,Luminescent Paint,Alchemist Works,113,converted,Luminescent Paint,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+101,Music Shell,Alchemist Works,113,converted,Music Shell,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+102,Skin Polishing Mud,Alchemist Works,113,converted,Skin Polishing Mud,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+103,Weapon Grip,Alchemist Works,113,converted,Weapon Grip,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+104,Dissonant Flute,Alchemist Works,114,converted,Dissonant Flute,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+105,Magitech  Detector of Barbarous,Alchemist Works,114,converted,Detector of Barbarous,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+106,Poisonous Stomach,Alchemist Works,114,converted,Poisonous Stomach,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+107,Statue of Nighthawk,Alchemist Works,114,converted,Statue of Nighthawk,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+108,Sticky Hands,Alchemist Works,114,converted,Sticky Hands,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+109,Class  Mana Cartridge(X/XX),Alchemist Works,115,excluded,,Mana Cartridge X/XX is present in 2.5 audit as Mana Cartridge family
+110,Servant Anchor,Alchemist Works,115,converted,Servant Anchor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+111,Disturbing Scarecrow,Alchemist Works,116,excluded,,Existing Disturbing Scarecrow I/II/III
+112,Magic Bedding,Alchemist Works,116,converted,Magic Bedding,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+113,Sound Recorder,Alchemist Works,116,converted,Sound Recorder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+114,Catapult,Alchemist Works,117,converted,Catapult,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+115,Double Coat,Alchemist Works,117,converted,Double Coat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+116,Eternal Chronoglass,Alchemist Works,117,converted,Eternal Chronoglass,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+117,Marionette Helmet,Alchemist Works,117,converted,Marionette Helmet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+118,Throne of Protection,Alchemist Works,117,converted,Throne of Protection,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+119,Tool  Mirror Of Truth,Alchemist Works,117,converted,Mirror Of Truth,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+120,Joints Lubricants,Alchemist Works,118,excluded,,Joints Lubricants (2.5 audit)
+121,Sake Seeds,Alchemist Works,118,converted,Sake Seeds,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+122,Secret Needle,Alchemist Works,118,converted,Secret Needle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+123,Colored Smoke,Alchemist Works,119,converted,Colored Smoke,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+124,Consumable  Message Rouge,Alchemist Works,119,excluded,,Message Rouge (sw-items)
+125,Flame Gel,Alchemist Works,119,converted,Flame Gel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+126,Hearty Meat,Alchemist Works,119,converted,Hearty Meat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+127,Holy Water,Alchemist Works,119,converted,Holy Water,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+128,Sum.  Era  Current O  Clear Gel,Alchemist Works,119,converted,Clear Gel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+129,Venom Nails,Alchemist Works,119,converted,Venom Nails,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+130,Explosive Trap Kit,Alchemist Works,120,converted,Explosive Trap Kit,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+131,Holy Beans,Alchemist Works,120,converted,Holy Beans,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+132,Luminous Dye,Alchemist Works,120,converted,Luminous Dye,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+133,Thirsty Ashes,Alchemist Works,120,converted,Thirsty Ashes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+134,Jack In The Box,Alchemist Works,121,converted,Jack In The Box,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+135,Magical Cabal Coffers,Alchemist Works,121,converted,Magical Cabal Coffers,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+136,Class  Enhancement  Headband of Concentration,Alchemist Works,122,excluded,,Headband of Concentration (sw-items)
+137,Barbarous Hood,Alchemist Works,123,converted,Barbarous Hood,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+138,Equip  Head  Hound's Nose,Alchemist Works,124,converted,Hound's Nose,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+139,Gentleman's Beard,Alchemist Works,124,converted,Gentleman's Beard,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+140,Goddess's Veil,Alchemist Works,124,excluded,,Goddess's Veil (2.5 audit)
+141,Grotesque Mask,Alchemist Works,125,converted,Grotesque Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+142,Interpreter Earrings,Alchemist Works,125,converted,Interpreter Earrings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+143,"Jade mask, imitating a  Rabbit Earrings",Alchemist Works,125,converted,Rabbit Earrings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+144,Scale Mask,Alchemist Works,125,converted,Scale Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+145,Necklace of Conversion,Alchemist Works,126,converted,Necklace of Conversion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+146,Pyrite Amulet,Alchemist Works,126,converted,Pyrite Amulet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+147,Rose Choker,Alchemist Works,126,converted,Rose Choker,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+148,Amulet Of Prayer,Alchemist Works,127,converted,Amulet Of Prayer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+149,Civilization  Weapon Holder,Alchemist Works,127,excluded,,Weapon Holder (sw-items)
+150,Necklace of Truth,Alchemist Works,127,converted,Necklace of Truth,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+151,Talisman Of Life,Alchemist Works,127,converted,Talisman Of Life,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+152,Ability-Enhancing Ring,Alchemist Works,128,excluded,,Ability-Enhancing Ring (2.5 index)
+153,Cloak of Invisibility,Alchemist Works,128,converted,Cloak of Invisibility,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+154,Gale Wings,Alchemist Works,128,converted,Gale Wings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+155,Ability-Enhancing Bracelet,Alchemist Works,129,excluded,,Ability-Enhancing Bracelet (2.5 index)
+156,Only one ring or bracelet can be broken per check.  Droplet Bracelet,Alchemist Works,129,excluded,,Droplet Bracelet (sw-items)
+157,Improves magic use Magic damage +1.  Ancient Magic  Ring of Resonance,Alchemist Works,130,converted,Ring of Resonance,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+158,Shining Ring,Alchemist Works,130,converted,Shining Ring,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+159,Storage Bracelet,Alchemist Works,130,converted,Storage Bracelet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+160,Equip  Waist  Queen's Corset,Alchemist Works,131,converted,Queen's Corset,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+161,Pop. 8 App. Black leather belt  Equip  Waist  True Black Belt,Alchemist Works,131,excluded,,True Black Belt (sw-items)
+162,Tinder Tail,Alchemist Works,131,converted,Tinder Tail,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+163,Frog Feet,Alchemist Works,132,converted,Frog Feet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+164,Jump Boots,Alchemist Works,132,converted,Jump Boots,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+165,Oath Anklet,Alchemist Works,132,converted,Oath Anklet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+166,Sticky Shoes,Alchemist Works,132,converted,Sticky Shoes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+167,"Using a drop of blood and a password, a person can become the Liege of  Angel Shoes",Alchemist Works,132,converted,Angel Shoes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+168,Ancient Magic  Maisha's Feather Ornament,Alchemist Works,133,converted,Maisha's Feather Ornament,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+169,Ancient Magic  Sign of Valor,Alchemist Works,133,excluded,,Sign of Valor (sw-items)
+170,Centipede Boots,Alchemist Works,133,converted,Centipede Boots,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+171,Floating Sphere,Alchemist Works,133,converted,Floating Magisphere (Medium); Floating Magisphere (Large),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+172,Hundred Boots,Alchemist Works,133,converted,Hundred Boots,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+173,Paralyzing Arrow/Quarrel,Alchemist Works,136,duplicate,81,"Repeated source, alias, or crafting/package listing"
+174,Weapon  Thrown  Necklace of Conversion,Alchemist Works,136,duplicate,145,"Repeated source, alias, or crafting/package listing"
+175,"Hard Frill  600  Dolgiras (CR III, p. 271)  Daemon's Arrow/Quarrel",Alchemist Works,137,converted,Daemon's Arrow/Quarrel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+176,"Poisonous Flower 1000  Belladonna (CR III, p. 277)  Abrasive Rasp",Alchemist Works,137,converted,Abrasive Rasp,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+177,White-Flame Ball (x10),Alchemist Works,137,excluded,,White-Flame Ball (sw-items)
+178,"I, p. 466)  Horn of Magic Detection",Alchemist Works,138,excluded,,Horn of Magic Detection (sw-items)
+179,Light Arrow/Quarrel,Alchemist Works,138,converted,Light Arrow/Quarrel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+180,Explosive Stone,Alchemist Works,139,duplicate,82,"Repeated source, alias, or crafting/package listing"
+181,Jumping Feathers,Alchemist Works,139,converted,Jumping Feathers,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+182,Petrifying Arrow/Quarrel,Alchemist Works,139,converted,Petrifying Arrow/Quarrel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+183,Water Crossing Reins,Alchemist Works,139,converted,Water Crossing Reins,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+184,Guiding Shellfish,Alchemist Works,140,converted,Guiding Shellfish,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+185,Mantle of the Blazing Emperor,Alchemist Works,140,converted,Mantle of the Blazing Emperor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+186,TN  Time  Bracelet of Manipulation,Alchemist Works,140,excluded,,Bracelet of Manipulation (sw-items)
+187,TN Time  Dragon Arrow/Quarrel,Alchemist Works,140,excluded,,Dragon Arrow/Quarrel (2.5 index)
+188,Earth's Blessing,Alchemist Works,141,converted,Earth's Blessing,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+189,Equipment  Green Bullet (12 Shots),Alchemist Works,141,excluded,,Existing 2.5 index Green Bullet (12)
+190,Hatred Reversing Ring,Alchemist Works,141,converted,Hatred Reversing Ring,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+191,Mask of Rage,Alchemist Works,141,duplicate,94,"Repeated source, alias, or crafting/package listing"
+192,Ring of Resonance,Alchemist Works,141,duplicate,157,"Repeated source, alias, or crafting/package listing"
+193,Soulscar Cup,Alchemist Works,141,converted,Soulscar Cup,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+194,Work Skill  Classes  Type  Underwater Bullet,Alchemist Works,141,excluded,,Underwater Bullet (2.5 index)
+195,Detector of Barbarous,Alchemist Works,142,duplicate,105,"Repeated source, alias, or crafting/package listing"
+196,Magisphere (Medium)  Seven-Colored Honey,Alchemist Works,142,excluded,,Seven-colored Honey (sw-items)
+197,Mana Cartridge (X/XX),Alchemist Works,142,excluded,,Mana Cartridge X/XX is present in 2.5 audit
+198,"Old Recording Device  200  Renguard (CR II, p. 289)  Indomitable Potion",Alchemist Works,142,duplicate,91,"Repeated source, alias, or crafting/package listing"
+199,Staff of Deception,Alchemist Works,142,duplicate,51,"Repeated source, alias, or crafting/package listing"
+200,Talking Doll,Alchemist Works,142,converted,Talking Doll,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+201,"Week  8,600  Magic Perfume",Alchemist Works,142,excluded,,Magic Perfume (sw-items)
+202,Decoy Meat,Alchemist Works,143,converted,Decoy Meat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+203,Gender Reversing Pills,Alchemist Works,143,converted,Gender Reversing Pills,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+204,Hearty Meat (x5),Alchemist Works,143,duplicate,126,"Repeated source, alias, or crafting/package listing"
+205,"Viper of Medusa  100  Medusa (CR I, p. 445)  Healing Bomb",Alchemist Works,143,converted,Healing Bomb,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+206,Wild Fodder,Alchemist Works,143,converted,Wild Fodder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+207,Absorbing Arrow,Alchemist Works,144,converted,Absorbing Arrow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+208,Bone Craftsman/Bonecarver  None  Sword A  Soulscarred Wine,Alchemist Works,144,duplicate,89,"Repeated source, alias, or crafting/package listing"
+209,Weapon  None  Ammunition  Blade Taping,Alchemist Works,144,converted,Blade Taping,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+210,Yggdrasil’s Blessing,Alchemist Works,144,converted,Yggdrasil’s Blessing,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+211,Robe of Camouflage,Alchemist Works,145,converted,Robe of Camouflage,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+212,Rope Dart,Alchemist Works,145,reference,Rope Dart,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+213,Seashell Swimsuit,Alchemist Works,145,converted,Seashell Swimsuit,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+214,Forged Barbarous Decree,Alchemist Works,146,converted,Forged Barbarous Decree,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+215,Instant Bowgun,Alchemist Works,146,converted,Instant Bowgun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+216,Siren Dress,Alchemist Works,146,converted,Siren Dress,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+217,Spring  30  ※  Dissonant Flute,Alchemist Works,146,duplicate,104,"Repeated source, alias, or crafting/package listing"
+218,Crenated Sword,Alchemist Works,147,reference,Crenated Sword,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+219,Custom Siren Dress,Alchemist Works,147,converted,Custom Siren Dress,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+220,Magic Remodel Beginner's Kit,Alchemist Works,147,converted,Magic Remodel Beginner's Kit,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+221,Verdot,Alchemist Works,151,converted,Verdot,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+222,Magic Spear Zebunda,Alchemist Works,154,reference,Magic Spear Zebunda,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+223,Void Blade,Ashraut's Infinite Ateliers,220,converted,Void Blade,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+224,Hypno Mace,Ashraut's Infinite Ateliers,221,converted,Hypno Mace,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+225,Red-hot Axe,Ashraut's Infinite Ateliers,221,converted,Red-hot Axe,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+226,Tyrant’s Gloves,Ashraut's Infinite Ateliers,221,reference,Tyrant’s Gloves,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+227,Bistema Gun,Ashraut's Infinite Ateliers,222,reference,Bistema Gun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+228,Nemesis Shield,Ashraut's Infinite Ateliers,222,converted,Nemesis Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+229,Searing Armor,Ashraut's Infinite Ateliers,222,converted,Searing Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+230,Barbarous Pheromone,Ashraut's Infinite Ateliers,223,converted,Barbarous Pheromone,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+231,Bomb Necklace,Ashraut's Infinite Ateliers,223,converted,Bomb Necklace,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+232,Proof of Penance,Ashraut's Infinite Ateliers,223,converted,Proof of Penance,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+233,Shining Axe/X,Ashraut's Infinite Ateliers,224,converted,Shining Axe/X,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+234,Shining Boat/X,Ashraut's Infinite Ateliers,224,converted,Shining Boat/X,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+235,Shining Compass/X,Ashraut's Infinite Ateliers,224,converted,Shining Compass/X,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+236,Blank Map,Ashraut's Infinite Ateliers,225,converted,Blank Map,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+237,Copying Paper,Ashraut's Infinite Ateliers,225,converted,Copying Paper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+238,Scent Ball,Ashraut's Infinite Ateliers,225,converted,Scent Ball,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+239,Drake’s Magic Sword,Barbarous Book,318,excluded,,Drake’s Magic Sword (2.5 audit)
+240,Jet Black Revitalizing Wine,Barbarous Book,320,excluded,,Jet Black Revitalizing Wine (2.5 audit)
+241,Soulscarred Dried Meat,Barbarous Book,320,excluded,,Soulscarred Dried Meat (2.5 audit)
+242,Tinted Potion,Barbarous Book,320,excluded,,Tinted Potion (2.5 audit)
+243,Barbarous Portable Set,Barbarous Book,321,excluded,,Barbarous Portable Set (2.5 audit)
+244,Humanoid Blood,Barbarous Book,321,excluded,,Humanoid Blood (2.5 audit)
+245,Residual Chalk,Barbarous Book,321,excluded,,Residual Chalk (2.5 audit)
+246,Soulscar Shackles,Barbarous Book,321,excluded,,Soulscar Shackles (2.5 audit)
+247,Blessed Bead of Ignis,Barbarous Book,322,excluded,,Blessed Bead of Ignis (2.5 audit)
+248,Camouflage of Soulscars,Barbarous Book,322,excluded,,Camouflage of Soulscars (2.5 audit)
+249,Ignis Charm,Barbarous Book,322,excluded,,Ignis Charm (2.5 audit)
+250,Hell's Earrings,Barbarous Book,323,excluded,,Hell's Earrings (2.5 audit)
+251,Numerous Earrings,Barbarous Book,323,excluded,,Numerous Earrings (2.5 audit)
+252,Soulscar Night Visor,Barbarous Book,323,excluded,,Soulscar Night Visor (2.5 audit)
+253,Untrue Collar,Barbarous Book,324,excluded,,Modern 2.5 expansion includes Untrue Collar Thin and Thick
+254,Imperial Strategist Insignia,Cardia Grace,33,converted,Imperial Strategist Insignia,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+255,Strategist Insignia of Valor,Cardia Grace,33,converted,Strategist Insignia of Valor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+256,Dark Line,Cardia Grace,88,reference,Dark Line,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+257,Illumination,Cardia Grace,88,reference,Illumination,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+258,Raging Hydra,Cardia Grace,88,converted,Raging Hydra,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+259,Shotel,Core Rulebook EX,346,duplicate,48,"Repeated source, alias, or crafting/package listing"
+260,Blasting Fate Hammer,Core Rulebook EX,352,converted,Blasting Fate Hammer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+261,Beast Chain,Core Rulebook EX,355,reference,Beast Chain,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+262,Burning Mirage,Core Rulebook EX,362,reference,Burning Mirage,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+263,Buster Rifle,Core Rulebook EX,362,reference,Buster Rifle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+264,Double Barrel,Core Rulebook EX,363,reference,Double Barrel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+265,Framer TK,Core Rulebook EX,363,reference,Framer TK,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+266,Rouge Bullet,Core Rulebook EX,366,converted,Rouge Bullet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+267,Mana Coat/Mana Coat+,Core Rulebook EX,367,excluded,,Mana Coat/  Mana Coat+ (2.5 audit)
+268,Combat Maid's Outfit,Core Rulebook EX,368,reference,Combat Maid's Outfit,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+269,Robe Of Wild Roses,Core Rulebook EX,368,duplicate,83,"Repeated source, alias, or crafting/package listing"
+270,Self-maneuvering Suit Armor,Core Rulebook EX,369,converted,Self-maneuvering Suit Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+271,Yscaean Magic Full Armor,Core Rulebook EX,370,converted,Yscaean Magic Full Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+272,Blade Slayer,Core Rulebook EX,372,converted,Blade Slayer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+273,Blade Crushing Shield,Core Rulebook EX,373,converted,Blade Crushing Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+274,Repair Tape I/II/III,Core Rulebook EX,376,excluded,,Repair Tape I/II/III (2.5 audit)
+275,Floating Sphere (Med/Large),Core Rulebook EX,377,duplicate,171,"Repeated source, alias, or crafting/package listing"
+276,Repair Patch,Core Rulebook EX,377,converted,Repair Patch,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+277,Leather-coated Spear,Core Rulebook EX,379,converted,Leather-coated Spear,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+278,Weapon,Core Rulebook EX,380,excluded,,"Weapon, 30G (sw-monster-loot)"
+279,All-time Armor,Core Rulebook EX,381,converted,All-time Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+280,Sea Serpent Armor,Core Rulebook EX,381,converted,Sea Serpent Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+281,Attached Toradar,Core Rulebook EX,386,converted,Attached Toradar,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+282,Feather Coat,Core Rulebook EX,386,converted,Feather Coat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+283,Auto-Stabilizer,Core Rulebook EX,387,converted,Auto-Stabilizer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+284,Mount Sphere,Core Rulebook EX,387,converted,Mount Sphere,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+285,Spiral Ram,Core Rulebook EX,387,converted,Spiral Ram,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+286,Regeneration,Core Rulebook EX,388,converted,Regeneration,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+287,Construction Steel Materials,Core Rulebook EX,389,converted,Construction Steel Materials,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+288,Large Holo-Camera,Core Rulebook EX,396,converted,Large Holo-Camera,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+289,Hungry Shirt,Core Rulebook EX,398,converted,Hungry Shirt,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+290,Versatiles,Core Rulebook EX,399,converted,Versatiles,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+291,Flying Broom,Core Rulebook EX,401,converted,Flying Broom,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+292,Cold Cheeks,Core Rulebook EX,402,converted,Cold Cheeks,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+293,Blade Taping,Core Rulebook EX,403,duplicate,209,"Same normalized name, repeated listing"
+294,Loud Lips,Core Rulebook EX,404,converted,Loud Lips,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+295,Paired Blue-Red Eyes,Core Rulebook EX,404,converted,Paired Blue-Red Eyes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+296,Moonlight Charm/Sunlight Charm,Core Rulebook EX,405,excluded,,Moonlight Charm/Sunlight Charm (2.5 audit)
+297,Clear Gel,Core Rulebook EX,406,duplicate,128,"Repeated source, alias, or crafting/package listing"
+298,Healing Bomb,Core Rulebook EX,406,duplicate,205,"Repeated source, alias, or crafting/package listing"
+299,Abrasive Rasp,Core Rulebook EX,407,duplicate,176,"Repeated source, alias, or crafting/package listing"
+300,Hairpin/Snowflake Hairpin,Core Rulebook EX,410,excluded,,Hairpin/Snowflake Hairpin (2.5 audit)
+301,Torch Helmet,Core Rulebook EX,410,converted,Torch Helmet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+302,Watchful Eye,Core Rulebook EX,410,converted,Watchful Eye,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+303,Illusory Wig,Core Rulebook EX,412,converted,Illusory Wig,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+304,Headband of Resentment,Core Rulebook EX,413,converted,Headband of Resentment,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+305,Angel Ring,Core Rulebook EX,414,converted,Angel Ring,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+306,Swirl Piercing LP,Core Rulebook EX,415,converted,Swirl Piercing LP,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+307,Black Eye Patch,Core Rulebook EX,416,converted,Black Eye Patch,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+308,Powered Night Goggles,Core Rulebook EX,416,converted,Powered Night Goggles,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+309,Short Gentleman's Beard,Core Rulebook EX,416,converted,Short Gentleman's Beard,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+310,Heavy Scale Mask,Core Rulebook EX,417,converted,Heavy Scale Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+311,Hound's Nose,Core Rulebook EX,417,duplicate,138,"Repeated source, alias, or crafting/package listing"
+312,Alarm Earrings,Core Rulebook EX,419,converted,Alarm Earrings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+313,Rabbit Earrings,Core Rulebook EX,420,duplicate,143,"Repeated source, alias, or crafting/package listing"
+314,Potion Injector,Core Rulebook EX,421,converted,Potion Injector,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+315,Blood Crystal Choker,Core Rulebook EX,423,converted,Blood Crystal Choker,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+316,Flapper's Song,Core Rulebook EX,424,converted,Flapper's Song,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+317,Lamia Necklace,Core Rulebook EX,424,converted,Lamia Necklace,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+318,Spiral Amulet,Core Rulebook EX,424,converted,Spiral Amulet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+319,Small Bear Claws,Core Rulebook EX,425,converted,Small Bear Claws,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+320,Holder,Core Rulebook EX,427,converted,Holder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+321,Flying Cloak,Core Rulebook EX,428,converted,Flying Cloak,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+322,Bandit King's Ring,Core Rulebook EX,430,converted,Bandit King's Ring,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+323,Moonlight Ring/Sunshine Ring,Core Rulebook EX,430,excluded,,Direct predecessor of modern Moonlight/Sunlight Charm resistance-breaking tiers; avoid duplicate
+324,Magnetic Glove,Core Rulebook EX,431,converted,Magnetic Glove,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+325,Thrower Belt,Core Rulebook EX,433,converted,Thrower Belt,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+326,Bloodstone Bellyband,Core Rulebook EX,435,converted,Bloodstone Bellyband,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+327,Snake Belt,Core Rulebook EX,436,converted,Snake Belt,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+328,Barrel Supporter,Core Rulebook EX,437,converted,Barrel Supporter,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+329,Queen's Corset,Core Rulebook EX,437,duplicate,160,"Repeated source, alias, or crafting/package listing"
+330,Champion Loincloth,Core Rulebook EX,438,converted,Champion Loincloth,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+331,Centipede Tabi,Core Rulebook EX,440,converted,Centipede Tabi,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+332,Dozen Boots,Core Rulebook EX,440,converted,Dozen Boots,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+333,Guide Boots,Core Rulebook EX,440,converted,Guide Boots,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+334,Angel Shoes,Core Rulebook EX,441,duplicate,167,"Repeated source, alias, or crafting/package listing"
+335,Moonlight Ring,Core Rulebook I Original,248,excluded,,Direct predecessor of modern Moonlight Charm
+336,Sunshine Ring,Core Rulebook I Original,251,excluded,,Direct predecessor of modern Sunlight Charm
+337,Ignition Pipe,Core Rulebook I Original,322,converted,Ignition Pipe,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+338,Swirl Piercing,Core Rulebook II Original,141,converted,Swirl Piercing,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+339,Breeze Cloak,Core Rulebook II Original,146,converted,Breeze Cloak,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+340,Mirror of Truth,Core Rulebook III Original,160,duplicate,119,"Repeated source, alias, or crafting/package listing"
+341,Fi Star Ossum,Core Rulebook III Original,164,converted,Fi Star Ossum,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+342,Labyrinth Compass: City/Workshop/Hermitage,Endless Maze,101,converted,Labyrinth Compass: City; Labyrinth Compass: Workshop; Labyrinth Compass: Hermitage,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+343,Witch's Flower,Endless Maze,101,converted,Witch's Flower,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+344,Key of the Labyrinth,Endless Maze,102,converted,Key of the Labyrinth,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+345,Labyrinth Hint,Endless Maze,102,converted,Labyrinth Hint,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+346,Labyrinth Tip,Endless Maze,102,converted,Labyrinth Tip,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+347,Magic Egg Fragment/Rainbow Magic Egg Fragment,Endless Maze,102,converted,Magic Egg Fragment; Rainbow Magic Egg Fragment,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+348,Scroll of Light Spear/Scroll of Thunder Bolt/Scroll Breaking the Sky,Endless Maze,102,converted,Scroll of Light Spear; Scroll of Thunder Bolt; Scroll of Breaking the Sky,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+349,Scroll of Soul Bounding,Endless Maze,102,converted,Scroll of Soul Bounding,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+350,Brooch with Red Shield and Black Sword,Endless Maze,103,converted,Brooch with Red Shield and Black Sword,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+351,Cursed Coin: Weak/Strong,Endless Maze,103,converted,Cursed Coin (Weak); Cursed Coin (Strong),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+352,Excellent Jack In The Box,Endless Maze,103,converted,Excellent Jack In The Box,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+353,Magic Sword Maze Maker,Endless Maze,103,reference,Magic Sword Maze Maker,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+354,Maze Maker’s Magic Ring,Endless Maze,103,converted,Maze Maker’s Magic Ring,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+355,Miner Helmet,Endless Maze,103,converted,Miner Helmet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+356,"Additionally, the bearer of this item is respected by priests and  Wise Bow Felbourg",Eternal Empire,142,reference,Wise Bow Felbourg,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+357,Holy Sword Centurion,Eternal Empire,142,reference,Holy Sword Centurion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+358,Mooncloth Rainlace,Eternal Empire,142,converted,Mooncloth Rainlace,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+359,Dugana's Apocrypha,Eternal Empire,143,converted,Dugana's Apocrypha,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+360,Shield of the Sun Vermillion,Eternal Empire,143,reference,Shield of the Sun Vermillion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+361,Lapras Berry,Eternal Empire,144,converted,Lapras Berry,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+362,Monster-Repelling Sachet,Eternal Empire,144,converted,Monster-Repelling Sachet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+363,Svaha's Oracle,Eternal Empire,144,converted,Svaha's Oracle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+364,Water of Wisdom,Eternal Empire,144,converted,Water of Wisdom,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+365,Mask of the Knight God,Eternal Empire,145,converted,Mask of the Knight God,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+366,Ribbon of Life,Eternal Empire,145,converted,Ribbon of Life,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+367,Light Crystal Tower…..[15: Great White Tower].,Fairy Garden,110,reference,Retaliator,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+368,Fairy Glasses,Fairy Garden,112,excluded,,Fairy Glasses (2.5 audit)
+369,Fairy Invisibility Potion,Fairy Garden,112,converted,Fairy Invisibility Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+370,Wheel of Life,Fairy Garden,113,converted,Wheel of Life,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+371,Ravager,Fairy Garden,130,reference,Ravager,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+372,Sword of the Beast King,Fortuna Code,74,reference,Sword of the Beast King,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+373,Four-Colored Books,Fortuna Code,87,converted,Four-Colored Books,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+374,The Book of White,Fortuna Code,93,converted,The Book of White,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+375,The Book of Blue,Fortuna Code,101,converted,The Book of Blue,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+376,The Book of Red,Fortuna Code,101,converted,The Book of Red,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+377,The Book of Black,Fortuna Code,104,converted,The Book of Black,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+378,Ignidite Processed Weapon,Ignis Blaze,48,excluded,,Existing Ignidite Processing enhancement
+379,Ignis Wedge,Ignis Blaze,49,converted,Ignis Wedge,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+380,Brave & Gentle,Lost in the Valley of Delire (from Role & Roll vol. 90),10,converted,Brave & Gentle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+381,Crimson Rose,Lumiere Legacy,77,reference,Crimson Rose,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+382,Dragon's Jaw,Lumiere Legacy,77,reference,Dragon's Jaw,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+383,White Lily,Lumiere Legacy,77,reference,White Lily,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+384,Wiebenes Super Cannon,Lumiere Legacy,79,reference,Wiebenes Super Cannon,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+385,Explosive Arrow/Quarrel,Lumiere Legacy,80,converted,Explosive Arrow/Quarrel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+386,Great Yscaean Magical Armor,Lumiere Legacy,82,converted,Great Yscaean Magical Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+387,Delicious Golden Water - Taste of the Goddess,Lumiere Legacy,83,converted,Delicious Golden Water - Taste of the Goddess,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+388,Witch Potion,Lumiere Legacy,83,converted,Witch Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+389,Mako Charge Crystal,Lumiere Legacy,84,excluded,,Existing 2.5 1–5 Mako Charge Crystal; 6–10 advanced legacy tier separately screened
+390,Small Fruits of the Yggdrasil,Lumiere Legacy,84,converted,Small Fruits of the Yggdrasil,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+391,Horn of Lills,Lumiere Legacy,85,converted,Horn of Lills,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+392,Wind Mace,Lumiere Legacy,85,converted,Wind Mace,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+393,Extra Manatite Armor +1,Lumiere Legacy,86,excluded,,Existing Extra Manatite Armor enhancement
+394,Victory Flag of Yuliskaroa,Lumiere Legacy,86,converted,Victory Flag of Yuliskaroa,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+395,Pharneas Light Armor,Lumiere Legacy,89,reference,Pharneas Light Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+396,Ring of Toughness,Lumiere Legacy,89,converted,Ring of Toughness,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+397,Steed Guard,Lumiere Legacy,89,reference,Steed Guard,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+398,Streamline Coat,Lumiere Legacy,89,reference,Streamline Coat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+399,Clear Mane Ornament,Lumiere Legacy,90,converted,Clear Mane Ornament,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+400,Pharneas Heavy Armor,Lumiere Legacy,90,reference,Pharneas Heavy Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+401,Soul Reins,Lumiere Legacy,90,converted,Soul Reins,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+402,Blink Shell,Lumiere Legacy,91,converted,Blink Shell,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+403,Smoke Discharger,Lumiere Legacy,91,converted,Smoke Discharger,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+404,Anti-Magic Shield,Lumiere Legacy,92,converted,Anti-Magic Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+405,Aport Sign,Lumiere Legacy,92,converted,Aport Sign,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+406,Blaster,Lumiere Legacy,92,converted,Blaster,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+407,Magitech Helpers,Lumiere Legacy,96,converted,Magitech Helpers,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+408,Servant Anchor II/III,Lumiere Legacy,96,converted,Servant Anchor II/III,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+409,Bottleship of the Sun,Lumiere Legacy,97,converted,Bottleship of the Sun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+410,Magitech Wreckers,Lumiere Legacy,97,converted,Magitech Wreckers,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+411,Swing Launcher,Lumiere Legacy,97,converted,Swing Launcher,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+412,Candle of Resentment/Candle of Sorrow,Lumiere Legacy,98,converted,Candle of Resentment/Candle of Sorrow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+413,Anti-aircraft Chain/Black Anti-aircraft Chain,Lumiere Legacy,99,converted,Anti-aircraft Chain/Black Anti-aircraft Chain,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+414,Skunk Bomb,Lumiere Legacy,99,converted,Skunk Bomb,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+415,Sun Hat,Lumiere Legacy,101,converted,Sun Hat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+416,Sympathy Piercing,Lumiere Legacy,102,converted,Sympathy Piercing,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+417,Double Mask,Lumiere Legacy,103,converted,Double Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+418,Hunter's Analyzing Mirror,Lumiere Legacy,103,converted,Hunter's Analyzing Mirror,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+419,Red Glasses,Lumiere Legacy,103,converted,Red Glasses,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+420,Silent Mask,Lumiere Legacy,104,converted,Silent Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+421,Heart Bond Earrings,Lumiere Legacy,105,converted,Heart Bond Earrings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+422,Soul Bond Earrings,Lumiere Legacy,105,converted,Soul Bond Earrings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+423,Backwater Necklace,Lumiere Legacy,107,converted,Backwater Necklace,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+424,Shield Arm,Lumiere Legacy,107,converted,Shield Arm,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+425,Tusk of the Bear King,Lumiere Legacy,107,converted,Tusk of the Bear King,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+426,Arachne Walker,Lumiere Legacy,108,converted,Arachne Walker,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+427,Quick Dresser,Lumiere Legacy,108,converted,Quick Dresser,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+428,Thunderbird's Plumage,Lumiere Legacy,108,converted,Thunderbird's Plumage,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+429,Bracelet of Seven Changes,Lumiere Legacy,109,converted,Bracelet of Seven Changes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+430,Catcher,Lumiere Legacy,109,converted,Catcher,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+431,Grendal Fire Fist,Lumiere Legacy,110,converted,Grendal Fire Fist,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+432,Magician's Gloves,Lumiere Legacy,110,converted,Magician's Gloves,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+433,Spike Heels,Lumiere Legacy,112,converted,Spike Heels,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+434,Flash Fang Arrow/Quarrel x 12,Lumiere Legacy,115,excluded,,Flash Fang Arrow/Quarrel (2.5 index)
+435,Rouge Bullet x 12,Lumiere Legacy,115,duplicate,266,"Repeated source, alias, or crafting/package listing"
+436,"Sharp Pincers 100 Giant Crab (CR II, p. 331 or BT, p. 73)  Magic Pipe",Lumiere Legacy,115,excluded,,Magic Pipe (sw-items)
+437,Enchanter /Enchanter  Alchemist Armor Enhancement  Auto Looter,Lumiere Legacy,116,excluded,,Auto Looter (sw-items)
+438,Extra Manatite Armor +1 (SS),Lumiere Legacy,116,excluded,,"Existing Extra Manatite Armor enhancement, SS tier"
+439,Ignidite Processed Weapon (SS),Lumiere Legacy,116,excluded,,"Existing Ignidite Processing enhancement, SS tier"
+440,Max. Proc.  Blaster,Lumiere Legacy,116,duplicate,406,"Repeated source, alias, or crafting/package listing"
+441,Proc. Fee  Smoke Discharger,Lumiere Legacy,116,duplicate,403,"Repeated source, alias, or crafting/package listing"
+442,Weapon  Blink Shell,Lumiere Legacy,116,duplicate,402,"Repeated source, alias, or crafting/package listing"
+443,Cold Cheeks x 4,Lumiere Legacy,117,duplicate,292,"Repeated source, alias, or crafting/package listing"
+444,"Renzaban (see BT, p. 114), Goguryvlen",Lumiere Legacy,117,excluded,,"False extract: monster source references from adjacent crafting ingredient column, not an equipment name"
+445,"Killer Creeper (CR I, p. 460 or BT, p. 85),  Potion Injector",Lumiere Legacy,118,duplicate,314,"Repeated source, alias, or crafting/package listing"
+446,Accessory:  Spike Heels,Lumiere Legacy,119,duplicate,433,"Repeated source, alias, or crafting/package listing"
+447,Enchanter/Enchanter  Accessory:  Lucky Feathers,Lumiere Legacy,119,excluded,,Existing Lucky Feathers
+448,Flaming Sword of Sealed God,Natural History of Dagnia,40,converted,Flaming Sword of Sealed God,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+449,Heavy Ambush Sickle,Natural History of Dagnia,40,converted,Heavy Ambush Sickle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+450,Large Sword of Sealed God,Natural History of Dagnia,40,converted,Large Sword of Sealed God,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+451,Light Ambush Sickle,Natural History of Dagnia,40,converted,Light Ambush Sickle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+452,Sledge Fortress,Natural History of Dagnia,40,converted,Sledge Fortress,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+453,Sledgehammer,Natural History of Dagnia,40,converted,Sledgehammer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+454,Debilitating Blowgun Dart (12),Natural History of Dagnia,41,converted,Debilitating Blowgun Dart (12),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+455,Poison Dart (12),Natural History of Dagnia,41,converted,Poison Dart (12),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+456,Saddon Blowgun,Natural History of Dagnia,41,reference,Saddon Blowgun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+457,Sharp Blowgun Dart (12),Natural History of Dagnia,41,converted,Sharp Blowgun Dart (12),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+458,Silver Bear Claw,Natural History of Dagnia,41,converted,Silver Bear Claw,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+459,Sleep Blowgun Dart (12),Natural History of Dagnia,41,converted,Sleep Blowgun Dart (12),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+460,Sun Stone (I/II/III/IV),Natural History of Dagnia,41,converted,Sun Stone I; Sun Stone II; Sun Stone III; Sun Stone IV,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+461,Heaven's Eagle Armor of Sealed God,Natural History of Dagnia,42,converted,Heaven's Eagle Armor of Sealed God,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+462,Logan's Heater,Natural History of Dagnia,42,converted,Logan's Heater,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+463,Logan's Legend,Natural History of Dagnia,42,converted,Logan's Legend,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+464,Reinforced Logan's Heater,Natural History of Dagnia,42,reference,Reinforced Logan's Heater,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+465,Silver Kimono of Sealed God,Natural History of Dagnia,42,converted,Silver Kimono of Sealed God,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+466,Stronghold,Natural History of Dagnia,42,reference,Stronghold,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+467,Bitter Coconut Juice,Natural History of Dagnia,43,converted,Bitter Coconut Juice,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+468,Eye Light Remover,Natural History of Dagnia,43,converted,Eye Light Remover,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+469,High Antidote Potion,Natural History of Dagnia,43,converted,High Antidote Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+470,Holy Water of St. Ixion,Natural History of Dagnia,43,converted,Holy Water of St. Ixion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+471,Magic Resistance Medicine,Natural History of Dagnia,43,converted,Magic Resistance Medicine,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+472,"Sake ""Triumph from the Sea""",Natural History of Dagnia,43,converted,"Sake ""Triumph from the Sea""",Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+473,Ashes of the Defensive Warrior of Death,Natural History of Dagnia,44,converted,Ashes of the Defensive Warrior of Death,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+474,Bomber Cartridge,Natural History of Dagnia,44,converted,Bomber Cartridge,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+475,Bride's Head-dress Circlet,Natural History of Dagnia,44,converted,Bride's Head-dress Circlet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+476,Dalbon’s Headguard,Natural History of Dagnia,44,converted,Dalbon’s Headguard,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+477,Immortal Potpourri – Red/Yellow,Natural History of Dagnia,44,reference,Immortal Potpourri – Red/Yellow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+478,Latest Map of Dagnia,Natural History of Dagnia,44,converted,Latest Map of Dagnia,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+479,Magic Stone Teeth,Natural History of Dagnia,44,converted,Magic Stone Teeth,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+480,Pope's Great Suppressions,Natural History of Dagnia,44,converted,Pope's Great Suppressions,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+481,Whistle of the Living,Natural History of Dagnia,44,converted,Whistle of the Living,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+482,Fog Scarf,Natural History of Dagnia,45,converted,Fog Scarf,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+483,Purification Mark,Natural History of Dagnia,45,converted,Purification Mark,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+484,Sephilia Surcoat,Natural History of Dagnia,45,converted,Sephilia Surcoat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+485,Sunflower Brooch,Natural History of Dagnia,45,converted,Sunflower Brooch,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+486,Symbol of Light,Natural History of Dagnia,45,excluded,,Symbol of Light (2.5 audit)
+487,Arms Craftsman /  Ranger  Ammunition  Magic Stone Teeth,Natural History of Dagnia,47,duplicate,479,"Repeated source, alias, or crafting/package listing"
+488,Wind Shroud,Natural History of Dilfrum,42,converted,Wind Shroud,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+489,Smooth Throw,Natural History of Dilfrum,47,reference,Smooth Throw,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+490,Chains of Liberty,Natural History of Dilfrum,48,converted,Chains of Liberty,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+491,Hungamunga,Natural History of Dilfrum,48,converted,Hungamunga,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+492,Leg Chains,Natural History of Dilfrum,48,converted,Leg Chains,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+493,Survivor’s Throw,Natural History of Dilfrum,48,reference,Survivor’s Throw,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+494,Zaindride Flap,Natural History of Dilfrum,48,converted,Zaindride Flap,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+495,Zaindride Sharp Flap,Natural History of Dilfrum,48,converted,Zaindride Sharp Flap,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+496,Abyssal Armor,Natural History of Dilfrum,49,converted,Abyssal Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+497,Abyssal General Armor,Natural History of Dilfrum,49,converted,Abyssal General Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+498,Anti-Vampire Potion,Natural History of Dilfrum,49,converted,Anti-Vampire Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+499,Golden Cider,Natural History of Dilfrum,49,converted,Golden Cider,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+500,Red Drop,Natural History of Dilfrum,49,converted,Red Drop,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+501,Snow Palm Lotion,Natural History of Dilfrum,49,converted,Snow Palm Lotion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+502,Winter Wolf's Eye Oil,Natural History of Dilfrum,49,converted,Winter Wolf's Eye Oil,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+503,Counterfeit Dilfrum Imperial Decree,Natural History of Dilfrum,50,converted,Counterfeit Dilfrum Imperial Decree,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+504,Dilfrum Imperial Decree,Natural History of Dilfrum,50,converted,Dilfrum Imperial Decree,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+505,Impure Vigor Root,Natural History of Dilfrum,50,converted,Impure Vigor Root,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+506,Multipurpose Pill,Natural History of Dilfrum,50,converted,Multipurpose Pill,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+507,Super Strong Insect Killer,Natural History of Dilfrum,50,converted,Super Strong Insect Killer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+508,Temporary Purify Mask,Natural History of Dilfrum,50,converted,Temporary Purify Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+509,Cursed Bones (-/+2/+4),Natural History of Dilfrum,51,converted,Cursed Bones (base); Cursed Bones (+2); Cursed Bones (+4),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+510,Elaborate Humanoid Hat,Natural History of Dilfrum,51,converted,Elaborate Humanoid Hat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+511,Elite Barbarous Hood,Natural History of Dilfrum,51,converted,Elite Barbarous Hood,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+512,Humanoid Hat,Natural History of Dilfrum,51,converted,Humanoid Hat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+513,Ianna's Golden Bracelet,Natural History of Dilfrum,51,converted,Ianna's Golden Bracelet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+514,Multi-colored Reindeer Coat,Natural History of Dilfrum,51,converted,Multi-colored Reindeer Coat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+515,Strongman Mask,Natural History of Dilfrum,51,converted,Strongman Mask,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+516,Golden Cider x 3,Natural History of Dilfrum,56,duplicate,499,"Repeated source, alias, or crafting/package listing"
+517,High-fat Palm Fruit  260  Snow Palm (see p. 165)  Cursed Bones (-/+2/+4),Natural History of Dilfrum,56,duplicate,509,"Repeated source, alias, or crafting/package listing"
+518,Snow Palm Lotion x 10,Natural History of Dilfrum,56,duplicate,501,"Repeated source, alias, or crafting/package listing"
+519,"Undead General Armor  13,400 Abyssal General (see p. 166)  Temporary Purify Mask",Natural History of Dilfrum,56,duplicate,508,"Repeated source, alias, or crafting/package listing"
+520,Winter Wolf's Eye Oil x 12,Natural History of Dilfrum,56,duplicate,502,"Repeated source, alias, or crafting/package listing"
+521,Warhammer Zam-Didar,Natural History of Dilfrum,176,reference,Warhammer Zam-Didar,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+522,Girvan's Gladius,Natural History of Feidan,47,converted,Girvan's Gladius,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+523,Ray Blade,Natural History of Feidan,47,converted,Ray Blade,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+524,Ray Cutter,Natural History of Feidan,47,converted,Ray Cutter,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+525,Rylock Edge,Natural History of Feidan,47,converted,Rylock Edge,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+526,Rylock Sword,Natural History of Feidan,47,converted,Rylock Sword,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+527,Fire Gloves,Natural History of Feidan,48,converted,Fire Gloves,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+528,Harpoon,Natural History of Feidan,48,converted,Harpoon,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+529,Spiral White Rod,Natural History of Feidan,48,converted,Spiral White Rod,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+530,Blade of Ice and Snow,Natural History of Feidan,49,reference,Blade of Ice and Snow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+531,Blazing Gun,Natural History of Feidan,49,reference,Blazing Gun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+532,Cape of El Elena,Natural History of Feidan,49,excluded,,Cape of El Elena (2.5 audit)
+533,Diving Suit,Natural History of Feidan,49,reference,Diving Suit,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+534,Swift Bow,Natural History of Feidan,49,converted,Swift Bow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+535,Cagnard Textile,Natural History of Feidan,50,converted,Cagnard Textile,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+536,Cheating Card Set,Natural History of Feidan,50,converted,Cheating Card Set,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+537,Cremar Coin,Natural History of Feidan,50,converted,Cremar Coin,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+538,Drunken Goat Cheese,Natural History of Feidan,50,converted,Drunken Goat Cheese,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+539,Lirian Stout,Natural History of Feidan,50,converted,Lirian Stout,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+540,Black Wine,Natural History of Feidan,51,converted,Black Wine,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+541,Cain Gara Gambling Potion,Natural History of Feidan,51,converted,Cain Gara Gambling Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+542,Fanea Lifegrass,Natural History of Feidan,51,converted,Fanea Lifegrass,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+543,Steamed Mako Bread,Natural History of Feidan,51,converted,Steamed Mako Bread,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+544,Fanea Magic Herb,Natural History of Feidan,52,converted,Fanea Magic Herb,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+545,Fanea Potion,Natural History of Feidan,52,converted,Fanea Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+546,Full Moon Potion,Natural History of Feidan,52,converted,Full Moon Potion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+547,Melting Seasoning,Natural History of Feidan,52,converted,Melting Seasoning,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+548,Painbringer,Natural History of Feidan,52,converted,Painbringer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+549,Very Sweet Seasoning,Natural History of Feidan,52,converted,Very Sweet Seasoning,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+550,Houseboat,Natural History of Feidan,53,converted,Houseboat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+551,Monthly Traps,Natural History of Feidan,53,converted,Monthly Traps,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+552,Red Sand Rose,Natural History of Feidan,53,converted,Red Sand Rose,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+553,Refreshing Seasoning,Natural History of Feidan,53,converted,Refreshing Seasoning,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+554,Binding Black Chain,Natural History of Feidan,54,converted,Binding Black Chain,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+555,Chameleon Cape,Natural History of Feidan,54,converted,Chameleon Cape,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+556,Cool Drop,Natural History of Feidan,54,converted,Cool Drop,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+557,Water Stone,Natural History of Feidan,54,converted,Water Stone,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+558,Cool Drop (x5),Natural History of Feidan,57,duplicate,556,"Repeated source, alias, or crafting/package listing"
+559,Angel Bane,Natural History of Yscaea,41,reference,Angel Bane,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+560,Spinning Blade,Natural History of Yscaea,41,reference,Spinning Blade,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+561,Double String,Natural History of Yscaea,42,reference,Double String,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+562,Mana Repulsor,Natural History of Yscaea,42,converted,Mana Repulsor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+563,Shadow Arrow,Natural History of Yscaea,42,converted,Shadow Arrow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+564,Silent Grim Reaper,Natural History of Yscaea,42,converted,Silent Grim Reaper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+565,Silent Reaper,Natural History of Yscaea,42,converted,Silent Reaper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+566,Vitality Leather Armor,Natural History of Yscaea,42,reference,Vitality Leather Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+567,Delta Defender,Natural History of Yscaea,43,reference,Delta Defender,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+568,Delta Guardian,Natural History of Yscaea,43,reference,Delta Guardian,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+569,Enhanced Damper,Natural History of Yscaea,43,converted,Enhanced Damper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+570,Formal Suit Armor/Formal Dress Armor,Natural History of Yscaea,43,reference,Formal Suit Armor/Formal Dress Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+571,Akashic Damper,Natural History of Yscaea,44,converted,Akashic Damper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+572,Catalyzed Damper,Natural History of Yscaea,44,converted,Catalyzed Damper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+573,Flattering Clothes,Natural History of Yscaea,44,converted,Flattering Clothes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+574,Karzoral Mini Tea Cake,Natural History of Yscaea,44,converted,Karzoral Mini Tea Cake,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+575,Luminous Damper,Natural History of Yscaea,44,converted,Luminous Damper,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+576,Magic Fragrant Kumis,Natural History of Yscaea,44,converted,Magic Fragrant Kumis,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+577,Tears of Asteria,Natural History of Yscaea,44,converted,Tears of Asteria,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+578,Anti-magic Armor,Natural History of Yscaea,45,converted,Anti-magic Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+579,Arcane Vessel Activation +1,Natural History of Yscaea,45,converted,Arcane Vessel Activation +1,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+580,Divine Tree Grimoire,Natural History of Yscaea,45,converted,Divine Tree Grimoire,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+581,Etiquette for Dummies,Natural History of Yscaea,45,converted,Etiquette for Dummies,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+582,Grimoire of Speculation,Natural History of Yscaea,45,converted,Grimoire of Speculation,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+583,Magic Fearing Grimoire,Natural History of Yscaea,45,converted,Magic Fearing Grimoire,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+584,Flying Fairy of Light,Natural History of Yscaea,46,converted,Flying Fairy of Light,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+585,Ghast's Magic Stone,Natural History of Yscaea,46,converted,Ghast's Magic Stone,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+586,Horn of Advance,Natural History of Yscaea,46,converted,Horn of Advance,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+587,Magic-Devouring Beetle,Natural History of Yscaea,46,converted,Magic-Devouring Beetle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+588,Scape Legion,Natural History of Yscaea,46,converted,Scape Legion,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+589,Aggressor's Choker,Natural History of Yscaea,47,converted,Aggressor's Choker,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+590,Dolphin Choker,Natural History of Yscaea,47,converted,Dolphin Choker,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+591,Grimoire Holder,Natural History of Yscaea,47,converted,Grimoire Holder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+592,Royal Mantle,Natural History of Yscaea,47,converted,Royal Mantle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+593,Sparkling Earrings,Natural History of Yscaea,47,converted,Sparkling Earrings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+594,Tertius Manus,Natural History of Yscaea,47,converted,Tertius Manus,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+595,Command Bracelet,Natural History of Yscaea,48,converted,Command Bracelet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+596,Magical Garment,Natural History of Yscaea,48,converted,Magical Garment,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+597,Servant's Water Boots,Natural History of Yscaea,48,converted,Servant's Water Boots,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+598,Telekinetic Arrow (x12),Natural History of Yscaea,52,excluded,,Telekinetic Arrow (2.5 index)
+599,Shadow Arrow (x6),Natural History of Yscaea,53,duplicate,563,"Repeated source, alias, or crafting/package listing"
+600,Stibble Spear,Natural History of Yulleria,35,reference,Stibble Spear,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+601,Bagh Nakh,Natural History of Yulleria,36,converted,Bagh Nakh,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+602,Cat Kick,Natural History of Yulleria,36,converted,Cat Kick,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+603,Cat Punch,Natural History of Yulleria,36,converted,Cat Punch,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+604,Hard Steps,Natural History of Yulleria,36,excluded,,Hard Steps (2.5 audit)
+605,Iron Toes,Natural History of Yulleria,36,converted,Iron Toes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+606,Push Dagger,Natural History of Yulleria,36,converted,Push Dagger,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+607,Shell Knuckles,Natural History of Yulleria,36,converted,Shell Knuckles,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+608,Crimson Shell Armor,Natural History of Yulleria,37,converted,Crimson Shell Armor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+609,Dark Robe,Natural History of Yulleria,37,converted,Dark Robe,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+610,Dazzling Suit,Natural History of Yulleria,37,reference,Dazzling Suit,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+611,Giraffeneck Crossbow,Natural History of Yulleria,37,reference,Giraffeneck Crossbow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+612,Horseneck Crossbow,Natural History of Yulleria,37,converted,Horseneck Crossbow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+613,Needle Guard,Natural History of Yulleria,37,converted,Needle Guard,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+614,Ponyneck Crossbow,Natural History of Yulleria,37,reference,Ponyneck Crossbow,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+615,Ernst Transformation Set,Natural History of Yulleria,38,converted,Ernst Transformation Set,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+616,Lantern Shield,Natural History of Yulleria,38,converted,Lantern Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+617,Orbryuk Cigar,Natural History of Yulleria,38,converted,Orbryuk Cigar,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+618,Ryucken Military Winter Ration,Natural History of Yulleria,38,converted,Ryucken Military Winter Ration,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+619,Weyler Onsen Bun,Natural History of Yulleria,38,converted,Weyler Onsen Bun,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+620,Whisper Oats,Natural History of Yulleria,38,converted,Whisper Oats,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+621,"Famous Wine ""Mermaid's Tears""",Natural History of Yulleria,39,converted,"Famous Wine ""Mermaid's Tears""",Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+622,Horseshoes of Rich,Natural History of Yulleria,39,converted,Horseshoes of Rich,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+623,Sheep Caller,Natural History of Yulleria,39,converted,Sheep Caller,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+624,Traveling Doll Guard,Natural History of Yulleria,39,converted,Traveling Doll Guard,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+625,Bell Ringing Trap,Natural History of Yulleria,40,converted,Bell Ringing Trap,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+626,Canfora Alcohol,Natural History of Yulleria,40,converted,Canfora Alcohol,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+627,Canfora's Loupe,Natural History of Yulleria,40,converted,Canfora's Loupe,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+628,Crest of the Evil Dragon God,Natural History of Yulleria,40,converted,Crest of the Evil Dragon God,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+629,Irritating Globule,Natural History of Yulleria,40,converted,Irritating Globule,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+630,Jar of Yuliskaroa,Natural History of Yulleria,40,converted,Jar of Yuliskaroa,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+631,Talisman of Yuliskaroa,Natural History of Yulleria,40,converted,Talisman of Yuliskaroa,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+632,Wald Gauntlet,Natural History of Yulleria,40,excluded,,Wald Gauntlet (2.5 audit)
+633,Ryucken Army Winter Cloth Attachment,Natural History of Yulleria,41,converted,Ryucken Army Winter Cloth Attachment,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+634,Ryucken Knights Winter Cloth Attachment,Natural History of Yulleria,41,converted,Ryucken Knights Winter Cloth Attachment,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+635,Armor Craftsman/Armorer  Nonmetallic  Sheep Caller,Natural History of Yulleria,43,duplicate,623,"Repeated source, alias, or crafting/package listing"
+636,Max. Proc.,Natural History of Yulleria,43,excluded,,"False extract: crafting table heading, not item"
+637,Orbryuk Cigar x 20,Natural History of Yulleria,43,duplicate,617,"Repeated source, alias, or crafting/package listing"
+638,Allesta Cutlass,Natural History of Zalts,43,converted,Allesta Cutlass,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+639,Crescent Epic,Natural History of Zalts,43,excluded,,Crescent Epic (2.5 audit)
+640,Fixed Lance,Natural History of Zalts,43,converted,Fixed Lance,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+641,Flaming Torch,Natural History of Zalts,43,converted,Flaming Torch,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+642,Manadolin,Natural History of Zalts,43,converted,Manadolin,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+643,Manadora,Natural History of Zalts,43,converted,Manadora,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+644,Battle Astral Rod,Natural History of Zalts,44,converted,Battle Astral Rod,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+645,Daemon Strike,Natural History of Zalts,44,reference,Daemon Strike,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+646,Deadly Gentleman's Cane,Natural History of Zalts,44,reference,Deadly Gentleman's Cane,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+647,Empty Baton,Natural History of Zalts,44,reference,Empty Baton,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+648,Gentleman's Cane,Natural History of Zalts,44,converted,Gentleman's Cane,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+649,Battle Star Globe,Natural History of Zalts,45,converted,Battle Star Globe,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+650,Battle Tarot,Natural History of Zalts,45,reference,Battle Tarot,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+651,Injector,Natural History of Zalts,45,reference,Injector,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+652,Silent Death,Natural History of Zalts,45,excluded,,Silent Death (2.5 audit)
+653,Sword Breaker Bite,Natural History of Zalts,45,reference,Sword Breaker Bite,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+654,Throwing Horn Knife,Natural History of Zalts,45,converted,Throwing Horn Knife,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+655,Assault Crossbow,Natural History of Zalts,46,excluded,,Assault Crossbow (2.5 audit)
+656,Cross Pointer,Natural History of Zalts,46,excluded,,Cross Pointer (2.5 audit)
+657,Mount Assign,Natural History of Zalts,46,converted,Mount Assign,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+658,Pirate's Vest,Natural History of Zalts,46,converted,Pirate's Vest,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+659,Silver Scale Shield,Natural History of Zalts,46,converted,Silver Scale Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+660,Freion Shield,Natural History of Zalts,47,converted,Freion Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+661,Heart of Steel,Natural History of Zalts,47,converted,Heart of Steel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+662,Renowned Wine Doux-laureau Blulle,Natural History of Zalts,47,converted,Renowned Wine Doux-laureau Blulle,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+663,Shining Silver Scale Shield,Natural History of Zalts,47,converted,Shining Silver Scale Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+664,Tunic,Natural History of Zalts,47,converted,Tunic,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+665,Blue Shark,Natural History of Zalts,48,converted,Blue Shark,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+666,Durlesburg-style Marching Food,Natural History of Zalts,48,converted,Durlesburg-style Marching Food,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+667,Magisphere +1,Natural History of Zalts,48,converted,Magisphere +1,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+668,Mesegrin's Special Herbal Mead,Natural History of Zalts,48,converted,Mesegrin's Special Herbal Mead,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+669,Cayenne Venom,Natural History of Zalts,49,converted,Cayenne Venom,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+670,Doll with Magical Eyes,Natural History of Zalts,49,converted,Doll with Magical Eyes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+671,Sphere Ticket,Natural History of Zalts,49,converted,Sphere Ticket,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+672,Animal Calming Fume,Natural History of Zalts,50,converted,Animal Calming Fume,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+673,Daemon Paint,Natural History of Zalts,50,converted,Daemon Paint,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+674,Evil Perfume,Natural History of Zalts,50,converted,Evil Perfume,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+675,Hard Stone,Natural History of Zalts,50,converted,Hard Stone,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+676,Whistling Sand,Natural History of Zalts,50,converted,Whistling Sand,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+677,Bloom Insecticidal Powder,Natural History of Zalts,51,converted,Bloom Insecticidal Powder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+678,Dominator's Cloak,Natural History of Zalts,51,converted,Dominator's Cloak,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+679,Fortune Catcher,Natural History of Zalts,51,converted,Fortune Catcher,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+680,Light Stick,Natural History of Zalts,51,converted,Light Stick,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+681,Mark of Light Magic,Natural History of Zalts,51,converted,Mark of Light Magic,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+682,Red Cayenne Venom,Natural History of Zalts,51,converted,Red Cayenne Venom,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+683,Wooden Carved Amulet,Natural History of Zalts,51,converted,Wooden Carved Amulet,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+684,Allesta Cutlass (x4),Natural History of Zalts,53,duplicate,638,"Repeated source, alias, or crafting/package listing"
+685,Branched Horn of  Hard Stone (x3),Natural History of Zalts,53,duplicate,675,"Repeated source, alias, or crafting/package listing"
+686,Pirate's Vest (x10),Natural History of Zalts,53,duplicate,658,"Repeated source, alias, or crafting/package listing"
+687,Throwing Horn Knife (x4),Natural History of Zalts,53,duplicate,654,"Repeated source, alias, or crafting/package listing"
+688,Blade of Intuition,Raxia God Book,341,reference,Blade of Intuition,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+689,Blessed Sickle of Death,Raxia God Book,341,reference,Blessed Sickle of Death,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+690,Military Guide,Raxia God Book,342,reference,Military Guide,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+691,Attire of Goddess of Mercy,Raxia God Book,343,reference,Attire of Goddess of Mercy,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+692,Wind-riding Arrows (12),Raxia God Book,343,converted,Wind-riding Arrows (12),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+693,Defensive Holy Water,Raxia God Book,344,converted,Defensive Holy Water,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+694,Stinkvine,Raxia God Book,344,converted,Stinkvine,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+695,Eckezaka Smile Pills,Raxia God Book,345,converted,Eckezaka Smile Pills,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+696,Nilda's Concealing Clothes,Raxia God Book,346,converted,Nilda's Concealing Clothes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+697,Tool Set of Reparal,Raxia God Book,346,converted,Tool Set of Reparal,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+698,Khus Puzzle Craft,Raxia God Book,347,converted,Khus Puzzle Craft,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+699,Lights of the Sea Breeze,Raxia God Book,348,converted,Lights of the Sea Breeze,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+700,Special Products Guidebook - Complete Edition,Raxia God Book,348,converted,Special Products Guidebook - Complete Edition,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+701,Divine Spear Muddler,Raxia God Book,349,converted,Divine Spear Muddler,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+702,Equilibrium,Raxia God Book,350,converted,Equilibrium,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+703,Sacred Staff of the Storm,Raxia God Book,350,converted,Sacred Staff of the Storm,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+704,Hand Mirror of Untrue,Raxia God Book,351,converted,Hand Mirror of Untrue,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+705,Lie Composer,Raxia God Book,352,converted,Lie Composer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+706,Reflective Mirror,Raxia God Book,352,converted,Reflective Mirror,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+707,Black Lotus Cup,Raxia God Book,353,converted,Black Lotus Cup,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+708,Feast Small Table,Raxia God Book,353,converted,Feast Small Table,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+709,Daemon Jar,Raxia God Book,354,converted,Daemon Jar,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+710,Yuliskaroa's Smoke Ball,Raxia God Book,354,converted,Yuliskaroa's Smoke Ball,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+711,Blood Pact,Raxia God Book,356,converted,Blood Pact,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+712,Dragon Bane,Raxia God Book,356,converted,Dragon Bane,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+713,Soul-Sealing Doll,Raxia God Book,357,converted,Soul-Sealing Doll,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+714,Stone of Corruption,Raxia God Book,357,converted,Stone of Corruption,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+715,Check Pads of the Blazing Emperor,Raxia God Book,358,converted,Check Pads of the Blazing Emperor,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+716,Crimson Cheek Patch,Raxia God Book,358,converted,Crimson Cheek Patch,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+717,Cloak of Moonlight,Raxia God Book,359,converted,Cloak of Moonlight,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+718,Fairy Temptation,Raxia God Book,359,converted,Fairy Temptation,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+719,Lovers' Pairings,Raxia God Book,360,converted,Lovers' Pairings,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+720,Lucky Wind Feathers,Raxia God Book,361,converted,Lucky Wind Feathers,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+721,Pioneer Mark,Raxia God Book,362,converted,Pioneer Mark,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+722,Battering Hammer,The Magitech Angel of Karzoral,128,converted,Battering Hammer,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+723,La Zarzadia,The Magitech Angel of Karzoral,128,converted,La Zarzadia,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+724,Magitech Angel Armor,The Magitech Angel of Karzoral,128,excluded,,Magitech Angel Armor (2.5 audit)
+725,Magitech Angel Shield,The Magitech Angel of Karzoral,128,excluded,,Magitech Angel Shield (2.5 audit)
+726,Magitech Angel Spear,The Magitech Angel of Karzoral,128,excluded,,Magitech Angel Spear (2.5 audit)
+727,Verhaze,The Magitech Angel of Karzoral,128,reference,Verhaze,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+728,Angel Sphere,The Magitech Angel of Karzoral,130,excluded,,Angel Sphere (2.5 audit)
+729,Book of Stars,The Magitech Angel of Karzoral,130,converted,Book of Stars,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+730,Celestial Research Book,The Magitech Angel of Karzoral,130,converted,Celestial Research Book,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+731,Metal Disc of the Four-Winged Angel,The Magitech Angel of Karzoral,130,converted,Metal Disc of the Four-Winged Angel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+732,Metal Disc of the Six-Winged Angel,The Magitech Angel of Karzoral,130,converted,Metal Disc of the Six-Winged Angel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+733,Metal Disc of the Two-Winged Angel,The Magitech Angel of Karzoral,130,converted,Metal Disc of the Two-Winged Angel,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+734,Planetarium with Music Box,The Magitech Angel of Karzoral,130,converted,Planetarium with Music Box,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+735,A Family's Home Cooking Recipes,The Magitech Angel of Karzoral,131,converted,A Family's Home Cooking Recipes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+736,Astronomical Telescope,The Magitech Angel of Karzoral,131,converted,Astronomical Telescope,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+737,Celestial Sphere,The Magitech Angel of Karzoral,131,converted,Celestial Sphere,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+738,Cooking Guide for Maids,The Magitech Angel of Karzoral,131,converted,Cooking Guide for Maids,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+739,Easy Home Cooking Recipes,The Magitech Angel of Karzoral,131,converted,Easy Home Cooking Recipes,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+740,Great Emerald,The Magitech Angel of Karzoral,131,converted,Great Emerald,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+741,Karaka's Lute,The Magitech Angel of Karzoral,131,converted,Karaka's Lute,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+742,Premium Cooking Utensil Set,The Magitech Angel of Karzoral,131,converted,Premium Cooking Utensil Set,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+743,Secret Cooking Notebook Just for You,The Magitech Angel of Karzoral,131,converted,Secret Cooking Notebook Just for You,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+744,Specialized Kitchen Knife,The Magitech Angel of Karzoral,131,converted,Specialized Kitchen Knife,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+745,Delicious Flower,The Magitech Angel of Karzoral,132,converted,Delicious Flower,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+746,Love Angel Ring,The Magitech Angel of Karzoral,132,converted,Love Angel Ring,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+747,Magic-Banishing Lotus,The Magitech Angel of Karzoral,132,converted,Magic-Banishing Lotus,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+748,Medallion of the Melancholy King,The Magitech Angel of Karzoral,132,converted,Medallion of the Melancholy King,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+749,Spicy Crab Meat,The Magitech Angel of Karzoral,132,converted,Spicy Crab Meat,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+750,Wild Meat/Wild Meat+1,The Magitech Angel of Karzoral,132,converted,Wild Meat; Wild Meat +1,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+751,Wings of Acceleration,The Magitech Angel of Karzoral,132,converted,Wings of Acceleration,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+752,"Unique monsters are exceptional, and no other  Blood Rain",Tour Luferia,118,reference,Blood Rain,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+753,The rules here are optional for Sword World 2.0.  Sunlight Charm,Wizards Tome,19,excluded,,Sunlight Charm (sw-items)
+754,Amplandia,World Odyssey,105,reference,Amplandia,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+755,Impure Throwing Spear,World Odyssey,105,reference,Impure Throwing Spear,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+756,Time Spinning Holy Staff,World Odyssey,105,reference,Time Spinning Holy Staff,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+757,Lilitica's Antidote,World Odyssey,106,converted,Lilitica's Antidote,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+758,Lilitica’s Magic Perfume,World Odyssey,106,converted,Lilitica’s Magic Perfume,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+759,Medical Sphere (Small),World Odyssey,106,converted,Medical Sphere (Small),Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+760,Su-Lugnak Poisonous Wine,World Odyssey,106,converted,Su-Lugnak Poisonous Wine,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+761,Tempest Shield,World Odyssey,106,reference,Tempest Shield,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+762,Advanced Barbarous Examiner,World Odyssey,107,converted,Advanced Barbarous Examiner,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+763,Compass of the Hidden Worlds,World Odyssey,107,converted,Compass of the Hidden Worlds,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+764,Magical Canoe,World Odyssey,107,converted,Magical Canoe,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+765,Photo Image Stand,World Odyssey,107,converted,Photo Image Stand,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+766,Sandless Hourglass,World Odyssey,107,converted,Sandless Hourglass,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+767,Efreet's Gem,World Odyssey,108,converted,Efreet's Gem,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+768,Fortune Coin,World Odyssey,108,converted,Fortune Coin,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+769,Instant Chrono Glass,World Odyssey,108,converted,Instant Chrono Glass,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+770,Sparkling Fire Fairy Powder,World Odyssey,108,converted,Sparkling Fire Fairy Powder,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+771,Strange Key,World Odyssey,108,converted,Strange Key,Verified native fields when available; non-automated source effect and optional conversion explicitly marked
+772,Veil of the Moon Goddess,World Odyssey,108,converted,Veil of the Moon Goddess,Verified native fields when available; non-automated source effect and optional conversion explicitly marked

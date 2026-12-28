@@ -152,6 +152,9 @@ for(const row of roster) {
   assert.equal(t.texture?.src,pathFor(row,"idle"),row.slug+" default idle token");
   const tf=t.flags?.tokenflip;
   assert(Array.isArray(tf?.tokenfaces)&&tf.tokenfaces.length===4,row.slug+" four faces");
+  const marker=t.flags?.[systemID]?.tokenFlipSelf;
+  assert.equal(marker?.actorId,d._id,row.slug+" marker actor ID");
+  assert.deepEqual(new Set(marker?.faceIds),new Set(tf.tokenfaces.map(face=>face.id)),row.slug+" exactly marked self faces");
   const found=new Set();
   for (const face of tf.tokenfaces) {
     const type=faceNames.find(n=>face.img===pathFor(row,n));

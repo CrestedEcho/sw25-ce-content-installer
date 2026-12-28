@@ -25,6 +25,17 @@
               "duration:1round"
             ],
             "label": "Lethal Strike I risk"
+          },
+          {
+            "key": "attack.powerRoll",
+            "mode": "add",
+            "value": 1,
+            "level_min": 1,
+            "predicate": [
+              "declared:lethal-strike",
+              "attack.melee"
+            ],
+            "label": "Lethal Strike I"
           }
         ],
         "autoFeats": [],
@@ -52,6 +63,17 @@
           "duration:1round"
         ],
         "label": "Lethal Strike I risk"
+      },
+      {
+        "key": "attack.powerRoll",
+        "mode": "add",
+        "value": 1,
+        "level_min": 1,
+        "predicate": [
+          "declared:lethal-strike",
+          "attack.melee"
+        ],
+        "label": "Lethal Strike I"
       }
     ],
     "checkbase": 0,

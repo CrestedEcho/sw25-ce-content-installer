@@ -24,6 +24,16 @@
               "declared:aimed-attack"
             ],
             "label": "Aimed Attack I crit +1"
+          },
+          {
+            "key": "attack.accuracy",
+            "mode": "add",
+            "value": 1,
+            "level_min": 1,
+            "predicate": [
+              "declared:aimed-attack"
+            ],
+            "label": "Aimed Attack I"
           }
         ],
         "autoFeats": [],
@@ -50,6 +60,16 @@
           "declared:aimed-attack"
         ],
         "label": "Aimed Attack I crit +1"
+      },
+      {
+        "key": "attack.accuracy",
+        "mode": "add",
+        "value": 1,
+        "level_min": 1,
+        "predicate": [
+          "declared:aimed-attack"
+        ],
+        "label": "Aimed Attack I"
       }
     ],
     "checkbase": 0,

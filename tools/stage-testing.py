@@ -113,6 +113,12 @@ def stage(dest, version, tag):
         folder["name"] += " (Testing)"
     (dest / "module.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    # Build testing-only authored ability illustrations after namespace conversion.
+    # Their generated files and data references are present before LevelDB packaging.
+    import subprocess
+    subprocess.run([sys.executable, str(dest / "tools/ability-art/generate.py"), str(dest)], check=True)
+    subprocess.run([sys.executable, str(dest / "tools/ability-art/verify.py"), str(dest)], check=True)
+
     readme = (dest / "README.md").read_text(encoding="utf-8")
     readme = namespaced(readme).replace(namespaced(STABLE_SYSTEM_MANIFEST), SYSTEM_MANIFEST).replace(namespaced(STABLE_MODULE_MANIFEST), CHANNEL_MANIFEST)
     (dest / "README.md").write_text(

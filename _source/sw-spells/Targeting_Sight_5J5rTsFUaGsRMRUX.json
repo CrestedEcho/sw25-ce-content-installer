@@ -114,13 +114,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Targeting Sight",
+      "rounds": 1,
       "review": false,
-      "note": "",
-      "description": "",
-      "buff": false,
-      "changes": []
+      "note": "Applies to caster",
+      "description": "Accuracy +1 for one round",
+      "buff": true,
+      "changes": [
+        {
+          "key": "accuracy",
+          "value": 1
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

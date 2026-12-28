@@ -144,6 +144,17 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "sw-test-adventurers",
+      "label": "Testing Adventurers",
+      "path": "packs/sw-test-adventurers",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sw25-ce"
     }
   ],
   "packFolders": [
@@ -177,6 +188,14 @@
       "packs": [
         "sw-gods",
         "sw25-rules"
+      ]
+    },
+    {
+      "name": "Testing Adventurers",
+      "sorting": "m",
+      "color": "#42697b",
+      "packs": [
+        "sw-test-adventurers"
       ]
     }
   ],

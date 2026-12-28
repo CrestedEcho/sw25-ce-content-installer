@@ -178,3 +178,16 @@ Content is derived from *Sword World 2.5*, published by Group SNE and KADOKAWA. 
 remains theirs. This is an unofficial fan work, not affiliated with, endorsed by, or licensed by
 them; the `sw25-ce` system itself is Crested Echo's own implementation. See [LICENSE.md](LICENSE.md)
 for the full statement.
+
+### Testing-branch fixtures
+
+The separate CE Testing release contains **Testing Adventurers**, a 24-character
+Actor compendium for testing every major class at levels 5 and 10, with the
+minor classes represented evenly. Enable it in a disposable CE Testing world,
+then import the characters. Their portraits and idle tokens work without
+Token Flip. If the optional Token Flip module is installed, four prototype
+token faces (idle, combat, unconscious, dead) are available. When importing,
+keep document IDs if permitted and there are no conflicts. If the imported
+ID differs, reassign each face's actor to the new actor in Configure Token
+Flip and save the prototype. Place a new token to test the updated prototype.
+Do not use the fixture actors in your production campaign.

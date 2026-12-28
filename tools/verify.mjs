@@ -97,14 +97,19 @@ for (const pack of man.packs ?? []) {
   let n = 0;
   try {
     for await (const [k, v] of db.iterator()) {
+      // Embedded Items and Active Effects have hierarchical LevelDB keys.
+      // Check their image paths too, while reporting only top-level documents.
+      if (v && typeof v.img === "string" && v.img) imgRefs.add(v.img);
+      const tok = v?.prototypeToken?.texture?.src;
+      if (typeof tok === "string" && tok) imgRefs.add(tok);
+      for (const face of v?.prototypeToken?.flags?.tokenflip?.tokenfaces ?? []) {
+        if (typeof face?.img === "string" && face.img) imgRefs.add(face.img);
+      }
+      if (typeof v?.texture?.src === "string" && v.texture.src) imgRefs.add(v.texture.src);
       const m = k.match(/^!([a-zA-Z]+)!([^!]+)$/);
       if (!m) continue;
       n++;
       byColl[m[1]] = (byColl[m[1]] || 0) + 1;
-      if (v && typeof v.img === "string") imgRefs.add(v.img);
-      const tok = v?.prototypeToken?.texture?.src;
-      if (typeof tok === "string") imgRefs.add(tok);
-      if (v?.texture?.src && typeof v.texture.src === "string") imgRefs.add(v.texture.src);
     }
   } catch (e) {
     problems.push(`pack "${pack.name}" could not be read: ${e.message}`);

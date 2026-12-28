@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "fighter-05",
+    "major": "Fighter",
+    "level": 5,
+    "minors": [
+      "Scout",
+      "Heritor"
+    ],
+    "name": "Rovana Emberhorn",
+    "race": "Diablo",
+    "gender": "female"
+  },
+  {
+    "slug": "fighter-10",
+    "major": "Fighter",
+    "level": 10,
+    "minors": [
+      "Tactician"
+    ],
+    "name": "Branna Stoneward",
+    "race": "Dwarf",
+    "gender": "female"
+  },
+  {
+    "slug": "grappler-05",
+    "major": "Grappler",
+    "level": 5,
+    "minors": [
+      "Enhancer"
+    ],
+    "name": "Kaela Duskwolf",
+    "race": "Lykant",
+    "gender": "female"
+  },
+  {
+    "slug": "grappler-10",
+    "major": "Grappler",
+    "level": 10,
+    "minors": [
+      "Enhancer"
+    ],
+    "name": "Mira Sunfist",
+    "race": "Soleil",
+    "gender": "female"
+  },
+  {
+    "slug": "battle-dancer-05",
+    "major": "Battle Dancer",
+    "level": 5,
+    "minors": [
+      "Fencer"
+    ],
+    "name": "Lys Vale",
+    "race": "Elf",
+    "gender": "female"
+  },
+  {
+    "slug": "battle-dancer-10",
+    "major": "Battle Dancer",
+    "level": 10,
+    "minors": [
+      "Fencer",
+      "Scout"
+    ],
+    "name": "Astra Windstep",
+    "race": "Shadow",
+    "gender": "female"
+  },
+  {
+    "slug": "sorcerer-05",
+    "major": "Sorcerer",
+    "level": 5,
+    "minors": [
+      "Sage"
+    ],
+    "name": "Edra Spellquill",
+    "race": "Human",
+    "gender": "female"
+  },
+  {
+    "slug": "sorcerer-10",
+    "major": "Sorcerer",
+    "level": 10,
+    "minors": [
+      "Sage"
+    ],
+    "name": "Selene Moonweave",
+    "race": "Newman",
+    "gender": "female"
+  },
+  {
+    "slug": "conjurer-05",
+    "major": "Conjurer",
+    "level": 5,
+    "minors": [
+      "Alchemist"
+    ],
+    "name": "Orla Clayhand",
+    "race": "Alv",
+    "gender": "female"
+  },
+  {
+    "slug": "conjurer-10",
+    "major": "Conjurer",
+    "level": 10,
+    "minors": [
+      "Dark Hunter"
+    ],
+    "name": "Vesper Ashenvale",
+    "race": "Nightmare",
+    "gender": "female"
+  },
+  {
+    "slug": "priest-05",
+    "major": "Priest",
+    "level": 5,
+    "minors": [
+      "Bard"
+    ],
+    "name": "Liora Hymnbright",
+    "race": "Valkyrie",
+    "gender": "female"
+  },
+  {
+    "slug": "priest-10",
+    "major": "Priest",
+    "level": 10,
+    "minors": [
+      "Ranger"
+    ],
+    "name": "Tora Dawnshield",
+    "race": "Sentian (First Sword (Lumiere))",
+    "gender": "female"
+  },
+  {
+    "slug": "artificer-05",
+    "major": "Artificer",
+    "level": 5,
+    "minors": [
+      "Marksman"
+    ],
+    "name": "Piper Cogwhistle",
+    "race": "Runefolk",
+    "gender": "female"
+  },
+  {
+    "slug": "artificer-10",
+    "major": "Artificer",
+    "level": 10,
+    "minors": [
+      "Marksman"
+    ],
+    "name": "Meka Flintlock",
+    "race": "Magitech Angel",
+    "gender": "female"
+  },
+  {
+    "slug": "fairy-tamer-05",
+    "major": "Fairy Tamer",
+    "level": 5,
+    "minors": [
+      "Ranger"
+    ],
+    "name": "Iris Fernsong",
+    "race": "Meria",
+    "gender": "female"
+  },
+  {
+    "slug": "fairy-tamer-10",
+    "major": "Fairy Tamer",
+    "level": 10,
+    "minors": [
+      "Bard"
+    ],
+    "name": "Sylva Gemvoice",
+    "race": "Tiens",
+    "gender": "female"
+  },
+  {
+    "slug": "druid-05",
+    "major": "Druid",
+    "level": 5,
+    "minors": [
+      "Rider"
+    ],
+    "name": "Bria Oakstride",
+    "race": "Arbor",
+    "gender": "female"
+  },
+  {
+    "slug": "druid-10",
+    "major": "Druid",
+    "level": 10,
+    "minors": [
+      "Alchemist"
+    ],
+    "name": "Rowan Mossveil",
+    "race": "Spriggan",
+    "gender": "female"
+  },
+  {
+    "slug": "daemonologist-05",
+    "major": "Daemonologist",
+    "level": 5,
+    "minors": [
+      "Dark Hunter"
+    ],
+    "name": "Daria Riftwatch",
+    "race": "Abyssborn",
+    "gender": "female"
+  },
+  {
+    "slug": "daemonologist-10",
+    "major": "Daemonologist",
+    "level": 10,
+    "minors": [
+      "Heritor"
+    ],
+    "name": "Ursella Crimsonseal",
+    "race": "Drake",
+    "gender": "female"
+  },
+  {
+    "slug": "abyss-gazer-05",
+    "major": "Abyss Gazer",
+    "level": 5,
+    "minors": [
+      "Geomancer"
+    ],
+    "name": "Nessa Nightglass",
+    "race": "Dark Dwarf",
+    "gender": "female"
+  },
+  {
+    "slug": "abyss-gazer-10",
+    "major": "Abyss Gazer",
+    "level": 10,
+    "minors": [
+      "Rider"
+    ],
+    "name": "Varika Shadecross",
+    "race": "Fluorite",
+    "gender": "female"
+  },
+  {
+    "slug": "bibliomancer-05",
+    "major": "Bibliomancer",
+    "level": 5,
+    "minors": [
+      "Tactician"
+    ],
+    "name": "Quilla Lantern",
+    "race": "Lamia",
+    "gender": "female"
+  },
+  {
+    "slug": "bibliomancer-10",
+    "major": "Bibliomancer",
+    "level": 10,
+    "minors": [
+      "Geomancer"
+    ],
+    "name": "Evelyn Astralpage",
+    "race": "Scissorscorpion",
+    "gender": "female"
+  }
+]

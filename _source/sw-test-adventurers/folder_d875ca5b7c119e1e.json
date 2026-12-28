@@ -1,0 +1,11 @@
+{
+  "_id": "d875ca5b7c119e1e",
+  "name": "Level 05",
+  "type": "Actor",
+  "folder": "2d525d18f5c53b4c",
+  "sorting": "a",
+  "sort": 500000,
+  "color": "#479a7b",
+  "flags": {"sw25-ce":{"testingFolder":true}},
+  "_key": "!folders!d875ca5b7c119e1e"
+}

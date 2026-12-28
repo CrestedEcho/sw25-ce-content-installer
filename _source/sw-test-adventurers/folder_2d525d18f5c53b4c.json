@@ -1,0 +1,11 @@
+{
+  "_id": "2d525d18f5c53b4c",
+  "name": "Testing Adventurers",
+  "type": "Actor",
+  "folder": null,
+  "sorting": "a",
+  "sort": 100000,
+  "color": "#508fa6",
+  "flags": {"sw25-ce":{"testingFolder":true}},
+  "_key": "!folders!2d525d18f5c53b4c"
+}

@@ -23,3 +23,27 @@ game content stay stable-shaped; no live Foundry data migrations are involved.
 Use the standard release workflow only on the stable main branch, never manually
 dispatch it on this testing branch. Promote selected canonical content changes,
 not generated staging data or manifest branch, to stable only after review.
+
+## Testing Adventurers
+The testing branch includes a separate Actor pack, **Testing Adventurers**,
+with 24 playable characters: twelve major classes represented at level 5 and
+level 10, and each of the thirteen minor classes represented once at each
+of those levels. Use these characters in a disposable testing world to
+exercise their class sheets, techniques, resources, spells, equipment,
+and combat flows at different tiers. The test fixtures are not campaign PCs.
+
+In Foundry, enable CE Testing Compendium and open Compendium Packs > Testing
+Adventurers (Testing) > Testing Adventurers. Import the actor(s) into your
+world. Preserve document IDs when available and only if no ID conflict exists.
+The optional Token Flip integration sets the prototype token's idle and
+combat faces and provides manual unconscious and dead faces. All four faces
+refer to the same actor. If an import assigns a different actor ID, open
+Prototype Token > Configure Token Flip, choose that imported actor for each
+face and save the prototype token (do not change intentionally transforming
+actors). If needed, drag out a fresh token after changing the prototype.
+Token Flip is not required for the compendium: the portrait and idle token
+still work without it.
+
+Validation includes a build-time roster, class-level, folder, embedded-item,
+image, and passive LevelDB check. Actual rendering and optional Token Flip
+behavior must still be checked in Foundry V14.

@@ -73,6 +73,7 @@ jobs:
           node tools/verify.mjs --data "$TEST_DATA"
           node tools/verify-race-class-descriptions.mjs
           node tools/verify-technique-metadata.mjs
+          node tools/verify-test-adventurers.mjs
       - name: Package and verify isolated module
         working-directory: sw25-compendium-test
         env:
@@ -92,7 +93,13 @@ jobs:
               assert m["version"] == os.environ["VERSION"]
               assert m["manifest"] == "https://raw.githubusercontent.com/CrestedEcho/sw25-ce-content-installer/testing-manifest/module.json"
               assert m["download"] == "https://github.com/CrestedEcho/sw25-ce-content-installer/releases/download/"+os.environ["TAG"]+"/module.zip"
-              assert len(m["packs"]) == 11
+              assert len(m["packs"]) == 12
+              test_packs = [p for p in m["packs"] if p["name"] == "sw-test-adventurers"]
+              assert len(test_packs) == 1
+              assert test_packs[0]["type"] == "Actor" and test_packs[0]["system"] == "sw25-ce-test"
+              assert test_packs[0]["label"] == "Testing Adventurers"
+              actors_art = [n for n in z.namelist() if n.startswith("assets/test-adventurers/") and not n.endswith("/")]
+              assert len(actors_art) == 24 * 5, len(actors_art)
               assert m["relationships"]["systems"][0]["id"] == "sw25-ce-test"
               for pack in m["packs"]:
                   assert pack.get("system", "sw25-ce-test") == "sw25-ce-test"

@@ -35,23 +35,27 @@ Requires CE.45 (Foundry v14). Includes expanded 2.5 items, native birth/backgrou
 
 ## What is inside
 
-**11 packs · 4,097 entries · 586 folders**, grouped in the sidebar as *Sword World 2.5*,
-*Items & Bestiary* and *Lore*.
-
-![Pack and folder structure](docs/img/structure.png)
+**14 packs · 5,786 entries · 653 folders**, grouped by Sword World 2.5, Items & Bestiary, Lore, optional legacy content and GM testing fixtures.
 
 | Pack | Entries | Pack | Entries |
 |---|---:|---|---:|
-| Classes | 25 | Items & Equipment | 875 |
+| Classes | 25 | Items & Equipment | 1,297 |
 | Races | 305 | Monster Loot | 799 |
-| Feats | 119 | Resources | 61 |
+| Feats | 120 | Resources | 61 |
 | Spells | 629 | Monsters | 892 |
-| Class Techniques | 308 | Gods | 30 |
-| | | Rules Reference | 54 |
+| Class Techniques | 308 | Gods | 41 |
+| Birth & Backgrounds | 570 | Rules Reference | 54 |
+| Optional 2.0 Conversions | 661 | Testing Adventurers | 24 |
 
-## Testing-channel deity and effects update
+## What's new in 0.4.0
 
-The testing Gods pack includes 41 source-cited journals with original divine portraits and matching thumbnails (11 new entries, including explicitly separate local traditions and legacy references). Existing deity and spell IDs are preserved; the 150 existing specialist spell references link to their matching compendium items. Reference-only traditions are not presented as ordinary Priest options. The testing spell-effect audit also adds verified numeric changes, fixes an unsafe generic damage modifier, and marks special cases requiring GM adjudication.
+- **Expanded equipment:** 422 additional source-cited 2.5 items, including weapons, armor, accessories and functional consumables/Mako Stone capacities. Separate 661-entry optional 2.0 conversion pack; legacy material is not represented as verified 2.5 canon.
+- **Birth & Backgrounds:** 570 native Items across 41 ancestries, including source-cited starting values/class options and clearly separated legacy/reference entries. Works with the CE.45 sheet and updated character creator.
+- **Spells and techniques:** 629 spell records corrected for imported activation metadata (593 level placeholders, ranges, casting/preparation, fairy elements and selected critical values); verified numerical effects and manual guidance. 308 class techniques retain their reviewed effects, activation metadata and class grants.
+- **Gods:** 41 illustrated deity journals, matching thumbnails, 150 specialist spell references. Supplemental/local/legacy traditions are labeled separately and not automatically offered as canonical Priest choices.
+- **Art:** 1,333 individually loadable ability SVGs linked to 1,318 canonical abilities and 871 embedded copies. 799 source-linked loot entries (775 new illustrations, 24 reused), with matching thumbnails on monster loot rows and inventory.
+- **GM test adventurers:** 24 ready-to-import level 5/10 fixtures across 12 major-class pairs, evenly distributed minor classes, full gear, 120 WebP assets and 96 Token Flip faces; a separate GM-controlled pack for disposable worlds.
+- **Verification:** all 14 packed LevelDB databases open, all 5,036 distinct image references resolve, and 6,439 records/folders match the tested namespace after normalization. Existing pack and document IDs remain intact.
 
 ## How the content works
 
@@ -114,8 +118,7 @@ items, weapons, armour and accessories. The 69 new WebP thumbnails use compact 2
 optimized for Foundry’s directories. Bundled documents point at `modules/sw25-compendium/assets/…`,
 so they work on an install that never had the author’s data directory.
 
-All 44 playable ancestry entries have bundled thumbnails cropped from the existing race portraits, and all 25 classes have distinctive emblems. The remaining placeholders include 261 separate racial ability cards, class techniques (308), monster loot (799), feats (72) and a handful of resources. **Filling them in is an ongoing process** — art is drawn and
-dropped in as it's finished, so a missing picture is a placeholder rather than a broken link.
+All 44 playable ancestry entries have bundled thumbnails cropped from their race portraits; all 25 classes have distinctive emblems. Spell, feat, technique and racial ability icons and monster loot art are now bundled, along with the deity portraits. Some unsupported or custom references may still use Foundry core icons; the compiled release contains no unresolved image paths.
 
 ![Monsters in the compendium](docs/img/monsters.png)
 
@@ -127,10 +130,12 @@ dropped in as it's finished, so a missing picture is a placeholder rather than a
 instead of hiding inside a LevelDB blob. `packs/` is generated and not committed.
 
 ```bash
-npm i -g @foundryvtt/foundryvtt-cli
-tools/build.sh              # _source -> packs, then seals every pack
-node tools/verify.mjs       # manifest, packs, types, image paths — must print PASS
-tools/install.sh            # copy into <FoundryData>/modules/sw25-compendium
+# Use a fresh directory named exactly sw25-compendium for the generated stable stage.
+python3 tools/stage-stable.py ../release-stage/sw25-compendium
+cd ../release-stage/sw25-compendium
+npm install --no-save --no-package-lock @foundryvtt/foundryvtt-cli@3.0.5 classic-level@3.0.0
+FVTT="$PWD/node_modules/.bin/fvtt" FVTT_APP="$PWD" tools/build.sh
+node tools/verify.mjs --data /path/to/FoundryData
 ```
 
 `tools/seal-packs.mjs` runs inside the build and is not optional. `fvtt package pack` leaves a
@@ -154,7 +159,7 @@ tools/make-showcase.py             # regenerate the images in this README
 | `module.json` | Manifest. `id` must equal the folder name. |
 | `_source/<pack>/*.json` | One document per file — the editable source of truth. |
 | `packs/<pack>/` | Built LevelDB packs. Generated; not committed. |
-| `assets/` | 1,719 images the documents reference (43.6 MB). |
+| `assets/` | Bundled source and generated image assets; the release resolves 5,036 distinct referenced paths. |
 | `tools/` | Build, seal, install, verify and content-repair scripts. |
 | `RELEASING.md` | How modules work, how to cut a release. |
 | `TESTING.md` | Fresh-world test checklist. |

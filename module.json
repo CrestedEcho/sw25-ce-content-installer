@@ -2,7 +2,7 @@
   "id": "sw25-compendium-test",
   "title": "Sword World 2.5 Compendium (CE Testing)",
   "description": "<p><strong>TESTING ONLY.</strong> Enable only in a new disposable Sword World 2.5 CE Testing world. Stable package IDs remain separate.</p><p>Compendium content for the <strong>Sword World 2.5</strong> (Crested Echo edition) game system: classes, races, feats, spells, class techniques, items, monsters and rules reference, with art.</p><p>Requires the <em>sw25-ce-test</em> game system. Enable the module in <em>Manage Modules</em>, then drag entries from the Compendium tab.</p><p>Includes illustrated abilities, equipment, monsters, and optional 2.0-to-2.5 conversions.</p><p>If this saves you time at the table, you can support the work at <a href=\"https://ko-fi.com/crestedecho72062\">ko-fi.com/crestedecho72062</a>.</p>",
-  "version": "0.3.9-testing.6",
+  "version": "0.3.9-testing.7",
   "authors": [
     {
       "name": "CrestedEcho"
@@ -221,5 +221,5 @@
   "license": "LICENSE.md",
   "url": "https://github.com/CrestedEcho/sw25-ce-content-installer/tree/testing",
   "manifest": "https://raw.githubusercontent.com/CrestedEcho/sw25-ce-content-installer/testing-manifest/module.json",
-  "download": "https://github.com/CrestedEcho/sw25-ce-content-installer/releases/download/testing-v0.3.9-testing.6/module.zip"
+  "download": "https://github.com/CrestedEcho/sw25-ce-content-installer/releases/download/testing-v0.3.9-testing.7/module.zip"
 }

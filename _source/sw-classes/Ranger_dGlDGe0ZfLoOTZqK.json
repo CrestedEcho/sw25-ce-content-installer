@@ -67,7 +67,33 @@
             "label": "-4 Tumble/Hide/Acrobatics/Follow in metal armor"
           }
         ],
-        "autoFeats": [],
+        "autoFeats": [
+          {
+            "kind": "feat",
+            "ref": "survivability",
+            "level": 5
+          },
+          {
+            "kind": "feat",
+            "ref": "indomitable",
+            "level": 7
+          },
+          {
+            "kind": "feat",
+            "ref": "potion-master",
+            "level": 9
+          },
+          {
+            "kind": "feat",
+            "ref": "shukuchi",
+            "level": 12
+          },
+          {
+            "kind": "feat",
+            "ref": "run-and-gun",
+            "level": 15
+          }
+        ],
         "todo": "Herb/potion use bonus is class-level based (plain words; verify sheet handles). Natural-environment-only checks not modelled.",
         "exptableSource": "CR I p188: Minor Class -> Major/Minor column of Table of Experience Points (CR I p188; CR II p35; CR III p68). English books label columns Major/Minor; A=Major, B=Minor."
       }
@@ -76,7 +102,7 @@
   "type": "skill",
   "img": "modules/sw25-compendium/assets/icons/classes/ranger.webp",
   "system": {
-    "description": "<p><strong>Ranger — Wilderness medicine and reconnaissance</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Conceal, Disable Device*, Set Trap*, First Aid; Tumble, Hide, Acrobatics, Climb, Follow; Track, Notice*, Listen, Danger Sense, Search*, Meteorology, Spot Trap*, Cartography, Pathology, Herbology. *Natural environments only. Herb recovery adds Ranger level + Dexterity bonus; potion recovery uses level + Intelligence bonus.</p><p><strong>Equipment and restrictions:</strong> Metal armor applies −4 to Tumble, Hide, Acrobatics and Follow. No class-specific weapon/shield prohibition. Carry herbs, potions, and appropriate medical tools. No additional racial restriction specific to this class in the cited class entry. Confirm restrictions on your chosen race.</p><p><strong>Advancement:</strong> Level 5 @UUID[Compendium.sw25-compendium.sw-feats.Item.MuziZ9AxTx2WB014]{Survivability}; level 9 @UUID[Compendium.sw25-compendium.sw-feats.Item.oq1DW6zmQ7Ii3e14]{Potion Master}; level 12 @UUID[Compendium.sw25-compendium.sw-feats.Item.mZdPM2EKESUWgRYi]{Shukuchi}; level 15 @UUID[Compendium.sw25-compendium.sw-feats.Item.Lhja3CT44t0EtFWW]{Run-and-Gun}.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.KW784eauu8EnlQOa]{Throwing I} (no prerequisite) for appropriate potion delivery; @UUID[Compendium.sw25-compendium.sw-feats.Item.UxxVm1yaN2lsvObH]{Throwing II} (I and adventurer 5). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>CE implementation note:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.MuziZ9AxTx2WB014]{Survivability}, @UUID[Compendium.sw25-compendium.sw-feats.Item.oq1DW6zmQ7Ii3e14]{Potion Master}, @UUID[Compendium.sw25-compendium.sw-feats.Item.mZdPM2EKESUWgRYi]{Shukuchi} and @UUID[Compendium.sw25-compendium.sw-feats.Item.Lhja3CT44t0EtFWW]{Run-and-Gun} are RAW automatic advancement benefits, but the current class document does not include corresponding automatic grant entries. Check and apply them at the indicated levels; this description does not change automation.</p><p><em>Rules reference: CR I, p. 89; ET, p. 38. RAW summary; the GM may choose campaign exceptions.</em></p>",
+    "description": "<p><strong>Ranger — Wilderness medicine and reconnaissance</strong> · XP Table B (Minor class)</p><p><strong>Checks:</strong> Conceal, Disable Device*, Set Trap*, First Aid; Tumble, Hide, Acrobatics, Climb, Follow; Track, Notice*, Listen, Danger Sense, Search*, Meteorology, Spot Trap*, Cartography, Pathology, Herbology. *Natural environments only. Herb recovery adds Ranger level + Dexterity bonus; potion recovery uses level + Intelligence bonus.</p><p><strong>Equipment and restrictions:</strong> Metal armor applies −4 to Tumble, Hide, Acrobatics and Follow. No class-specific weapon/shield prohibition. Carry herbs, potions, and appropriate medical tools. No additional racial restriction specific to this class in the cited class entry. Confirm restrictions on your chosen race.</p><p><strong>Advancement:</strong> Level 5 @UUID[Compendium.sw25-compendium.sw-feats.Item.MuziZ9AxTx2WB014]{Survivability}; level 9 @UUID[Compendium.sw25-compendium.sw-feats.Item.oq1DW6zmQ7Ii3e14]{Potion Master}; level 12 @UUID[Compendium.sw25-compendium.sw-feats.Item.mZdPM2EKESUWgRYi]{Shukuchi}; level 15 @UUID[Compendium.sw25-compendium.sw-feats.Item.Lhja3CT44t0EtFWW]{Run-and-Gun}.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.KW784eauu8EnlQOa]{Throwing I} (no prerequisite) for appropriate potion delivery; @UUID[Compendium.sw25-compendium.sw-feats.Item.UxxVm1yaN2lsvObH]{Throwing II} (I and adventurer 5). These use normal adventurer feat slots unless granted automatically by a class.</p><p><em>Rules reference: CR I, p. 89; ET, p. 38. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",
     "rules": [
       {
@@ -105,7 +131,33 @@
       "mnd": ""
     },
     "efallskmod": 0,
-    "autoFeats": []
+    "autoFeats": [
+      {
+        "kind": "feat",
+        "ref": "survivability",
+        "level": 5
+      },
+      {
+        "kind": "feat",
+        "ref": "indomitable",
+        "level": 7
+      },
+      {
+        "kind": "feat",
+        "ref": "potion-master",
+        "level": 9
+      },
+      {
+        "kind": "feat",
+        "ref": "shukuchi",
+        "level": 12
+      },
+      {
+        "kind": "feat",
+        "ref": "run-and-gun",
+        "level": 15
+      }
+    ]
   },
   "effects": [],
   "folder": "h7r8l8W8oA9ZwhYU",

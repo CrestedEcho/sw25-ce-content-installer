@@ -214,6 +214,11 @@
             "kind": "spell",
             "ref": "fulfillment",
             "level": 15
+          },
+          {
+            "kind": "feat",
+            "ref": "rune-master",
+            "level": 11
           }
         ],
         "todo": "Magic Power (Abyssal) = Abyss Gazer level + INT mod and MP += 3 x Abyss Gazer level (sheet already does both; no rule). Enhancement Materials not modelled.",
@@ -224,7 +229,7 @@
   "type": "skill",
   "img": "modules/sw25-compendium/assets/icons/classes/abyss-gazer.webp",
   "system": {
-    "description": "<p><strong>Abyss Gazer — Abyssal caster</strong> · XP Table A (Major class)</p><p><strong>Checks:</strong> Abyssal Magic casting: class level + Intelligence bonus. Each level contributes 3 maximum MP. This class does not grant Evasion.</p><p><strong>Equipment and restrictions:</strong> Vocalize, make a free-arm cutting gesture, and equip an Abyssal Knife. Metal armor imposes a −4 casting penalty; no class-specific weapon or shield prohibition. Only Limited Move when casting. Confirm racial restrictions; Grassrunners have no natural MP.</p><p><strong>Advancement:</strong> Access spells through current class level. Speak Daemonic; Enhancement Materials can strengthen eligible spells. At class level 11, @UUID[Compendium.sw25-compendium.sw-feats.Item.9ZwvSfEAXXnvixQw]{Rune Master} is acquired automatically.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.kRMIPiDHPSvuEqpl]{Metamagic/Targets} (no prerequisite); @UUID[Compendium.sw25-compendium.sw-feats.Item.VWJ4OGCtmXzQ4KFE]{Critical Cast I} (adventurer level 7); @UUID[Compendium.sw25-compendium.sw-feats.Item.Glsi3wxJSu2B2EQE]{Double Cast} (wizard-type class level 9). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Check each spell’s material and effect conditions; do not assume enhancement is automatic.</p><p><strong>CE implementation note:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.9ZwvSfEAXXnvixQw]{Rune Master} at level 11 are RAW automatic advancement benefits, but the current class document does not include corresponding automatic grant entries. Check and apply them at the indicated levels; this description does not change automation.</p><p><em>Rules reference: AB p. 18. RAW summary; the GM may choose campaign exceptions.</em></p>",
+    "description": "<p><strong>Abyss Gazer — Abyssal caster</strong> · XP Table A (Major class)</p><p><strong>Checks:</strong> Abyssal Magic casting: class level + Intelligence bonus. Each level contributes 3 maximum MP. This class does not grant Evasion.</p><p><strong>Equipment and restrictions:</strong> Vocalize, make a free-arm cutting gesture, and equip an Abyssal Knife. Metal armor imposes a −4 casting penalty; no class-specific weapon or shield prohibition. Only Limited Move when casting. Confirm racial restrictions; Grassrunners have no natural MP.</p><p><strong>Advancement:</strong> Access spells through current class level. Speak Daemonic; Enhancement Materials can strengthen eligible spells. At class level 11, @UUID[Compendium.sw25-compendium.sw-feats.Item.9ZwvSfEAXXnvixQw]{Rune Master} is acquired automatically.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.kRMIPiDHPSvuEqpl]{Metamagic/Targets} (no prerequisite); @UUID[Compendium.sw25-compendium.sw-feats.Item.VWJ4OGCtmXzQ4KFE]{Critical Cast I} (adventurer level 7); @UUID[Compendium.sw25-compendium.sw-feats.Item.Glsi3wxJSu2B2EQE]{Double Cast} (wizard-type class level 9). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> Check each spell’s material and effect conditions; do not assume enhancement is automatic.</p><p><em>Rules reference: AB p. 18. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",
     "rules": [
       {
@@ -427,6 +432,11 @@
         "kind": "spell",
         "ref": "fulfillment",
         "level": 15
+      },
+      {
+        "kind": "feat",
+        "ref": "rune-master",
+        "level": 11
       }
     ],
     "dedicated": false

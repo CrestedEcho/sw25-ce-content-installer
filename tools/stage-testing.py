@@ -119,6 +119,9 @@ def stage(dest, version, tag):
     import subprocess
     subprocess.run([sys.executable, str(dest / "tools/item-expansion/generate.py"), str(dest)], check=True)
     subprocess.run([sys.executable, str(dest / "tools/legacy-items/generate.py"), str(dest)], check=True)
+    # Native birth backgrounds are testing-only, sourced from the existing character builder.
+    subprocess.run([sys.executable, str(dest / "tools/backgrounds/generate.py"), str(dest)], check=True)
+    subprocess.run([sys.executable, str(dest / "tools/backgrounds/verify.py"), str(dest)], check=True)
     manifest = json.loads((dest / "module.json").read_text(encoding="utf-8"))
     assert {p["name"] for p in manifest["packs"]} == {p.name for p in (dest / "_source").iterdir() if p.is_dir()}
     assert all(p.get("system", TEST_SYSTEM) == TEST_SYSTEM for p in manifest["packs"])

@@ -68,6 +68,16 @@
             "onHit": "target knocked prone",
             "requires": "both hands empty or holding only Stance 1HW weapons",
             "source": "CR I p279 (B-Rank Wrestling table, Punch/Kick/Throw notes p278); CR I p142-143 'Notes on Throw'"
+          },
+          {
+            "kind": "feat",
+            "ref": "counter",
+            "level": 7
+          },
+          {
+            "kind": "feat",
+            "ref": "battle-master",
+            "level": 13
           }
         ],
         "todo": "Base: class level is added to damage as Extra Damage when attacking with this class (sheet already does this, no rule).",
@@ -78,7 +88,7 @@
   "type": "skill",
   "img": "modules/sw25-compendium/assets/icons/classes/grappler.webp",
   "system": {
-    "description": "<p><strong>Grappler — Wrestling and close combat</strong> · XP Table A (Major class)</p><p><strong>Checks:</strong> Wrestling Accuracy = level + Dexterity bonus; Evasion = level + Agility bonus; Extra Damage = level + Strength bonus.</p><p><strong>Equipment and restrictions:</strong> Wrestling weapons only. Grappler-compatible armor only, no shield. Meet weapon rank and STR requirements. Centaurs cannot learn Grappler. Confirm innate weapon restrictions for other races.</p><p><strong>Advancement:</strong> Level 1 grants @UUID[Compendium.sw25-compendium.sw-feats.Item.3ZgIZ9TcCam0IbOi]{Chain Attack} and access to Throw; level 7 @UUID[Compendium.sw25-compendium.sw-feats.Item.1gSpT9KOsgz0vseV]{Counter}; level 13 @UUID[Compendium.sw25-compendium.sw-feats.Item.7vZLxNLzKYxq6tvQ]{Battle Master}.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.1nbPVAYtfZeuWEDv]{Armor Piercer I} (no prerequisite; Grappler); @UUID[Compendium.sw25-compendium.sw-feats.Item.KXbRF5buPWumRPjS]{Stomp} (Grappler 5); @UUID[Compendium.sw25-compendium.sw-feats.Item.pYLSEfIzXXp7woZx]{Flying Kick} (Grappler 9); @UUID[Compendium.sw25-compendium.sw-feats.Item.jgHdVcgKQVoxQYmU]{Ever-Changing I} (Grappler/Fencer/Battle Dancer 5). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.3ZgIZ9TcCam0IbOi]{Chain Attack} applies only to eligible 1H wrestling attacks, not ordinary swords; Throw has separate rules.</p><p><strong>CE implementation note:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.1gSpT9KOsgz0vseV]{Counter} and @UUID[Compendium.sw25-compendium.sw-feats.Item.7vZLxNLzKYxq6tvQ]{Battle Master} are RAW automatic advancement benefits, but the current class document does not include corresponding automatic grant entries. Check and apply them at the indicated levels; this description does not change automation.</p><p><em>Rules reference: CR I, p. 87; ET, p. 20. RAW summary; the GM may choose campaign exceptions.</em></p>",
+    "description": "<p><strong>Grappler — Wrestling and close combat</strong> · XP Table A (Major class)</p><p><strong>Checks:</strong> Wrestling Accuracy = level + Dexterity bonus; Evasion = level + Agility bonus; Extra Damage = level + Strength bonus.</p><p><strong>Equipment and restrictions:</strong> Wrestling weapons only. Grappler-compatible armor only, no shield. Meet weapon rank and STR requirements. Centaurs cannot learn Grappler. Confirm innate weapon restrictions for other races.</p><p><strong>Advancement:</strong> Level 1 grants @UUID[Compendium.sw25-compendium.sw-feats.Item.3ZgIZ9TcCam0IbOi]{Chain Attack} and access to Throw; level 7 @UUID[Compendium.sw25-compendium.sw-feats.Item.1gSpT9KOsgz0vseV]{Counter}; level 13 @UUID[Compendium.sw25-compendium.sw-feats.Item.7vZLxNLzKYxq6tvQ]{Battle Master}.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.1nbPVAYtfZeuWEDv]{Armor Piercer I} (no prerequisite; Grappler); @UUID[Compendium.sw25-compendium.sw-feats.Item.KXbRF5buPWumRPjS]{Stomp} (Grappler 5); @UUID[Compendium.sw25-compendium.sw-feats.Item.pYLSEfIzXXp7woZx]{Flying Kick} (Grappler 9); @UUID[Compendium.sw25-compendium.sw-feats.Item.jgHdVcgKQVoxQYmU]{Ever-Changing I} (Grappler/Fencer/Battle Dancer 5). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.3ZgIZ9TcCam0IbOi]{Chain Attack} applies only to eligible 1H wrestling attacks, not ordinary swords; Throw has separate rules.</p><p><em>Rules reference: CR I, p. 87; ET, p. 20. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",
     "rules": [],
     "skilllevel": 1,
@@ -133,6 +143,16 @@
         "onHit": "target knocked prone",
         "requires": "both hands empty or holding only Stance 1HW weapons",
         "source": "CR I p279 (B-Rank Wrestling table, Punch/Kick/Throw notes p278); CR I p142-143 'Notes on Throw'"
+      },
+      {
+        "kind": "feat",
+        "ref": "counter",
+        "level": 7
+      },
+      {
+        "kind": "feat",
+        "ref": "battle-master",
+        "level": 13
       }
     ]
   },

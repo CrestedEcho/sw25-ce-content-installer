@@ -592,6 +592,11 @@
             "kind": "spell",
             "ref": "ultimate-healing",
             "level": 15
+          },
+          {
+            "kind": "feat",
+            "ref": "rune-master",
+            "level": 11
           }
         ],
         "todo": "Magic Power (Fairy) = Fairy Tamer level + INT mod and MP += 3 x Fairy Tamer level (sheet already does both; no rule). Spell list not yet filtered by selected systems / rank chart (data now in fairyContract).",
@@ -692,7 +697,7 @@
   "type": "skill",
   "img": "modules/sw25-compendium/assets/icons/classes/fairy-tamer.webp",
   "system": {
-    "description": "<p><strong>Fairy Tamer — Elemental and healing magic</strong> · XP Table A (Major class)</p><p><strong>Checks:</strong> Fairy Magic casting: class level + Intelligence bonus. Each level contributes 3 maximum MP. This class does not grant Evasion.</p><p><strong>Equipment and restrictions:</strong> Speak, carry appropriate Fairy Tamer gems of matching quality and colors, make Limited Move. −4 casting in metal armor. No other class gear restriction. Runefolk cannot acquire class; Lykants cannot cast Fairy Magic in Beast Form; Grassrunners have no natural MP.</p><p><strong>Advancement:</strong> Set daily contracts; use Basic and contracted spells available at your level under the contract/rank rules. Learn spoken Sylvan; can summon fairies according to CR II. At class level 11, @UUID[Compendium.sw25-compendium.sw-feats.Item.9ZwvSfEAXXnvixQw]{Rune Master} is acquired automatically.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.kRMIPiDHPSvuEqpl]{Metamagic/Targets} (no prerequisite); @UUID[Compendium.sw25-compendium.sw-feats.Item.VWJ4OGCtmXzQ4KFE]{Critical Cast I} (adventurer 7). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> The current class grant entries include elemental spells independently of daily contract selection; do not assume all granted entries are available to cast.</p><p><strong>CE implementation note:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.9ZwvSfEAXXnvixQw]{Rune Master} at level 11 are RAW automatic advancement benefits, but the current class document does not include corresponding automatic grant entries. Check and apply them at the indicated levels; this description does not change automation.</p><p><em>Rules reference: CR II, p. 94; CR III, p. 114; ET, p. 34; MA, p. 135. RAW summary; the GM may choose campaign exceptions.</em></p>",
+    "description": "<p><strong>Fairy Tamer — Elemental and healing magic</strong> · XP Table A (Major class)</p><p><strong>Checks:</strong> Fairy Magic casting: class level + Intelligence bonus. Each level contributes 3 maximum MP. This class does not grant Evasion.</p><p><strong>Equipment and restrictions:</strong> Speak, carry appropriate Fairy Tamer gems of matching quality and colors, make Limited Move. −4 casting in metal armor. No other class gear restriction. Runefolk cannot acquire class; Lykants cannot cast Fairy Magic in Beast Form; Grassrunners have no natural MP.</p><p><strong>Advancement:</strong> Set daily contracts; use Basic and contracted spells available at your level under the contract/rank rules. Learn spoken Sylvan; can summon fairies according to CR II. At class level 11, @UUID[Compendium.sw25-compendium.sw-feats.Item.9ZwvSfEAXXnvixQw]{Rune Master} is acquired automatically.</p><p><strong>Optional combat feats:</strong> @UUID[Compendium.sw25-compendium.sw-feats.Item.kRMIPiDHPSvuEqpl]{Metamagic/Targets} (no prerequisite); @UUID[Compendium.sw25-compendium.sw-feats.Item.VWJ4OGCtmXzQ4KFE]{Critical Cast I} (adventurer 7). These use normal adventurer feat slots unless granted automatically by a class.</p><p><strong>Foundry / table play:</strong> The current class grant entries include elemental spells independently of daily contract selection; do not assume all granted entries are available to cast.</p><p><em>Rules reference: CR II, p. 94; CR III, p. 114; ET, p. 34; MA, p. 135. RAW summary; the GM may choose campaign exceptions.</em></p>",
     "clickitem": "all",
     "rules": [
       {
@@ -1270,6 +1275,11 @@
         "kind": "spell",
         "ref": "ultimate-healing",
         "level": 15
+      },
+      {
+        "kind": "feat",
+        "ref": "rune-master",
+        "level": 11
       }
     ]
   },

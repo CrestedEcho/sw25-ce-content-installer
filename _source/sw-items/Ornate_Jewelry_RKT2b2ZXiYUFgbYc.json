@@ -6,7 +6,7 @@
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 300,
   "system": {
-    "description": "<p><strong>Summary:</strong> Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.</p><p><strong>Price:</strong> 200 + 20 reputation<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
+    "description": "<p><strong>Summary:</strong> Requires Level 3 Fairy Tamer. Jewelry made with 6 Fairy Tamer's Gems.</p><p><strong>Price:</strong> 200 + 20 reputation<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p><p><strong>Fairy gem tracker (MA pp. 135–136; ET class-specific items):</strong> Requires Fairy Tamer level 3. Equip as any accessory, holds six separately purchased gems. Base jewelry costs 200G and 20 reputation, before gems. Assign each gem and confirm equipped using the Fairy Contract panel.</p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,
@@ -113,7 +113,15 @@
           "other/class-specific-items#L3"
         ],
         "tableCaption": "Class-Specific Items",
-        "iconSlug": "ornate-jewelry"
+        "iconSlug": "ornate-jewelry",
+        "fairyGem": {
+          "kind": "jewelry",
+          "capacity": 6,
+          "minLevel": 3,
+          "basePrice": 200,
+          "reputation": 20,
+          "source": "Magus Arts pp.135–136; Epic Treasury class-specific items"
+        }
       }
     }
   },

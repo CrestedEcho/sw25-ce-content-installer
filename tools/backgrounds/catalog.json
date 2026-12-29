@@ -1,0 +1,8661 @@
+{
+  "source": "sw25_wiki.txt (CR I/II/III, ML, BM, supplements)",
+  "raceCount": 41,
+  "races": {
+    "Dwarf": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5-6",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 4,
+          "body": 11,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 5,
+          "body": 10,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 4,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Magitech",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 3,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Wanderer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 6,
+          "body": 9,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 5,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 4,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 5,
+          "body": 6,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 4,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 4,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 5,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Diviner",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 6,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 6,
+          "body": 10,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 5,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 5,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Elf": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-3",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 5,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "4",
+        "name": "Herbalist",
+        "startingClasses": [
+          "Sage",
+          "Ranger"
+        ],
+        "startingClassesRaw": "Sage & Ranger",
+        "base": {
+          "skill": 10,
+          "body": 5,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5-6",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 9,
+          "body": 5,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Manipulator",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 9,
+          "body": 4,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 10,
+          "body": 3,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 11,
+          "body": 5,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 12,
+          "body": 4,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 10,
+          "body": 2,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 4,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 9,
+          "body": 3,
+          "mind": 14
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 10,
+          "body": 4,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 8,
+          "body": 5,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 4,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Diviner",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 4,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 4,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 10,
+          "body": 3,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 5,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Wizard",
+        "startingClasses": [
+          "Sorcerer",
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer & Conjurer",
+        "base": {
+          "skill": 9,
+          "body": 3,
+          "mind": 14
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 9,
+          "body": 4,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 5,
+          "mind": 12
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Grassrunner": [
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "2-4",
+        "name": "Thief",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 13,
+          "body": 0,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "5-6",
+        "name": "Light Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 14,
+          "body": 1,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "7",
+        "name": "Wanderer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 12,
+          "body": 1,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "8-9",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 14,
+          "body": 0,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "10-12",
+        "name": "Hobbyist",
+        "startingClasses": [
+          "Sage or Bard"
+        ],
+        "startingClassesRaw": "Sage or Bard",
+        "base": {
+          "skill": 12,
+          "body": 0,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 11,
+          "body": 1,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 14,
+          "body": 2,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Traveler",
+        "startingClasses": [],
+        "startingClassesRaw": "None",
+        "base": {
+          "skill": 11,
+          "body": 2,
+          "mind": 12
+        },
+        "startingXp": 3000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Spy",
+        "startingClasses": [
+          "Fencer",
+          "Scout"
+        ],
+        "startingClassesRaw": "Fencer & Scout",
+        "base": {
+          "skill": 15,
+          "body": 0,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 12,
+          "body": 0,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 13,
+          "body": 1,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 13,
+          "body": 0,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 11,
+          "body": 1,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 12,
+          "body": 1,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 1,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 12,
+          "body": 0,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 1,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Apothecary",
+        "startingClasses": [
+          "Sage",
+          "Ranger"
+        ],
+        "startingClassesRaw": "Sage & Ranger",
+        "base": {
+          "skill": 13,
+          "body": 1,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 12,
+          "body": 2,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 2,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 11,
+          "body": 0,
+          "mind": 14
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 13,
+          "body": 1,
+          "mind": 11
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Human": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-4",
+        "name": "Magitech",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 8,
+          "body": 4,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 6,
+          "body": 5,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Scout",
+          "Fencer"
+        ],
+        "startingClassesRaw": "Scout & Fencer",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Normal",
+        "startingClasses": [],
+        "startingClassesRaw": "None",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 3000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8",
+        "name": "Mercenary",
+        "startingClasses": [
+          "Fighter or Grappler"
+        ],
+        "startingClassesRaw": "Fighter or Grappler",
+        "base": {
+          "skill": 7,
+          "body": 10,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "9-10",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 4,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "11-12",
+        "name": "Manipulator",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 7,
+          "body": 4,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "※",
+        "name": "Adventurer",
+        "startingClasses": [],
+        "startingClassesRaw": "None",
+        "base": {
+          "skill": "2d",
+          "body": "2d",
+          "mind": "2d"
+        },
+        "startingXp": 3000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 9,
+          "body": 5,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5",
+        "name": "Swordsman",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 9,
+          "body": 6,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "6",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "9",
+        "name": "Poet",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 5,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 5,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 6,
+          "body": 6,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 5,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 7,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 3,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5",
+        "name": "Diviner",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 5,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 8,
+          "body": 5,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 4,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Leprechaun": [
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "2-4",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "7",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 14,
+          "body": 4,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "8-9",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 11,
+          "body": 4,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "10-12",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 11,
+          "body": 5,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "2-4",
+        "name": "Wanderer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 12,
+          "body": 5,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "5-6",
+        "name": "Hobbyist",
+        "startingClasses": [
+          "Sage",
+          "Bard"
+        ],
+        "startingClassesRaw": "Sage & Bard",
+        "base": {
+          "skill": 13,
+          "body": 4,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "7",
+        "name": "Magitech",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 12,
+          "body": 4,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "8-9",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 10,
+          "body": 5,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "10-12",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer or Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer or Conjurer",
+        "base": {
+          "skill": 11,
+          "body": 3,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 12,
+          "body": 4,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 11,
+          "body": 4,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 13,
+          "body": 6,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 11,
+          "body": 3,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 14,
+          "body": 4,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 12,
+          "body": 3,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 12,
+          "body": 5,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 14,
+          "body": 5,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 11,
+          "body": 4,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 5
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Lildraken": [
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "2-3",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 6,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "4-5",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 6,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "6-8",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 5,
+          "body": 14,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "9-10",
+        "name": "Merchant",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 5,
+          "body": 11,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "11-12",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 4,
+          "body": 13,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 7,
+          "body": 12,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 6,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 5,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer or Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer or Conjurer",
+        "base": {
+          "skill": 4,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 3,
+          "body": 12,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 5,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 4,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 6,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 5,
+          "body": 13,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 4,
+          "body": 13,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 5,
+          "body": 13,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 6,
+          "body": 14,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 5,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 5,
+          "body": 11,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 6,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 5,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 7,
+          "body": 13,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 6,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 6,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Meria": [
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "2-4",
+        "name": "Wanderer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "5-6",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "7",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 8,
+          "body": 7,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "8-9",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR II)",
+        "roll": "10-12",
+        "name": "Manipulator",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 7,
+          "body": 6,
+          "mind": 16
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Light Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer",
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer & Conjurer",
+        "base": {
+          "skill": 8,
+          "body": 5,
+          "mind": 16
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 15
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 16
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 16
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 6,
+          "body": 9,
+          "mind": 14
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 15
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Lykant": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5-6",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 12,
+          "body": 7,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 6,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 12,
+          "body": 7,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Nightmare": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-4",
+        "name": "Wizard",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 5,
+          "body": 13,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5-6",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter or Grappler"
+        ],
+        "startingClassesRaw": "Fighter or Grappler",
+        "base": {
+          "skill": 7,
+          "body": 15,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer",
+          "Scout"
+        ],
+        "startingClassesRaw": "Fencer & Scout",
+        "base": {
+          "skill": 11,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 6,
+          "body": 14,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Magitech",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 8,
+          "body": 13,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 9,
+          "body": 14,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Wanderer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 9,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Manipulator",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 6,
+          "body": 11,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 12,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 10,
+          "body": 13,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 10,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 10,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 13,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 11,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 7,
+          "body": 10,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Runefolk": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-4",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter or Grappler"
+        ],
+        "startingClassesRaw": "Fighter or Grappler",
+        "base": {
+          "skill": 9,
+          "body": 12,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Magitech",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Wizard",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 10,
+          "body": 11,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 12,
+          "body": 9,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 11,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Tabbit": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-5",
+        "name": "Manipulator",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 6,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "6-7",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 5,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 5,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Magitech",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 8,
+          "body": 5,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-5",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer",
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer & Conjurer",
+        "base": {
+          "skill": 5,
+          "body": 6,
+          "mind": 11
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "6-7",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 7,
+          "body": 5,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Apothecary",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 7,
+          "body": 6,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 6,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 5,
+          "body": 6,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 5,
+          "body": 6,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 5,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 7,
+          "body": 5,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 7,
+          "body": 5,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Hobbyist",
+        "startingClasses": [
+          "Sage",
+          "Bard"
+        ],
+        "startingClassesRaw": "Sage & Bard",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Tiens": [
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "2-4",
+        "name": "Cavalier",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 10,
+          "body": 11,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "5-6",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 9,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 8,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "8-9",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 7,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR III)",
+        "roll": "10-12",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 6,
+          "body": 12,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "5-6",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "7",
+        "name": "Magic Warrior",
+        "startingClasses": [
+          "Fighter",
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Fighter & Sorcerer",
+        "base": {
+          "skill": 9,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "8-9",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 7,
+          "body": 11,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR III)",
+        "roll": "10-12",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (ML)",
+        "roll": "",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 9,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "2-4",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 11,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 13,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 4 (BM)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 6,
+          "body": 12,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "2-4",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 12,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "8-9",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 5 (AR)",
+        "roll": "10-12",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Abyssborn": [
+      {
+        "table": "Table 1 (AR)",
+        "roll": "2-4",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "5-6",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "7",
+        "name": "Mercenary",
+        "startingClasses": [
+          "Fighter or Grappler"
+        ],
+        "startingClassesRaw": "Fighter or Grappler",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "8-9",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer or Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer or Conjurer",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "10-12",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "2-4",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 11,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 13
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Alv": [
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 12,
+          "body": 5,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "7",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 9,
+          "body": 5,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "8-9",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "10-12",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 10,
+          "body": 5,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 13,
+          "body": 4,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "5-6",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "7",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 9,
+          "body": 4,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "8-9",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "10-12",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "2-5",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 11,
+          "body": 6,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "6-8",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 5,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "9-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 9
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Dark Dwarf": [
+      {
+        "table": "Table 1 (AR)",
+        "roll": "2-4",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 6,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "5-6",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 8,
+          "body": 12,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 7,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "8-9",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "2-4",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "5-6",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 9,
+          "body": 11,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Fey": [
+      {
+        "table": "Table 1 (CG)",
+        "roll": "2-4",
+        "name": "Healer",
+        "startingClasses": [
+          "Fairy Tamer",
+          "Ranger"
+        ],
+        "startingClassesRaw": "Fairy Tamer & Ranger",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 1 (CG)",
+        "roll": "5-6",
+        "name": "Spy",
+        "startingClasses": [
+          "Fairy Tamer",
+          "Scout"
+        ],
+        "startingClassesRaw": "Fairy Tamer & Scout",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 1 (CG)",
+        "roll": "7",
+        "name": "Fairy Expert",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CG)",
+        "roll": "8-9",
+        "name": "Sword Dancer",
+        "startingClasses": [
+          "Fairy Tamer",
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fairy Tamer & Fencer",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 11
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 1 (CG)",
+        "roll": "10-12",
+        "name": "Singer",
+        "startingClasses": [
+          "Fairy Tamer",
+          "Bard"
+        ],
+        "startingClassesRaw": "Fairy Tamer & Bard",
+        "base": {
+          "skill": 5,
+          "body": 8,
+          "mind": 15
+        },
+        "startingXp": 1500
+      }
+    ],
+    "Fluorite": [
+      {
+        "table": "Table 1 (AR)",
+        "roll": "2-4",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 7,
+          "body": 3,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "5-6",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 7,
+          "body": 0,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "7",
+        "name": "Wizard",
+        "startingClasses": [
+          "Sorcerer",
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer & Conjurer",
+        "base": {
+          "skill": 6,
+          "body": 0,
+          "mind": 13
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "8-9",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 5,
+          "body": 1,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "10-12",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 7,
+          "body": 1,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "2-4",
+        "name": "Magic Warrior",
+        "startingClasses": [
+          "Fighter",
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Fighter & Sorcerer",
+        "base": {
+          "skill": 7,
+          "body": 2,
+          "mind": 10
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "5-6",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 6,
+          "body": 3,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "7",
+        "name": "Fairy Tamer",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 5,
+          "body": 1,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 5,
+          "body": 2,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 6,
+          "body": 1,
+          "mind": 12
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Miakis": [
+      {
+        "table": "Table 1 (IB)",
+        "roll": "2-4",
+        "name": "Hermit",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 14,
+          "body": 8,
+          "mind": 3
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "5-6",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 16,
+          "body": 7,
+          "mind": 2
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "7",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 15,
+          "body": 8,
+          "mind": 2
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "8-9",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 15,
+          "body": 6,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "10-12",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 13,
+          "body": 6,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "2-4",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 13,
+          "body": 9,
+          "mind": 3
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 15,
+          "body": 5,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "7",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 17,
+          "body": 4,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 14,
+          "body": 7,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "10-12",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer",
+          "Scout"
+        ],
+        "startingClassesRaw": "Fencer & Scout",
+        "base": {
+          "skill": 16,
+          "body": 5,
+          "mind": 4
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Newman": [
+      {
+        "table": "Table 1 (AR)",
+        "roll": "2-4",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 7,
+          "body": 6,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "5-6",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 7,
+          "body": 5,
+          "mind": 15
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "7",
+        "name": "Wizard",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 6,
+          "body": 7,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "8-9",
+        "name": "Manipulator",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "10-12",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 6,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 8,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "7",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 6,
+          "body": 6,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "8-9",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "10-12",
+        "name": "Minstrel",
+        "startingClasses": [
+          "Sage",
+          "Bard"
+        ],
+        "startingClassesRaw": "Sage & Bard",
+        "base": {
+          "skill": 5,
+          "body": 7,
+          "mind": 15
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Sentian": [
+      {
+        "table": "Table 1 (RGB)",
+        "roll": "2-4",
+        "name": "Warrior Priest",
+        "startingClasses": [
+          "Priest",
+          "Grappler"
+        ],
+        "startingClassesRaw": "Priest & Grappler",
+        "base": {
+          "skill": 8,
+          "body": 13,
+          "mind": 5
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 1 (RGB)",
+        "roll": "5-6",
+        "name": "Warrior Priest",
+        "startingClasses": [
+          "Priest",
+          "Fighter"
+        ],
+        "startingClassesRaw": "Priest & Fighter",
+        "base": {
+          "skill": 6,
+          "body": 14,
+          "mind": 6
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 1 (RGB)",
+        "roll": "7",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 7,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (RGB)",
+        "roll": "8-9",
+        "name": "Theologian",
+        "startingClasses": [
+          "Priest",
+          "Sage"
+        ],
+        "startingClassesRaw": "Priest & Sage",
+        "base": {
+          "skill": 6,
+          "body": 11,
+          "mind": 9
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 1 (RGB)",
+        "roll": "10-12",
+        "name": "Apothecary",
+        "startingClasses": [
+          "Priest",
+          "Ranger"
+        ],
+        "startingClassesRaw": "Priest & Ranger",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 8
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 2 (RGB)",
+        "roll": "2-4",
+        "name": "Divine Tactician",
+        "startingClasses": [
+          "Priest",
+          "Tactician"
+        ],
+        "startingClassesRaw": "Priest & Tactician",
+        "base": {
+          "skill": 5,
+          "body": 15,
+          "mind": 6
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 2 (RGB)",
+        "roll": "5-6",
+        "name": "Divine Musician",
+        "startingClasses": [
+          "Priest",
+          "Bard"
+        ],
+        "startingClassesRaw": "Priest & Bard",
+        "base": {
+          "skill": 5,
+          "body": 14,
+          "mind": 7
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 2 (RGB)",
+        "roll": "7",
+        "name": "Spiritualist",
+        "startingClasses": [
+          "Priest",
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Priest & Conjurer",
+        "base": {
+          "skill": 4,
+          "body": 12,
+          "mind": 10
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 2 (RGB)",
+        "roll": "8-9",
+        "name": "Techpriest",
+        "startingClasses": [
+          "Priest",
+          "Artificer"
+        ],
+        "startingClassesRaw": "Priest & Artificer",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 1000
+      },
+      {
+        "table": "Table 2 (RGB)",
+        "roll": "10-12",
+        "name": "Daemon Master",
+        "startingClasses": [
+          "Priest",
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Priest & Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 1000
+      }
+    ],
+    "Soleil": [
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "2-4",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 9,
+          "body": 13,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 12,
+          "mind": 2
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 10,
+          "body": 15,
+          "mind": 1
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "8-9",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 12,
+          "body": 14,
+          "mind": 0
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 10,
+          "body": 13,
+          "mind": 3
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 11,
+          "body": 14,
+          "mind": 1
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "5-6",
+        "name": "Rider",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 11,
+          "body": 13,
+          "mind": 2
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "7",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 10,
+          "body": 11,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "8-9",
+        "name": "Hobbyist",
+        "startingClasses": [
+          "Bard"
+        ],
+        "startingClassesRaw": "Bard",
+        "base": {
+          "skill": 11,
+          "body": 11,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "10-12",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 12,
+          "body": 11,
+          "mind": 3
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "2-5",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 12,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "6-8",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 12,
+          "body": 13,
+          "mind": 1
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "9-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 3
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Shadow": [
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "2-4",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 15,
+          "body": 6,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "5-6",
+        "name": "Sworder",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 17,
+          "body": 7,
+          "mind": 3
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "7",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 16,
+          "body": 7,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "8-9",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 14,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (CR I)",
+        "roll": "10-12",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 15,
+          "body": 9,
+          "mind": 3
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "2-4",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 17,
+          "body": 5,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 18,
+          "body": 6,
+          "mind": 3
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "7",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 16,
+          "body": 6,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "8-9",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 14,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (CR II)",
+        "roll": "10-12",
+        "name": "Rider",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 13,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "2-5",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 14,
+          "body": 6,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "6-8",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 17,
+          "body": 7,
+          "mind": 3
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "9-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 15,
+          "body": 8,
+          "mind": 4
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Spriggan": [
+      {
+        "table": "Table 1 (AR)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 10,
+          "body": 12,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "8-9",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (AR)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 11,
+          "body": 11,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 13,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "5-6",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 9,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 12,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "8-9",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 11,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (AR)",
+        "roll": "10-12",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Valkyrie": [
+      {
+        "table": "Table 1 (LL)",
+        "roll": "2-4",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (LL)",
+        "roll": "5-6",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (LL)",
+        "roll": "7",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (LL)",
+        "roll": "8-9",
+        "name": "Rider",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (LL)",
+        "roll": "10-12",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (LL)",
+        "roll": "2-4",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (LL)",
+        "roll": "5-6",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (LL)",
+        "roll": "7",
+        "name": "Fairy Tamer",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (LL)",
+        "roll": "8-9",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer or Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer or Conjurer",
+        "base": {
+          "skill": 8,
+          "body": 6,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (LL)",
+        "roll": "10-12",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Weakling": [
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "8-9",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (OPB)",
+        "roll": "10-12",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "7",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (OPB)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "2-5",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "6-8",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 3 (BM)",
+        "roll": "9-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 7
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Arbor": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Fairy Tamer",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 12
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Baba Yaga": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 7,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Fairy Tamer",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 9,
+          "body": 6,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Basilisk": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 7,
+          "body": 13,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 6,
+          "body": 12,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 9,
+          "body": 12,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Shapeshifter",
+        "startingClasses": [
+          "Heritor"
+        ],
+        "startingClassesRaw": "Heritor",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 14
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 7,
+          "body": 10,
+          "mind": 16
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 6,
+          "body": 11,
+          "mind": 16
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 6,
+          "body": 13,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 8,
+          "body": 13,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 9,
+          "body": 13,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 7,
+          "body": 12,
+          "mind": 14
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Broken Drake": [
+      {
+        "table": "Table 1 (BS)",
+        "roll": "2-4",
+        "name": "Scout",
+        "startingClasses": [
+          "Scout or Ranger"
+        ],
+        "startingClassesRaw": "Scout or Ranger",
+        "base": {
+          "skill": 14,
+          "body": 11,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "5-6",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 10,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 12,
+          "body": 14,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "8-9",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "10-12",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 11,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 12,
+          "body": 13,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 14,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 11,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "8-9",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 11,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 10,
+          "body": 13,
+          "mind": 7
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Centaur": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Fairy Tamer",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 7,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 8,
+          "body": 7,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Dark Troll": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 9,
+          "body": 13,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 10,
+          "body": 14,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 9,
+          "body": 14,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 8,
+          "body": 13,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 10,
+          "body": 13,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 10,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 11,
+          "body": 14,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 11,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Dawn": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 9,
+          "body": 6,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 5,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Assassin",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 11,
+          "body": 6,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 4,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 11,
+          "body": 5,
+          "mind": 11
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Dhampir": [
+      {
+        "table": "Table 1 (BS)",
+        "roll": "2-4",
+        "name": "Magician",
+        "startingClasses": [
+          "Sorcerer or Conjurer"
+        ],
+        "startingClassesRaw": "Sorcerer or Conjurer",
+        "base": {
+          "skill": 10,
+          "body": 6,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "5-6",
+        "name": "Priest",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 13,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "8-9",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "10-12",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 14,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "2-4",
+        "name": "Hermit",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "5-6",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 11
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 13,
+          "body": 7,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 12,
+          "body": 6,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 14
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Diablo": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 11,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Shapeshifter",
+        "startingClasses": [
+          "Heritor"
+        ],
+        "startingClassesRaw": "Heritor",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 11,
+          "body": 11,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Officer",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 10,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 8,
+          "body": 10,
+          "mind": 10
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Drake": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 13,
+          "body": 12,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 11,
+          "body": 12,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 12,
+          "body": 15,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Shapeshifter",
+        "startingClasses": [
+          "Heritor"
+        ],
+        "startingClassesRaw": "Heritor",
+        "base": {
+          "skill": 12,
+          "body": 14,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 11,
+          "body": 13,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 12,
+          "body": 12,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 12,
+          "body": 11,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 14,
+          "body": 13,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 13,
+          "body": 13,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 14,
+          "mind": 7
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Kobold": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Hobbyist",
+        "startingClasses": [
+          "Sage or Bard"
+        ],
+        "startingClassesRaw": "Sage or Bard",
+        "base": {
+          "skill": 7,
+          "body": 4,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Scout",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 9,
+          "body": 4,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 8,
+          "body": 5,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 7,
+          "body": 5,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 6,
+          "body": 4,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Officer",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 4,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Geomancer",
+        "startingClasses": [
+          "Geomancer"
+        ],
+        "startingClassesRaw": "Geomancer",
+        "base": {
+          "skill": 6,
+          "body": 6,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 7,
+          "body": 6,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 9,
+          "body": 5,
+          "mind": 4
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 8,
+          "body": 3,
+          "mind": 7
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Lamia": [
+      {
+        "table": "Table 1 (BS)",
+        "roll": "2-4",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "5-6",
+        "name": "Conjurer",
+        "startingClasses": [
+          "Conjurer"
+        ],
+        "startingClassesRaw": "Conjurer",
+        "base": {
+          "skill": 8,
+          "body": 7,
+          "mind": 16
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "7",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "8-9",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter or Grappler"
+        ],
+        "startingClassesRaw": "Fighter or Grappler",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 12
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BS)",
+        "roll": "10-12",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 14
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "2-4",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 14
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "5-6",
+        "name": "Brigand",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 11,
+          "body": 7,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "7",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 13
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "8-9",
+        "name": "Druid",
+        "startingClasses": [
+          "Druid"
+        ],
+        "startingClassesRaw": "Druid",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 15
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BS)",
+        "roll": "10-12",
+        "name": "Daemonologist",
+        "startingClasses": [
+          "Daemonologist"
+        ],
+        "startingClassesRaw": "Daemonologist",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 16
+        },
+        "startingXp": 2000
+      }
+    ],
+    "Lizardman": [
+      {
+        "table": "Table 1 (BB)",
+        "roll": "2-4",
+        "name": "Wanderer",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BB)",
+        "roll": "5-6",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BB)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 11,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BB)",
+        "roll": "8-9",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BB)",
+        "roll": "10-12",
+        "name": "Cleric",
+        "startingClasses": [
+          "Priest"
+        ],
+        "startingClassesRaw": "Priest",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 9
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "5-6",
+        "name": "Swordsman",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 13,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 10,
+          "body": 11,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "8-9",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "10-12",
+        "name": "Lieutenant",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 10
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Lycanthrope": [
+      {
+        "table": "Table 1 (BT)",
+        "roll": "2-4",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BT)",
+        "roll": "5-6",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BT)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 8,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BT)",
+        "roll": "8-9",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BT)",
+        "roll": "10-12",
+        "name": "Hermit",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 6,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "2-4",
+        "name": "Agile Warrior",
+        "startingClasses": [
+          "Fencer"
+        ],
+        "startingClassesRaw": "Fencer",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 5
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "5-6",
+        "name": "Boxer",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 4
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "8-9",
+        "name": "Jockey",
+        "startingClasses": [
+          "Rider"
+        ],
+        "startingClassesRaw": "Rider",
+        "base": {
+          "skill": 7,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BB)",
+        "roll": "10-12",
+        "name": "Bodybuilder",
+        "startingClasses": [
+          "Enhancer"
+        ],
+        "startingClassesRaw": "Enhancer",
+        "base": {
+          "skill": 6,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Scissorscorpion": [
+      {
+        "table": "Table 1 (BR)",
+        "roll": "2-4",
+        "name": "Artificer",
+        "startingClasses": [
+          "Artificer"
+        ],
+        "startingClassesRaw": "Artificer",
+        "base": {
+          "skill": 10,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "5-6",
+        "name": "Archer",
+        "startingClasses": [
+          "Marksman"
+        ],
+        "startingClassesRaw": "Marksman",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "7",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 6
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "8-9",
+        "name": "Shapeshifter",
+        "startingClasses": [
+          "Heritor"
+        ],
+        "startingClassesRaw": "Heritor",
+        "base": {
+          "skill": 10,
+          "body": 9,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (BR)",
+        "roll": "10-12",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 11,
+          "body": 9,
+          "mind": 6
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "2-4",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 8,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "5-6",
+        "name": "Sage",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "7",
+        "name": "Dancer",
+        "startingClasses": [
+          "Battle Dancer"
+        ],
+        "startingClassesRaw": "Battle Dancer",
+        "base": {
+          "skill": 11,
+          "body": 10,
+          "mind": 5
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "8-9",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (BR)",
+        "roll": "10-12",
+        "name": "Alchemist",
+        "startingClasses": [
+          "Alchemist"
+        ],
+        "startingClassesRaw": "Alchemist",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 9
+        },
+        "startingXp": 2500
+      }
+    ],
+    "Vulcan": [
+      {
+        "table": "Table 1 (IB)",
+        "roll": "2-4",
+        "name": "Scholar",
+        "startingClasses": [
+          "Sage"
+        ],
+        "startingClassesRaw": "Sage",
+        "base": {
+          "skill": 6,
+          "body": 9,
+          "mind": 12
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "5-6",
+        "name": "Brawler",
+        "startingClasses": [
+          "Grappler"
+        ],
+        "startingClassesRaw": "Grappler",
+        "base": {
+          "skill": 10,
+          "body": 10,
+          "mind": 7
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "7",
+        "name": "Feytouched",
+        "startingClasses": [
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fairy Tamer",
+        "base": {
+          "skill": 9,
+          "body": 7,
+          "mind": 11
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "8-9",
+        "name": "Warrior",
+        "startingClasses": [
+          "Fighter"
+        ],
+        "startingClassesRaw": "Fighter",
+        "base": {
+          "skill": 8,
+          "body": 11,
+          "mind": 8
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 1 (IB)",
+        "roll": "10-12",
+        "name": "Tactician",
+        "startingClasses": [
+          "Tactician"
+        ],
+        "startingClassesRaw": "Tactician",
+        "base": {
+          "skill": 11,
+          "body": 8,
+          "mind": 8
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "2-4",
+        "name": "Spy",
+        "startingClasses": [
+          "Scout"
+        ],
+        "startingClassesRaw": "Scout",
+        "base": {
+          "skill": 12,
+          "body": 8,
+          "mind": 7
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "5-6",
+        "name": "Hunter",
+        "startingClasses": [
+          "Ranger"
+        ],
+        "startingClassesRaw": "Ranger",
+        "base": {
+          "skill": 10,
+          "body": 7,
+          "mind": 10
+        },
+        "startingXp": 2500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "7",
+        "name": "Magic Warrior",
+        "startingClasses": [
+          "Fencer",
+          "Fairy Tamer"
+        ],
+        "startingClassesRaw": "Fencer & Fairy Tamer",
+        "base": {
+          "skill": 9,
+          "body": 9,
+          "mind": 9
+        },
+        "startingXp": 1500
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "8-9",
+        "name": "Sorcerer",
+        "startingClasses": [
+          "Sorcerer"
+        ],
+        "startingClassesRaw": "Sorcerer",
+        "base": {
+          "skill": 7,
+          "body": 7,
+          "mind": 13
+        },
+        "startingXp": 2000
+      },
+      {
+        "table": "Table 2 (IB)",
+        "roll": "10-12",
+        "name": "Daemon Tamer",
+        "startingClasses": [
+          "Warlock"
+        ],
+        "startingClassesRaw": "Warlock",
+        "base": {
+          "skill": 9,
+          "body": 8,
+          "mind": 10
+        },
+        "startingXp": 2000
+      }
+    ]
+  }
+}

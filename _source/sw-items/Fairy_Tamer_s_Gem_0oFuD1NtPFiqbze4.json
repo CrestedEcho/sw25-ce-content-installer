@@ -6,7 +6,7 @@
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 100,
   "system": {
-    "description": "<p><strong>Summary:</strong> Used to cast Fairy Magic</p><p><strong>Price:</strong> 50+<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
+    "description": "<p><strong>Summary:</strong> Used to cast Fairy Magic</p><p><strong>Price:</strong> 50+<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p><p><strong>Fairy gem tracker (MA pp. 135–137):</strong> Each purchased gem belongs to its own Fairy Tamer, is assigned to a single element, and must be equipped individually or in an appropriate holder. Price per gem by level tier: 1–2: 50G; 3–4: 100G; 5–6: 150G; 7–8: 200G; 9–10: 250G; 11–12: 300G; 13–14: 350G; 15: 400G. This generic item has no predetermined color or purchase grade; record these explicitly on the actor’s Fairy Contract panel.</p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,
@@ -111,7 +111,56 @@
           "other/class-specific-items#L3"
         ],
         "tableCaption": "Class-Specific Items",
-        "iconSlug": "fairy-tamers-gem"
+        "iconSlug": "fairy-tamers-gem",
+        "fairyGem": {
+          "kind": "gem",
+          "generic": true,
+          "element": null,
+          "tierMax": null,
+          "source": "Magus Arts pp.135–137",
+          "priceTiers": [
+            {
+              "min": 1,
+              "max": 2,
+              "price": 50
+            },
+            {
+              "min": 3,
+              "max": 4,
+              "price": 100
+            },
+            {
+              "min": 5,
+              "max": 6,
+              "price": 150
+            },
+            {
+              "min": 7,
+              "max": 8,
+              "price": 200
+            },
+            {
+              "min": 9,
+              "max": 10,
+              "price": 250
+            },
+            {
+              "min": 11,
+              "max": 12,
+              "price": 300
+            },
+            {
+              "min": 13,
+              "max": 14,
+              "price": 350
+            },
+            {
+              "min": 15,
+              "max": 15,
+              "price": 400
+            }
+          ]
+        }
       }
     }
   },

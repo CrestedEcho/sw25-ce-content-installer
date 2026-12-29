@@ -67,7 +67,7 @@ jobs:
           mkdir -p "$TEST_DATA/modules" "$TEST_DATA/systems/sw25-ce-test"
           ln -s "$PWD" "$TEST_DATA/modules/sw25-compendium-test"
           # Structural fixture only; CE Testing is released by its own independent pipeline.
-          printf '%s\n' '{"id":"sw25-ce-test","version":"3.0.0-testing.1"}' > "$TEST_DATA/systems/sw25-ce-test/system.json"
+          printf '%s\n' '{"id":"sw25-ce-test","version":"3.0.0-testing.15"}' > "$TEST_DATA/systems/sw25-ce-test/system.json"
           python3 tools/audit-technique-links.py
           python3 tools/author-technique-metadata.py
           python3 tools/item-expansion/verify.py .
@@ -75,6 +75,8 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/god-art-verify"
           "$RUNNER_TEMP/god-art-verify/bin/python" -m pip install --quiet Pillow
           "$RUNNER_TEMP/god-art-verify/bin/python" tools/god-art/verify.py .
+          python3 tools/backgrounds/verify.py .
+          node tools/backgrounds/verify-packed.mjs .
           node tools/verify.mjs --data "$TEST_DATA"
           node tools/verify-race-class-descriptions.mjs
           node tools/verify-technique-metadata.mjs
@@ -98,7 +100,10 @@ jobs:
               assert m["version"] == os.environ["VERSION"]
               assert m["manifest"] == "https://raw.githubusercontent.com/CrestedEcho/sw25-ce-content-installer/testing-manifest/module.json"
               assert m["download"] == "https://github.com/CrestedEcho/sw25-ce-content-installer/releases/download/"+os.environ["TAG"]+"/module.zip"
-              assert len(m["packs"]) == 13
+              assert len(m["packs"]) == 14
+              bg = [p for p in m["packs"] if p["name"] == "sw-backgrounds"]
+              assert len(bg) == 1 and bg[0]["type"] == "Item" and bg[0]["system"] == "sw25-ce-test"
+              assert m["relationships"]["systems"][0]["compatibility"]["minimum"] == "3.0.0-testing.15"
               legacy = [p for p in m["packs"] if p["name"] == "sw-legacy-equipment"]
               assert len(legacy) == 1 and legacy[0]["type"] == "Item"
               assert "2.0" in legacy[0]["label"] and "Conversion" in legacy[0]["label"]

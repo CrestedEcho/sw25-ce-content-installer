@@ -6,7 +6,7 @@
   "folder": "3SuHLnKXvDJG8jsq",
   "sort": 200,
   "system": {
-    "description": "<p><strong>Summary:</strong> The leather case holds up to 4 Fairy Tamer's Gems. Gems sold separately</p><p><strong>Price:</strong> 100+<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p>",
+    "description": "<p><strong>Summary:</strong> The leather case holds up to 4 Fairy Tamer's Gems. Gems sold separately</p><p><strong>Price:</strong> 100+<br><strong>Class:</strong> Fairy Tamer<br><strong>Equip:</strong> equip:Any</p><table><tr><th>Stance</th></tr><tr><td>Any</td></tr></table><p><small>Source: SW2.5 wiki other/class-specific-items - Class-Specific Items</small></p><p><strong>Fairy gem tracker (MA pp. 135–136):</strong> Equip as any accessory, holds up to four separately purchased Fairy Tamer’s Gems. Assign each individual gem using the Fairy Contract panel. Generic inventory data does not prove this holder is equipped.</p>",
     "clickitem": "all",
     "rules": [],
     "quantity": 1,
@@ -111,7 +111,14 @@
           "other/class-specific-items#L3"
         ],
         "tableCaption": "Class-Specific Items",
-        "iconSlug": "gem-case"
+        "iconSlug": "gem-case",
+        "fairyGem": {
+          "kind": "case",
+          "capacity": 4,
+          "minLevel": 1,
+          "basePrice": 100,
+          "source": "Magus Arts pp.135–136; Epic Treasury class-specific items"
+        }
       }
     }
   },

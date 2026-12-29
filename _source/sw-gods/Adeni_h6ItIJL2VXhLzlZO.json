@@ -13,11 +13,9 @@
         "sword": "third",
         "domain": "Weaver of Threads",
         "holySymbol": "a circle (spinning wheel) with a pole extending in six directions, and a flag",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Medical workers, household attendants, weavers, and people who tend others.",
         "sayings": [
-          "Cloth brings peace to life. Those who tear and defile the cloth of others are a threat to life.",
-          "Clean clothes protect health. Always be prepared seamlessly.",
-          "Tie up the torn pieces, bind up the frayed ones with cloth, set things in order, fill in the holes, and make up the tears."
+          "Clean woven fabric protects dignity and health. Repair what is torn, shelter those who have lost their homes, and never neglect the sick."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Clean Clothes",
             "slug": "clean-clothes",
             "description": "Removes dirt from cloth, +1 against Poison or Disease when worn",
-            "ref": "divine-adeni/clean-clothes"
+            "ref": "divine-adeni/clean-clothes",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.GOlBW0ptkt9aEhIL"
           },
           {
             "level": 4,
             "name": "Resistant Clothes",
             "slug": "resistant-clothes",
             "description": "Defense +1 for nonmetallic armor, magic damage with type -1",
-            "ref": "divine-adeni/resistant-clothes"
+            "ref": "divine-adeni/resistant-clothes",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.JbU46uoatXVuoj28"
           },
           {
             "level": 7,
             "name": "Mother Cloak",
             "slug": "mother-cloak",
             "description": "Target cannot move or perform Major or Minor Actions, but has Defense +5 and Magic Damage -5",
-            "ref": "divine-adeni/mother-cloak"
+            "ref": "divine-adeni/mother-cloak",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.9uCMNnlkXSyellXn"
           },
           {
             "level": 10,
             "name": "Sacred Bandage",
             "slug": "sacred-bandage",
             "description": "Remove disadvantageous effects of Poison, Disease, and Curse types",
-            "ref": "divine-adeni/sacred-bandage"
+            "ref": "divine-adeni/sacred-bandage",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.z2OuAeLPzvexWDYx"
           },
           {
             "level": 13,
             "name": "Sterile Tent",
             "slug": "sterile-tent",
             "description": "Poison and Disease effects do not work within the range",
-            "ref": "divine-adeni/sterile-tent"
+            "ref": "divine-adeni/sterile-tent",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.6ITvDaF4oU6p1Kh9"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p117 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Magus Arts 62; Magus Arts p117 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Thread-weaving deity, once a weaver who sheltered displaced and sick people, teaches care, cleanliness and careful repair; favored by carers and healers.",
+        "doctrine": "Clean woven fabric protects dignity and health. Repair what is torn, shelter those who have lost their homes, and never neglect the sick.",
+        "domains": [
+          "Healing",
+          "weaving",
+          "shelter",
+          "order"
+        ],
+        "spellSource": "Magus Arts p117 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/adeni.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/adeni-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/adeni.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/adeni-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Adeni",
       "type": "text",
       "text": {
-        "content": "<p>Weaver of Threads. Weaver of Threads. Holy symbol: a circle (spinning wheel) with a pole extending in six directions, and a flag</p><ul><li>Cloth brings peace to life. Those who tear and defile the cloth of others are a threat to life.</li><li>Clean clothes protect health. Always be prepared seamlessly.</li><li>Tie up the torn pieces, bind up the frayed ones with cloth, set things in order, fill in the holes, and make up the tears.</li></ul><p>Special spells: Lv2 Clean Clothes, Lv4 Resistant Clothes, Lv7 Mother Cloak, Lv10 Sacred Bandage, Lv13 Sterile Tent</p>",
+        "content": "<h2>Weaver of Threads</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Third Sword · Cardia<br><strong>Domains:</strong> Healing, weaving, shelter, order<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a circle (spinning wheel) with a pole extending in six directions, and a flag</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/adeni.webp\" alt=\"Adeni — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Thread-weaving deity, once a weaver who sheltered displaced and sick people, teaches care, cleanliness and careful repair; favored by carers and healers.</p><h3>Doctrine</h3><p>Clean woven fabric protects dignity and health. Repair what is torn, shelter those who have lost their homes, and never neglect the sick.</p><h3>Followers and worship</h3><p>Medical workers, household attendants, weavers, and people who tend others.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.GOlBW0ptkt9aEhIL]{Clean Clothes}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.JbU46uoatXVuoj28]{Resistant Clothes}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.9uCMNnlkXSyellXn]{Mother Cloak}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.z2OuAeLPzvexWDYx]{Sacred Bandage}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.6ITvDaF4oU6p1Kh9]{Sterile Tent}</li></ul><h3>Sources</h3><p>Magus Arts 62; Magus Arts p117 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!h6ItIJL2VXhLzlZO.KrB3A3NlPLmWZgV4"
+    },
+    {
+      "_id": "2919079bf883a44c",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Adeni · Weaver of Threads"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/adeni.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821907,
+        "modifiedTime": 1793203821907,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!h6ItIJL2VXhLzlZO.2919079bf883a44c"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "God of War",
         "holySymbol": "a large long-bladed sword that appears to be a cross",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Barbarous warriors and followers who embrace self-assertion through raw power.",
         "sayings": [
-          "Seek the fight. Live to fight.",
-          "Be strong to win. Strength is the proof of self.",
-          "Strength is everything. Victory is truth. Defeat is ruin."
+          "Strength determines status in this faith. A worthy opponent should be confronted openly; deception against the weak is despised."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "War Cry",
             "slug": "war-cry",
             "description": "Powers up Barbarous, physical damage +2",
-            "ref": "divine-dalkhrem/war-cry"
+            "ref": "divine-dalkhrem/war-cry",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.EnU1u4MDxeeycNfI"
           },
           {
             "level": 4,
             "name": "Frenzy",
             "slug": "frenzy",
             "description": "Focuses target on fighting and increases its damage",
-            "ref": "divine-dalkhrem/frenzy"
+            "ref": "divine-dalkhrem/frenzy",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.BoP9gMZrpMyzLv9M"
           },
           {
             "level": 7,
             "name": "Berserk",
             "slug": "berserk",
             "description": "Fly into an anger-fueled rage",
-            "ref": "divine-dalkhrem/berserk"
+            "ref": "divine-dalkhrem/berserk",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.3CxCwxqB7yTFK4TW"
           },
           {
             "level": 10,
             "name": "Troops of Ignis",
             "slug": "troops-of-ignis",
             "description": "Allows Barbarous to cast Dalkhrem's Specialized Divine Spells",
-            "ref": "divine-dalkhrem/troops-of-ignis"
+            "ref": "divine-dalkhrem/troops-of-ignis",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.UoK9kajlvGYlCHHA"
           },
           {
             "level": 13,
             "name": "Fatal Explosion",
             "slug": "fatal-explosion",
             "description": "Deals Power 80 damage",
-            "ref": "divine-dalkhrem/fatal-explosion"
+            "ref": "divine-dalkhrem/fatal-explosion",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.PacPACGdNlZwEqut"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p329. Rank/sword and spells: Magus Arts p120 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Epic Treasury 60; Magus Arts p120 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Ancient bearer of Ignis, source of the Barbarous and divine principle of strength, liberation through power, destruction and warfare; rival to Lyphos.",
+        "doctrine": "Strength determines status in this faith. A worthy opponent should be confronted openly; deception against the weak is despised.",
+        "domains": [
+          "War",
+          "strength",
+          "destruction",
+          "liberation"
+        ],
+        "spellSource": "Magus Arts p120 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dalkhrem.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dalkhrem-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dalkhrem.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dalkhrem-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Dalkhrem",
       "type": "text",
       "text": {
-        "content": "<p>God of War. God of War. Holy symbol: a large long-bladed sword that appears to be a cross</p><ul><li>Seek the fight. Live to fight.</li><li>Be strong to win. Strength is the proof of self.</li><li>Strength is everything. Victory is truth. Defeat is ruin.</li></ul><p>Special spells: Lv2 War Cry, Lv4 Frenzy, Lv7 Berserk, Lv10 Troops of Ignis, Lv13 Fatal Explosion</p>",
+        "content": "<h2>God of War</h2><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> War, strength, destruction, liberation<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> a large long-bladed sword that appears to be a cross</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/dalkhrem.webp\" alt=\"Dalkhrem — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Ancient bearer of Ignis, source of the Barbarous and divine principle of strength, liberation through power, destruction and warfare; rival to Lyphos.</p><h3>Doctrine</h3><p>Strength determines status in this faith. A worthy opponent should be confronted openly; deception against the weak is despised.</p><h3>Followers and worship</h3><p>Barbarous warriors and followers who embrace self-assertion through raw power.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.EnU1u4MDxeeycNfI]{War Cry}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.BoP9gMZrpMyzLv9M]{Frenzy}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.3CxCwxqB7yTFK4TW]{Berserk}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.UoK9kajlvGYlCHHA]{Troops of Ignis}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.PacPACGdNlZwEqut]{Fatal Explosion}</li></ul><h3>Sources</h3><p>Epic Treasury 60; Magus Arts p120 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!ePtX0i3HyGi1NGZX.pqSE5pcnZPVKWsAf"
+    },
+    {
+      "_id": "cb0fe70e9ae93def",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Dalkhrem · God of War"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/dalkhrem.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ePtX0i3HyGi1NGZX.cb0fe70e9ae93def"
     }
   ],
   "folder": "84mwChFmwUJDn7qF",

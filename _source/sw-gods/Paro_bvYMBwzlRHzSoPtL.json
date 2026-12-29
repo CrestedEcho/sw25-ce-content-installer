@@ -13,11 +13,9 @@
         "sword": "third",
         "domain": "Divine Herald",
         "holySymbol": "a dove in flight with a rolled-up scroll in its mouth",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Messengers, postal workers, counselors, advisors, and leaders who rely on reliable records.",
         "sayings": [
-          "Only a little information is really needed, but the more information you gather, the better.",
-          "Clear your mind before sharing information.",
-          "Disinformation confuses the enemy. But it confuses even more allies."
+          "Gather and examine information before sharing it. Deliver what matters promptly, impartially and accurately, even when the news is unwelcome."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Far Command",
             "slug": "far-command",
             "description": "Extend the range of Stratagems used by the caster",
-            "ref": "divine-paro/far-command"
+            "ref": "divine-paro/far-command",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.eFD497IiXdYRZfuz"
           },
           {
             "level": 4,
             "name": "Pigeon Form",
             "slug": "pigeon-form",
             "description": "Take the form of a Pigeon",
-            "ref": "divine-paro/pigeon-form"
+            "ref": "divine-paro/pigeon-form",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.sMs1juR4mwdJZEwB"
           },
           {
             "level": 7,
             "name": "Mental Healing",
             "slug": "mental-healing",
             "description": "Remove one disadvantageous Psychic effect",
-            "ref": "divine-paro/mental-healing"
+            "ref": "divine-paro/mental-healing",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.ZcF8SuPkmEIquTGx"
           },
           {
             "level": 10,
             "name": "Contact Portal",
             "slug": "contact-portal",
             "description": "Can speak through remote shrines and temples",
-            "ref": "divine-paro/contact-portal"
+            "ref": "divine-paro/contact-portal",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.7MKXyJxnbVClk9Zw"
           },
           {
             "level": 13,
             "name": "Flexible Command",
             "slug": "flexible-command",
             "description": "Maneuver may be used up to 2 times for the duration of the effect",
-            "ref": "divine-paro/flexible-command"
+            "ref": "divine-paro/flexible-command",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.gnuteGj2193ujlLW"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p117 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Magus Arts 62; Magus Arts p117 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Messenger deity who prizes timely, precise, unbiased information; associated with communication, records and those entrusted with information.",
+        "doctrine": "Gather and examine information before sharing it. Deliver what matters promptly, impartially and accurately, even when the news is unwelcome.",
+        "domains": [
+          "Messages",
+          "information",
+          "accuracy",
+          "communication"
+        ],
+        "spellSource": "Magus Arts p117 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/paro.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/paro-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/paro.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/paro-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Paro",
       "type": "text",
       "text": {
-        "content": "<p>Divine Herald. Divine Herald. Holy symbol: a dove in flight with a rolled-up scroll in its mouth</p><ul><li>Only a little information is really needed, but the more information you gather, the better.</li><li>Clear your mind before sharing information.</li><li>Disinformation confuses the enemy. But it confuses even more allies.</li></ul><p>Special spells: Lv2 Far Command, Lv4 Pigeon Form, Lv7 Mental Healing, Lv10 Contact Portal, Lv13 Flexible Command</p>",
+        "content": "<h2>Divine Herald</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Third Sword · Cardia<br><strong>Domains:</strong> Messages, information, accuracy, communication<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a dove in flight with a rolled-up scroll in its mouth</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/paro.webp\" alt=\"Paro — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Messenger deity who prizes timely, precise, unbiased information; associated with communication, records and those entrusted with information.</p><h3>Doctrine</h3><p>Gather and examine information before sharing it. Deliver what matters promptly, impartially and accurately, even when the news is unwelcome.</p><h3>Followers and worship</h3><p>Messengers, postal workers, counselors, advisors, and leaders who rely on reliable records.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.eFD497IiXdYRZfuz]{Far Command}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.sMs1juR4mwdJZEwB]{Pigeon Form}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.ZcF8SuPkmEIquTGx]{Mental Healing}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.7MKXyJxnbVClk9Zw]{Contact Portal}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.gnuteGj2193ujlLW]{Flexible Command}</li></ul><h3>Sources</h3><p>Magus Arts 62; Magus Arts p117 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!bvYMBwzlRHzSoPtL.Gb48cbufczKIFbcB"
+    },
+    {
+      "_id": "ef0168bf5d389a5e",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Paro · Divine Herald"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/paro.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!bvYMBwzlRHzSoPtL.ef0168bf5d389a5e"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

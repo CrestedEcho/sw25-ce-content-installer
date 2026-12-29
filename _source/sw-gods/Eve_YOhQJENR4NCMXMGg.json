@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Shield Against the Abyss",
         "holySymbol": "a shield-shaped medallion with a horned Daemon head and two crossed swords",
-        "alignmentRaceNotes": "Primarily Humans, also Tiens, Dwarves and others; Wall Guardians.",
+        "alignmentRaceNotes": "Wall Guardians, guards, soldiers, humans, Tiens and dwarves.",
         "sayings": [
-          "Train your mind and body, and be an unyielding shield for the weak.",
-          "Do not listen to the words of the Daemons. Everything is a trick, an evil temptation.",
-          "Always be prepared."
+          "Maintain discipline, prepare for threats before they emerge, and protect the world from Daemons rather than letting abuses go unnoticed."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,59 @@
             "name": "Counter Daemon",
             "slug": "counter-daemon",
             "description": "Fortitude and Willpower +2 against Daemons",
-            "ref": "divine-eve/counter-daemon"
+            "ref": "divine-eve/counter-daemon",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.LEOqxsm0tt6AmziS"
           },
           {
             "level": 4,
             "name": "Sacred Aura",
             "slug": "sacred-aura",
             "description": "[Sacred …] spells also affect Daemons",
-            "ref": "divine-eve/sacred-aura"
+            "ref": "divine-eve/sacred-aura",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.3nuT95TDoupt5mgk"
           },
           {
             "level": 7,
             "name": "Flash Shield",
             "slug": "flash-shield",
             "description": "Damage to target -5",
-            "ref": "divine-eve/flash-shield"
+            "ref": "divine-eve/flash-shield",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.2ifLIxlsjgP20lqM"
           },
           {
             "level": 10,
             "name": "Sacred Jail",
             "slug": "sacred-jail",
             "description": "Block a Daemon's movement and use of spells",
-            "ref": "divine-eve/sacred-jail"
+            "ref": "divine-eve/sacred-jail",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.wkYemuncFXD7waDO"
           },
           {
             "level": 13,
             "name": "Daemon Buster",
             "slug": "daemon-buster",
             "description": "Power 70 damage to a Daemon and -5 to the damage it deals",
-            "ref": "divine-eve/daemon-buster"
+            "ref": "divine-eve/daemon-buster",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.2LgQND16IOTUK8IE"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p327. Rank/sword and spells: Magus Arts p113 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 57; Magus Arts p113 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Divine protector of the Wall of the Abyss, demanding discipline and active defense against Daemons; sister of Harula.",
+        "doctrine": "Maintain discipline, prepare for threats before they emerge, and protect the world from Daemons rather than letting abuses go unnoticed.",
+        "domains": [
+          "Abyss defense",
+          "discipline",
+          "protection"
+        ],
+        "spellSource": "Magus Arts p113 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/eve.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/eve-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/eve.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/eve-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +84,7 @@
       "name": "Eve",
       "type": "text",
       "text": {
-        "content": "<p>Shield Against the Abyss. Shield Against the Abyss. Holy symbol: a shield-shaped medallion with a horned Daemon head and two crossed swords. Primarily Humans, also Tiens, Dwarves and others; Wall Guardians.</p><ul><li>Train your mind and body, and be an unyielding shield for the weak.</li><li>Do not listen to the words of the Daemons. Everything is a trick, an evil temptation.</li><li>Always be prepared.</li></ul><p>Special spells: Lv2 Counter Daemon, Lv4 Sacred Aura, Lv7 Flash Shield, Lv10 Sacred Jail, Lv13 Daemon Buster</p>",
+        "content": "<h2>Shield Against the Abyss</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Abyss defense, discipline, protection<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a shield-shaped medallion with a horned Daemon head and two crossed swords</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/eve.webp\" alt=\"Eve — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Divine protector of the Wall of the Abyss, demanding discipline and active defense against Daemons; sister of Harula.</p><h3>Doctrine</h3><p>Maintain discipline, prepare for threats before they emerge, and protect the world from Daemons rather than letting abuses go unnoticed.</p><h3>Followers and worship</h3><p>Wall Guardians, guards, soldiers, humans, Tiens and dwarves.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.LEOqxsm0tt6AmziS]{Counter Daemon}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.3nuT95TDoupt5mgk]{Sacred Aura}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.2ifLIxlsjgP20lqM]{Flash Shield}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.wkYemuncFXD7waDO]{Sacred Jail}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.2LgQND16IOTUK8IE]{Daemon Buster}</li></ul><h3>Sources</h3><p>Epic Treasury 57; Magus Arts p113 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +99,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +116,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!YOhQJENR4NCMXMGg.u65qPp43jkj4VJkL"
+    },
+    {
+      "_id": "0ad14e7db1cdb786",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Eve · Shield Against the Abyss"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/eve.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821905,
+        "modifiedTime": 1793203821905,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!YOhQJENR4NCMXMGg.0ad14e7db1cdb786"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

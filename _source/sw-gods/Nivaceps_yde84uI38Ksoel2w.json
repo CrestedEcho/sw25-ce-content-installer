@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Blood-bathing Goddess",
         "holySymbol": "an arrow of a golden feather and a rusty iron arrowhead",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Nosferatu, violent Barbarous, and rare Humanoid devotees who exalt power and privilege.",
         "sayings": [
-          "Love yourself and your friends. Hate your enemies.",
-          "You can climb to great heights only by stepping on others.",
-          "If you retreat once, you can advance twice as much later."
+          "The cult pursues superiority by elevating itself and those it favors while oppressing those it deems inferior. Its practices are cruel and self-serving."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Accurate Hits",
             "slug": "accurate-hits",
             "description": "Evasion check +2 after successful Accuracy check against enemy",
-            "ref": "divine-nivaceps/accurate-hits"
+            "ref": "divine-nivaceps/accurate-hits",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.IqFskhOFUJ8sy92b"
           },
           {
             "level": 4,
             "name": "Vampiric Weapon",
             "slug": "vampiric-weapon",
             "description": "The weapon deals curse type and regains HP dealt once",
-            "ref": "divine-nivaceps/vampiric-weapon"
+            "ref": "divine-nivaceps/vampiric-weapon",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.k8DEMpQKDEo432JM"
           },
           {
             "level": 7,
             "name": "Discriminate",
             "slug": "discriminate",
             "description": "For ally, maximum HP value +5 and heal 5 points; for enemy, 5 magic damage",
-            "ref": "divine-nivaceps/discriminate"
+            "ref": "divine-nivaceps/discriminate",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.iibCN7efIxSs6T9y"
           },
           {
             "level": 10,
             "name": "Blood Bath",
             "slug": "blood-bath",
             "description": "Enemy characters take 3 damage per turn; caster's HP restored by damage dealt",
-            "ref": "divine-nivaceps/blood-bath"
+            "ref": "divine-nivaceps/blood-bath",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.PNnhWz9FCBH4ViuJ"
           },
           {
             "level": 13,
             "name": "Dominating Might",
             "slug": "dominating-might",
             "description": "Physical and magic damage +1 on successful Evasion, Fortitude, and Willpower checks",
-            "ref": "divine-nivaceps/dominating-might"
+            "ref": "divine-nivaceps/dominating-might",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.YGqFeGKQI6bXyAF4"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p122 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Magus Arts 60; Magus Arts p122 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Former Nosferatu of Zeides who advocates self-exaltation through domination and cruelty; a dangerous Second Sword faith.",
+        "doctrine": "The cult pursues superiority by elevating itself and those it favors while oppressing those it deems inferior. Its practices are cruel and self-serving.",
+        "domains": [
+          "Tyranny",
+          "superiority",
+          "blood",
+          "domination"
+        ],
+        "spellSource": "Magus Arts p122 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/nivaceps.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/nivaceps-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/nivaceps.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/nivaceps-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Nivaceps",
       "type": "text",
       "text": {
-        "content": "<p>Blood-bathing Goddess. Blood-bathing Goddess. Holy symbol: an arrow of a golden feather and a rusty iron arrowhead</p><ul><li>Love yourself and your friends. Hate your enemies.</li><li>You can climb to great heights only by stepping on others.</li><li>If you retreat once, you can advance twice as much later.</li></ul><p>Special spells: Lv2 Accurate Hits, Lv4 Vampiric Weapon, Lv7 Discriminate, Lv10 Blood Bath, Lv13 Dominating Might</p>",
+        "content": "<h2>Blood-bathing Goddess</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Tyranny, superiority, blood, domination<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> an arrow of a golden feather and a rusty iron arrowhead</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/nivaceps.webp\" alt=\"Nivaceps — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Former Nosferatu of Zeides who advocates self-exaltation through domination and cruelty; a dangerous Second Sword faith.</p><h3>Doctrine</h3><p>The cult pursues superiority by elevating itself and those it favors while oppressing those it deems inferior. Its practices are cruel and self-serving.</p><h3>Followers and worship</h3><p>Nosferatu, violent Barbarous, and rare Humanoid devotees who exalt power and privilege.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.IqFskhOFUJ8sy92b]{Accurate Hits}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.k8DEMpQKDEo432JM]{Vampiric Weapon}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.iibCN7efIxSs6T9y]{Discriminate}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.PNnhWz9FCBH4ViuJ]{Blood Bath}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.YGqFeGKQI6bXyAF4]{Dominating Might}</li></ul><h3>Sources</h3><p>Magus Arts 60; Magus Arts p122 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!yde84uI38Ksoel2w.mevSl6lRBa6fpi1b"
+    },
+    {
+      "_id": "893cb8bc812b6e06",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Nivaceps · Blood-bathing Goddess"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/nivaceps.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!yde84uI38Ksoel2w.893cb8bc812b6e06"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

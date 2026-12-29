@@ -1,0 +1,141 @@
+{
+  "_id": "ef458748dd1c9850",
+  "name": "Ethirael",
+  "flags": {
+    "sw25-ce": {
+      "slug": "ethirael",
+      "rank": "major-equivalent",
+      "data": {
+        "slug": "ethirael",
+        "name": "Ethirael",
+        "title": "Dreaming Goddess",
+        "rank": "major-equivalent",
+        "sword": "local",
+        "domain": "Dreaming Goddess",
+        "holySymbol": "No standard Raxian holy symbol established; the sacred appearance is a sleeping, luminous jellyfish head.",
+        "specialSpells": [],
+        "lore": "Dreaming Goddess, whose endless dreams reveal events past, present and future in the bubble world; her face remains asleep within a pale luminescent jellyfish-shaped head.",
+        "doctrine": "Dreams offer glimpses of the past and future; a contracted character may receive perceptions through the Dreaming Goddess. Consult Pact Blessing rules rather than ordinary divine spellcasting.",
+        "alignmentRaceNotes": "Monochromatica residents, dream interpreters, and those seeking hidden truth.",
+        "domains": [
+          "Dreams",
+          "revelation",
+          "past",
+          "present",
+          "future"
+        ],
+        "source": "Monochromatica pp.31,161–162",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "campaign-local",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/ethirael.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/ethirael-thumb.webp",
+        "sayings": [
+          "Dreams offer glimpses of the past and future; a contracted character may receive perceptions through the Dreaming Goddess. Consult Pact Blessing rules rather than ordinary divine spellcasting."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/ethirael.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/ethirael-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "a451a60f17ae12ea",
+      "name": "Ethirael",
+      "type": "text",
+      "text": {
+        "content": "<h2>Dreaming Goddess</h2><p><strong>Local setting:</strong> Official SW2.5 campaign-specific deity; do not treat local blessings, pacts or spiritual powers as standard Raxian divine magic.</p><p><strong>Divine rank:</strong> Major God-equivalent (local)<br><strong>Sword:</strong> Local Bubble World deity · Sword affiliation not established<br><strong>Domains:</strong> Dreams, revelation, past, present, future<br><strong>Spell affiliation:</strong> Setting-specific pact/blessing or spiritual magic; not an ordinary Alframe Priest spell list.<br><strong>Holy symbol:</strong> No standard Raxian holy symbol established; the sacred appearance is a sleeping, luminous jellyfish head.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/ethirael.webp\" alt=\"Ethirael — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Dreaming Goddess, whose endless dreams reveal events past, present and future in the bubble world; her face remains asleep within a pale luminescent jellyfish-shaped head.</p><h3>Doctrine</h3><p>Dreams offer glimpses of the past and future; a contracted character may receive perceptions through the Dreaming Goddess. Consult Pact Blessing rules rather than ordinary divine spellcasting.</p><h3>Followers and worship</h3><p>Monochromatica residents, dream interpreters, and those seeking hidden truth.</p><h3>Local rules reference</h3><p>Consult the cited campaign source for special pact, blessing, or spiritual-power procedures, including the effects of leaving the Bubble World. No general-use spell automation is asserted here.</p><h3>Sources</h3><p>Monochromatica pp.31,161–162. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ef458748dd1c9850.a451a60f17ae12ea"
+    },
+    {
+      "_id": "f03b797b593c554e",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Ethirael · Dreaming Goddess"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/ethirael.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ef458748dd1c9850.f03b797b593c554e"
+    }
+  ],
+  "folder": "36b1befd5ec2b663",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!ef458748dd1c9850"
+}

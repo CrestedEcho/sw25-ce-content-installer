@@ -45,6 +45,10 @@ rules reference, with the art, ready to drag onto a sheet.
 | Class Techniques | 308 | Gods | 30 |
 | | | Rules Reference | 54 |
 
+## Testing-channel deity and effects update
+
+The testing Gods pack includes 41 source-cited journals with original divine portraits and matching thumbnails (11 new entries, including explicitly separate local traditions and legacy references). Existing deity and spell IDs are preserved; the 150 existing specialist spell references link to their matching compendium items. Reference-only traditions are not presented as ordinary Priest options. The testing spell-effect audit also adds verified numeric changes, fixes an unsafe generic damage modifier, and marks special cases requiring GM adjudication.
+
 ## How the content works
 
 ### One document per technique, sorted into folders

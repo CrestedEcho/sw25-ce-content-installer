@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "God of Trees",
         "holySymbol": "a medallion carved from a knot in a wooden board, inlaid with glass shaped like an eye",
-        "alignmentRaceNotes": "Many Meria followers, plus Elves and Humans.",
+        "alignmentRaceNotes": "Meria, elves, humans, and forest-dwelling communities.",
         "sayings": [
-          "Do not be greedy. When the belly is full, even beasts like to be at peace.",
-          "Do not forget your debt, for even a beast does not forget the face of the one who feeds it.",
-          "Protect and nurture the young. The first leaves of a great tree that sustains the forest are the young and thin."
+          "Accept nature as both giver and taker. Treat forests as living communities, and give back to the land that sustains you."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Forest Path",
             "slug": "forest-path",
             "description": "Maximum HP +3 in the natural environment",
-            "ref": "divine-dalion/forest-path"
+            "ref": "divine-dalion/forest-path",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.PNj0jOBYSmLDJvcA"
           },
           {
             "level": 4,
             "name": "Binding Thorn",
             "slug": "binding-thorn",
             "description": "Accuracy and Evasion -1",
-            "ref": "divine-dalion/binding-thorn"
+            "ref": "divine-dalion/binding-thorn",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.HWSKBFwjDhWuKesD"
           },
           {
             "level": 7,
             "name": "Hide in Nature",
             "slug": "hide-in-nature",
             "description": "Less visible in the natural environment",
-            "ref": "divine-dalion/hide-in-nature"
+            "ref": "divine-dalion/hide-in-nature",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.7JgxEaY5PqdmqYVP"
           },
           {
             "level": 10,
             "name": "Harvest Field",
             "slug": "harvest-field",
             "description": "HP recovery doubled",
-            "ref": "divine-dalion/harvest-field"
+            "ref": "divine-dalion/harvest-field",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.f3S7xnE8iLj1puqT"
           },
           {
             "level": 13,
             "name": "Holy Tree",
             "slug": "holy-tree",
             "description": "Acts as a holy tree",
-            "ref": "divine-dalion/holy-tree"
+            "ref": "divine-dalion/holy-tree",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.1djZMIrUx4K5F3R2"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p114 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 58; Magus Arts p114 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Guardian of the abundance and severity of forests, revered especially by Meria, elves and humans; trees are regarded as his watchful presence.",
+        "doctrine": "Accept nature as both giver and taker. Treat forests as living communities, and give back to the land that sustains you.",
+        "domains": [
+          "Trees",
+          "forests",
+          "nature",
+          "abundance"
+        ],
+        "spellSource": "Magus Arts p114 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dalion.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dalion-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dalion.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dalion-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Dalion",
       "type": "text",
       "text": {
-        "content": "<p>God of Trees. God of Trees. Holy symbol: a medallion carved from a knot in a wooden board, inlaid with glass shaped like an eye. Many Meria followers, plus Elves and Humans.</p><ul><li>Do not be greedy. When the belly is full, even beasts like to be at peace.</li><li>Do not forget your debt, for even a beast does not forget the face of the one who feeds it.</li><li>Protect and nurture the young. The first leaves of a great tree that sustains the forest are the young and thin.</li></ul><p>Special spells: Lv2 Forest Path, Lv4 Binding Thorn, Lv7 Hide in Nature, Lv10 Harvest Field, Lv13 Holy Tree</p>",
+        "content": "<h2>God of Trees</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Trees, forests, nature, abundance<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a medallion carved from a knot in a wooden board, inlaid with glass shaped like an eye</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/dalion.webp\" alt=\"Dalion — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Guardian of the abundance and severity of forests, revered especially by Meria, elves and humans; trees are regarded as his watchful presence.</p><h3>Doctrine</h3><p>Accept nature as both giver and taker. Treat forests as living communities, and give back to the land that sustains you.</p><h3>Followers and worship</h3><p>Meria, elves, humans, and forest-dwelling communities.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.PNj0jOBYSmLDJvcA]{Forest Path}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.HWSKBFwjDhWuKesD]{Binding Thorn}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.7JgxEaY5PqdmqYVP]{Hide in Nature}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.f3S7xnE8iLj1puqT]{Harvest Field}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.1djZMIrUx4K5F3R2]{Holy Tree}</li></ul><h3>Sources</h3><p>Epic Treasury 58; Magus Arts p114 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!F4OkDfHJnLB8lpIs.MlO1hRMY3UDB9QU4"
+    },
+    {
+      "_id": "717f162caa940fd1",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Dalion · God of Trees"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/dalion.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821903,
+        "modifiedTime": 1793203821903,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!F4OkDfHJnLB8lpIs.717f162caa940fd1"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

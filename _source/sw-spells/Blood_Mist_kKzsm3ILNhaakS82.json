@@ -36,7 +36,11 @@
       "warnings": [
         "mp:extra"
       ],
-      "todo": "book MP reads 5&HP5 vs wiki MP5 + HP5; nonstandard cost \"MP5 + HP5\""
+      "todo": "book MP reads 5&HP5 vs wiki MP5 + HP5; nonstandard cost \"MP5 + HP5\"",
+      "effectAudit": {
+        "source": "ML p.41",
+        "mode": "numeric"
+      }
     }
   },
   "type": "spell",
@@ -122,9 +126,9 @@
       "id": "",
       "label": "Blood Mist",
       "rounds": 1,
-      "review": true,
-      "note": "Set from Echo's review - needs review",
-      "description": "Accuracy and Evasion -2",
+      "review": false,
+      "note": "Verified: ML p.41.",
+      "description": "",
       "buff": false,
       "changes": [
         {

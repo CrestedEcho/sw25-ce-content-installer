@@ -30,6 +30,10 @@
         "raw": "4",
         "base": 4,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.90",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Earth Shield",
+      "rounds": 18,
       "review": false,
-      "note": "",
+      "note": "Verified: MA p.90.",
       "description": "",
-      "buff": false,
-      "changes": []
+      "buff": true,
+      "changes": [
+        {
+          "key": "defense",
+          "value": 2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

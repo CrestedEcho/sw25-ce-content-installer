@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Immortal Queen",
         "holySymbol": "the twisted wheel, meaning infinity",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Undead and followers attracted by eternal beauty or immunity from natural death.",
         "sayings": [
-          "Nothing is worth more than beauty.",
-          "Eat the life of the lowly and make it your own. Only then will they be of any value.",
-          "Death is the highest and the final form of beauty."
+          "This faith rejects the natural process of reincarnation and embraces immortality, beauty, and secrecy. It seeks to protect a chosen eternal existence."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Hide in a Shadow",
             "slug": "hide-in-a-shadow",
             "description": "Hide check +2, Evasion check +2 when more than two characters in same coordinates",
-            "ref": "divine-zeides/hide-in-a-shadow"
+            "ref": "divine-zeides/hide-in-a-shadow",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.kbGyWyFbTQ0Aqi0y"
           },
           {
             "level": 4,
             "name": "Vampiric Weapon",
             "slug": "vampiric-weapon",
             "description": "The weapon deals curse type and regains HP dealt once",
-            "ref": "divine-zeides/vampiric-weapon"
+            "ref": "divine-zeides/vampiric-weapon",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.gvM9T5VH7ustKbaq"
           },
           {
             "level": 7,
             "name": "Sunshade",
             "slug": "sunshade",
             "description": "No longer subject to adverse effects from sunlight",
-            "ref": "divine-zeides/sunshade"
+            "ref": "divine-zeides/sunshade",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.viFfr2qLUnuyzH4z"
           },
           {
             "level": 10,
             "name": "Spirit Domination",
             "slug": "spirit-domination",
             "description": "Action checks +2 to help the caster, -2 against",
-            "ref": "divine-zeides/spirit-domination"
+            "ref": "divine-zeides/spirit-domination",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.gqWQlaaZBQuKlIdU"
           },
           {
             "level": 13,
             "name": "Ultimate Being",
             "slug": "ultimate-being",
             "description": "Ignore all disadvantageous effects; Action checks +2",
-            "ref": "divine-zeides/ultimate-being"
+            "ref": "divine-zeides/ultimate-being",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.yTkoWY4GpcmctsvG"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p121 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Epic Treasury 61; Magus Arts p121 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Goddess of immortality and undeath who rejects the natural cycle of reincarnation, favors beauty and secrecy.",
+        "doctrine": "This faith rejects the natural process of reincarnation and embraces immortality, beauty, and secrecy. It seeks to protect a chosen eternal existence.",
+        "domains": [
+          "Immortality",
+          "undeath",
+          "beauty",
+          "secrecy"
+        ],
+        "spellSource": "Magus Arts p121 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/zeides.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/zeides-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/zeides.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/zeides-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Zeides",
       "type": "text",
       "text": {
-        "content": "<p>Immortal Queen. Immortal Queen. Holy symbol: the twisted wheel, meaning infinity</p><ul><li>Nothing is worth more than beauty.</li><li>Eat the life of the lowly and make it your own. Only then will they be of any value.</li><li>Death is the highest and the final form of beauty.</li></ul><p>Special spells: Lv2 Hide in a Shadow, Lv4 Vampiric Weapon, Lv7 Sunshade, Lv10 Spirit Domination, Lv13 Ultimate Being</p>",
+        "content": "<h2>Immortal Queen</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Immortality, undeath, beauty, secrecy<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> the twisted wheel, meaning infinity</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/zeides.webp\" alt=\"Zeides — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Goddess of immortality and undeath who rejects the natural cycle of reincarnation, favors beauty and secrecy.</p><h3>Doctrine</h3><p>This faith rejects the natural process of reincarnation and embraces immortality, beauty, and secrecy. It seeks to protect a chosen eternal existence.</p><h3>Followers and worship</h3><p>Undead and followers attracted by eternal beauty or immunity from natural death.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.kbGyWyFbTQ0Aqi0y]{Hide in a Shadow}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.gvM9T5VH7ustKbaq]{Vampiric Weapon}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.viFfr2qLUnuyzH4z]{Sunshade}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.gqWQlaaZBQuKlIdU]{Spirit Domination}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.yTkoWY4GpcmctsvG]{Ultimate Being}</li></ul><h3>Sources</h3><p>Epic Treasury 61; Magus Arts p121 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!JDGe8hn2yQsArSnO.oUqA50tj9anJqElj"
+    },
+    {
+      "_id": "0e6e1e742c23e4f3",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Zeides · Immortal Queen"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/zeides.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!JDGe8hn2yQsArSnO.0e6e1e742c23e4f3"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

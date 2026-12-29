@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Sea Snatcher",
         "holySymbol": "the Kraken, a giant squid with outstretched tentacles",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Seafaring Barbarous, raiders, and others who glorify maritime predation.",
         "sayings": [
-          "If you want it, take it. If you hate it, kill it.",
-          "We do not create. We only reap.",
-          "Be the sea. The sea is free, it is swift, it is violent."
+          "The sea is a field of competition; this faith glorifies taking what one desires by strength and wandering in search of new opportunities."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Wave Riding",
             "slug": "wave-riding",
             "description": "Evasion checks +1 underwater",
-            "ref": "divine-eiryak/wave-riding"
+            "ref": "divine-eiryak/wave-riding",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.mMCGqwJocDGDxzGt"
           },
           {
             "level": 4,
             "name": "Deep Block",
             "slug": "deep-block",
             "description": "Can use [Block] while underwater",
-            "ref": "divine-eiryak/deep-block"
+            "ref": "divine-eiryak/deep-block",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.QHjkk3EopS4bHqiQ"
           },
           {
             "level": 7,
             "name": "Water Hammer",
             "slug": "water-hammer",
             "description": "Deals Power 30",
-            "ref": "divine-eiryak/water-hammer"
+            "ref": "divine-eiryak/water-hammer",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.MfN9sFL0rfNvHH7D"
           },
           {
             "level": 10,
             "name": "Water Binding",
             "slug": "water-binding",
             "description": "Blocks movement on and in water",
-            "ref": "divine-eiryak/water-binding"
+            "ref": "divine-eiryak/water-binding",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.8lcg7FjMSMDsbkWN"
           },
           {
             "level": 13,
             "name": "Water Bridge",
             "slug": "water-bridge",
             "description": "Build a water bridge",
-            "ref": "divine-eiryak/water-bridge"
+            "ref": "divine-eiryak/water-bridge",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.9fBxPBNuZRnHlveK"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p120 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Epic Treasury 60; Magus Arts p120 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Ignis sea god and mythic naval commander who represents acquisition through force, maritime wandering and predation.",
+        "doctrine": "The sea is a field of competition; this faith glorifies taking what one desires by strength and wandering in search of new opportunities.",
+        "domains": [
+          "Seas",
+          "predation",
+          "raiding",
+          "wandering"
+        ],
+        "spellSource": "Magus Arts p120 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/eiryak.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/eiryak-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/eiryak.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/eiryak-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Eiryak",
       "type": "text",
       "text": {
-        "content": "<p>Sea Snatcher. Sea Snatcher. Holy symbol: the Kraken, a giant squid with outstretched tentacles</p><ul><li>If you want it, take it. If you hate it, kill it.</li><li>We do not create. We only reap.</li><li>Be the sea. The sea is free, it is swift, it is violent.</li></ul><p>Special spells: Lv2 Wave Riding, Lv4 Deep Block, Lv7 Water Hammer, Lv10 Water Binding, Lv13 Water Bridge</p>",
+        "content": "<h2>Sea Snatcher</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Seas, predation, raiding, wandering<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> the Kraken, a giant squid with outstretched tentacles</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/eiryak.webp\" alt=\"Eiryak — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Ignis sea god and mythic naval commander who represents acquisition through force, maritime wandering and predation.</p><h3>Doctrine</h3><p>The sea is a field of competition; this faith glorifies taking what one desires by strength and wandering in search of new opportunities.</p><h3>Followers and worship</h3><p>Seafaring Barbarous, raiders, and others who glorify maritime predation.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.mMCGqwJocDGDxzGt]{Wave Riding}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.QHjkk3EopS4bHqiQ]{Deep Block}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.MfN9sFL0rfNvHH7D]{Water Hammer}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.8lcg7FjMSMDsbkWN]{Water Binding}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.9fBxPBNuZRnHlveK]{Water Bridge}</li></ul><h3>Sources</h3><p>Epic Treasury 60; Magus Arts p120 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!41YTFEs2Ai4lFBoQ.BfPFQpoYyl3hIllt"
+    },
+    {
+      "_id": "f1763bae263cd0ec",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Eiryak · Sea Snatcher"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/eiryak.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821901,
+        "modifiedTime": 1793203821901,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!41YTFEs2Ai4lFBoQ.f1763bae263cd0ec"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

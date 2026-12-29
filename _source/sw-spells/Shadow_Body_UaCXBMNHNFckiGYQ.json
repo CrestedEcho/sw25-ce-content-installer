@@ -30,6 +30,10 @@
         "raw": "3",
         "base": 3,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.128",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Shadow Body",
+      "rounds": 6,
       "review": false,
-      "note": "",
+      "note": "Verified: MA p.128.",
       "description": "",
-      "buff": false,
-      "changes": []
+      "buff": true,
+      "changes": [
+        {
+          "key": "evasion",
+          "value": 1
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

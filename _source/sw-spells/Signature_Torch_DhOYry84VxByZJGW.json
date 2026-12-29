@@ -32,7 +32,11 @@
         "base": 2,
         "flag": null
       },
-      "god": "grendal"
+      "god": "grendal",
+      "effectAudit": {
+        "source": "MA p.111",
+        "mode": "numeric"
+      }
     }
   },
   "type": "spell",
@@ -116,13 +120,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
-      "review": false,
-      "note": "",
-      "description": "",
+      "label": "Signature Torch",
+      "rounds": 6,
+      "review": true,
+      "note": "Verified: MA p.111. Lighting and visibility adjudicated manually.",
+      "description": "Lighting and visibility adjudicated manually.",
       "buff": false,
-      "changes": []
+      "changes": [
+        {
+          "key": "evasion",
+          "value": -2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

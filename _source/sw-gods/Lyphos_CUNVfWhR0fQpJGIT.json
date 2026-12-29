@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Divine Ancestor",
         "holySymbol": "three overlapping rings, symbolizing harmony",
-        "alignmentRaceNotes": "Temples in every town; priests of every Humanoid race.",
+        "alignmentRaceNotes": "Widespread among humanoid settlements and all humanoid ancestries capable of worship.",
         "sayings": [
-          "Love thy neighbor. Only in harmony is true peace born.",
-          "Order is the great shield and protector of Peace.",
-          "Do not rob, do not deceive, do not kill. Give, believe, share life."
+          "Seek cooperation, social stability and reconciliation. Protect community and order; distrust destructive forces that threaten the world."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,62 @@
             "name": "Search Barbarous",
             "slug": "search-barbarous",
             "description": "Senses the presence of Barbarous",
-            "ref": "divine-lyphos/search-barbarous"
+            "ref": "divine-lyphos/search-barbarous",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.2jYMgVIpKWvJdFEj"
           },
           {
             "level": 4,
             "name": "Mind Sending",
             "slug": "mind-sending",
             "description": "Sends the caster's thoughts to the target",
-            "ref": "divine-lyphos/mind-sending"
+            "ref": "divine-lyphos/mind-sending",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Qo2SATp8l4i0hFH9"
           },
           {
             "level": 7,
             "name": "Peace",
             "slug": "peace",
             "description": "Calms emotions and suppresses instincts",
-            "ref": "divine-lyphos/peace"
+            "ref": "divine-lyphos/peace",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.F6ULy92sfPLs2C1p"
           },
           {
             "level": 10,
             "name": "Grace of Lumiere",
             "slug": "grace-of-lumiere",
             "description": "Grants the target a fraction of Lumiere's grace",
-            "ref": "divine-lyphos/grace-of-lumiere"
+            "ref": "divine-lyphos/grace-of-lumiere",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.jCIX9dcAun0zpd52"
           },
           {
             "level": 13,
             "name": "Promise Circle",
             "slug": "promise-circle",
             "description": "Shares MP",
-            "ref": "divine-lyphos/promise-circle"
+            "ref": "divine-lyphos/promise-circle",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.JMJZQVH1G8hV95ed"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p324-325. Rank/sword and spells: Magus Arts p109 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 53; Magus Arts p109 (consolidated Specialized Divine Magic); Tales of the Dragon's Remains Blade pp.101,187 (regional aliases)",
+        "todo": "",
+        "lore": "First god, divine ancestor and ideal of harmony, community and order; central to humanoid religious life.",
+        "doctrine": "Seek cooperation, social stability and reconciliation. Protect community and order; distrust destructive forces that threaten the world.",
+        "domains": [
+          "Harmony",
+          "civilization",
+          "community",
+          "order"
+        ],
+        "spellSource": "Magus Arts p109 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "Raikō No Ō-kami (Great God of Ceremonial Radiance)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/lyphos.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/lyphos-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/lyphos.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/lyphos-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +87,7 @@
       "name": "Lyphos",
       "type": "text",
       "text": {
-        "content": "<p>Divine Ancestor. Divine Ancestor. Holy symbol: three overlapping rings, symbolizing harmony. Temples in every town; priests of every Humanoid race.</p><ul><li>Love thy neighbor. Only in harmony is true peace born.</li><li>Order is the great shield and protector of Peace.</li><li>Do not rob, do not deceive, do not kill. Give, believe, share life.</li></ul><p>Special spells: Lv2 Search Barbarous, Lv4 Mind Sending, Lv7 Peace, Lv10 Grace of Lumiere, Lv13 Promise Circle</p>",
+        "content": "<h2>Divine Ancestor</h2><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Harmony, civilization, community, order<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> three overlapping rings, symbolizing harmony</p><p><strong>Other names:</strong> Raikō No Ō-kami (Great God of Ceremonial Radiance)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/lyphos.webp\" alt=\"Lyphos — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>First god, divine ancestor and ideal of harmony, community and order; central to humanoid religious life.</p><h3>Doctrine</h3><p>Seek cooperation, social stability and reconciliation. Protect community and order; distrust destructive forces that threaten the world.</p><h3>Followers and worship</h3><p>Widespread among humanoid settlements and all humanoid ancestries capable of worship.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.2jYMgVIpKWvJdFEj]{Search Barbarous}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.Qo2SATp8l4i0hFH9]{Mind Sending}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.F6ULy92sfPLs2C1p]{Peace}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.jCIX9dcAun0zpd52]{Grace of Lumiere}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.JMJZQVH1G8hV95ed]{Promise Circle}</li></ul><h3>Sources</h3><p>Epic Treasury 53; Magus Arts p109 (consolidated Specialized Divine Magic); Tales of the Dragon&#x27;s Remains Blade pp.101,187 (regional aliases). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +102,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +119,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!CUNVfWhR0fQpJGIT.8G6EadYri5LDoUJh"
+    },
+    {
+      "_id": "e0139658fd82a0f0",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Lyphos · Divine Ancestor"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/lyphos.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!CUNVfWhR0fQpJGIT.e0139658fd82a0f0"
     }
   ],
   "folder": "84mwChFmwUJDn7qF",

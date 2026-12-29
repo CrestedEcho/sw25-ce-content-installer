@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "God of Drunken Ecstasy",
         "holySymbol": "a chalice with liquid overflowing",
-        "alignmentRaceNotes": "Primarily Barbarous, many Giants and Youma; rare secret Humanoid cults.",
+        "alignmentRaceNotes": "Giants, Youma, other Barbarous, and clandestine Humanoid cults; distinct teachings often reflect social rank.",
         "sayings": [
-          "Alcohol grants courage and erases woes.",
-          "To drink is to be consumed; in the depths of the bottle, true strength awakens.",
-          "Offer a cup to others, make them drunk, crush their spirits, and bind them to you. Pursue your unwavering goals."
+          "One doctrine seeks courage, relief and insight through drink. The more secretive, cruel doctrine uses intoxication and dependence to subjugate others."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,63 @@
             "name": "Strong Drink",
             "slug": "strong-drink",
             "description": "Turn liquid into strong, poor-quality alcohol",
-            "ref": "divine-dovruk/strong-drink"
+            "ref": "divine-dovruk/strong-drink",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.EiXt0sL75PN29MA5"
           },
           {
             "level": 4,
             "name": "Drunk",
             "slug": "drunk",
             "description": "Intoxicates and puts the target to sleep",
-            "ref": "divine-dovruk/drunk"
+            "ref": "divine-dovruk/drunk",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.VIhmURCxdk7EOAzj"
           },
           {
             "level": 7,
             "name": "Lightweight",
             "slug": "lightweight",
             "description": "Makes the target more susceptible to poison",
-            "ref": "divine-dovruk/lightweight"
+            "ref": "divine-dovruk/lightweight",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.7KNy2BkxmHl9rsBO"
           },
           {
             "level": 10,
             "name": "Blackout",
             "slug": "blackout",
             "description": "The target becomes favorable towards the caster and loses the memory of this for one year",
-            "ref": "divine-dovruk/blackout"
+            "ref": "divine-dovruk/blackout",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.bVV5IFp7mw7ubqke"
           },
           {
             "level": 13,
             "name": "Spirit Swamp",
             "slug": "spirit-swamp",
             "description": "Creates a swamp of alcohol",
-            "ref": "divine-dovruk/spirit-swamp"
+            "ref": "divine-dovruk/spirit-swamp",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.VQTEIYBQBOqwZBdd"
           }
         ],
-        "source": "Lore: Barbarous Saga p16-17 (PDF) (Ghauntte region). Rank/sword and spells: Barbarous Saga p19-20 (PDF). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Barbarous Saga 17; Savage Song of Misfits 200; Barbarous Saga p19-20 (PDF)",
+        "todo": "",
+        "lore": "Ignis deity of intoxication, whose myths link stolen alcohol to courage, ecstasy, dependency and manipulation; has hidden Humanoid cults and Barbarous followers.",
+        "doctrine": "One doctrine seeks courage, relief and insight through drink. The more secretive, cruel doctrine uses intoxication and dependence to subjugate others.",
+        "domains": [
+          "Alcohol",
+          "intoxication",
+          "ecstasy",
+          "manipulation"
+        ],
+        "spellSource": "Barbarous Saga p19-20 (PDF)",
+        "aliases": [
+          "Dovrok (campaign spelling)",
+          "Dovruk, God of Drunker Ecstasy (translation variant)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dovruk.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dovruk-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dovruk.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dovruk-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +88,7 @@
       "name": "Dovruk",
       "type": "text",
       "text": {
-        "content": "<p>God of Drunken Ecstasy. God of Drunken Ecstasy. Holy symbol: a chalice with liquid overflowing. Primarily Barbarous, many Giants and Youma; rare secret Humanoid cults.</p><ul><li>Alcohol grants courage and erases woes.</li><li>To drink is to be consumed; in the depths of the bottle, true strength awakens.</li><li>Offer a cup to others, make them drunk, crush their spirits, and bind them to you. Pursue your unwavering goals.</li></ul><p>Special spells: Lv2 Strong Drink, Lv4 Drunk, Lv7 Lightweight, Lv10 Blackout, Lv13 Spirit Swamp</p>",
+        "content": "<h2>God of Drunken Ecstasy</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Alcohol, intoxication, ecstasy, manipulation<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> a chalice with liquid overflowing</p><p><strong>Other names:</strong> Dovrok (campaign spelling); Dovruk, God of Drunker Ecstasy (translation variant)</p><p>Barbarous sacred images usually depict a giant or Dark Troll-like figure, while Humanoid cults portray a stout bearded man. Both hold a bottle and cup.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/dovruk.webp\" alt=\"Dovruk — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Ignis deity of intoxication, whose myths link stolen alcohol to courage, ecstasy, dependency and manipulation; has hidden Humanoid cults and Barbarous followers.</p><h3>Doctrine</h3><p>One doctrine seeks courage, relief and insight through drink. The more secretive, cruel doctrine uses intoxication and dependence to subjugate others.</p><h3>Followers and worship</h3><p>Giants, Youma, other Barbarous, and clandestine Humanoid cults; distinct teachings often reflect social rank.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.EiXt0sL75PN29MA5]{Strong Drink}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.VIhmURCxdk7EOAzj]{Drunk}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.7KNy2BkxmHl9rsBO]{Lightweight}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.bVV5IFp7mw7ubqke]{Blackout}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.VQTEIYBQBOqwZBdd]{Spirit Swamp}</li></ul><h3>Sources</h3><p>Barbarous Saga 17; Savage Song of Misfits 200; Barbarous Saga p19-20 (PDF). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +103,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +120,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!N37H6h6vRDnaGrti.T1hdZSY2Ae437lGc"
+    },
+    {
+      "_id": "401747180adccf22",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Dovruk · God of Drunken Ecstasy"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/dovruk.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!N37H6h6vRDnaGrti.401747180adccf22"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

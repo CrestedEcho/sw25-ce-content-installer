@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Wandering God",
         "holySymbol": "a footprint with arrows pointing in all directions, often of wood or stone",
-        "alignmentRaceNotes": "Travelers and long-distance merchants; not limited to Humans.",
+        "alignmentRaceNotes": "Wanderers, travelers, merchants, and free people of many ancestries; shrines appear in natural places.",
         "sayings": [
-          "Live as lightly as the wind, as freely as the water, as fiercely as the fire, and as grounded as the earth.",
-          "The path named \"the way\" is not the true way. The path you step on is the path you should walk on.",
-          "No road is long with good company."
+          "Travel freely, respect strangers and seek the unexplored. The road is a path toward discovery and independence, not possession."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Long Strider",
             "slug": "long-strider",
             "description": "Target movement +5",
-            "ref": "divine-sadur/long-strider"
+            "ref": "divine-sadur/long-strider",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.CWZbcZ0vNvsKoRRP"
           },
           {
             "level": 4,
             "name": "Hidden Stranger",
             "slug": "hidden-stranger",
             "description": "Hide check for moving target +2",
-            "ref": "divine-sadur/hidden-stranger"
+            "ref": "divine-sadur/hidden-stranger",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.1WaYtJ30Q8dMXYGH"
           },
           {
             "level": 7,
             "name": "Air Walk",
             "slug": "air-walk",
             "description": "Allows target to walk on air",
-            "ref": "divine-sadur/air-walk"
+            "ref": "divine-sadur/air-walk",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.r3GFGlpEZGH1yws7"
           },
           {
             "level": 10,
             "name": "Detect Enemy",
             "slug": "detect-enemy",
             "description": "Know the direction of any hostile characters",
-            "ref": "divine-sadur/detect-enemy"
+            "ref": "divine-sadur/detect-enemy",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.fedGk6kXd1ATsiea"
           },
           {
             "level": 13,
             "name": "Emergency Arrival",
             "slug": "emergency-arrival",
             "description": "Move instantly to target in case of danger",
-            "ref": "divine-sadur/emergency-arrival"
+            "ref": "divine-sadur/emergency-arrival",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.IIHkylrFJPhBtmgF"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p119 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
-        "todo": ""
-      }
+        "source": "Magus Arts 59; Magus Arts p119 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Wandering elf elevated by Asteria; patron of travelers, liberty, wanderers and chivalry, worshipped at roadside and natural shrines.",
+        "doctrine": "Travel freely, respect strangers and seek the unexplored. The road is a path toward discovery and independence, not possession.",
+        "domains": [
+          "Travel",
+          "freedom",
+          "wanderers",
+          "chivalry"
+        ],
+        "spellSource": "Magus Arts p119 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/sadur.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/sadur-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/sadur.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/sadur-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Sadur",
       "type": "text",
       "text": {
-        "content": "<p>Wandering God. Wandering God. Holy symbol: a footprint with arrows pointing in all directions, often of wood or stone. Travelers and long-distance merchants; not limited to Humans.</p><ul><li>Live as lightly as the wind, as freely as the water, as fiercely as the fire, and as grounded as the earth.</li><li>The path named \"the way\" is not the true way. The path you step on is the path you should walk on.</li><li>No road is long with good company.</li></ul><p>Special spells: Lv2 Long Strider, Lv4 Hidden Stranger, Lv7 Air Walk, Lv10 Detect Enemy, Lv13 Emergency Arrival</p>",
+        "content": "<h2>Wandering God</h2><p><strong>Divine rank:</strong> Minor God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Travel, freedom, wanderers, chivalry<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a footprint with arrows pointing in all directions, often of wood or stone</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/sadur.webp\" alt=\"Sadur — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Wandering elf elevated by Asteria; patron of travelers, liberty, wanderers and chivalry, worshipped at roadside and natural shrines.</p><h3>Doctrine</h3><p>Travel freely, respect strangers and seek the unexplored. The road is a path toward discovery and independence, not possession.</p><h3>Followers and worship</h3><p>Wanderers, travelers, merchants, and free people of many ancestries; shrines appear in natural places.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.CWZbcZ0vNvsKoRRP]{Long Strider}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.1WaYtJ30Q8dMXYGH]{Hidden Stranger}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.r3GFGlpEZGH1yws7]{Air Walk}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.fedGk6kXd1ATsiea]{Detect Enemy}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.IIHkylrFJPhBtmgF]{Emergency Arrival}</li></ul><h3>Sources</h3><p>Magus Arts 59; Magus Arts p119 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!rv8bwhOZZeChVbBQ.Pyi1TOWkBm70wxlZ"
+    },
+    {
+      "_id": "6173fdaa5165aec4",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Sadur · Wandering God"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/sadur.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!rv8bwhOZZeChVbBQ.6173fdaa5165aec4"
     }
   ],
   "folder": "huHjZZ3R3fWm1gVy",

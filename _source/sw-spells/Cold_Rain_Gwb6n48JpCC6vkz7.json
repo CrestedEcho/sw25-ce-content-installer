@@ -44,7 +44,11 @@
         "base": 7,
         "flag": null
       },
-      "god": "furusil"
+      "god": "furusil",
+      "effectAudit": {
+        "source": "MA p.118",
+        "mode": "numeric"
+      }
     }
   },
   "type": "spell",
@@ -128,13 +132,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Cold Rain",
+      "rounds": 1,
       "review": false,
-      "note": "",
-      "description": "",
+      "note": "Verified: MA p.118. Only on failed resistance.",
+      "description": "Only on failed resistance.",
       "buff": false,
-      "changes": []
+      "changes": [
+        {
+          "key": "evasion",
+          "value": -1
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

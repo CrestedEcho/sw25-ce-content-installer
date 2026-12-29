@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "God of the Sun",
         "holySymbol": "a medallion with a shining sun ring motif",
-        "alignmentRaceNotes": "Many followers among farmers and other producers; worshipped by judges and guards.",
+        "alignmentRaceNotes": "Farmers, producers, judges, guards and people who associate sunlight with justice.",
         "sayings": [
-          "Like the sun, live a fair and just life.",
-          "Strength to the weak, warning to the proud, peace to the dead.",
-          "Promises made in love and trust must never be broken."
+          "Stand for impartial judgment, productive life and the clarity of daylight. Protect the living against the undead."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,62 @@
             "name": "Sunlight",
             "slug": "sunlight",
             "description": "Illuminate a 20-meter radius with light",
-            "ref": "divine-tidan/sunlight"
+            "ref": "divine-tidan/sunlight",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Gwr6MI5dJzt8quiv"
           },
           {
             "level": 4,
             "name": "Ray",
             "slug": "ray",
             "description": "Deals Power 10 damage, Undead +3",
-            "ref": "divine-tidan/ray"
+            "ref": "divine-tidan/ray",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.zfdJHAbyM5fEbCqn"
           },
           {
             "level": 7,
             "name": "Fine Weather",
             "slug": "fine-weather",
             "description": "Clears the weather in the area",
-            "ref": "divine-tidan/fine-weather"
+            "ref": "divine-tidan/fine-weather",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.pcu01ZqAHHF33IDP"
           },
           {
             "level": 10,
             "name": "Daybreak",
             "slug": "daybreak",
             "description": "Creates a light ball and illuminates surroundings in a 30-meter radius",
-            "ref": "divine-tidan/daybreak"
+            "ref": "divine-tidan/daybreak",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.rgj1EI6DF1rtRSJJ"
           },
           {
             "level": 13,
             "name": "Evangel",
             "slug": "evangel",
             "description": "Removes Poison-, Disease-, Curse-, and Psychic-type effects",
-            "ref": "divine-tidan/evangel"
+            "ref": "divine-tidan/evangel",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.MjhXxrDYfngSnbZG"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p325. Rank/sword and spells: Magus Arts p109 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 53; Magus Arts p109 (consolidated Specialized Divine Magic); Tales of the Dragon's Remains Blade pp.101,187 (regional aliases)",
+        "todo": "",
+        "lore": "Ancient sun deity, close ally of Lyphos and spouse of Sien; patron of impartial judgment, producers and defenders against undead.",
+        "doctrine": "Stand for impartial judgment, productive life and the clarity of daylight. Protect the living against the undead.",
+        "domains": [
+          "Sun",
+          "judgment",
+          "agriculture",
+          "protection"
+        ],
+        "spellSource": "Magus Arts p109 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "Teitan No Ō-mekami (Great Goddess of Dawn)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/tidan.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/tidan-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/tidan.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/tidan-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +87,7 @@
       "name": "Tidan",
       "type": "text",
       "text": {
-        "content": "<p>God of the Sun. God of the Sun. Holy symbol: a medallion with a shining sun ring motif. Many followers among farmers and other producers; worshipped by judges and guards.</p><ul><li>Like the sun, live a fair and just life.</li><li>Strength to the weak, warning to the proud, peace to the dead.</li><li>Promises made in love and trust must never be broken.</li></ul><p>Special spells: Lv2 Sunlight, Lv4 Ray, Lv7 Fine Weather, Lv10 Daybreak, Lv13 Evangel</p>",
+        "content": "<h2>God of the Sun</h2><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Sun, judgment, agriculture, protection<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a medallion with a shining sun ring motif</p><p><strong>Other names:</strong> Teitan No Ō-mekami (Great Goddess of Dawn)</p><p>In the Ryūgai regional tradition, Teitan is portrayed as a goddess of dawn; this is explicitly identified with Tidan, not a separate deity.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/tidan.webp\" alt=\"Tidan — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Ancient sun deity, close ally of Lyphos and spouse of Sien; patron of impartial judgment, producers and defenders against undead.</p><h3>Doctrine</h3><p>Stand for impartial judgment, productive life and the clarity of daylight. Protect the living against the undead.</p><h3>Followers and worship</h3><p>Farmers, producers, judges, guards and people who associate sunlight with justice.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.Gwr6MI5dJzt8quiv]{Sunlight}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.zfdJHAbyM5fEbCqn]{Ray}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.pcu01ZqAHHF33IDP]{Fine Weather}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.rgj1EI6DF1rtRSJJ]{Daybreak}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.MjhXxrDYfngSnbZG]{Evangel}</li></ul><h3>Sources</h3><p>Epic Treasury 53; Magus Arts p109 (consolidated Specialized Divine Magic); Tales of the Dragon&#x27;s Remains Blade pp.101,187 (regional aliases). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +102,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +119,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!yEldHWxOvQUQrVTd.czwKdObCRTnajnQR"
+    },
+    {
+      "_id": "8318a7876f72b538",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Tidan · God of the Sun"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/tidan.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!yEldHWxOvQUQrVTd.8318a7876f72b538"
     }
   ],
   "folder": "84mwChFmwUJDn7qF",

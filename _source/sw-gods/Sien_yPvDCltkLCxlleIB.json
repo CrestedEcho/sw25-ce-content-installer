@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Goddess of the Moon",
         "holySymbol": "a crescent moon",
-        "alignmentRaceNotes": "Mainly Humans, also Elves and Lykans; many Nightmares become Priests of Sien.",
+        "alignmentRaceNotes": "Humans, elves, Lykans, Nightmares, caretakers, travelers and those who seek sanctuary.",
         "sayings": [
-          "Reach out to those who are lost in darkness like the light of the moon.",
-          "Night is peaceful, and rest will come to all.",
-          "Compassion and warmth for all, mind and body."
+          "Be gentle with the wounded, exhausted and lost. Rest and forgiveness can end conflicts where violence cannot."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,63 @@
             "name": "Nightwalker",
             "slug": "nightwalker",
             "description": "Enables the target to see in the dark",
-            "ref": "divine-sien/nightwalker"
+            "ref": "divine-sien/nightwalker",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.xrlpTPDtYOPPca3z"
           },
           {
             "level": 4,
             "name": "Blindness",
             "slug": "blindness",
             "description": "Robs the target of sight",
-            "ref": "divine-sien/blindness"
+            "ref": "divine-sien/blindness",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.sBiz4qCB35mxUouY"
           },
           {
             "level": 7,
             "name": "Shatter Symbol",
             "slug": "shatter-symbol",
             "description": "Destroy holy symbol to recover 30 HP",
-            "ref": "divine-sien/shatter-symbol"
+            "ref": "divine-sien/shatter-symbol",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.npw247pfG9uoqXbZ"
           },
           {
             "level": 10,
             "name": "Crescent Shine",
             "slug": "crescent-shine",
             "description": "Greatly reduces damage in the area",
-            "ref": "divine-sien/crescent-shine"
+            "ref": "divine-sien/crescent-shine",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.AY3CGrIu6AAncSiR"
           },
           {
             "level": 13,
             "name": "Wishing Star",
             "slug": "wishing-star",
             "description": "Automatic successes on Fortitude or Willpower",
-            "ref": "divine-sien/wishing-star"
+            "ref": "divine-sien/wishing-star",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.ekfv4iQWdB784piL"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p327. Rank/sword and spells: Magus Arts p112 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 56; Magus Arts p112 (consolidated Specialized Divine Magic); Tales of the Dragon's Remains Blade pp.101,187 (regional aliases)",
+        "todo": "",
+        "lore": "Moon goddess, spouse of Tidan and mother of Furusil, advocates mercy, rest, forgiveness and protection of the lost and wounded.",
+        "doctrine": "Be gentle with the wounded, exhausted and lost. Rest and forgiveness can end conflicts where violence cannot.",
+        "domains": [
+          "Moon",
+          "night",
+          "mercy",
+          "rest",
+          "forgiveness"
+        ],
+        "spellSource": "Magus Arts p112 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "Shiin No Ō-kami (Great God of Silent Shadows)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/sien.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/sien-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/sien.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/sien-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +88,7 @@
       "name": "Sien",
       "type": "text",
       "text": {
-        "content": "<p>Goddess of the Moon. Goddess of the Moon. Holy symbol: a crescent moon. Mainly Humans, also Elves and Lykans; many Nightmares become Priests of Sien.</p><ul><li>Reach out to those who are lost in darkness like the light of the moon.</li><li>Night is peaceful, and rest will come to all.</li><li>Compassion and warmth for all, mind and body.</li></ul><p>Special spells: Lv2 Nightwalker, Lv4 Blindness, Lv7 Shatter Symbol, Lv10 Crescent Shine, Lv13 Wishing Star</p>",
+        "content": "<h2>Goddess of the Moon</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Moon, night, mercy, rest, forgiveness<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a crescent moon</p><p><strong>Other names:</strong> Shiin No Ō-kami (Great God of Silent Shadows)</p><p>In the Ryūgai regional tradition, Shiin is portrayed as a male moon god; this is explicitly identified with Sien, not a separate deity.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/sien.webp\" alt=\"Sien — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Moon goddess, spouse of Tidan and mother of Furusil, advocates mercy, rest, forgiveness and protection of the lost and wounded.</p><h3>Doctrine</h3><p>Be gentle with the wounded, exhausted and lost. Rest and forgiveness can end conflicts where violence cannot.</p><h3>Followers and worship</h3><p>Humans, elves, Lykans, Nightmares, caretakers, travelers and those who seek sanctuary.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.xrlpTPDtYOPPca3z]{Nightwalker}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.sBiz4qCB35mxUouY]{Blindness}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.npw247pfG9uoqXbZ]{Shatter Symbol}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.AY3CGrIu6AAncSiR]{Crescent Shine}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.ekfv4iQWdB784piL]{Wishing Star}</li></ul><h3>Sources</h3><p>Epic Treasury 56; Magus Arts p112 (consolidated Specialized Divine Magic); Tales of the Dragon&#x27;s Remains Blade pp.101,187 (regional aliases). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +103,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +120,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!yPvDCltkLCxlleIB.DfwJUGajDe2N4CPI"
+    },
+    {
+      "_id": "b51ce79b6c419070",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Sien · Goddess of the Moon"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/sien.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!yPvDCltkLCxlleIB.b51ce79b6c419070"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

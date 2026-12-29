@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Fraud God",
         "holySymbol": "six rings of different sizes threaded through a large wheel",
-        "alignmentRaceNotes": "Priests are especially hated by priests of Gamel.",
+        "alignmentRaceNotes": "Fraudsters and people who profit from destabilizing expected rules of exchange.",
         "sayings": [
-          "Do not teach them the true value. He who does not know will pay for it with pleasure.",
-          "Don't be a slave to money. Rule it and break the old norms.",
-          "Small deceits lead to big results."
+          "Subvert accepted systems of wealth and status through trickery and manipulation. This is opposed by those who defend fair business."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Change Fraud",
             "slug": "change-fraud",
             "description": "Target will not notice price over/under by less than 5%",
-            "ref": "divine-meigal/change-fraud"
+            "ref": "divine-meigal/change-fraud",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.kmmuppd14NX790ek"
           },
           {
             "level": 4,
             "name": "Hide Value",
             "slug": "hide-value",
             "description": "Create a false impression of double monetary value",
-            "ref": "divine-meigal/hide-value"
+            "ref": "divine-meigal/hide-value",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.aO20kqHwBo5emc7t"
           },
           {
             "level": 7,
             "name": "Gain Trust",
             "slug": "gain-trust",
             "description": "Convince that caster is a trusted trading partner",
-            "ref": "divine-meigal/gain-trust"
+            "ref": "divine-meigal/gain-trust",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.GAy2qSnfb4SInegx"
           },
           {
             "level": 10,
             "name": "Money Distraction",
             "slug": "money-distraction",
             "description": "Distrustful of monetary transactions",
-            "ref": "divine-meigal/money-distraction"
+            "ref": "divine-meigal/money-distraction",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.ltdUefg654UH2UGA"
           },
           {
             "level": 13,
             "name": "Fake Gamel",
             "slug": "fake-gamel",
             "description": "Creates fake gamel coins",
-            "ref": "divine-meigal/fake-gamel"
+            "ref": "divine-meigal/fake-gamel",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.dlcSl0ll0r6vZQWz"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p124 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
-        "todo": ""
-      }
+        "source": "Magus Arts 61; Magus Arts p124 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Minor god of fraud who disrupts stable fair commerce and social hierarchies; priests of Gamel oppose his deceptions.",
+        "doctrine": "Subvert accepted systems of wealth and status through trickery and manipulation. This is opposed by those who defend fair business.",
+        "domains": [
+          "Fraud",
+          "disorder",
+          "commerce",
+          "deception"
+        ],
+        "spellSource": "Magus Arts p124 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/meigal.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/meigal-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/meigal.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/meigal-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Meigal",
       "type": "text",
       "text": {
-        "content": "<p>Fraud God. Fraud God. Holy symbol: six rings of different sizes threaded through a large wheel. Priests are especially hated by priests of Gamel.</p><ul><li>Do not teach them the true value. He who does not know will pay for it with pleasure.</li><li>Don't be a slave to money. Rule it and break the old norms.</li><li>Small deceits lead to big results.</li></ul><p>Special spells: Lv2 Change Fraud, Lv4 Hide Value, Lv7 Gain Trust, Lv10 Money Distraction, Lv13 Fake Gamel</p>",
+        "content": "<h2>Fraud God</h2><p><strong>Divine rank:</strong> Minor God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Fraud, disorder, commerce, deception<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> six rings of different sizes threaded through a large wheel</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/meigal.webp\" alt=\"Meigal — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Minor god of fraud who disrupts stable fair commerce and social hierarchies; priests of Gamel oppose his deceptions.</p><h3>Doctrine</h3><p>Subvert accepted systems of wealth and status through trickery and manipulation. This is opposed by those who defend fair business.</p><h3>Followers and worship</h3><p>Fraudsters and people who profit from destabilizing expected rules of exchange.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.kmmuppd14NX790ek]{Change Fraud}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.aO20kqHwBo5emc7t]{Hide Value}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.GAy2qSnfb4SInegx]{Gain Trust}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.ltdUefg654UH2UGA]{Money Distraction}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.dlcSl0ll0r6vZQWz]{Fake Gamel}</li></ul><h3>Sources</h3><p>Magus Arts 61; Magus Arts p124 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!mdscBau2WA5EATCj.PRcbRRl9aQDfk6i1"
+    },
+    {
+      "_id": "8e3a2cf069fffd6a",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Meigal · Fraud God"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/meigal.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mdscBau2WA5EATCj.8e3a2cf069fffd6a"
     }
   ],
   "folder": "huHjZZ3R3fWm1gVy",

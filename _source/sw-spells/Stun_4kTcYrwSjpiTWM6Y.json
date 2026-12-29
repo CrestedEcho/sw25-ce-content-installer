@@ -32,7 +32,12 @@
         "base": 4,
         "flag": null
       },
-      "element": "dark"
+      "element": "dark",
+      "effectAudit": {
+        "source": "MA p.149",
+        "mode": "manual-marker",
+        "castingCheckBonus": 2
+      }
     }
   },
   "type": "spell",
@@ -119,8 +124,8 @@
       "label": "Stun",
       "rounds": 1,
       "review": true,
-      "note": "Guessed from description text - needs review",
-      "description": "",
+      "note": "Verified: MA p.149. Next Evasion fails, then remove this effect; one check across all sections. Attack card handles consumption; other Evasion routes may require manual removal.",
+      "description": "Next Evasion fails, then remove this effect; one check across all sections. Attack card handles consumption; other Evasion routes may require manual removal.",
       "buff": false,
       "changes": []
     },

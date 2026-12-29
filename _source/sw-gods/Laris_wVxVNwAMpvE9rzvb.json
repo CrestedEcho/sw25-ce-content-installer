@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Mad God",
         "holySymbol": "a horned Daemon's head; design varies by believer",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Especially Daemons, alongside heretical and secretive Raxian followers; beliefs and practices differ widely.",
         "sayings": [
-          "Live free or be bound.",
-          "Thy desire is what thou shalt seek.",
-          "All that hinders freedom is evil and your enemy."
+          "The sects prize individual freedom over imposed religious restraint, including acts other faiths consider forbidden. This makes doctrine and imagery markedly varied."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,62 @@
             "name": "Mana Sink",
             "slug": "mana-sink",
             "description": "Deals Power 0 MP damage",
-            "ref": "divine-laris/mana-sink"
+            "ref": "divine-laris/mana-sink",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.MXHHtI3XtLdWcOFZ"
           },
           {
             "level": 4,
             "name": "Deafness",
             "slug": "deafness",
             "description": "Make the target lose hearing",
-            "ref": "divine-laris/deafness"
+            "ref": "divine-laris/deafness",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.IBbKRp5TMXXHmT9U"
           },
           {
             "level": 7,
             "name": "Summon Aetherbeast",
             "slug": "summon-aetherbeast",
             "description": "Summon and command Aetherbeast",
-            "ref": "divine-laris/summon-aetherbeast"
+            "ref": "divine-laris/summon-aetherbeast",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Wi4HLY9tL9tp46Bo"
           },
           {
             "level": 10,
             "name": "Summon Insects",
             "slug": "summon-insects",
             "description": "Deals Power 10 damage per round",
-            "ref": "divine-laris/summon-insects"
+            "ref": "divine-laris/summon-insects",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.L54duQOIECGTczFG"
           },
           {
             "level": 13,
             "name": "Call Daemon",
             "slug": "call-daemon",
             "description": "Summons a Daemon",
-            "ref": "divine-laris/call-daemon"
+            "ref": "divine-laris/call-daemon",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.y8CT3WPkBqHLQSLz"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); Abyss Breaker. Rank/sword and spells: Magus Arts p121 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Epic Treasury 61; Abyss Breaker 62; Magus Arts p121 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Enigmatic deity associated with extreme freedom, rejection of restraints and forbidden summoning; divine origin is unclear. Abyss Breaker records a scholar's theory that Laris exists in the Daemon World and influences Raxia through Abysses; this is explicitly conjecture, not settled lore.",
+        "doctrine": "The sects prize individual freedom over imposed religious restraint, including acts other faiths consider forbidden. This makes doctrine and imagery markedly varied.",
+        "domains": [
+          "Taboo magic",
+          "madness",
+          "freedom",
+          "rebellion"
+        ],
+        "spellSource": "Magus Arts p121 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "God of Madness"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/laris.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/laris-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/laris.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/laris-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +87,7 @@
       "name": "Laris",
       "type": "text",
       "text": {
-        "content": "<p>Mad God. Mad God. Holy symbol: a horned Daemon's head; design varies by believer</p><ul><li>Live free or be bound.</li><li>Thy desire is what thou shalt seek.</li><li>All that hinders freedom is evil and your enemy.</li></ul><p>Special spells: Lv2 Mana Sink, Lv4 Deafness, Lv7 Summon Aetherbeast, Lv10 Summon Insects, Lv13 Call Daemon</p>",
+        "content": "<h2>Mad God</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Associated with Ignis; divine origin unknown<br><strong>Domains:</strong> Taboo magic, madness, freedom, rebellion<br><strong>Spell affiliation:</strong> Special exception: both First and Second Sword spells (Magus Arts p.102).<br><strong>Holy symbol:</strong> a horned Daemon&#x27;s head; design varies by believer</p><p><strong>Other names:</strong> God of Madness</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/laris.webp\" alt=\"Laris — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Enigmatic deity associated with extreme freedom, rejection of restraints and forbidden summoning; divine origin is unclear. Abyss Breaker records a scholar&#x27;s theory that Laris exists in the Daemon World and influences Raxia through Abysses; this is explicitly conjecture, not settled lore.</p><h3>Doctrine</h3><p>The sects prize individual freedom over imposed religious restraint, including acts other faiths consider forbidden. This makes doctrine and imagery markedly varied.</p><h3>Followers and worship</h3><p>Especially Daemons, alongside heretical and secretive Raxian followers; beliefs and practices differ widely.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.MXHHtI3XtLdWcOFZ]{Mana Sink}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.IBbKRp5TMXXHmT9U]{Deafness}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.Wi4HLY9tL9tp46Bo]{Summon Aetherbeast}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.L54duQOIECGTczFG]{Summon Insects}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.y8CT3WPkBqHLQSLz]{Call Daemon}</li></ul><h3>Sources</h3><p>Epic Treasury 61; Abyss Breaker 62; Magus Arts p121 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +102,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +119,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!wVxVNwAMpvE9rzvb.h6HGwDC2DHxU1WDy"
+    },
+    {
+      "_id": "6295d8ca1c100077",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Laris · Mad God"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/laris.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821909,
+        "modifiedTime": 1793203821909,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!wVxVNwAMpvE9rzvb.6295d8ca1c100077"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

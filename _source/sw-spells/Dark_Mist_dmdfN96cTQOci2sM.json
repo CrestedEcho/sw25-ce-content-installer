@@ -30,6 +30,10 @@
         "raw": "2",
         "base": 2,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.89",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Dark Mist",
+      "rounds": 1,
       "review": false,
-      "note": "",
+      "note": "Verified: MA p.89.",
       "description": "",
       "buff": false,
-      "changes": []
+      "changes": [
+        {
+          "key": "evasion",
+          "value": -2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

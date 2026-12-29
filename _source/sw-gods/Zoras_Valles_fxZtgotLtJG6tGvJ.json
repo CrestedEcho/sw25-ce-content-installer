@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Earth Storm",
         "holySymbol": "a circle and an eight-pointed star (the twin gods Zoras and Valles)",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Intelligent Upper Barbarous and other followers drawn to the power of natural calamities.",
         "sayings": [
-          "Think hard to live and win.",
-          "Victories may be won by chance, but defeats come by necessity.",
-          "Accept the irrational, for there is no despair in resignation."
+          "Disaster and adversity can arrive regardless of virtue. The twin cult teaches surviving and overcoming calamity, often at the expense of sympathy."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,62 @@
             "name": "Weather Forecast",
             "slug": "weather-forecast",
             "description": "Meteorology check +4",
-            "ref": "divine-zoras-valles/weather-forecast"
+            "ref": "divine-zoras-valles/weather-forecast",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Liut7b5i3P7W9C1j"
           },
           {
             "level": 4,
             "name": "Fall Lightning",
             "slug": "fall-lightning",
             "description": "Damages random character with Power 10",
-            "ref": "divine-zoras-valles/fall-lightning"
+            "ref": "divine-zoras-valles/fall-lightning",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.6RMib2yUEGV9Wkb4"
           },
           {
             "level": 7,
             "name": "Presage Disaster",
             "slug": "presage-disaster",
             "description": "Predicts the effect of random target selection",
-            "ref": "divine-zoras-valles/presage-disaster"
+            "ref": "divine-zoras-valles/presage-disaster",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.NDEzEDKjP9bH3vZZ"
           },
           {
             "level": 10,
             "name": "Confusing Fog",
             "slug": "confusing-fog",
             "description": "Makes it impossible to distinguish friend from foe",
-            "ref": "divine-zoras-valles/confusing-fog"
+            "ref": "divine-zoras-valles/confusing-fog",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.B26Kl8z9BpPUHg1f"
           },
           {
             "level": 13,
             "name": "Phantom Flood",
             "slug": "phantom-flood",
             "description": "Deals Power 50 damage, causes targets to fall prone",
-            "ref": "divine-zoras-valles/phantom-flood"
+            "ref": "divine-zoras-valles/phantom-flood",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.HgsWG3z5VYbXe04n"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p123 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Magus Arts 61; Magus Arts p123 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Twin gods of natural calamities and tribulation, represented as one paired deity; worship emphasizes surviving inevitable disasters.",
+        "doctrine": "Disaster and adversity can arrive regardless of virtue. The twin cult teaches surviving and overcoming calamity, often at the expense of sympathy.",
+        "domains": [
+          "Natural disasters",
+          "earth",
+          "storms",
+          "tribulation"
+        ],
+        "spellSource": "Magus Arts p123 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "Zoras and Valles (the twin figures of one paired deity)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/zoras-valles.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/zoras-valles-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/zoras-valles.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/zoras-valles-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +87,7 @@
       "name": "Zoras-Valles",
       "type": "text",
       "text": {
-        "content": "<p>Earth Storm. Earth Storm. Holy symbol: a circle and an eight-pointed star (the twin gods Zoras and Valles)</p><ul><li>Think hard to live and win.</li><li>Victories may be won by chance, but defeats come by necessity.</li><li>Accept the irrational, for there is no despair in resignation.</li></ul><p>Special spells: Lv2 Weather Forecast, Lv4 Fall Lightning, Lv7 Presage Disaster, Lv10 Confusing Fog, Lv13 Phantom Flood</p>",
+        "content": "<h2>Earth Storm</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Natural disasters, earth, storms, tribulation<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> a circle and an eight-pointed star (the twin gods Zoras and Valles)</p><p><strong>Other names:</strong> Zoras and Valles (the twin figures of one paired deity)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/zoras-valles.webp\" alt=\"Zoras-Valles — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Twin gods of natural calamities and tribulation, represented as one paired deity; worship emphasizes surviving inevitable disasters.</p><h3>Doctrine</h3><p>Disaster and adversity can arrive regardless of virtue. The twin cult teaches surviving and overcoming calamity, often at the expense of sympathy.</p><h3>Followers and worship</h3><p>Intelligent Upper Barbarous and other followers drawn to the power of natural calamities.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.Liut7b5i3P7W9C1j]{Weather Forecast}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.6RMib2yUEGV9Wkb4]{Fall Lightning}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.NDEzEDKjP9bH3vZZ]{Presage Disaster}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.B26Kl8z9BpPUHg1f]{Confusing Fog}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.HgsWG3z5VYbXe04n]{Phantom Flood}</li></ul><h3>Sources</h3><p>Magus Arts 61; Magus Arts p123 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +102,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +119,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!fxZtgotLtJG6tGvJ.2Ya9Ygzk0U1LiQZi"
+    },
+    {
+      "_id": "2f8ecf5791a6e292",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Zoras-Valles · Earth Storm"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/zoras-valles.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821907,
+        "modifiedTime": 1793203821907,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!fxZtgotLtJG6tGvJ.2f8ecf5791a6e292"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

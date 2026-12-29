@@ -13,11 +13,9 @@
         "sword": "third",
         "domain": "God of Wisdom",
         "holySymbol": "a simple crystal ball",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Scholars, teachers, researchers, and those who value broad learning.",
         "sayings": [
-          "Learn, think, practice.",
-          "Record and study, but stay open to surprises and inspiration.",
-          "The fruit of the mind is only beneficial when accompanied by wisdom. Beware the dangers of thoughtlessness."
+          "Gather knowledge, share it, and think beyond momentary impulses. Do not choose force merely because reflection is difficult."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,62 @@
             "name": "Penetrate",
             "slug": "penetrate",
             "description": "Monster Knowledge check +2",
-            "ref": "divine-kilhia/penetrate"
+            "ref": "divine-kilhia/penetrate",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.xWu2stBJPVjw75Ef"
           },
           {
             "level": 4,
             "name": "Weak Point",
             "slug": "weak-point",
             "description": "Reduces Critical Threshold by -1",
-            "ref": "divine-kilhia/weak-point"
+            "ref": "divine-kilhia/weak-point",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.GBCEmcSaDZZNdHUo"
           },
           {
             "level": 7,
             "name": "Inspiration",
             "slug": "inspiration",
             "description": "Automatically succeed on any Observation or Knowledge check",
-            "ref": "divine-kilhia/inspiration"
+            "ref": "divine-kilhia/inspiration",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.WTKuLZlPmKz6rnN6"
           },
           {
             "level": 10,
             "name": "Precognition",
             "slug": "precognition",
             "description": "Roll for any skill check 8 instead of 2d",
-            "ref": "divine-kilhia/precognition"
+            "ref": "divine-kilhia/precognition",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.gAxDdXIHXEaH6McK"
           },
           {
             "level": 13,
             "name": "Completion",
             "slug": "completion",
             "description": "Temporarily learn magic by seeing through Kilhia's eyes",
-            "ref": "divine-kilhia/completion"
+            "ref": "divine-kilhia/completion",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.eltF6S6WlgLpX0p7"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p325. Rank/sword and spells: Magus Arts p112 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Epic Treasury 54; Magus Arts p112 (consolidated Specialized Divine Magic); Tales of the Dragon's Remains Blade pp.101,187 (regional aliases)",
+        "todo": "",
+        "lore": "Gender-unknown ancient deity of wisdom and learning, linked to Cardia; promotes reflection and shares knowledge rather than hoarding it.",
+        "doctrine": "Gather knowledge, share it, and think beyond momentary impulses. Do not choose force merely because reflection is difficult.",
+        "domains": [
+          "Wisdom",
+          "knowledge",
+          "reflection",
+          "learning"
+        ],
+        "spellSource": "Magus Arts p112 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "Kiruhia No Ō-kami (Great God of Sacred Wisdom)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/kilhia.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/kilhia-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/kilhia.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/kilhia-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +87,7 @@
       "name": "Kilhia",
       "type": "text",
       "text": {
-        "content": "<p>God of Wisdom. God of Wisdom. Holy symbol: a simple crystal ball</p><ul><li>Learn, think, practice.</li><li>Record and study, but stay open to surprises and inspiration.</li><li>The fruit of the mind is only beneficial when accompanied by wisdom. Beware the dangers of thoughtlessness.</li></ul><p>Special spells: Lv2 Penetrate, Lv4 Weak Point, Lv7 Inspiration, Lv10 Precognition, Lv13 Completion</p>",
+        "content": "<h2>God of Wisdom</h2><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> Third Sword · Cardia<br><strong>Domains:</strong> Wisdom, knowledge, reflection, learning<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a simple crystal ball</p><p><strong>Other names:</strong> Kiruhia No Ō-kami (Great God of Sacred Wisdom)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/kilhia.webp\" alt=\"Kilhia — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Gender-unknown ancient deity of wisdom and learning, linked to Cardia; promotes reflection and shares knowledge rather than hoarding it.</p><h3>Doctrine</h3><p>Gather knowledge, share it, and think beyond momentary impulses. Do not choose force merely because reflection is difficult.</p><h3>Followers and worship</h3><p>Scholars, teachers, researchers, and those who value broad learning.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.xWu2stBJPVjw75Ef]{Penetrate}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.GBCEmcSaDZZNdHUo]{Weak Point}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.WTKuLZlPmKz6rnN6]{Inspiration}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.gAxDdXIHXEaH6McK]{Precognition}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.eltF6S6WlgLpX0p7]{Completion}</li></ul><h3>Sources</h3><p>Epic Treasury 54; Magus Arts p112 (consolidated Specialized Divine Magic); Tales of the Dragon&#x27;s Remains Blade pp.101,187 (regional aliases). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +102,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +119,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!fS2XWGXBJ3VxdqC1.eC59BwATGZaEXtT8"
+    },
+    {
+      "_id": "f65678ca751662ca",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Kilhia · God of Wisdom"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/kilhia.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!fS2XWGXBJ3VxdqC1.f65678ca751662ca"
     }
   ],
   "folder": "84mwChFmwUJDn7qF",

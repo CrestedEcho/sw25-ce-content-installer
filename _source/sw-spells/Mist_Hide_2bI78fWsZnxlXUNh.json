@@ -32,7 +32,11 @@
         "base": 4,
         "flag": null
       },
-      "element": "water-ice"
+      "element": "water-ice",
+      "effectAudit": {
+        "source": "MA p.142",
+        "mode": "numeric"
+      }
     }
   },
   "type": "spell",
@@ -116,13 +120,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Mist Hide",
+      "rounds": 1,
       "review": false,
-      "note": "",
+      "note": "Verified: MA p.142.",
       "description": "",
-      "buff": false,
-      "changes": []
+      "buff": true,
+      "changes": [
+        {
+          "key": "evasion",
+          "value": 2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

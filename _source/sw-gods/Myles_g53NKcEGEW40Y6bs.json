@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Divine Chef",
         "holySymbol": "a knife and forked spear on a platter (double circle)",
-        "alignmentRaceNotes": "Dwarves and Lildrakens most common; some Kobolds.",
+        "alignmentRaceNotes": "Cooks, gourmets, brewers, producers, artisans and artists; dwarves, Lildrakens and some Kobolds.",
         "sayings": [
-          "Love begets joy when given with time and effort.",
-          "Happiness and dining are truly delicious when shared.",
-          "Exclusivity breeds strife and self-destruction, much like gluttony."
+          "Preparing food and making art can bring joy to others. Cultivate care, effort, artistry and generosity in the things you create."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Dexterous Fingers",
             "slug": "dexterous-fingers",
             "description": "Checks to create something +2",
-            "ref": "divine-myles/dexterous-fingers"
+            "ref": "divine-myles/dexterous-fingers",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.cIejuL1IKAr9VTx2"
           },
           {
             "level": 4,
             "name": "Delicious Satisfaction",
             "slug": "delicious-satisfaction",
             "description": "100 gamel worth of meals provide +3 max HP",
-            "ref": "divine-myles/delicious-satisfaction"
+            "ref": "divine-myles/delicious-satisfaction",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.lOPBYtHu0zRgFYWy"
           },
           {
             "level": 7,
             "name": "Enticing Aroma",
             "slug": "enticing-aroma",
             "description": "Distracts by the aroma of the meal, action checks -2",
-            "ref": "divine-myles/enticing-aroma"
+            "ref": "divine-myles/enticing-aroma",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.m1afSnAv8a5JLqSF"
           },
           {
             "level": 10,
             "name": "Adiposity",
             "slug": "adiposity",
             "description": "Halves Dexterity, Agility and Defense -4",
-            "ref": "divine-myles/adiposity"
+            "ref": "divine-myles/adiposity",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.A6aJQrTu31Lbof0S"
           },
           {
             "level": 13,
             "name": "Cornucopia",
             "slug": "cornucopia",
             "description": "Create goat horn that produces endless food",
-            "ref": "divine-myles/cornucopia"
+            "ref": "divine-myles/cornucopia",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Rmf3Nsl5XTspTudY"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p116 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Magus Arts 58; Magus Arts p116 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Credited with inventing cookery and elevating food into craft and art; worship includes cooks, growers and artists.",
+        "doctrine": "Preparing food and making art can bring joy to others. Cultivate care, effort, artistry and generosity in the things you create.",
+        "domains": [
+          "Cooking",
+          "food",
+          "artistry",
+          "sustenance"
+        ],
+        "spellSource": "Magus Arts p116 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/myles.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/myles-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/myles.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/myles-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Myles",
       "type": "text",
       "text": {
-        "content": "<p>Divine Chef. Divine Chef. Holy symbol: a knife and forked spear on a platter (double circle). Dwarves and Lildrakens most common; some Kobolds.</p><ul><li>Love begets joy when given with time and effort.</li><li>Happiness and dining are truly delicious when shared.</li><li>Exclusivity breeds strife and self-destruction, much like gluttony.</li></ul><p>Special spells: Lv2 Dexterous Fingers, Lv4 Delicious Satisfaction, Lv7 Enticing Aroma, Lv10 Adiposity, Lv13 Cornucopia</p>",
+        "content": "<h2>Divine Chef</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Cooking, food, artistry, sustenance<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a knife and forked spear on a platter (double circle)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/myles.webp\" alt=\"Myles — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Credited with inventing cookery and elevating food into craft and art; worship includes cooks, growers and artists.</p><h3>Doctrine</h3><p>Preparing food and making art can bring joy to others. Cultivate care, effort, artistry and generosity in the things you create.</p><h3>Followers and worship</h3><p>Cooks, gourmets, brewers, producers, artisans and artists; dwarves, Lildrakens and some Kobolds.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.cIejuL1IKAr9VTx2]{Dexterous Fingers}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.lOPBYtHu0zRgFYWy]{Delicious Satisfaction}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.m1afSnAv8a5JLqSF]{Enticing Aroma}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.A6aJQrTu31Lbof0S]{Adiposity}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.Rmf3Nsl5XTspTudY]{Cornucopia}</li></ul><h3>Sources</h3><p>Magus Arts 58; Magus Arts p116 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!g53NKcEGEW40Y6bs.t3najno4jIB0KwEZ"
+    },
+    {
+      "_id": "38f18191e7f5196b",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Myles · Divine Chef"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/myles.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821907,
+        "modifiedTime": 1793203821907,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!g53NKcEGEW40Y6bs.38f18191e7f5196b"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

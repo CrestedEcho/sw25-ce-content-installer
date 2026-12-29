@@ -1,0 +1,170 @@
+{
+  "_id": "1dfeeab17ab057fb",
+  "name": "Tycheloko",
+  "flags": {
+    "sw25-ce": {
+      "slug": "tycheloko",
+      "rank": "major",
+      "data": {
+        "slug": "tycheloko",
+        "name": "Tycheloko",
+        "title": "God Who Guides Heroes",
+        "rank": "major",
+        "sword": "public-tradition",
+        "domain": "God Who Guides Heroes",
+        "holySymbol": "Winged lantern, often paired with a raptor’s talons; the owl carries a lantern.",
+        "specialSpells": [],
+        "lore": "The publicly celebrated guide of heroes is said to lead and protect promising people. Legends describe a mentor who helped heroes before the War of the Gods; the full supplement contains GM lore that should be consulted separately.",
+        "doctrine": "Public doctrine asks mentors to recognize talents, offer training and guide younger people toward meaningful accomplishments. Consult the supplement separately for GM-only lore.",
+        "alignmentRaceNotes": "Educators, mentors, and those who seek and train promising heroes.",
+        "domains": [
+          "Heroes",
+          "guidance",
+          "talent",
+          "mentorship"
+        ],
+        "source": "Swords, Wilderness and Vagrants 2 pp.105–106",
+        "spellSource": "",
+        "aliases": [
+          "God Who Guides Heroes",
+          "Tycheroko (translation spelling in spell description)"
+        ],
+        "canonicalStatus": "canon-supplement",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/tycheloko.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/tycheloko-thumb.webp",
+        "sayings": [
+          "Public doctrine asks mentors to recognize talents, offer training and guide younger people toward meaningful accomplishments. Consult the supplement separately for GM-only lore."
+        ],
+        "todo": "",
+        "referenceSpells": [
+          {
+            "name": "Detect Heroism",
+            "source": "Swords, Wilderness and Vagrants 2 p.106",
+            "availableInPack": false
+          },
+          {
+            "name": "Counselling",
+            "source": "Swords, Wilderness and Vagrants 2 p.106",
+            "availableInPack": false
+          },
+          {
+            "name": "Perfect Instruction",
+            "source": "Swords, Wilderness and Vagrants 2 p.106",
+            "availableInPack": false
+          },
+          {
+            "name": "Fatal Torch",
+            "source": "Swords, Wilderness and Vagrants 2 p.106",
+            "availableInPack": false
+          },
+          {
+            "name": "Hero’s Journey",
+            "source": "Swords, Wilderness and Vagrants 2 p.106",
+            "availableInPack": false
+          }
+        ]
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/tycheloko.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/tycheloko-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "c3bfb04de2f187d2",
+      "name": "Tycheloko",
+      "type": "text",
+      "text": {
+        "content": "<h2>God Who Guides Heroes</h2><p><strong>Campaign spoiler — GM reference:</strong> This is the spoiler-free public portrayal of an official SW2.5 supplement deity. GMs should consult the cited pages separately for additional information.</p><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Publicly portrayed as First Sword · GM consult source<br><strong>Domains:</strong> Heroes, guidance, talent, mentorship<br><strong>Spell affiliation:</strong> Special God; consult the spellcasting guidance in the supplement p.106. Public tradition associates this deity with Lumiere.<br><strong>Holy symbol:</strong> Winged lantern, often paired with a raptor’s talons; the owl carries a lantern.</p><p><strong>Other names:</strong> God Who Guides Heroes; Tycheroko (translation spelling in spell description)</p><p>The public sacred image is an entirely hooded sage with a staff and a lantern-bearing owl.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/tycheloko.webp\" alt=\"Tycheloko — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>The publicly celebrated guide of heroes is said to lead and protect promising people. Legends describe a mentor who helped heroes before the War of the Gods; the full supplement contains GM lore that should be consulted separately.</p><h3>Doctrine</h3><p>Public doctrine asks mentors to recognize talents, offer training and guide younger people toward meaningful accomplishments. Consult the supplement separately for GM-only lore.</p><h3>Followers and worship</h3><p>Educators, mentors, and those who seek and train promising heroes.</p><h3>Specialized magic in the supplement</h3><p>These five official spells are described on p.106, but are not yet authored as usable Item documents in this compendium: Detect Heroism, Counselling, Perfect Instruction, Fatal Torch, Hero’s Journey. Consult the book for exact rules; do not substitute existing unrelated spells.</p><h3>Sources</h3><p>Swords, Wilderness and Vagrants 2 pp.105–106. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!1dfeeab17ab057fb.c3bfb04de2f187d2"
+    },
+    {
+      "_id": "e6e0280624574e3a",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Tycheloko · God Who Guides Heroes"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/tycheloko.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!1dfeeab17ab057fb.e6e0280624574e3a"
+    }
+  ],
+  "folder": "wTI2KVg6pDYMY7KH",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!1dfeeab17ab057fb"
+}

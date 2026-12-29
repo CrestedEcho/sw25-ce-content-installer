@@ -44,6 +44,10 @@
         "raw": "11",
         "base": 11,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "ML p.24",
+        "mode": "numeric"
       }
     }
   },
@@ -142,13 +146,22 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Chilling Breath",
+      "rounds": 1,
       "review": false,
-      "note": "",
-      "description": "",
+      "note": "Verified: ML p.24. Only on failed Fortitude resistance.",
+      "description": "Only on failed Fortitude resistance.",
       "buff": false,
-      "changes": []
+      "changes": [
+        {
+          "key": "accuracy",
+          "value": -2
+        },
+        {
+          "key": "evasion",
+          "value": -2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

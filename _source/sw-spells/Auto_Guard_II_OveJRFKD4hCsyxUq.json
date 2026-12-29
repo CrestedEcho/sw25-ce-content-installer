@@ -30,6 +30,10 @@
         "raw": "8",
         "base": 8,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.132",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,22 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
-      "review": false,
-      "note": "",
-      "description": "",
-      "buff": false,
-      "changes": []
+      "label": "Auto Guard II",
+      "rounds": 1,
+      "review": true,
+      "note": "Verified: MA p.132. Alternate mount/jockey recipient and section eligibility require GM adjudication.",
+      "description": "Alternate mount/jockey recipient and section eligibility require GM adjudication.",
+      "buff": true,
+      "changes": [
+        {
+          "key": "evasion",
+          "value": 2
+        },
+        {
+          "key": "defense",
+          "value": 2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

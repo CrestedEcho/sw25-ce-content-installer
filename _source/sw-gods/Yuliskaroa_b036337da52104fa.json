@@ -1,0 +1,139 @@
+{
+  "_id": "b036337da52104fa",
+  "name": "Yuliskaroa",
+  "flags": {
+    "sw25-ce": {
+      "slug": "yuliskaroa",
+      "rank": "ancient",
+      "data": {
+        "slug": "yuliskaroa",
+        "name": "Yuliskaroa",
+        "title": "Goddess of Victory",
+        "rank": "ancient",
+        "sword": "third",
+        "domain": "Goddess of Victory",
+        "holySymbol": "A four-bladed windmill (2.0).",
+        "specialSpells": [],
+        "lore": "Legacy ancient victory goddess linked to Cardia, daughter of Kilhia in old lore and ally of the First Sword; once widely honored but her faith declined. No verified official 2.5 stat rules.",
+        "doctrine": "Legacy lore celebrates victory in battle and daily endeavor, bravery and discipline, with a faith that declined over time.",
+        "alignmentRaceNotes": "Historically warriors, duelists, strategists and anyone dedicated to prevailing; 2.0 source only.",
+        "domains": [
+          "Victory",
+          "strategy",
+          "courage"
+        ],
+        "source": "SW2.0 Cardia Grace 83; KB legacy spells",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "legacy-reference",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/yuliskaroa.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/yuliskaroa-thumb.webp",
+        "sayings": [
+          "Legacy lore celebrates victory in battle and daily endeavor, bravery and discipline, with a faith that declined over time."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/yuliskaroa.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/yuliskaroa-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "0ee3503c34927a13",
+      "name": "Yuliskaroa",
+      "type": "text",
+      "text": {
+        "content": "<h2>Goddess of Victory</h2><p><strong>Legacy reference:</strong> SW2.0 lore, included because of the supplied knowledge base or referenced by a current book. Not a verified 2.5 Priest option. Do not use legacy spell mechanics as current RAW without GM approval.</p><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> Third Sword · Cardia<br><strong>Domains:</strong> Victory, strategy, courage<br><strong>Spell affiliation:</strong> No verified official 2.5 specialized spell rules in the supplied source.<br><strong>Holy symbol:</strong> A four-bladed windmill (2.0).</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/yuliskaroa.webp\" alt=\"Yuliskaroa — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Legacy ancient victory goddess linked to Cardia, daughter of Kilhia in old lore and ally of the First Sword; once widely honored but her faith declined. No verified official 2.5 stat rules.</p><h3>Doctrine</h3><p>Legacy lore celebrates victory in battle and daily endeavor, bravery and discipline, with a faith that declined over time.</p><h3>Followers and worship</h3><p>Historically warriors, duelists, strategists and anyone dedicated to prevailing; 2.0 source only.</p><h3>Sources</h3><p>SW2.0 Cardia Grace 83; KB legacy spells. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!b036337da52104fa.0ee3503c34927a13"
+    },
+    {
+      "_id": "f196e0ff0a883979",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Yuliskaroa · Goddess of Victory"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/yuliskaroa.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!b036337da52104fa.f196e0ff0a883979"
+    }
+  ],
+  "folder": "1dafccf940fe6f5c",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!b036337da52104fa"
+}

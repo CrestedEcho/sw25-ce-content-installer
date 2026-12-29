@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Goddess of Love and Vengeance",
         "holySymbol": "a medal with a goddess profile in relief within a circle of fire",
-        "alignmentRaceNotes": "Believed in by all races, especially Humans.",
+        "alignmentRaceNotes": "Many ancestries, especially humans. The book describes women as the only people who hear her voice and become priests; access to temples for adult men varies by temple.",
         "sayings": [
-          "Protect and nurture the weak.",
-          "Let love, kindness, and strength dwell in your hearts.",
-          "Vengeance must be just and swift."
+          "Offer healing and mercy to the suffering, and defend the vulnerable with force when necessary. Her compassion and vengeance are two sides of the same duty."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,63 @@
             "name": "Redirect Wounds",
             "slug": "redirect-wounds",
             "description": "Caster takes up to 5 points of damage that the target would otherwise take",
-            "ref": "divine-miritsa/redirect-wounds"
+            "ref": "divine-miritsa/redirect-wounds",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.lWBZacHY7APEjbH6"
           },
           {
             "level": 4,
             "name": "Revenge Force",
             "slug": "revenge-force",
             "description": "Accuracy Spellcasting +2 when damaged",
-            "ref": "divine-miritsa/revenge-force"
+            "ref": "divine-miritsa/revenge-force",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.bYFcWRHsMbf9BUGb"
           },
           {
             "level": 7,
             "name": "Distress Reading",
             "slug": "distress-reading",
             "description": "Know the target's problems and suffering",
-            "ref": "divine-miritsa/distress-reading"
+            "ref": "divine-miritsa/distress-reading",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.PUatZNEA7LilplO3"
           },
           {
             "level": 10,
             "name": "Treat Pain",
             "slug": "treat-pain",
             "description": "-5 Poison-, Disease-, and Curse-type damage",
-            "ref": "divine-miritsa/treat-pain"
+            "ref": "divine-miritsa/treat-pain",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.fPrBRt3wecOIC7i0"
           },
           {
             "level": 13,
             "name": "Scapegoat",
             "slug": "scapegoat",
             "description": "Caster takes all damage in area",
-            "ref": "divine-miritsa/scapegoat"
+            "ref": "divine-miritsa/scapegoat",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.L1juwwO7jCuXXBqe"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe). Rank/sword and spells: Magus Arts p115 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 58; Magus Arts p115 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Goddess of compassion, healing and vengeance on those who injure the vulnerable; her priesthood traditionally hears her voice through women.",
+        "doctrine": "Offer healing and mercy to the suffering, and defend the vulnerable with force when necessary. Her compassion and vengeance are two sides of the same duty.",
+        "domains": [
+          "Love",
+          "healing",
+          "compassion",
+          "protection",
+          "vengeance"
+        ],
+        "spellSource": "Magus Arts p115 (consolidated Specialized Divine Magic)",
+        "aliases": [
+          "Goddess of Love and Hate (translation variant)"
+        ],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/miritsa.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/miritsa-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/miritsa.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/miritsa-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +88,7 @@
       "name": "Miritsa",
       "type": "text",
       "text": {
-        "content": "<p>Goddess of Love and Vengeance. Goddess of Love and Vengeance. Holy symbol: a medal with a goddess profile in relief within a circle of fire. Believed in by all races, especially Humans.</p><ul><li>Protect and nurture the weak.</li><li>Let love, kindness, and strength dwell in your hearts.</li><li>Vengeance must be just and swift.</li></ul><p>Special spells: Lv2 Redirect Wounds, Lv4 Revenge Force, Lv7 Distress Reading, Lv10 Treat Pain, Lv13 Scapegoat</p>",
+        "content": "<h2>Goddess of Love and Vengeance</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Love, healing, compassion, protection, vengeance<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a medal with a goddess profile in relief within a circle of fire</p><p><strong>Other names:</strong> Goddess of Love and Hate (translation variant)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/miritsa.webp\" alt=\"Miritsa — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Goddess of compassion, healing and vengeance on those who injure the vulnerable; her priesthood traditionally hears her voice through women.</p><h3>Doctrine</h3><p>Offer healing and mercy to the suffering, and defend the vulnerable with force when necessary. Her compassion and vengeance are two sides of the same duty.</p><h3>Followers and worship</h3><p>Many ancestries, especially humans. The book describes women as the only people who hear her voice and become priests; access to temples for adult men varies by temple.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.lWBZacHY7APEjbH6]{Redirect Wounds}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.bYFcWRHsMbf9BUGb]{Revenge Force}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.PUatZNEA7LilplO3]{Distress Reading}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.fPrBRt3wecOIC7i0]{Treat Pain}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.L1juwwO7jCuXXBqe]{Scapegoat}</li></ul><h3>Sources</h3><p>Epic Treasury 58; Magus Arts p115 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +103,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +120,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!HHOBuKINJNx5UA8e.51gzJuFMWEX2tFAs"
+    },
+    {
+      "_id": "5fb64e752f5aecf7",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Miritsa · Goddess of Love and Vengeance"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/miritsa.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821903,
+        "modifiedTime": 1793203821903,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!HHOBuKINJNx5UA8e.5fb64e752f5aecf7"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

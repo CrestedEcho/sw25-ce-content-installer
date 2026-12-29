@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "God of Railroads",
         "holySymbol": "two figure-eight tracks superimposed in the form of a cross",
-        "alignmentRaceNotes": "Worshipped mainly in the Kingslay Republic (Kingsfall's state religion).",
+        "alignmentRaceNotes": "Most prominent in Kingsfall and the Kingslay Republic; engineers, travelers and railroad workers.",
         "sayings": [
-          "The railroad stretches as far as it will go.",
-          "Do not fear the unknown, but make a path between the known and the unknown.",
-          "Devise a way to a better tomorrow."
+          "Build a path between the familiar and the unknown. Technology and determined invention make distant people and ideas accessible."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Grease",
             "slug": "grease",
             "description": "Limited Move Distance +2m",
-            "ref": "divine-strasford/grease"
+            "ref": "divine-strasford/grease",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.RHhc4fZ1f6sFz8XD"
           },
           {
             "level": 4,
             "name": "Drive Away",
             "slug": "drive-away",
             "description": "-1 per check to Evasion or Willpower (max -4/round)",
-            "ref": "divine-strasford/drive-away"
+            "ref": "divine-strasford/drive-away",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.LXpZ8nETbYGswYM0"
           },
           {
             "level": 7,
             "name": "Blast the Wall",
             "slug": "blast-the-wall",
             "description": "Breaks down walls",
-            "ref": "divine-strasford/blast-the-wall"
+            "ref": "divine-strasford/blast-the-wall",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.jDAkYhBKZKfMnpzF"
           },
           {
             "level": 10,
             "name": "Go the Way",
             "slug": "go-the-way",
             "description": "Create a track of light while walking through the air",
-            "ref": "divine-strasford/go-the-way"
+            "ref": "divine-strasford/go-the-way",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.kFG5VD3ibsFU8LgN"
           },
           {
             "level": 13,
             "name": "Control Train",
             "slug": "control-train",
             "description": "Manipulate objects that move on wheels",
-            "ref": "divine-strasford/control-train"
+            "ref": "divine-strasford/control-train",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.0SCf20Kpn5yiCGud"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); Kingsfall. Rank/sword and spells: Magus Arts p118 (consolidated Specialized Divine Magic). Rank wording per header 'Minor God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 59; Magus Arts p118 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Dwarven inventor deified for developing rail travel, honored especially around Kingsfall; creates paths between what is known and unknown.",
+        "doctrine": "Build a path between the familiar and the unknown. Technology and determined invention make distant people and ideas accessible.",
+        "domains": [
+          "Railways",
+          "invention",
+          "progress",
+          "connection"
+        ],
+        "spellSource": "Magus Arts p118 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/strasford.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/strasford-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/strasford.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/strasford-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Strasford",
       "type": "text",
       "text": {
-        "content": "<p>God of Railroads. God of Railroads. Holy symbol: two figure-eight tracks superimposed in the form of a cross. Worshipped mainly in the Kingslay Republic (Kingsfall's state religion).</p><ul><li>The railroad stretches as far as it will go.</li><li>Do not fear the unknown, but make a path between the known and the unknown.</li><li>Devise a way to a better tomorrow.</li></ul><p>Special spells: Lv2 Grease, Lv4 Drive Away, Lv7 Blast the Wall, Lv10 Go the Way, Lv13 Control Train</p>",
+        "content": "<h2>God of Railroads</h2><p><strong>Divine rank:</strong> Minor God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Railways, invention, progress, connection<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> two figure-eight tracks superimposed in the form of a cross</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/strasford.webp\" alt=\"Strasford — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Dwarven inventor deified for developing rail travel, honored especially around Kingsfall; creates paths between what is known and unknown.</p><h3>Doctrine</h3><p>Build a path between the familiar and the unknown. Technology and determined invention make distant people and ideas accessible.</p><h3>Followers and worship</h3><p>Most prominent in Kingsfall and the Kingslay Republic; engineers, travelers and railroad workers.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.RHhc4fZ1f6sFz8XD]{Grease}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.LXpZ8nETbYGswYM0]{Drive Away}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.jDAkYhBKZKfMnpzF]{Blast the Wall}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.kFG5VD3ibsFU8LgN]{Go the Way}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.0SCf20Kpn5yiCGud]{Control Train}</li></ul><h3>Sources</h3><p>Epic Treasury 59; Magus Arts p118 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!hwyfn3Vmd9RDtVd6.80wTikqHgKFPG6Vk"
+    },
+    {
+      "_id": "33bf2aa8b5cf1b89",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Strasford · God of Railroads"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/strasford.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821908,
+        "modifiedTime": 1793203821908,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!hwyfn3Vmd9RDtVd6.33bf2aa8b5cf1b89"
     }
   ],
   "folder": "huHjZZ3R3fWm1gVy",

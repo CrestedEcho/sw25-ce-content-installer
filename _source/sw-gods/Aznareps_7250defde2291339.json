@@ -1,0 +1,140 @@
+{
+  "_id": "7250defde2291339",
+  "name": "Aznareps",
+  "flags": {
+    "sw25-ce": {
+      "slug": "aznareps",
+      "rank": "major-equivalent",
+      "data": {
+        "slug": "aznareps",
+        "name": "Aznareps",
+        "title": "Root of Despair",
+        "rank": "major-equivalent",
+        "sword": "local",
+        "domain": "Root of Despair",
+        "holySymbol": "No standard Raxian holy symbol established; ancient legend depicts an eight-winged serpent within dark flame.",
+        "specialSpells": [],
+        "lore": "The Root of Despair is one of the five major-like gods of the monochrome world; seeks its destruction through discord and hopelessness, shrouded in dark flame. Ancient imagery speaks of an eight-winged giant serpent.",
+        "doctrine": "Aznareps seeks the ruin of this bubble world by cultivating jealousy, hatred and despair. Its special pact rules belong to the local Returned from Death campaign.",
+        "alignmentRaceNotes": "Monochromatica residents who make bargains with local deities, not a standard Raxian Priest tradition.",
+        "domains": [
+          "Despair",
+          "discord",
+          "dark flame",
+          "destruction"
+        ],
+        "source": "Monochromatica pp.31,159–160",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "campaign-local",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/aznareps.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/aznareps-thumb.webp",
+        "sayings": [
+          "Aznareps seeks the ruin of this bubble world by cultivating jealousy, hatred and despair. Its special pact rules belong to the local Returned from Death campaign."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/aznareps.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/aznareps-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "4e910f58206ab304",
+      "name": "Aznareps",
+      "type": "text",
+      "text": {
+        "content": "<h2>Root of Despair</h2><p><strong>Local setting:</strong> Official SW2.5 campaign-specific deity; do not treat local blessings, pacts or spiritual powers as standard Raxian divine magic.</p><p><strong>Divine rank:</strong> Major God-equivalent (local)<br><strong>Sword:</strong> Local Bubble World deity · Sword affiliation not established<br><strong>Domains:</strong> Despair, discord, dark flame, destruction<br><strong>Spell affiliation:</strong> Setting-specific pact/blessing or spiritual magic; not an ordinary Alframe Priest spell list.<br><strong>Holy symbol:</strong> No standard Raxian holy symbol established; ancient legend depicts an eight-winged serpent within dark flame.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/aznareps.webp\" alt=\"Aznareps — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>The Root of Despair is one of the five major-like gods of the monochrome world; seeks its destruction through discord and hopelessness, shrouded in dark flame. Ancient imagery speaks of an eight-winged giant serpent.</p><h3>Doctrine</h3><p>Aznareps seeks the ruin of this bubble world by cultivating jealousy, hatred and despair. Its special pact rules belong to the local Returned from Death campaign.</p><h3>Followers and worship</h3><p>Monochromatica residents who make bargains with local deities, not a standard Raxian Priest tradition.</p><h3>Local rules reference</h3><p>Consult the cited campaign source for special pact, blessing, or spiritual-power procedures, including the effects of leaving the Bubble World. No general-use spell automation is asserted here.</p><h3>Sources</h3><p>Monochromatica pp.31,159–160. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!7250defde2291339.4e910f58206ab304"
+    },
+    {
+      "_id": "95ca0a333f8c39fa",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Aznareps · Root of Despair"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/aznareps.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!7250defde2291339.95ca0a333f8c39fa"
+    }
+  ],
+  "folder": "36b1befd5ec2b663",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!7250defde2291339"
+}

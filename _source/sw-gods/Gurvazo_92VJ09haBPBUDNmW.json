@@ -13,11 +13,9 @@
         "sword": "second",
         "domain": "Trap Lord",
         "holySymbol": "an open tiger snare",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Barbarous magicians and plotters, with some Humanoid devotees of intrigue.",
         "sayings": [
-          "Prepare for success, and success will come to you.",
-          "Everything happens for a reason.",
-          "To kill is easy, but to make them control their suffering is supreme."
+          "Preparation and clever design defeat brute force. Followers may value control through fear and suffering rather than open battle."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Technical Trap",
             "slug": "technical-trap",
             "description": "Set Trap check +4",
-            "ref": "divine-gurvazo/technical-trap"
+            "ref": "divine-gurvazo/technical-trap",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.vRUFFjxZADo2LEe0"
           },
           {
             "level": 4,
             "name": "Completed Trap",
             "slug": "completed-trap",
             "description": "Increases difficulty to disarm placed traps",
-            "ref": "divine-gurvazo/completed-trap"
+            "ref": "divine-gurvazo/completed-trap",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.E5M3JfsSix7x9zmR"
           },
           {
             "level": 7,
             "name": "Goof Adventurer",
             "slug": "goof-adventurer",
             "description": "Search, Disable Device, and Spot Trap checks -2",
-            "ref": "divine-gurvazo/goof-adventurer"
+            "ref": "divine-gurvazo/goof-adventurer",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.dAdbjVMT9n3AH5Ny"
           },
           {
             "level": 10,
             "name": "Revenge Trigger",
             "slug": "revenge-trigger",
             "description": "Deals (Priest Class level) damage to anyone that deals damage to the caster",
-            "ref": "divine-gurvazo/revenge-trigger"
+            "ref": "divine-gurvazo/revenge-trigger",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.maeVVrfoNkot2v3D"
           },
           {
             "level": 13,
             "name": "Critical Preparation",
             "slug": "critical-preparation",
             "description": "Deals Power 80 damage to the one that rolls the most times",
-            "ref": "divine-gurvazo/critical-preparation"
+            "ref": "divine-gurvazo/critical-preparation",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.88PvgEEF59D28cED"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p123 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Magus Arts 60; Magus Arts p123 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Ruthless engineer of intricate traps who turned against both armies; patron of cunning and planning, favored by Barbarous magicians.",
+        "doctrine": "Preparation and clever design defeat brute force. Followers may value control through fear and suffering rather than open battle.",
+        "domains": [
+          "Traps",
+          "planning",
+          "control",
+          "cunning"
+        ],
+        "spellSource": "Magus Arts p123 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/gurvazo.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/gurvazo-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/gurvazo.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/gurvazo-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Gurvazo",
       "type": "text",
       "text": {
-        "content": "<p>Trap Lord. Trap Lord. Holy symbol: an open tiger snare</p><ul><li>Prepare for success, and success will come to you.</li><li>Everything happens for a reason.</li><li>To kill is easy, but to make them control their suffering is supreme.</li></ul><p>Special spells: Lv2 Technical Trap, Lv4 Completed Trap, Lv7 Goof Adventurer, Lv10 Revenge Trigger, Lv13 Critical Preparation</p>",
+        "content": "<h2>Trap Lord</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Traps, planning, control, cunning<br><strong>Spell affiliation:</strong> Second Sword spells<br><strong>Holy symbol:</strong> an open tiger snare</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/gurvazo.webp\" alt=\"Gurvazo — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Ruthless engineer of intricate traps who turned against both armies; patron of cunning and planning, favored by Barbarous magicians.</p><h3>Doctrine</h3><p>Preparation and clever design defeat brute force. Followers may value control through fear and suffering rather than open battle.</p><h3>Followers and worship</h3><p>Barbarous magicians and plotters, with some Humanoid devotees of intrigue.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.vRUFFjxZADo2LEe0]{Technical Trap}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.E5M3JfsSix7x9zmR]{Completed Trap}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.dAdbjVMT9n3AH5Ny]{Goof Adventurer}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.maeVVrfoNkot2v3D]{Revenge Trigger}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.88PvgEEF59D28cED]{Critical Preparation}</li></ul><h3>Sources</h3><p>Magus Arts 60; Magus Arts p123 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!92VJ09haBPBUDNmW.bHV1BEFKckbPu2Ck"
+    },
+    {
+      "_id": "dca4cf7a1ff092ed",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Gurvazo · Trap Lord"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/gurvazo.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!92VJ09haBPBUDNmW.dca4cf7a1ff092ed"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

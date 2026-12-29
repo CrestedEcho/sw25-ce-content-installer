@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Armored Goddess",
         "holySymbol": "a large mallet inside a large shield",
-        "alignmentRaceNotes": null,
+        "alignmentRaceNotes": "Kingsguard, frontier soldiers, and defenders of vulnerable communities.",
         "sayings": [
-          "Don't look for a fight, but if you have to fight, fight until the end.",
-          "Don't only strive for victory. Strive for what lies beyond it.",
-          "Turn the battlefield into a prison. Keep all evil within its walls. Don't let anyone you love become a prisoner."
+          "Courage is for the defense of others, not personal glory. The strong must remember the people whose lives are at stake."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,59 @@
             "name": "Machina Greaves",
             "slug": "machina-greaves",
             "description": "Immune to poor foothold penalty, Kick damage +2",
-            "ref": "divine-aurmata/machina-greaves"
+            "ref": "divine-aurmata/machina-greaves",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.SUxnl3FEGrizifTM"
           },
           {
             "level": 4,
             "name": "Machina Armor",
             "slug": "machina-armor",
             "description": "Halves damage received (rounded up), HP is restored immediately",
-            "ref": "divine-aurmata/machina-armor"
+            "ref": "divine-aurmata/machina-armor",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.MsJGcRd5xODusGa3"
           },
           {
             "level": 7,
             "name": "Machina Wings",
             "slug": "machina-wings",
             "description": "Possible to fly with movement 30",
-            "ref": "divine-aurmata/machina-wings"
+            "ref": "divine-aurmata/machina-wings",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.TAaUyjqYCrM6TPZs"
           },
           {
             "level": 10,
             "name": "Machina Hammer",
             "slug": "machina-hammer",
             "description": "Deals Power 20, target falls prone",
-            "ref": "divine-aurmata/machina-hammer"
+            "ref": "divine-aurmata/machina-hammer",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.n19Xhebr1So88T8M"
           },
           {
             "level": 13,
             "name": "Machina Cannon",
             "slug": "machina-cannon",
             "description": "Deals Power 50 damage",
-            "ref": "divine-aurmata/machina-cannon"
+            "ref": "divine-aurmata/machina-cannon",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.E931YkxKgGtK2b43"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p116 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": "Follower/race notes not extracted; see lore source."
-      }
+        "source": "Magus Arts 59; Magus Arts p116 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Magitech-era heroine who defended the vulnerable and became the protective armored goddess; soldiers and guardians honor her sacrifice.",
+        "doctrine": "Courage is for the defense of others, not personal glory. The strong must remember the people whose lives are at stake.",
+        "domains": [
+          "Defense",
+          "duty",
+          "Magitech armor"
+        ],
+        "spellSource": "Magus Arts p116 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/aurmata.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/aurmata-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/aurmata.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/aurmata-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +84,7 @@
       "name": "Aurmata",
       "type": "text",
       "text": {
-        "content": "<p>Armored Goddess. Armored Goddess. Holy symbol: a large mallet inside a large shield</p><ul><li>Don't look for a fight, but if you have to fight, fight until the end.</li><li>Don't only strive for victory. Strive for what lies beyond it.</li><li>Turn the battlefield into a prison. Keep all evil within its walls. Don't let anyone you love become a prisoner.</li></ul><p>Special spells: Lv2 Machina Greaves, Lv4 Machina Armor, Lv7 Machina Wings, Lv10 Machina Hammer, Lv13 Machina Cannon</p>",
+        "content": "<h2>Armored Goddess</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Defense, duty, Magitech armor<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a large mallet inside a large shield</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/aurmata.webp\" alt=\"Aurmata — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Magitech-era heroine who defended the vulnerable and became the protective armored goddess; soldiers and guardians honor her sacrifice.</p><h3>Doctrine</h3><p>Courage is for the defense of others, not personal glory. The strong must remember the people whose lives are at stake.</p><h3>Followers and worship</h3><p>Kingsguard, frontier soldiers, and defenders of vulnerable communities.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.SUxnl3FEGrizifTM]{Machina Greaves}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.MsJGcRd5xODusGa3]{Machina Armor}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.TAaUyjqYCrM6TPZs]{Machina Wings}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.n19Xhebr1So88T8M]{Machina Hammer}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.E931YkxKgGtK2b43]{Machina Cannon}</li></ul><h3>Sources</h3><p>Magus Arts 59; Magus Arts p116 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +99,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +116,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!ZDdSITLuL20PWUJy.NCCDyYvh9VMq3x0E"
+    },
+    {
+      "_id": "1b1a46cb85ccdddc",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Aurmata · Armored Goddess"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/aurmata.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821906,
+        "modifiedTime": 1793203821906,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!ZDdSITLuL20PWUJy.1b1a46cb85ccdddc"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

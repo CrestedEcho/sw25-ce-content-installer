@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Martial Fairy",
         "holySymbol": "a medallion with a diagonal four-part teardrop pattern (fire, wind, water/ice, earth)",
-        "alignmentRaceNotes": "Usually depicted as a Human; also as Elf or Dwarf.",
+        "alignmentRaceNotes": "Martial devotees of the First Sword; imagery may use human, elf or dwarf form.",
         "sayings": [
-          "One's actions prove one's truth.",
-          "To destroy is like fire, to be sharp is like the wind, to pierce is like ice, and to strike hard is like a rock.",
-          "First move, then think. Before it's too late."
+          "Let action demonstrate conviction. Channel elemental force with decisive martial purpose, protecting allies without needless recklessness."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Elemental Fist",
             "slug": "elemental-fist",
             "description": "Grants a type attribute to the target's weapon",
-            "ref": "divine-kaggu/elemental-fist"
+            "ref": "divine-kaggu/elemental-fist",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.m75YgtQjDUWkpV3W"
           },
           {
             "level": 4,
             "name": "Wind Foot",
             "slug": "wind-foot",
             "description": "Initiative check +2",
-            "ref": "divine-kaggu/wind-foot"
+            "ref": "divine-kaggu/wind-foot",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.yXWY1mZC44Z1nR8t"
           },
           {
             "level": 7,
             "name": "Rock Impact",
             "slug": "rock-impact",
-            "description": "Defense +2, Extra Damage +2; change the target's weapon to Earth type and add [hammericon.png]",
-            "ref": "divine-kaggu/rock-impact"
+            "description": "Defense and Extra Damage +2; Earth-type weapon conversion. See linked spell for details.",
+            "ref": "divine-kaggu/rock-impact",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.xQhsq9y1hJhMCrB8"
           },
           {
             "level": 10,
             "name": "Icicle Piercer",
             "slug": "icicle-piercer",
             "description": "Throw a thrown weapon and cause Extra Damage +3",
-            "ref": "divine-kaggu/icicle-piercer"
+            "ref": "divine-kaggu/icicle-piercer",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.IR0VQYdY9GS7loLg"
           },
           {
             "level": 13,
             "name": "Dancing Flame",
             "slug": "dancing-flame",
             "description": "Casts the damage of the equipped weapon to a wide area",
-            "ref": "divine-kaggu/dancing-flame"
+            "ref": "divine-kaggu/dancing-flame",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.r3zAYE4hX5FIlr6f"
           }
         ],
-        "source": "Lore: Barbarous Saga p16-17 (PDF) (Ghauntte region). Rank/sword and spells: Barbarous Saga p18-19 (PDF). Rank wording per header 'Minor God'.",
-        "todo": ""
-      }
+        "source": "Barbarous Saga 16; Barbarous Saga p18-19 (PDF)",
+        "todo": "",
+        "lore": "Martial fairy deity said either to be Asteria's brother or a fusion of fairies; reconciled with the First Sword after exile, channels fierce elemental power in defense of humanoids.",
+        "doctrine": "Let action demonstrate conviction. Channel elemental force with decisive martial purpose, protecting allies without needless recklessness.",
+        "domains": [
+          "Martial arts",
+          "elements",
+          "fairies",
+          "guardianship"
+        ],
+        "spellSource": "Barbarous Saga p18-19 (PDF)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/kaggu.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/kaggu-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/kaggu.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/kaggu-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Kaggu",
       "type": "text",
       "text": {
-        "content": "<p>Martial Fairy. Martial Fairy. Holy symbol: a medallion with a diagonal four-part teardrop pattern (fire, wind, water/ice, earth). Usually depicted as a Human; also as Elf or Dwarf.</p><ul><li>One's actions prove one's truth.</li><li>To destroy is like fire, to be sharp is like the wind, to pierce is like ice, and to strike hard is like a rock.</li><li>First move, then think. Before it's too late.</li></ul><p>Special spells: Lv2 Elemental Fist, Lv4 Wind Foot, Lv7 Rock Impact, Lv10 Icicle Piercer, Lv13 Dancing Flame</p>",
+        "content": "<h2>Martial Fairy</h2><p><strong>Divine rank:</strong> Minor God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Martial arts, elements, fairies, guardianship<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a medallion with a diagonal four-part teardrop pattern (fire, wind, water/ice, earth)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/kaggu.webp\" alt=\"Kaggu — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Martial fairy deity said either to be Asteria&#x27;s brother or a fusion of fairies; reconciled with the First Sword after exile, channels fierce elemental power in defense of humanoids.</p><h3>Doctrine</h3><p>Let action demonstrate conviction. Channel elemental force with decisive martial purpose, protecting allies without needless recklessness.</p><h3>Followers and worship</h3><p>Martial devotees of the First Sword; imagery may use human, elf or dwarf form.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.m75YgtQjDUWkpV3W]{Elemental Fist}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.yXWY1mZC44Z1nR8t]{Wind Foot}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.xQhsq9y1hJhMCrB8]{Rock Impact}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.IR0VQYdY9GS7loLg]{Icicle Piercer}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.r3zAYE4hX5FIlr6f]{Dancing Flame}</li></ul><h3>Sources</h3><p>Barbarous Saga 16; Barbarous Saga p18-19 (PDF). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!TfFNpwPOMc8WHMRG.HgPqRD60hgcclfCK"
+    },
+    {
+      "_id": "59d4ab1dfb7396fc",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Kaggu · Martial Fairy"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/kaggu.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821905,
+        "modifiedTime": 1793203821905,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!TfFNpwPOMc8WHMRG.59d4ab1dfb7396fc"
     }
   ],
   "folder": "huHjZZ3R3fWm1gVy",

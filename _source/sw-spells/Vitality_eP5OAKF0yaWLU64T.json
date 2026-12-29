@@ -30,6 +30,10 @@
         "raw": "2",
         "base": 2,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.79",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Vitality",
+      "rounds": 18,
       "review": false,
-      "note": "",
+      "note": "Verified: MA p.79.",
       "description": "",
-      "buff": false,
-      "changes": []
+      "buff": true,
+      "changes": [
+        {
+          "key": "fortitude",
+          "value": 2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

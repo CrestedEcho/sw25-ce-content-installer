@@ -29,6 +29,10 @@
         "raw": "6",
         "base": 6,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "ML p.25",
+        "mode": "manual-marker"
       }
     }
   },
@@ -116,15 +120,10 @@
       "label": "Poisonous Attacker",
       "rounds": 1,
       "review": true,
-      "note": "Set from Echo's review - needs review",
-      "description": "Weapon deals +5 physical damage",
+      "note": "Verified: ML p.25. Manual: qualifying physical attack gains +5 damage and Poison-type magic weapon conversion. Generic Damage modifier would incorrectly affect other attacks.",
+      "description": "Manual: qualifying physical attack gains +5 damage and Poison-type magic weapon conversion. Generic Damage modifier would incorrectly affect other attacks.",
       "buff": true,
-      "changes": [
-        {
-          "key": "damage",
-          "value": 5
-        }
-      ]
+      "changes": []
     },
     "tags": [],
     "tagsReview": false,

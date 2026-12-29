@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Magic Hunter King",
         "holySymbol": "a spear piercing a black circle (the Shallow Abyss)",
-        "alignmentRaceNotes": "Dhampir origin; many Barbarous worshippers (Dhampirs, Dark Trolls, Diablos, Drakes). Must choose Banish+Sacred Weapon/Shield or Fear+Vice Weapon/Shield.",
+        "alignmentRaceNotes": "Dhampirs, Dark Trolls, Diablos, Drakes, and others who seek to destroy Shallow Abysses.",
         "sayings": [
-          "Shallows is a cancer that erodes the world. It must be hunted down immediately.",
-          "Ordinary measures do not work on Shallows. Be prepared. Be creative.",
-          "Do not be deceived by tranquility. Do not sink into the Abyss. Burn with determination and follow through."
+          "Do not assume the Shallow Abyss is safe. Discover creative methods against it, share findings, and persist even in hopeless conditions."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,59 @@
             "name": "Abyss Ranger",
             "slug": "abyss-ranger",
             "description": "+1 bonus modifier to various checks in Shallow Abysses",
-            "ref": "divine-dreven/abyss-ranger"
+            "ref": "divine-dreven/abyss-ranger",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.6v493rG6FbHCE09W"
           },
           {
             "level": 4,
             "name": "Abyss Slayer",
             "slug": "abyss-slayer",
             "description": "Enhances [Sacred …] and [Vice …] spells within Shallows",
-            "ref": "divine-dreven/abyss-slayer"
+            "ref": "divine-dreven/abyss-slayer",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.frkVVPDydygsF7w3"
           },
           {
             "level": 7,
             "name": "Respite from Shallow Abyss",
             "slug": "respite-from-shallow-abyss",
             "description": "Creates a barrier for safe rest within a Shallow Abyss",
-            "ref": "divine-dreven/respite-from-shallow-abyss"
+            "ref": "divine-dreven/respite-from-shallow-abyss",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.6fwVd4KoGApMJwZ1"
           },
           {
             "level": 10,
             "name": "Escape from Shallow Abyss",
             "slug": "escape-from-shallow-abyss",
             "description": "Escape from within a Shallow Abyss",
-            "ref": "divine-dreven/escape-from-shallow-abyss"
+            "ref": "divine-dreven/escape-from-shallow-abyss",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.5SvAPlP3Zt2GzFcs"
           },
           {
             "level": 13,
             "name": "Judgment of the Abyss",
             "slug": "judgment-of-the-abyss",
             "description": "Divine Magic damage +5 when dealing damage within Shallow",
-            "ref": "divine-dreven/judgment-of-the-abyss"
+            "ref": "divine-dreven/judgment-of-the-abyss",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Eq6TA9JYxYwrBZw9"
           }
         ],
-        "source": "Lore: Barbarous Saga p16-17 (PDF) (Ghauntte region). Rank/sword and spells: Barbarous Saga p18-19 (PDF). Rank wording per header 'Minor God'.",
-        "todo": ""
-      }
+        "source": "Barbarous Saga 16–17; Barbarous Saga p18-19 (PDF)",
+        "todo": "",
+        "lore": "Dhampir hunter deified by Grendal after battling the Eternal Night and studying Shallow Abysses; seeks their eradication, honored across ancestry and moral divides.",
+        "doctrine": "Do not assume the Shallow Abyss is safe. Discover creative methods against it, share findings, and persist even in hopeless conditions.",
+        "domains": [
+          "Abyss hunting",
+          "ingenuity",
+          "perseverance"
+        ],
+        "spellSource": "Barbarous Saga p18-19 (PDF)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dreven.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dreven-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/dreven.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/dreven-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +84,7 @@
       "name": "Dreven",
       "type": "text",
       "text": {
-        "content": "<p>Magic Hunter King. Magic Hunter King. Holy symbol: a spear piercing a black circle (the Shallow Abyss). Dhampir origin; many Barbarous worshippers (Dhampirs, Dark Trolls, Diablos, Drakes). Must choose Banish+Sacred Weapon/Shield or Fear+Vice Weapon/Shield.</p><ul><li>Shallows is a cancer that erodes the world. It must be hunted down immediately.</li><li>Ordinary measures do not work on Shallows. Be prepared. Be creative.</li><li>Do not be deceived by tranquility. Do not sink into the Abyss. Burn with determination and follow through.</li></ul><p>Special spells: Lv2 Abyss Ranger, Lv4 Abyss Slayer, Lv7 Respite from Shallow Abyss, Lv10 Escape from Shallow Abyss, Lv13 Judgment of the Abyss</p>",
+        "content": "<h2>Magic Hunter King</h2><p><strong>Divine rank:</strong> Minor God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Abyss hunting, ingenuity, perseverance<br><strong>Spell affiliation:</strong> Choose a First or Second Sword spell route at initial worship, then keep it (Barbarous Saga p.17).<br><strong>Holy symbol:</strong> a spear piercing a black circle (the Shallow Abyss)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/dreven.webp\" alt=\"Dreven — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Dhampir hunter deified by Grendal after battling the Eternal Night and studying Shallow Abysses; seeks their eradication, honored across ancestry and moral divides.</p><h3>Doctrine</h3><p>Do not assume the Shallow Abyss is safe. Discover creative methods against it, share findings, and persist even in hopeless conditions.</p><h3>Followers and worship</h3><p>Dhampirs, Dark Trolls, Diablos, Drakes, and others who seek to destroy Shallow Abysses.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.6v493rG6FbHCE09W]{Abyss Ranger}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.frkVVPDydygsF7w3]{Abyss Slayer}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.6fwVd4KoGApMJwZ1]{Respite from Shallow Abyss}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.5SvAPlP3Zt2GzFcs]{Escape from Shallow Abyss}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.Eq6TA9JYxYwrBZw9]{Judgment of the Abyss}</li></ul><h3>Sources</h3><p>Barbarous Saga 16–17; Barbarous Saga p18-19 (PDF). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +99,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +116,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!CYuSFE9ZwG2rWkdL.VrE93GehvnG0dfoV"
+    },
+    {
+      "_id": "0ce696ef1e52b543",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Dreven · Magic Hunter King"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/dreven.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821903,
+        "modifiedTime": 1793203821903,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!CYuSFE9ZwG2rWkdL.0ce696ef1e52b543"
     }
   ],
   "folder": "huHjZZ3R3fWm1gVy",

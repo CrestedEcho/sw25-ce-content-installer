@@ -1,0 +1,27 @@
+{
+  "_id": "1dafccf940fe6f5c",
+  "name": "Legacy deity references (SW2.0)",
+  "type": "JournalEntry",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Legacy deity references (SW2.0)"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909162823,
+    "modifiedTime": 1792909162823,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!1dafccf940fe6f5c"
+}

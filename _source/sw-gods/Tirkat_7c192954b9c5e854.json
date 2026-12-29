@@ -1,0 +1,140 @@
+{
+  "_id": "7c192954b9c5e854",
+  "name": "Tirkat",
+  "flags": {
+    "sw25-ce": {
+      "slug": "tirkat",
+      "rank": "major-equivalent",
+      "data": {
+        "slug": "tirkat",
+        "name": "Tirkat",
+        "title": "Keeper of the Boundaries",
+        "rank": "major-equivalent",
+        "sword": "local",
+        "domain": "Keeper of the Boundaries",
+        "holySymbol": "No standard Raxian holy symbol established; red spider body and boundary webs are sacred imagery.",
+        "specialSpells": [],
+        "lore": "Keeper of the Boundaries, protects and punishes trespass, yet guides those capable of crossing conceptual and physical borders; honored by explorers and researchers.",
+        "doctrine": "Respect the thresholds separating concepts and lands. Those able to travel beyond them may be guided; reckless trespassers risk being caught.",
+        "alignmentRaceNotes": "Monochromatica researchers, explorers, inventors and pact bearers.",
+        "domains": [
+          "Boundaries",
+          "thresholds",
+          "exploration",
+          "discovery"
+        ],
+        "source": "Monochromatica pp.31,163–164",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "campaign-local",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/tirkat.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/tirkat-thumb.webp",
+        "sayings": [
+          "Respect the thresholds separating concepts and lands. Those able to travel beyond them may be guided; reckless trespassers risk being caught."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/tirkat.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/tirkat-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "03cc35b78f2cafcf",
+      "name": "Tirkat",
+      "type": "text",
+      "text": {
+        "content": "<h2>Keeper of the Boundaries</h2><p><strong>Local setting:</strong> Official SW2.5 campaign-specific deity; do not treat local blessings, pacts or spiritual powers as standard Raxian divine magic.</p><p><strong>Divine rank:</strong> Major God-equivalent (local)<br><strong>Sword:</strong> Local Bubble World deity · Sword affiliation not established<br><strong>Domains:</strong> Boundaries, thresholds, exploration, discovery<br><strong>Spell affiliation:</strong> Setting-specific pact/blessing or spiritual magic; not an ordinary Alframe Priest spell list.<br><strong>Holy symbol:</strong> No standard Raxian holy symbol established; red spider body and boundary webs are sacred imagery.</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/tirkat.webp\" alt=\"Tirkat — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Keeper of the Boundaries, protects and punishes trespass, yet guides those capable of crossing conceptual and physical borders; honored by explorers and researchers.</p><h3>Doctrine</h3><p>Respect the thresholds separating concepts and lands. Those able to travel beyond them may be guided; reckless trespassers risk being caught.</p><h3>Followers and worship</h3><p>Monochromatica researchers, explorers, inventors and pact bearers.</p><h3>Local rules reference</h3><p>Consult the cited campaign source for special pact, blessing, or spiritual-power procedures, including the effects of leaving the Bubble World. No general-use spell automation is asserted here.</p><h3>Sources</h3><p>Monochromatica pp.31,163–164. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!7c192954b9c5e854.03cc35b78f2cafcf"
+    },
+    {
+      "_id": "905c3df0b04ab5bc",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Tirkat · Keeper of the Boundaries"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/tirkat.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!7c192954b9c5e854.905c3df0b04ab5bc"
+    }
+  ],
+  "folder": "36b1befd5ec2b663",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!7c192954b9c5e854"
+}

@@ -31,7 +31,11 @@
         "base": 6,
         "flag": null
       },
-      "todo": "book page not located"
+      "todo": "book page not located",
+      "effectAudit": {
+        "source": "ML p.42",
+        "mode": "numeric"
+      }
     }
   },
   "type": "spell",
@@ -115,13 +119,22 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Daemon's Scream",
+      "rounds": 18,
       "review": false,
-      "note": "",
-      "description": "",
+      "note": "Verified: ML p.42. Resisted duration is one round.",
+      "description": "Resisted duration is one round.",
       "buff": false,
-      "changes": []
+      "changes": [
+        {
+          "key": "fortitude",
+          "value": -2
+        },
+        {
+          "key": "willpower",
+          "value": -2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

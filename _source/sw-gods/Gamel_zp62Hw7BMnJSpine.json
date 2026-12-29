@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "God of Money",
         "holySymbol": "five overlapping rings of different sizes",
-        "alignmentRaceNotes": "Most followers are Humans; also Dwarven artisans and Lildraken merchants.",
+        "alignmentRaceNotes": "Humans especially, as well as dwarven artisans, Lildraken merchants and businesspeople.",
         "sayings": [
-          "Money saved is money wasted; it is only valuable when used properly.",
-          "It is not wrong to owe a debt, but it is wrong not to repay it.",
-          "Great wealth should be used for great purposes. Money spent wisely brings happiness and eventually returns as great value."
+          "Money should circulate through fair exchange instead of being hoarded. Responsible spending and equitable dealings sustain society."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Detect True Coin",
             "slug": "detect-true-coin",
             "description": "Determines the authenticity of a coin",
-            "ref": "divine-gamel/detect-true-coin"
+            "ref": "divine-gamel/detect-true-coin",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Gn0UCTEjku7qgcoj"
           },
           {
             "level": 4,
             "name": "Fair Price",
             "slug": "fair-price",
             "description": "Shows the monetary value of goods",
-            "ref": "divine-gamel/fair-price"
+            "ref": "divine-gamel/fair-price",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.4XuF2mytPf5vK1q6"
           },
           {
             "level": 7,
             "name": "Guard Trading",
             "slug": "guard-trading",
             "description": "Protecting caster's trading",
-            "ref": "divine-gamel/guard-trading"
+            "ref": "divine-gamel/guard-trading",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.qEGBUJShyjXfdCxK"
           },
           {
             "level": 10,
             "name": "Lucky Coin",
             "slug": "lucky-coin",
             "description": "Can slightly avert a deadly situation",
-            "ref": "divine-gamel/lucky-coin"
+            "ref": "divine-gamel/lucky-coin",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.penAx2PxoLdWFkZ0"
           },
           {
             "level": 13,
             "name": "Life Insurance",
             "slug": "life-insurance",
             "description": "Spend gamel to get a bonus to Death Check",
-            "ref": "divine-gamel/life-insurance"
+            "ref": "divine-gamel/life-insurance",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.1OGyOsOQA1EQNT54"
           }
         ],
-        "source": "Lore: Magus Arts p57-62. Rank/sword and spells: Magus Arts p111 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
-        "todo": ""
-      }
+        "source": "Magus Arts 58; Magus Arts p111 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Deity of money, commerce, responsible circulation and fortune; legend credits him with establishing coinage via Lumiere.",
+        "doctrine": "Money should circulate through fair exchange instead of being hoarded. Responsible spending and equitable dealings sustain society.",
+        "domains": [
+          "Money",
+          "exchange",
+          "commerce",
+          "fortune"
+        ],
+        "spellSource": "Magus Arts p111 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/gamel.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/gamel-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/gamel.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/gamel-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Gamel",
       "type": "text",
       "text": {
-        "content": "<p>God of Money. God of Money. Holy symbol: five overlapping rings of different sizes. Most followers are Humans; also Dwarven artisans and Lildraken merchants.</p><ul><li>Money saved is money wasted; it is only valuable when used properly.</li><li>It is not wrong to owe a debt, but it is wrong not to repay it.</li><li>Great wealth should be used for great purposes. Money spent wisely brings happiness and eventually returns as great value.</li></ul><p>Special spells: Lv2 Detect True Coin, Lv4 Fair Price, Lv7 Guard Trading, Lv10 Lucky Coin, Lv13 Life Insurance</p>",
+        "content": "<h2>God of Money</h2><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Money, exchange, commerce, fortune<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> five overlapping rings of different sizes</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/gamel.webp\" alt=\"Gamel — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Deity of money, commerce, responsible circulation and fortune; legend credits him with establishing coinage via Lumiere.</p><h3>Doctrine</h3><p>Money should circulate through fair exchange instead of being hoarded. Responsible spending and equitable dealings sustain society.</p><h3>Followers and worship</h3><p>Humans especially, as well as dwarven artisans, Lildraken merchants and businesspeople.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.Gn0UCTEjku7qgcoj]{Detect True Coin}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.4XuF2mytPf5vK1q6]{Fair Price}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.qEGBUJShyjXfdCxK]{Guard Trading}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.penAx2PxoLdWFkZ0]{Lucky Coin}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.1OGyOsOQA1EQNT54]{Life Insurance}</li></ul><h3>Sources</h3><p>Magus Arts 58; Magus Arts p111 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!zp62Hw7BMnJSpine.7NktLrwRqyhDPBX5"
+    },
+    {
+      "_id": "f015445577f4386a",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Gamel · God of Money"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/gamel.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821910,
+        "modifiedTime": 1793203821910,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!zp62Hw7BMnJSpine.f015445577f4386a"
     }
   ],
   "folder": "84mwChFmwUJDn7qF",

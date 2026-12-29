@@ -1,0 +1,140 @@
+{
+  "_id": "82b6c7475dcdc352",
+  "name": "Elpuce",
+  "flags": {
+    "sw25-ce": {
+      "slug": "elpuce",
+      "rank": "ancient",
+      "data": {
+        "slug": "elpuce",
+        "name": "Elpuce",
+        "title": "Goddess of Spinning",
+        "rank": "ancient",
+        "sword": "first",
+        "domain": "Goddess of Spinning",
+        "holySymbol": "A spinning wheel; later depictions may resemble gears (2.0 iconography).",
+        "specialSpells": [],
+        "lore": "Ancient First Sword goddess of spinning, time, future and hope; according to relic tradition she made the Wanderer's Door, teaches hope through action and accepting outcomes.",
+        "doctrine": "Hold onto hope and act toward the future you wish to create. Accept that choices shape later events.",
+        "alignmentRaceNotes": "The Arcane Relic account associates her with sailors and the hope of future voyages; identity and other details remain mysterious.",
+        "domains": [
+          "Time",
+          "future",
+          "hope",
+          "spinning"
+        ],
+        "source": "Arcane Relic 93; SW2.0 Raxia God Book 191 (iconography)",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "canon-lore-only",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/elpuce.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/elpuce-thumb.webp",
+        "sayings": [
+          "Hold onto hope and act toward the future you wish to create. Accept that choices shape later events."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/elpuce.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/elpuce-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "0362f145f166426c",
+      "name": "Elpuce",
+      "type": "text",
+      "text": {
+        "content": "<h2>Goddess of Spinning</h2><p><strong>Canon lore only:</strong> Explicitly named in a 2.5 source, but no verified specialized divine spell list is included. The illustration uses older iconographic evidence where the 2.5 source is silent.</p><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Time, future, hope, spinning<br><strong>Spell affiliation:</strong> No verified official 2.5 specialized spell rules in the supplied source.<br><strong>Holy symbol:</strong> A spinning wheel; later depictions may resemble gears (2.0 iconography).</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/elpuce.webp\" alt=\"Elpuce — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Ancient First Sword goddess of spinning, time, future and hope; according to relic tradition she made the Wanderer&#x27;s Door, teaches hope through action and accepting outcomes.</p><h3>Doctrine</h3><p>Hold onto hope and act toward the future you wish to create. Accept that choices shape later events.</p><h3>Followers and worship</h3><p>The Arcane Relic account associates her with sailors and the hope of future voyages; identity and other details remain mysterious.</p><h3>Sources</h3><p>Arcane Relic 93; SW2.0 Raxia God Book 191 (iconography). Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!82b6c7475dcdc352.0362f145f166426c"
+    },
+    {
+      "_id": "6361d93fe8929557",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Elpuce · Goddess of Spinning"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/elpuce.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!82b6c7475dcdc352.6361d93fe8929557"
+    }
+  ],
+  "folder": "84mwChFmwUJDn7qF",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!82b6c7475dcdc352"
+}

@@ -30,6 +30,10 @@
         "raw": "1",
         "base": 1,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.89",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,18 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
+      "label": "Counter Magic",
+      "rounds": 18,
       "review": false,
-      "note": "",
+      "note": "Verified: MA p.89.",
       "description": "",
-      "buff": false,
-      "changes": []
+      "buff": true,
+      "changes": [
+        {
+          "key": "willpower",
+          "value": 2
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

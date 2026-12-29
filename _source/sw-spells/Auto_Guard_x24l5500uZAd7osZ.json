@@ -30,6 +30,10 @@
         "raw": "5",
         "base": 5,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.128",
+        "mode": "numeric"
       }
     }
   },
@@ -114,13 +118,22 @@
     "range": "",
     "status": {
       "id": "",
-      "label": "",
-      "rounds": 0,
-      "review": false,
-      "note": "",
-      "description": "",
-      "buff": false,
-      "changes": []
+      "label": "Auto Guard",
+      "rounds": 1,
+      "review": true,
+      "note": "Verified: MA p.128. Alternate mount/jockey recipient and section eligibility require GM adjudication.",
+      "description": "Alternate mount/jockey recipient and section eligibility require GM adjudication.",
+      "buff": true,
+      "changes": [
+        {
+          "key": "evasion",
+          "value": 1
+        },
+        {
+          "key": "defense",
+          "value": 1
+        }
+      ]
     },
     "tags": [],
     "tagsReview": false,

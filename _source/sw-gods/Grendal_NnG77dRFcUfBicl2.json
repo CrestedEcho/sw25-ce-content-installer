@@ -13,11 +13,9 @@
         "sword": "first",
         "domain": "Blazing Emperor",
         "holySymbol": "a sword encircled by a blazing fire",
-        "alignmentRaceNotes": "Believed to have created Dwarves and is worshipped by many of them.",
+        "alignmentRaceNotes": "Dwarves, artisans, warriors, and some Barbarous drawn to strength or destruction.",
         "sayings": [
-          "Flames forge iron. Hardship and adversity train people.",
-          "Fire is not only a destructive force. It is a force that warms and inspires change.",
-          "Be creative. Think. Savagery will keep you from victory."
+          "Refine your craft and your own spirit through work and struggle. Fire is both destructive and life-restoring. Protect the hearth and forge."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,61 @@
             "name": "Signature Torch",
             "slug": "signature-torch",
             "description": "Marks the target with a flame, Evasion -2",
-            "ref": "divine-grendal/signature-torch"
+            "ref": "divine-grendal/signature-torch",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.DhOYry84VxByZJGW"
           },
           {
             "level": 4,
             "name": "Heat Weapon",
             "slug": "heat-weapon",
             "description": "Heats the caster's weapon to incredible temperatures, +2 damage",
-            "ref": "divine-grendal/heat-weapon"
+            "ref": "divine-grendal/heat-weapon",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.xTgXCiaG8YFAGsk6"
           },
           {
             "level": 7,
             "name": "Burning Soul",
             "slug": "burning-soul",
             "description": "Covers the caster in a fiery shield",
-            "ref": "divine-grendal/burning-soul"
+            "ref": "divine-grendal/burning-soul",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.5Xxd1xZ9MZcCmZTL"
           },
           {
             "level": 10,
             "name": "Flame Burst",
             "slug": "flame-burst",
             "description": "Deals Power 30 damage",
-            "ref": "divine-grendal/flame-burst"
+            "ref": "divine-grendal/flame-burst",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.Ybsx4HCEDFfNA4NT"
           },
           {
             "level": 13,
             "name": "Offensive Fire",
             "slug": "offensive-fire",
             "description": "Deals Power 90 damage",
-            "ref": "divine-grendal/offensive-fire"
+            "ref": "divine-grendal/offensive-fire",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.NovUQE6sAftngmZy"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p326. Rank/sword and spells: Magus Arts p111 (consolidated Specialized Divine Magic). Rank wording per header 'Ancient God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 55; Magus Arts p111 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Blazing ancient god associated with fire, smithing, craftsmanship, warfare, destruction and renewal; traditionally creator of dwarves.",
+        "doctrine": "Refine your craft and your own spirit through work and struggle. Fire is both destructive and life-restoring. Protect the hearth and forge.",
+        "domains": [
+          "Fire",
+          "forge",
+          "craftsmanship",
+          "warfare",
+          "renewal"
+        ],
+        "spellSource": "Magus Arts p111 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/grendal.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/grendal-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/grendal.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/grendal-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +86,7 @@
       "name": "Grendal",
       "type": "text",
       "text": {
-        "content": "<p>Blazing Emperor. Blazing Emperor. Holy symbol: a sword encircled by a blazing fire. Believed to have created Dwarves and is worshipped by many of them.</p><ul><li>Flames forge iron. Hardship and adversity train people.</li><li>Fire is not only a destructive force. It is a force that warms and inspires change.</li><li>Be creative. Think. Savagery will keep you from victory.</li></ul><p>Special spells: Lv2 Signature Torch, Lv4 Heat Weapon, Lv7 Burning Soul, Lv10 Flame Burst, Lv13 Offensive Fire</p>",
+        "content": "<h2>Blazing Emperor</h2><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Fire, forge, craftsmanship, warfare, renewal<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a sword encircled by a blazing fire</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/grendal.webp\" alt=\"Grendal — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Blazing ancient god associated with fire, smithing, craftsmanship, warfare, destruction and renewal; traditionally creator of dwarves.</p><h3>Doctrine</h3><p>Refine your craft and your own spirit through work and struggle. Fire is both destructive and life-restoring. Protect the hearth and forge.</p><h3>Followers and worship</h3><p>Dwarves, artisans, warriors, and some Barbarous drawn to strength or destruction.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.DhOYry84VxByZJGW]{Signature Torch}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.xTgXCiaG8YFAGsk6]{Heat Weapon}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.5Xxd1xZ9MZcCmZTL]{Burning Soul}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.Ybsx4HCEDFfNA4NT]{Flame Burst}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.NovUQE6sAftngmZy]{Offensive Fire}</li></ul><h3>Sources</h3><p>Epic Treasury 55; Magus Arts p111 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +101,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +118,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!NnG77dRFcUfBicl2.CQ6Bqb3v03Ywp3nb"
+    },
+    {
+      "_id": "a5363afe29a50b20",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Grendal · Blazing Emperor"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/grendal.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821905,
+        "modifiedTime": 1793203821905,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!NnG77dRFcUfBicl2.a5363afe29a50b20"
     }
   ],
   "folder": "84mwChFmwUJDn7qF",

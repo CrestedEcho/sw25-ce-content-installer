@@ -30,6 +30,10 @@
         "raw": "2",
         "base": 2,
         "flag": null
+      },
+      "effectAudit": {
+        "source": "MA p.127",
+        "mode": "numeric"
       }
     }
   },
@@ -117,8 +121,8 @@
       "label": "Targeting Sight",
       "rounds": 1,
       "review": false,
-      "note": "Applies to caster",
-      "description": "Accuracy +1 for one round",
+      "note": "Verified: MA p.127. Caster only.",
+      "description": "Caster only.",
       "buff": true,
       "changes": [
         {

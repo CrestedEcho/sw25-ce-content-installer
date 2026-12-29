@@ -1,0 +1,27 @@
+{
+  "_id": "36b1befd5ec2b663",
+  "name": "Campaign and Bubble World deities",
+  "type": "JournalEntry",
+  "folder": null,
+  "sorting": "a",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {
+    "sw25-ce": {
+      "path": "/Campaign and Bubble World deities"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.11-test",
+    "createdTime": 1792909162823,
+    "modifiedTime": 1792909162823,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!36b1befd5ec2b663"
+}

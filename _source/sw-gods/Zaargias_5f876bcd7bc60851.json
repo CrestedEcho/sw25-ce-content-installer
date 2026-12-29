@@ -1,0 +1,139 @@
+{
+  "_id": "5f876bcd7bc60851",
+  "name": "Zaargias",
+  "flags": {
+    "sw25-ce": {
+      "slug": "zaargias",
+      "rank": "ancient",
+      "data": {
+        "slug": "zaargias",
+        "name": "Zaargias",
+        "title": "God of Death",
+        "rank": "ancient",
+        "sword": "second",
+        "domain": "God of Death",
+        "holySymbol": "Two crossed scythes (2.0).",
+        "specialSpells": [],
+        "lore": "Legacy ancient Ignis god of death, sees death as freeing souls; a sinister and ruthless faith. No verified 2.5 specialized rules in official source supplied.",
+        "doctrine": "Legacy lore presents death as liberation of souls and glorifies killing. This is a dangerous fictional cult, not a verified current Priest rules package.",
+        "alignmentRaceNotes": "Rare and clandestine, especially among some Barbarous in 2.0 lore.",
+        "domains": [
+          "Death",
+          "separation of soul and body",
+          "killing"
+        ],
+        "source": "SW2.0 Raxia God Book 275; KB legacy spells; 2.5 unofficial replay mentions",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "legacy-reference",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/zaargias.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/zaargias-thumb.webp",
+        "sayings": [
+          "Legacy lore presents death as liberation of souls and glorifies killing. This is a dangerous fictional cult, not a verified current Priest rules package."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/zaargias.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/zaargias-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "8d90f85e3de67571",
+      "name": "Zaargias",
+      "type": "text",
+      "text": {
+        "content": "<h2>God of Death</h2><p><strong>Legacy reference:</strong> SW2.0 lore, included because of the supplied knowledge base or referenced by a current book. Not a verified 2.5 Priest option. Do not use legacy spell mechanics as current RAW without GM approval.</p><p><strong>Divine rank:</strong> Ancient God<br><strong>Sword:</strong> Second Sword · Ignis<br><strong>Domains:</strong> Death, separation of soul and body, killing<br><strong>Spell affiliation:</strong> No verified official 2.5 specialized spell rules in the supplied source.<br><strong>Holy symbol:</strong> Two crossed scythes (2.0).</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/zaargias.webp\" alt=\"Zaargias — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Legacy ancient Ignis god of death, sees death as freeing souls; a sinister and ruthless faith. No verified 2.5 specialized rules in official source supplied.</p><h3>Doctrine</h3><p>Legacy lore presents death as liberation of souls and glorifies killing. This is a dangerous fictional cult, not a verified current Priest rules package.</p><h3>Followers and worship</h3><p>Rare and clandestine, especially among some Barbarous in 2.0 lore.</p><h3>Sources</h3><p>SW2.0 Raxia God Book 275; KB legacy spells; 2.5 unofficial replay mentions. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!5f876bcd7bc60851.8d90f85e3de67571"
+    },
+    {
+      "_id": "aba95ea070cc47da",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Zaargias · God of Death"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/zaargias.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!5f876bcd7bc60851.aba95ea070cc47da"
+    }
+  ],
+  "folder": "1dafccf940fe6f5c",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!5f876bcd7bc60851"
+}

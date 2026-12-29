@@ -13,11 +13,9 @@
         "sword": "third",
         "domain": "Divine Hand",
         "holySymbol": "a large key, often with a fist-shaped key head",
-        "alignmentRaceNotes": "Worshipped by adventurers, thieves, researchers and scholars.",
+        "alignmentRaceNotes": "Adventurers, thieves, scholars, archaeologists, and researchers.",
         "sayings": [
-          "It is a sacrilege to keep valuables in secret.",
-          "Train your fingers and deepen your knowledge; you will see the truth.",
-          "Do not suppress your curiosity."
+          "Hidden valuables and knowledge should be brought into the open. Cultivate skill, curiosity, discernment and exploration."
         ],
         "specialSpells": [
           {
@@ -25,40 +23,60 @@
             "name": "Retry",
             "slug": "retry",
             "description": "Reroll technique checks that take more than 1 minute to Mirtabar leads the hands of the caster to prevent mistakes.",
-            "ref": "divine-mirtabar/retry"
+            "ref": "divine-mirtabar/retry",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.9lFyIMpCjajZgP4v"
           },
           {
             "level": 4,
             "name": "Appraisal",
             "slug": "appraisal",
             "description": "Appraise check +4",
-            "ref": "divine-mirtabar/appraisal"
+            "ref": "divine-mirtabar/appraisal",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.hE3hjvRQU6Q5YsT5"
           },
           {
             "level": 7,
             "name": "Quick Giving",
             "slug": "quick-giving",
             "description": "Pass items target needs",
-            "ref": "divine-mirtabar/quick-giving"
+            "ref": "divine-mirtabar/quick-giving",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.2FTddpNU4BN3HQQg"
           },
           {
             "level": 10,
             "name": "Divine Hand",
             "slug": "divine-hand",
             "description": "Dexterity-related Skill Checks are automatic successes on 11-12",
-            "ref": "divine-mirtabar/divine-hand"
+            "ref": "divine-mirtabar/divine-hand",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.OCwRwvvgAOBtFR3h"
           },
           {
             "level": 13,
             "name": "Hyper Acceleration",
             "slug": "hyper-acceleration",
             "description": "Dexterity +12, Agility +12",
-            "ref": "divine-mirtabar/hyper-acceleration"
+            "ref": "divine-mirtabar/hyper-acceleration",
+            "uuid": "Compendium.sw25-compendium.sw-spells.Item.qqneCBbbnbqFDM4A"
           }
         ],
-        "source": "Lore: Epic Treasury p52-61 (Gods of Alframe); CR I p327. Rank/sword and spells: Magus Arts p113 (consolidated Specialized Divine Magic). Rank wording per header 'Major God'.",
-        "todo": ""
-      }
+        "source": "Epic Treasury 56; Magus Arts p113 (consolidated Specialized Divine Magic)",
+        "todo": "",
+        "lore": "Patron of curiosity, discovery, dexterity and revealing hidden things, honored by explorers, researchers and thieves; associated with Kilhia.",
+        "doctrine": "Hidden valuables and knowledge should be brought into the open. Cultivate skill, curiosity, discernment and exploration.",
+        "domains": [
+          "Discovery",
+          "dexterity",
+          "knowledge",
+          "secrets"
+        ],
+        "spellSource": "Magus Arts p113 (consolidated Specialized Divine Magic)",
+        "aliases": [],
+        "canonicalStatus": "canon",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/mirtabar.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/mirtabar-thumb.webp"
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/mirtabar.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/mirtabar-thumb.webp"
     }
   },
   "pages": [
@@ -67,7 +85,7 @@
       "name": "Mirtabar",
       "type": "text",
       "text": {
-        "content": "<p>Divine Hand. Divine Hand. Holy symbol: a large key, often with a fist-shaped key head. Worshipped by adventurers, thieves, researchers and scholars.</p><ul><li>It is a sacrilege to keep valuables in secret.</li><li>Train your fingers and deepen your knowledge; you will see the truth.</li><li>Do not suppress your curiosity.</li></ul><p>Special spells: Lv2 Retry, Lv4 Appraisal, Lv7 Quick Giving, Lv10 Divine Hand, Lv13 Hyper Acceleration</p>",
+        "content": "<h2>Divine Hand</h2><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> Third Sword · Cardia<br><strong>Domains:</strong> Discovery, dexterity, knowledge, secrets<br><strong>Spell affiliation:</strong> First Sword spells<br><strong>Holy symbol:</strong> a large key, often with a fist-shaped key head</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/mirtabar.webp\" alt=\"Mirtabar — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Patron of curiosity, discovery, dexterity and revealing hidden things, honored by explorers, researchers and thieves; associated with Kilhia.</p><h3>Doctrine</h3><p>Hidden valuables and knowledge should be brought into the open. Cultivate skill, curiosity, discernment and exploration.</p><h3>Followers and worship</h3><p>Adventurers, thieves, scholars, archaeologists, and researchers.</p><h3>Specialized divine magic</h3><p>Open the actual compendium spell for its current mechanics, cost, timing and effects.</p><ul><li>Level 2: @UUID[Compendium.sw25-compendium.sw-spells.Item.9lFyIMpCjajZgP4v]{Retry}</li><li>Level 4: @UUID[Compendium.sw25-compendium.sw-spells.Item.hE3hjvRQU6Q5YsT5]{Appraisal}</li><li>Level 7: @UUID[Compendium.sw25-compendium.sw-spells.Item.2FTddpNU4BN3HQQg]{Quick Giving}</li><li>Level 10: @UUID[Compendium.sw25-compendium.sw-spells.Item.OCwRwvvgAOBtFR3h]{Divine Hand}</li><li>Level 13: @UUID[Compendium.sw25-compendium.sw-spells.Item.qqneCBbbnbqFDM4A]{Hyper Acceleration}</li></ul><h3>Sources</h3><p>Epic Treasury 56; Magus Arts p113 (consolidated Specialized Divine Magic). Lore summarized in original wording; consult the cited editions for full rules.</p>",
         "format": 1
       },
       "system": {},
@@ -82,7 +100,7 @@
       },
       "src": null,
       "category": null,
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": -1
       },
@@ -99,6 +117,46 @@
         "exportSource": null
       },
       "_key": "!journal.pages!L7cu34QTVFrMCCTM.yhckBXNU5rtC5bSA"
+    },
+    {
+      "_id": "d307e14ad957404c",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Mirtabar · Divine Hand"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/mirtabar.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821904,
+        "modifiedTime": 1793203821904,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!L7cu34QTVFrMCCTM.d307e14ad957404c"
     }
   ],
   "folder": "wTI2KVg6pDYMY7KH",

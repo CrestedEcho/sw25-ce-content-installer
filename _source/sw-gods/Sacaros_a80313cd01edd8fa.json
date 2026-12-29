@@ -1,0 +1,140 @@
+{
+  "_id": "a80313cd01edd8fa",
+  "name": "Sacaros",
+  "flags": {
+    "sw25-ce": {
+      "slug": "sacaros",
+      "rank": "major",
+      "data": {
+        "slug": "sacaros",
+        "name": "Sacaros",
+        "title": "God of Drinking",
+        "rank": "major",
+        "sword": "first",
+        "domain": "God of Drinking",
+        "holySymbol": "A bunch of grapes (2.0).",
+        "specialSpells": [],
+        "lore": "Legacy First Sword god of drinking, joy, hospitality, commerce and fortune; considered a foil to Dovruk in 2.5. No verified current specialized rules.",
+        "doctrine": "Legacy lore values conviviality, welcoming strangers, feeding the needy, and resolving disagreements through good company rather than violence.",
+        "alignmentRaceNotes": "Hosts, entertainers, travelers, merchants and those who seek joy and fortune; a contrasting ideal to Dovruk.",
+        "domains": [
+          "Drinking",
+          "hospitality",
+          "joy",
+          "fortune"
+        ],
+        "source": "SW2.0 Raxia God Book 203; SW2.5 Savage Song of Misfits 191 (explicit legacy comparison)",
+        "spellSource": "",
+        "aliases": [],
+        "canonicalStatus": "legacy-reference",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/sacaros.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/sacaros-thumb.webp",
+        "sayings": [
+          "Legacy lore values conviviality, welcoming strangers, feeding the needy, and resolving disagreements through good company rather than violence."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/sacaros.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/sacaros-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "cd3fe89ee079ebad",
+      "name": "Sacaros",
+      "type": "text",
+      "text": {
+        "content": "<h2>God of Drinking</h2><p><strong>Legacy reference:</strong> SW2.0 lore, included because of the supplied knowledge base or referenced by a current book. Not a verified 2.5 Priest option. Do not use legacy spell mechanics as current RAW without GM approval.</p><p><strong>Divine rank:</strong> Major God<br><strong>Sword:</strong> First Sword · Lumiere<br><strong>Domains:</strong> Drinking, hospitality, joy, fortune<br><strong>Spell affiliation:</strong> No verified official 2.5 specialized spell rules in the supplied source.<br><strong>Holy symbol:</strong> A bunch of grapes (2.0).</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/sacaros.webp\" alt=\"Sacaros — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>Legacy First Sword god of drinking, joy, hospitality, commerce and fortune; considered a foil to Dovruk in 2.5. No verified current specialized rules.</p><h3>Doctrine</h3><p>Legacy lore values conviviality, welcoming strangers, feeding the needy, and resolving disagreements through good company rather than violence.</p><h3>Followers and worship</h3><p>Hosts, entertainers, travelers, merchants and those who seek joy and fortune; a contrasting ideal to Dovruk.</p><h3>Sources</h3><p>SW2.0 Raxia God Book 203; SW2.5 Savage Song of Misfits 191 (explicit legacy comparison). Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!a80313cd01edd8fa.cd3fe89ee079ebad"
+    },
+    {
+      "_id": "65edb82294db554d",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Sacaros · God of Drinking"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/sacaros.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!a80313cd01edd8fa.65edb82294db554d"
+    }
+  ],
+  "folder": "1dafccf940fe6f5c",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!a80313cd01edd8fa"
+}

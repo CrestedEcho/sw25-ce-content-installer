@@ -1,0 +1,145 @@
+{
+  "_id": "82ae1ac2f30f14b8",
+  "name": "Ryūjin",
+  "flags": {
+    "sw25-ce": {
+      "slug": "ryujin",
+      "rank": "unspecified",
+      "data": {
+        "slug": "ryujin",
+        "name": "Ryūjin",
+        "title": "Great Divine Dragon Soul",
+        "rank": "unspecified",
+        "sword": "local",
+        "domain": "Great Divine Dragon Soul",
+        "holySymbol": "Nature shrines enshrine objects such as ancient trees and stones; the dragon body is the archipelago.",
+        "specialSpells": [],
+        "lore": "The Great Divine Dragon Soul sacrificed its dragon body to become the Ryūgai islands and sustain life. Contradictory beliefs fractured it into Nigimitama, a peaceful aspect, and Aramitama, a wild aspect. One god, two aspects; local bubble-world worship.",
+        "doctrine": "Those following Nigimitama pacify the divine spirit for harmony; those following Aramitama harness its wild power. Their conflicting beliefs once split the same deity. Local shrine practices and spiritual magic are setting-specific.",
+        "alignmentRaceNotes": "The Ryūgai Archipelago: Humanoids honor Nigimitama, Oni honor Aramitama; Fugeki and Kannagi practice different forms of local religious service.",
+        "domains": [
+          "Dragon soul",
+          "land",
+          "peace",
+          "purification",
+          "calamity"
+        ],
+        "source": "Tales of the Dragon's Remains Blade pp.70–72,97–99",
+        "spellSource": "",
+        "aliases": [
+          "Great Divine Dragon Soul",
+          "Dragon Divine Spirit Nigimitama (peaceful aspect)",
+          "Dragon Divine Spirit Aramitama (wild aspect)"
+        ],
+        "canonicalStatus": "campaign-local",
+        "portrait": "modules/sw25-compendium/assets/sw25-content/gods/ryujin.webp",
+        "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/ryujin-thumb.webp",
+        "sayings": [
+          "Those following Nigimitama pacify the divine spirit for harmony; those following Aramitama harness its wild power. Their conflicting beliefs once split the same deity. Local shrine practices and spiritual magic are setting-specific."
+        ],
+        "todo": ""
+      },
+      "portrait": "modules/sw25-compendium/assets/sw25-content/gods/ryujin.webp",
+      "thumbnail": "modules/sw25-compendium/assets/sw25-content/gods/ryujin-thumb.webp"
+    }
+  },
+  "pages": [
+    {
+      "_id": "4623f699129b556b",
+      "name": "Ryūjin",
+      "type": "text",
+      "text": {
+        "content": "<h2>Great Divine Dragon Soul</h2><p><strong>Local setting:</strong> Official SW2.5 campaign-specific deity; do not treat local blessings, pacts or spiritual powers as standard Raxian divine magic.</p><p><strong>Divine rank:</strong> Not specified (local)<br><strong>Sword:</strong> Local Bubble World deity · Sword affiliation not established<br><strong>Domains:</strong> Dragon soul, land, peace, purification, calamity<br><strong>Spell affiliation:</strong> Setting-specific pact/blessing or spiritual magic; not an ordinary Alframe Priest spell list.<br><strong>Holy symbol:</strong> Nature shrines enshrine objects such as ancient trees and stones; the dragon body is the archipelago.</p><p><strong>Other names:</strong> Great Divine Dragon Soul; Dragon Divine Spirit Nigimitama (peaceful aspect); Dragon Divine Spirit Aramitama (wild aspect)</p><figure><img src=\"modules/sw25-compendium/assets/sw25-content/gods/ryujin.webp\" alt=\"Ryūjin — original devotional illustration\" style=\"max-width:100%; max-height:780px; object-fit:contain;display:block;margin:auto\" /><figcaption>Original artwork interpreting the sacred imagery; artistic design details are not canonical rules.</figcaption></figure><h3>Legend and nature</h3><p>The Great Divine Dragon Soul sacrificed its dragon body to become the Ryūgai islands and sustain life. Contradictory beliefs fractured it into Nigimitama, a peaceful aspect, and Aramitama, a wild aspect. One god, two aspects; local bubble-world worship.</p><h3>Doctrine</h3><p>Those following Nigimitama pacify the divine spirit for harmony; those following Aramitama harness its wild power. Their conflicting beliefs once split the same deity. Local shrine practices and spiritual magic are setting-specific.</p><h3>Followers and worship</h3><p>The Ryūgai Archipelago: Humanoids honor Nigimitama, Oni honor Aramitama; Fugeki and Kannagi practice different forms of local religious service.</p><h3>Local rules reference</h3><p>Consult the cited campaign source for special pact, blessing, or spiritual-power procedures, including the effects of leaving the Bubble World. No general-use spell automation is asserted here.</p><h3>Sources</h3><p>Tales of the Dragon&#x27;s Remains Blade pp.70–72,97–99. Lore summarized in original wording; consult the cited editions for full rules.</p>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!82ae1ac2f30f14b8.4623f699129b556b"
+    },
+    {
+      "_id": "9e0531f2b1227c7c",
+      "name": "Divine portrait",
+      "type": "image",
+      "text": {
+        "content": "",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Ryūjin · Great Divine Dragon Soul"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/sw25-compendium/assets/sw25-content/gods/ryujin.webp",
+      "category": null,
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.360",
+        "systemId": "sw25-ce",
+        "systemVersion": "3.0.0-ce.18-test",
+        "createdTime": 1793203821902,
+        "modifiedTime": 1793203821902,
+        "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!82ae1ac2f30f14b8.9e0531f2b1227c7c"
+    }
+  ],
+  "folder": "36b1befd5ec2b663",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "1JvpgYjCl7LFcpA6": 3
+  },
+  "_stats": {
+    "coreVersion": "14.360",
+    "systemId": "sw25-ce",
+    "systemVersion": "3.0.0-ce.10-test",
+    "createdTime": 1792906172010,
+    "modifiedTime": 1793203821902,
+    "lastModifiedBy": "1JvpgYjCl7LFcpA6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!journal!82ae1ac2f30f14b8"
+}

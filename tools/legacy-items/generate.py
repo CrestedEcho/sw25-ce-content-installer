@@ -200,7 +200,7 @@ def validate_catalog(records,ledger,canonical):
 def generate(root):
     root=root.resolve(); manifest=read(root/'module.json')
     module=manifest['id'];system=manifest['relationships']['systems'][0]['id']
-    assert root.name==module and module.endswith('-test') and system.endswith('-test'),'Testing stage only'
+    assert root.name==module and ((module.endswith('-test') and system.endswith('-test')) or (module=='sw25-compendium' and system=='sw25-ce' and (root/'.ce-stable-build').is_file())), 'Release stage only'
     original_manifest=json.dumps(manifest,sort_keys=True)
     canonical={}
     for pack in ('sw-items','sw-resources','sw-monster-loot'):
@@ -238,7 +238,7 @@ def generate(root):
     assert {p.name for p in packdir.glob('*.json') if not p.name.startswith('_folder-')}==expected
     if not any(p['name']==PACK for p in manifest['packs']):
         manifest['packs'].append({'name':PACK,'label':LABEL,'path':f'packs/{PACK}','type':'Item','ownership':{'PLAYER':'NONE','ASSISTANT':'OWNER'},'system':system})
-        manifest.setdefault('packFolders',[]).append({'name':'Optional Legacy 2.0 (Testing)','sorting':'m','color':'#67557d','packs':[PACK]})
+        manifest.setdefault('packFolders',[]).append({'name':'Optional Legacy 2.0 (Testing)' if module.endswith('-test') else 'Optional Legacy 2.0','sorting':'m','color':'#67557d','packs':[PACK]})
         write(root/'module.json',manifest)
     else:
         assert sum(p['name']==PACK for p in manifest['packs'])==1

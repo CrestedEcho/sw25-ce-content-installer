@@ -4,7 +4,7 @@ import json,re,sys,collections,xml.etree.ElementTree as ET
 from pathlib import Path
 from generate import slug
 root=Path(sys.argv[1]); pack=root/'_source/sw-items'
-mf=json.loads((root/'module.json').read_text());sysid=mf['relationships']['systems'][0]['id'];assert sysid.endswith('-test')
+mf=json.loads((root/'module.json').read_text());sysid=mf['relationships']['systems'][0]['id'];assert sysid.endswith('-test') or (sysid=='sw25-ce' and (root/'.ce-stable-build').is_file())
 report=json.loads((root/'item-expansion-report.json').read_text())
 all_docs=[json.loads(f.read_text()) for f in pack.glob('*.json')]
 assert len({d['_id'] for d in all_docs})==len(all_docs)

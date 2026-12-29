@@ -13,5 +13,5 @@ actual_folders={d["_id"]:d for p in pack.glob("*.json") if (d:=read(p)).get("typ
 assert actual=={d["_id"]:d for d in entries}
 assert actual_folders=={d["_id"]:d for d in folders.values()}
 assert len([d for d in manifest["packs"] if d["name"]==PACK and d["type"]=="Item" and d["system"]==system])==1
-assert len([d for d in manifest["relationships"]["systems"] if d["id"]==system and d["compatibility"]["minimum"]=="3.0.0-testing.15"])==1
+assert len([d for d in manifest["relationships"]["systems"] if d["id"]==system and d["compatibility"]["minimum"]==("3.0.0-testing.15" if system.endswith("-test") else "3.0.0-ce.45-release")])==1
 print("PASS staged background field, provenance, source class UUID, folder and dependency verification.")

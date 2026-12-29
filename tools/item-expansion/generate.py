@@ -76,7 +76,7 @@ def modes(profile):
 
 def generate(root):
     mf=json.loads((root/'module.json').read_text());module=mf['id'];system=mf['relationships']['systems'][0]['id']
-    if not(module.endswith('-test') and system.endswith('-test')):raise ValueError('Requires isolated testing manifest')
+    if not ((module.endswith('-test') and system.endswith('-test')) or (module=='sw25-compendium' and system=='sw25-ce' and root.name==module and (root/'.ce-stable-build').is_file())):raise ValueError('Requires isolated release stage')
     pack=root/'_source/sw-items';assets=root/'assets'
     for generated in pack.glob('Expansion_*.json'):
         previous=json.loads(generated.read_text())

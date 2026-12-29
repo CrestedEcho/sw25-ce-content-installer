@@ -12,6 +12,10 @@ rules reference, with the art, ready to drag onto a sheet.
 
 ![Sword World 2.5 — Crested Echo edition compendium for Foundry VTT](docs/img/banner.png)
 
+## Release 0.4.0
+
+Requires CE.45 (Foundry v14). Includes expanded 2.5 items, native birth/background records, reviewed spell metadata, illustrated ability and loot thumbnails, deity portraits, individually linked multi-pose testing adventurers, and the separate optional 2.0 conversion catalog. Testing Adventurers are GM fixtures, not additional player characters; legacy and unverified entries remain optional. Existing package, pack, and document IDs are preserved.
+
 ## Install
 
 1. **The system first** — *Install System → Manifest URL*:
@@ -171,10 +175,8 @@ buy me a coffee — it goes straight back into the art and the data:
 
 ## Version
 
-**[v0.3.8](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — corrects the Lildraken and Scissorscorpion portrait sets. `module.json` and `module.zip` are attached to every release, and the
-`releases/latest/download/…` URLs above stay stable across versions.
+**[v0.4.0](https://github.com/CrestedEcho/sw25-ce-content-installer/releases/latest)** — the CE.45 companion release. The latest release always provides `module.json` and `module.zip`; use the release manifest rather than the source checkout. The compiled release materializes all 14 packs, including the native Birth & Backgrounds and optional legacy equipment catalogs.
 
-Release notes for this version: replaced the male and female Lildraken and Scissorscorpion portraits with ancestry-accurate illustrations and matching thumbnails. All 42 other race thumbnails, class emblems, expanded descriptions and mechanics remain unchanged.
 
 ## Rights
 
@@ -185,9 +187,9 @@ for the full statement.
 
 ### Testing-branch fixtures
 
-The separate CE Testing release contains **Testing Adventurers**, a 24-character
+The stable and separate CE Testing releases contain **Testing Adventurers**, a 24-character
 Actor compendium for testing every major class at levels 5 and 10, with the
-minor classes represented evenly. Enable it in a disposable CE Testing world,
+minor classes represented evenly. Import fixtures in a disposable world using the matching system,
 then import the characters. Their portraits and idle tokens work without
 Token Flip. If the optional Token Flip module is installed, four prototype
 token faces (idle, combat, unconscious, dead) are available. When importing,

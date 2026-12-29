@@ -1,32 +1,36 @@
 name: Build and release SW25 Compendium
-
 on:
   push:
-    branches: [main]
-    paths: [module.json]
+    branches: [main, release/ce45]
+    paths: [module.json, tools/**, _source/**, assets/**, .github/workflows/release.yml]
     tags: ["v*"]
   workflow_dispatch:
-
 permissions:
-  contents: write
-
+  contents: read
 concurrency:
-  group: sw25-compendium-release
+  group: sw25-compendium-release-${{ github.ref }}
   cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_REPO: ${{ github.repository }}
     defaults:
       run:
         working-directory: sw25-compendium
     steps:
       - uses: actions/checkout@v4
         with:
-          path: sw25-compendium
+          path: source
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Materialize stable content using reviewed testing generators
+        working-directory: source
+        run: python3 tools/stage-stable.py "$GITHUB_WORKSPACE/sw25-compendium"
       - name: Determine release
         id: version
         env:
@@ -38,11 +42,14 @@ jobs:
             echo "Tag must match module.json version"; exit 1
           fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-            echo "Release $TAG exists; leaving it unchanged."
+          if [[ "$GITHUB_REF" == refs/heads/main || "$GITHUB_REF" == "refs/tags/$TAG" ]]; then
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              echo "publish=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "publish=true" >> "$GITHUB_OUTPUT"
+            fi
           else
-            echo "publish=true" >> "$GITHUB_OUTPUT"
+            echo "publish=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Install build tooling
         run: npm install --no-save --no-package-lock @foundryvtt/foundryvtt-cli@3.0.5 classic-level@3.0.0
@@ -52,20 +59,31 @@ jobs:
           export XDG_DATA_HOME="$RUNNER_TEMP/fvtt-config"
           mkdir -p "$XDG_DATA_HOME"
           FVTT="$PWD/node_modules/.bin/fvtt" FVTT_APP="$PWD" tools/build.sh
-      - name: Verify content, references and class techniques
+      - name: Verify content, references, technique metadata and assets
         run: |
           set -euo pipefail
           TEST_DATA="$RUNNER_TEMP/FoundryData"
           mkdir -p "$TEST_DATA/modules" "$TEST_DATA/systems/sw25-ce"
           ln -s "$PWD" "$TEST_DATA/modules/sw25-compendium"
-          curl -fsSL https://github.com/CrestedEcho/sw25-ce/releases/download/v3.0.0-ce.43-release/system.json -o "$TEST_DATA/systems/sw25-ce/system.json"
+          if [[ "$GITHUB_REF" == refs/heads/main || "$GITHUB_REF_TYPE" == tag ]]; then
+            curl -fsSL https://github.com/CrestedEcho/sw25-ce/releases/download/v3.0.0-ce.45-release/system.json -o "$TEST_DATA/systems/sw25-ce/system.json"
+          else
+            printf '%s\n' '{"id":"sw25-ce","version":"3.0.0-ce.45-release"}' > "$TEST_DATA/systems/sw25-ce/system.json"
+          fi
           python3 tools/audit-technique-links.py
           python3 tools/author-technique-metadata.py
+          python3 tools/item-expansion/verify.py .
+          python3 tools/verify-item-expansion.py . --baseline ../source
+          python3 -m venv "$RUNNER_TEMP/god-art-verify"
+          "$RUNNER_TEMP/god-art-verify/bin/python" -m pip install --quiet Pillow
+          "$RUNNER_TEMP/god-art-verify/bin/python" tools/god-art/verify.py .
+          python3 tools/backgrounds/verify.py .
+          node tools/backgrounds/verify-packed.mjs .
           node tools/verify.mjs --data "$TEST_DATA"
           node tools/verify-race-class-descriptions.mjs
           node tools/verify-technique-metadata.mjs
-      - name: Package module
-        if: steps.version.outputs.publish == 'true'
+          node tools/verify-test-adventurers.mjs
+      - name: Package and verify module
         run: |
           set -euo pipefail
           zip -qr module.zip module.json packs assets README.md LICENSE.md -x '*/LOCK' '*/LOG' '*/LOG.old'
@@ -76,10 +94,15 @@ jobs:
               assert z.testzip() is None
               m = json.loads(z.read("module.json"))
               assert m == json.load(open("module.json"))
+              assert m["id"]=="sw25-compendium" and len(m["packs"])==14
+              assert m["relationships"]["systems"][0]["compatibility"]["minimum"]=="3.0.0-ce.45-release"
+              assert all(p.get("system","sw25-ce")=="sw25-ce" for p in m["packs"])
+              assert {p["name"] for p in m["packs"]} >= {"sw-backgrounds","sw-legacy-equipment","sw-test-adventurers"}
               for pack in m["packs"]:
                   assert any(n.startswith(pack["path"]+"/") and n.endswith(".ldb") for n in z.namelist()), pack
+              assert not any(n.startswith(("_source/","tools/","docs/","test/")) for n in z.namelist())
           PY
-      - name: Publish verified release
+      - name: Publish verified stable release
         if: steps.version.outputs.publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -88,7 +111,7 @@ jobs:
           set -euo pipefail
           gh release create "$TAG" module.zip module.json --target "$GITHUB_SHA" --draft \
             --title "Sword World 2.5 Compendium $TAG" \
-            --notes "Added reviewed activation/effect metadata for the 308 class techniques used by the CE.44 Techniques Engine, including explicit manual adjudication for context-sensitive effects. Existing technique IDs, rules text, and class grants are unchanged."
+            --notes "CE.45 companion: expanded 2.5 equipment, optional separate 2.0 conversions, native backgrounds, spell metadata repairs, deity portraits, ability and loot art, and GM-only test adventurers. Existing pack and document IDs retained."
           assets="$(gh release view "$TAG" --json assets --jq '[.assets[].name] | sort | join(",")')"
           test "$assets" = "module.json,module.zip"
           gh release edit "$TAG" --draft=false --latest

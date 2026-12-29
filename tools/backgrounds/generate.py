@@ -64,7 +64,7 @@ def icon(root,module,doc):
     return CORE_ICON
 def materialize(root, catalog):
     manifest=read(root/"module.json");module=manifest["id"];system=manifest["relationships"]["systems"][0]["id"]
-    assert root.name==module and module.endswith("-test") and system.endswith("-test"),"Testing stage only"
+    assert root.name==module and ((module.endswith("-test") and system.endswith("-test")) or (module=="sw25-compendium" and system=="sw25-ce" and (root/".ce-stable-build").is_file())), "Release stage only"
     classes=docs(root,"sw-classes","skill")
     class_by_name={d["name"]:d for d in classes}
     assert len(classes)==len(class_by_name)
@@ -141,7 +141,7 @@ def run(root):
     assert {p.name for p in pack.glob("*.json")}==expected
     # Older testing systems have no native background Item type.
     for dep in manifest["relationships"]["systems"]:
-        if dep["id"]==system:dep.setdefault("compatibility",{})["minimum"]="3.0.0-testing.15"
+        if dep["id"]==system:dep.setdefault("compatibility",{})["minimum"]="3.0.0-testing.15" if system.endswith("-test") else "3.0.0-ce.45-release"
     declarations=[p for p in manifest["packs"] if p["name"]==PACK]
     if not declarations:
         manifest["packs"].append({"name":PACK,"label":LABEL,"path":"packs/"+PACK,"type":"Item","ownership":{"PLAYER":"OBSERVER","ASSISTANT":"OWNER"},"system":system})

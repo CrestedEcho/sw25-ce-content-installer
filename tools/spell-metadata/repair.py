@@ -83,11 +83,11 @@ def normalize(doc, canon, stats):
     return diff
 
 def run(root):
-    assert root.name == "sw25-compendium-test", "Testing stage only"
+    assert root.name == "sw25-compendium-test" or (root.name=="sw25-compendium" and (root/".ce-stable-build").is_file()), "Release stage only"
     manifest = json.loads((root/"module.json").read_text(encoding="utf-8"))
     module = manifest["id"]
     system = manifest["relationships"]["systems"][0]["id"]
-    assert module == "sw25-compendium-test" and system == "sw25-ce-test"
+    assert (module,system) in {("sw25-compendium-test","sw25-ce-test"),("sw25-compendium","sw25-ce")} and root.name==module
     catalog, catalog_stats, actor_stats = {}, Counter(), Counter()
     def write(path, doc):
         path.write_text(json.dumps(doc, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")

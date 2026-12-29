@@ -9,7 +9,7 @@ const root=path.resolve(process.argv[2]??".");
 const read=p=>JSON.parse(fs.readFileSync(p,"utf8"));
 const manifest=read(path.join(root,"module.json"));
 const pack=manifest.packs.find(p=>p.name==="sw-backgrounds");
-assert.ok(manifest.id.endsWith("-test")&&pack?.type==="Item","Use a built CE Testing stage");
+assert.ok((manifest.id.endsWith("-test")||(manifest.id==="sw25-compendium"&&fs.existsSync(path.join(root,".ce-stable-build"))))&&pack?.type==="Item","Use a built CE release stage");
 const localRequire=createRequire(path.join(root,"module.json"));
 const {ClassicLevel}=localRequire("classic-level");
 const sourceDir=path.join(root,"_source",pack.name);
